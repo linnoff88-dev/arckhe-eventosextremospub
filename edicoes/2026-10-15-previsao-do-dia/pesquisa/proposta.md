@@ -10,4 +10,4 @@
 8. f8 sábado: melhora em SP e MS; ES com pancadas muito fortes.
 9. f9 frio de manhã no Sul; geada isolada na Serra Catarinense dom/seg/ter → foto geada (ilustração).
 10. f10 terça à noite nova baixa pressão no Sul; Curitiba 41 mm na quarta → gráfico 7 dias (previsao7d).
-11. f11 engajamento. f12 CTA inema.club.
+11. f11 engajamento. f12 CTA ARCKHÉ AI.

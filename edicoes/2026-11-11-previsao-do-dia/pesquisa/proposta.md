@@ -13,4 +13,4 @@ Capa Codex: lavouras encharcadas + tempestade chegando, texto "ATÉ 300 MM · DE
 8. f8 fim de semana: ar quente no Sul, Porto Alegre 31 °C no sábado (gráfico).
 9. f9 semana que vem: chuva volta, até o dia 25 pontos com 300 mm (tendência).
 10. f10 solo encharcado → alagamento e enxurrada (ilustração).
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

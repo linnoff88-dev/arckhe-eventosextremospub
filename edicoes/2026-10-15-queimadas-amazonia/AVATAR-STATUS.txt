@@ -11,6 +11,6 @@
 2026-10-15 08:42:20 avatar ok (848c8fac49a24c7e94e24cead546a114)
 2026-10-15 08:43:23 video-avatar.mp4 pronto (167s, -14.1 LUFS)
 2026-10-15 08:44:48 publicado no lives10 https://www.youtube.com/watch?v=dHYmVqPTw44
-2026-10-15 08:44:49 link enviado ao inemaytbot
+2026-10-15 08:44:49 link enviado ao ARCKHÉytbot
 2026-10-15 08:46:30 bot v3 msg 1292
 2026-10-15 08:46:30 fim

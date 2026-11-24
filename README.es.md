@@ -1,6 +1,6 @@
 # eventosextremospub
 
-[![Eventos Extremos](guia/assets/banner-es.jpg)](https://inematds.github.io/eventosextremospub/guia/es/)
+[![Eventos Extremos](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ eventosextremospub es un conjunto de scripts que convierte una alerta de tiempo 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/eventosextremospub/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
 
 ## Detalles
 
@@ -33,7 +33,7 @@ El proyecto tiene tres partes:
 
 - El cuadro 0 ya viene lleno: fecha **dd/mm/aaaa** y el titular viral con el número más fuerte que tenga fuente (ej.: "HASTA 300 MM").
 - Solo números con fuente, y la fuente aparece en pantalla.
-- El texto hablado sigue el tono de Nei: directo, tuteando, con preguntas al espectador ("¿adónde vas a ir?"), preparación práctica y cierre en inema.club.
+- El texto hablado sigue el tono de Nei: directo, tuteando, con preguntas al espectador ("¿adónde vas a ir?"), preparación práctica y cierre en ARCKHÉ AI.
 
 ## Uso (una edición)
 
@@ -50,7 +50,7 @@ node motor/render.mjs $E --quadros 0,10,30                        # prévia de q
 motor/montar.sh $E $E/video.mp4                                   # vídeo final
 ```
 
-La voz usa el motor de [cardshorts](https://github.com/inematds/cardshorts) (Chatterbox + Whisper locales).
+La voz usa el motor de [cardshorts](https://github.com/linnoff88-dev/cardshorts) (Chatterbox + Whisper locales).
 
 ## Ediciones
 

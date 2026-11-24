@@ -34,7 +34,7 @@ Todo dia (segunda a sábado) às 14h: o ALERTA do que vai acontecer nos PRÓXIMO
 
 ## QUADRO 0 (frame 0) — CENA QUE IMPRESSIONA
 É o que faz a pessoa parar de rolar. Do t=0 até o fim da f1, grande:
-- faixa de alerta (vermelho/amarelo, padrão INEMA) com "ALERTA · PRÓXIMOS 7 DIAS" e a data dd/mm/aaaa;
+- faixa de alerta (vermelho/amarelo, padrão ARCKHÉ) com "ALERTA · PRÓXIMOS 7 DIAS" e a data dd/mm/aaaa;
 - o NÚMERO mais forte com o lugar e o quando (ex.: "ATÉ 180 MM NO RS ATÉ SEXTA", "42 °C EM CUIABÁ NO SÁBADO");
 - uma frase curta e enorme que fala com quem assiste (ex.: "SE PREPARE", "A SUA CIDADE ESTÁ NO CAMINHO?", "O FRIO VOLTA COM FORÇA");
 - o mapa já com a área ameaçada pintada forte (não um mapa vazio).
@@ -48,7 +48,7 @@ O quadro 0 não entra com fade (Lesson do CLAUDE.md). Confira o quadro 0 extraí
    - uma fala com os alertas oficiais vigentes (INMET/Defesa Civil) se houver.
    - uma fala do que fazer (curta, prática).
    - penúltima: pergunta para comentar ("De que cidade você é? Comenta aqui como está o tempo aí").
-   - última, sempre: "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." CTA só o inema.club: nunca "segue o canal", "se inscreva". Nunca termo de alívio para tragédia ("por sorte", "felizmente", "ainda bem", "melhor").
+   - última, sempre: "No ARCKHÉ ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda "No ARCKHÉ AI você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." CTA só o ARCKHÉ AI: nunca "segue o canal", "se inscreva". Nunca termo de alívio para tragédia ("por sorte", "felizmente", "ainda bem", "melhor").
    - no campo "fala" os números vão por extenso; no campo "legenda" com algarismos. "Você", NUNCA "tu", "teu", "tua", "ti" — vale também para os textos na tela.
 3. gerar_cena.py: já copiado do modelo. Adapte TUDO a esta edição: DATA, quadro 0 (acima), câmeras por fala no mapa do Brasil, estados pintados pela ameaça prevista (por_uf), pinos nas cidades citadas, painéis/contadores com os números previstos e o dia (rótulo "previsto 06 a 12/11"), fontes de cada trecho ("Open-Meteo, previsão lida em {DATA_BR}"), cta, selo "ALERTA · 06 A 12/11". Tire o que for de 24 h passadas ou de tendência 15 dias que não estiver no roteiro. Mantenha o comportamento de --canto (usa avatar/tempos.json, layout canto). Cada `em(fid, palavra)` precisa achar a palavra na legenda daquela fala.
 4. Versão mapa (é também o plano B se o avatar falhar), na pasta da edição:

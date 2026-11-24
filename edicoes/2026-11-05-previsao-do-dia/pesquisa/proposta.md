@@ -12,4 +12,4 @@ Gancho (diferente dos últimos 3: calorão+granizo, 40 °C, aviso vermelho/rajad
 8. f8 sábado: centro-leste de SC e Vale do Itajaí, chuva mais volumosa, atenção (teve enchente).
 9. f9 sábado: todas as 295 cidades de SC no aviso; domingo temperatura cai em 2.060 cidades (contadores).
 10. f10 domingo firma, terça e quarta voltam pancadas, fim da semana nova instabilidade (gráfico 7 dias).
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

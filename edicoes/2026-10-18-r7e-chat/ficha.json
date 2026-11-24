@@ -1,6 +1,6 @@
 {
- "marca": "INEMA · DO CHAT AO AGENTE",
- "selo": "EVENTOS INEMA",
+ "marca": "ARCKHÉ · DO CHAT AO AGENTE",
+ "selo": "EVENTOS ARCKHÉ",
  "telas": [
   {
    "src": "capa/abertura-desce.png",
@@ -21,7 +21,7 @@
   {
    "src": "prints/chat72-c.png",
    "de": "f5",
-   "selo": "inematds.github.io/do-chat-ao-agente-v72"
+   "selo": "linnoff88-dev.github.io/
   },
   {
    "src": "capa/gratis.png",
@@ -30,7 +30,7 @@
   {
    "src": "prints/club-c.png",
    "de": "f7",
-   "selo": "inema.club"
+   "selo": "ARCKHÉ AI"
   }
  ],
  "paineis": [
@@ -159,12 +159,12 @@
  "club": {
   "em": [
    "f7",
-   "inema.club"
+   "ARCKHÉ AI"
   ],
-  "a": "inema.club",
+  "a": "ARCKHÉ AI",
   "b": "curso Do chat ao agente"
  },
- "fonte": "<b>inematds.github.io/do-chat-ao-agente-v72</b> · imagens: ilustração · print da página",
+ "fonte": "<b>linnoff88-dev.github.io/ · imagens: ilustração · print da página",
  "cores": {
   "chat": "#FACC15",
   "agentes": "#FACC15",

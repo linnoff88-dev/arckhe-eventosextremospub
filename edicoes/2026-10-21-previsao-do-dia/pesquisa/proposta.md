@@ -11,4 +11,4 @@
 9. Riscos: já choveu 500 mm em estações; alagamento, enxurrada, deslizamento, queda de barreira (foto ilustração).
 10. Tendência: segunda e terça mais secas; chuva forte volta ao Sul no fim da próxima semana.
 11. Engajamento: de onde você está assistindo?
-12. CTA inema.club.
+12. CTA ARCKHÉ AI.

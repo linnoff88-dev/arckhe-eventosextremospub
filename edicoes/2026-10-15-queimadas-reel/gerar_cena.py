@@ -152,7 +152,7 @@ paineis = [
                it("f5", "humana", "👤 fogo de ação humana"), it("f5", "193", "📞 viu fogo? 193")], "borda": B_ORG},
 ]
 cta = {"ini": em("f6", "conta"), "fim": DUR, "a": "DE QUE REGIÃO, DE QUE CIDADE VOCÊ É? 👇", "b": "Fogo na Amazônia: 9.141 focos em 14 dias de outubro."}
-club = {"ini": em("f6", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+club = {"ini": em("f6", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 INPE = "<b>INPE</b> Programa Queimadas, satélite de referência (AQUA), bioma Amazônia · colunas: focos de 01 a 14/10/2026 numa grade de ~55 km · foco de calor não é igual a incêndio · imagem <b>NASA</b> Blue Marble"
 fontes = [
@@ -163,7 +163,7 @@ fontes = [
 
 CORES = {"fogo": "#ff5a14", "focos": "#ff5a14", "fumaca": "#ff8c1a", "pessimo": "#ff2a1f", "emergencia": "#FACC15", "humana": "#ff2a1f",
          "subindo": "#ff2a1f", "pior": "#ff2a1f", "nino": "#ff8c1a", "comentarios": "#FACC15", "regiao": "#FACC15", "cidade": "#FACC15"}
-LUGAR = {"amazonia", "para", "amazonas", "manaus", "altamira", "xingu", "inemaclub"}
+LUGAR = {"amazonia", "para", "amazonas", "manaus", "altamira", "xingu", "ARCKHÉclub"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -179,7 +179,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "padding_topo": 0 if AVATAR else 420, "marca": "INEMA · QUEIMADAS", "selo": "INPE · " + DATA[:5],
+     "padding_topo": 0 if AVATAR else 420, "marca": "ARCKHÉ · QUEIMADAS", "selo": "INPE · " + DATA[:5],
      "ceu": CEU, "uf_cor": [255, 255, 255, 110], "uf_largura": 1.6,
      "camera": camera, "sat": SAT, "colunas": colunas, "estados": estados, "pinos": pinos, "telas": telas, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}

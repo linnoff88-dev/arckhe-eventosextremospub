@@ -10,4 +10,4 @@
 8. f8 qui e sex: chuva volta ao SE, CO, PR, SC e norte do RS; temporais localizados (foto Codex do temporal).
 9. f9 quinta: aviso amarelo já cobre 2.777 cidades (contador); solo encharcado → qualquer chuva traz transtorno.
 10. f10 fim de semana e novembro: pancadas irregulares à tarde; frentes frias de 3–4 e 8 de novembro (gráfico 7 dias).
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

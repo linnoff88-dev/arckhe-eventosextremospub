@@ -10,4 +10,4 @@
 8. f8 domingo, dia de eleição — madrugada/manhã: leste do PR, SP, MS; RJ e MG à tarde e à noite (pinos, SE pintado).
 9. f9 INMET alerta laranja para domingo: 1.250 cidades (contador).
 10. f10 próximos dias — seg/ter seco no Sul, qua/qui pancadas isoladas (gráfico 7 dias Open-Meteo).
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

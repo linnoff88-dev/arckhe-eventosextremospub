@@ -12,4 +12,4 @@ Gancho: a chuva de um mês em menos de 15 dias no Sudeste; hoje, chuva forte em 
 8. f8 — sábado frio no Sul: SC de 5 a 7 °C.
 9. f9 — até 13/11: chuva de novembro em menos de 15 dias em MG, GO, RJ, ES, PR, SC (colunas 3D, Open-Meteo, previsão).
 10. f10 — de 4 a 12/11 queda brusca de temperatura, geada na serra (foto Codex geada).
-11. f11 — engajamento. 12. f12 — CTA inema.club.
+11. f11 — engajamento. 12. f12 — CTA ARCKHÉ AI.

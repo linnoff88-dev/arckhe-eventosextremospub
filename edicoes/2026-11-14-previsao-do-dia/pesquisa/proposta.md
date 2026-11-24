@@ -12,4 +12,4 @@ Gancho (novo ângulo: as 3 últimas foram contagem de cidades em alerta / chuva)
 8. f8 campanha/extremo sul do RS: chuva deve falhar.
 9. f9 segunda a quarta: mini verão, temporais todo dia; segunda 2.819 cidades (INMET) + gráfico 7 dias (chuva por região + Teresina).
 10. f10 colunas 3D: Palmas 70 mm, BH 63 mm em 7 dias (Open-Meteo).
-11. f11 engajamento; f12 CTA inema.club.
+11. f11 engajamento; f12 CTA ARCKHÉ AI.

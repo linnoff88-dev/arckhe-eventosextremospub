@@ -109,7 +109,7 @@ paineis = [
      "borda": "rgba(255,42,31,.7)"},
 ]
 cta = {"ini": em("r5", "Comenta"), "fim": DUR, "a": "A FUMAÇA CHEGOU AÍ? COMENTA 👇", "b": "Fogo, fumaça e rio baixo na Amazônia."}
-club = {"ini": em("r5", "inema"), "fim": DUR, "a": "inema.club", "b": "cursos gratuitos de tecnologia e IA"}
+club = {"ini": em("r5", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos gratuitos de tecnologia e IA"}
 
 fontes = [
     {"ini": .5, "fim": ini("r2"), "html": "<b>INPE</b> Queimadas: satélite de referência, bioma Amazônia, 01 a 10/10 de 2024 e 2026 · 2024: pior ano desde 2007 · pontos VIIRS · imagem <b>NASA</b> NOAA-20, 10/10"},
@@ -121,7 +121,7 @@ fontes = [
 
 CORES = {"fogo": "#ff5a14", "focos": "#ff5a14", "fumaca": "#ff8c1a", "seca": "#ff8c1a", "enchente": "#3c96ff", "oceanos": "#5ec8ff",
          "quente": "#ff2a1f", "recorde": "#ff2a1f", "nino": "#ff2a1f", "comenta": "#ffd23f", "asma": "#ffd23f", "escola": "#ff8c1a"}
-LUGAR = {"amazonia", "manaus", "para", "negro", "inemaclub", "pais"}
+LUGAR = {"amazonia", "manaus", "para", "negro", "ARCKHÉclub", "pais"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -137,7 +137,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR, "padding_topo": 0 if AVATAR else 560,
-     "marca": "INEMA · AMAZÔNIA", "selo": "INPE · NOAA · SGB · " + DATA[:5],
+     "marca": "ARCKHÉ · AMAZÔNIA", "selo": "INPE · NOAA · SGB · " + DATA[:5],
      "camera": camera, "sat": SAT, "imagens": imagens, "pontos": pontos, "rios": rios, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

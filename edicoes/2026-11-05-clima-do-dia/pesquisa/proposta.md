@@ -13,4 +13,4 @@ Gancho: o rio ainda cheio no Vale do Itajaí e mais chuva forte no sábado.
 9. f9 — segunda: São Joaquim −2 °C, São Paulo 10 °C de manhã; muito frio para novembro.
 10. f10 — a partir do dia 10 a chuva volta ao Nordeste (MA, PI, BA, sertão de PE).
 11. f11 — de onde você está assistindo / como está o tempo aí.
-12. f12 — inema.club.
+12. f12 — ARCKHÉ AI.

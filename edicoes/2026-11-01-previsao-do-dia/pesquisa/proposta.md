@@ -10,4 +10,4 @@
 7. f7 quarta: risco maior, vendaval e granizo do RS para oeste/meio-oeste de SC; 1.631 cidades em aviso. (foto granizo ilustração → contador 1.631, câmera inclinada)
 8. f8 6 e 7/11 outra frente fria. (gráfico 7 dias Open-Meteo)
 9. f9 80 a 100 mm no oeste do Sul nos próximos dias. (colunas 3D, câmera inclinada girando, contador 100 mm)
-10. f10 engajamento. 11. f11 CTA inema.club.
+10. f10 engajamento. 11. f11 CTA ARCKHÉ AI.

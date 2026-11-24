@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cena do reel 9:16 "Do chat ao agente" (eventos.inema.pro/do-chat-ao-agente), no motor do eventosextremospub.
+"""Cena do reel 9:16 "Do chat ao agente" (eventos.ARCKHÉ.pro/do-chat-ao-agente), no motor do eventosextremospub.
 Pedido do Nei (18/10/2026): "use o motor no eventosextremospub e me mande no v3". Assunto sem geografia:
 o mapa fica escondido; cada fala tem uma tela cheia (imagem do Codex ou print real da página) e um painel.
 Prévia: python3 estimar.py && PREVIA_CANTO=1 python3 gerar_cena.py → DISPLAY=:99 GEO=geo-br.js node motor/render.mjs <pasta> --quadros ...
@@ -62,7 +62,7 @@ def TELA(src, a, b, selo="ilustração", zoom=.07):
     return {"src": src, "ini": a, "fim": b, "fade": .3, "zoom": zoom, **({"selo": selo} if selo else {})}
 
 
-PRINT = "eventos.inema.pro"
+PRINT = "eventos.ARCKHÉ.pro"
 PC = "-c" if CANTO else ""   # canto: legenda no meio da tela, print escurecido mais acima
 telas = [
     {"src": "capa/preto.png", "ini": -1.0, "fim": DUR + 1, "fade": 0, "zoom": 0},   # fundo: o mapa nunca aparece nas trocas
@@ -105,14 +105,14 @@ paineis = [
                it("f7", "Comece", "1️⃣ comece pelo terminal")]},
 ]
 cta = {"ini": em("f8", "conta"), "fim": DUR, "a": "EM QUAL SEQUÊNCIA VOCÊ ESTÁ? 👇", "b": "1 terminal · 2 Jarvis · 3 filas · 4 redes"}
-club = {"ini": em("f8", "aberto"), "fim": DUR, "a": "inema.club", "b": "aberto e gratuito"}
+club = {"ini": em("f8", "aberto"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aberto e gratuito"}
 
-fontes = [{"ini": .3, "fim": DUR, "html": "<b>eventos.inema.pro</b>/do-chat-ao-agente · imagens: ilustração · prints da página"}]
+fontes = [{"ini": .3, "fim": DUR, "html": "<b>eventos.ARCKHÉ.pro</b>/do-chat-ao-agente · imagens: ilustração · prints da página"}]
 
 CORES = {"chat": "#FACC15", "agentes": "#FACC15", "terminal": "#FACC15", "oswork": "#FACC15", "jarvis": "#FACC15",
-         "telegram": "#FACC15", "filas": "#FACC15", "inemaccbot": "#FACC15", "redes": "#FACC15", "automatico": "#FACC15",
+         "telegram": "#FACC15", "filas": "#FACC15", "ARCKHÉccbot": "#FACC15", "redes": "#FACC15", "automatico": "#FACC15",
          "para": "#ff2a1f", "milagre": "#ff2a1f", "empaca": "#ff2a1f", "dormir": "#FACC15", "comentarios": "#FACC15",
-         "sequencia": "#FACC15", "gratuito": "#FACC15", "inemaclub": "#FACC15"}
+         "sequencia": "#FACC15", "gratuito": "#FACC15", "ARCKHÉclub": "#FACC15"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -128,7 +128,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "padding_topo": 0 if CANTO else 420, "marca": "INEMA · DO CHAT AO AGENTE", "selo": "EVENTOS INEMA",
+     "padding_topo": 0 if CANTO else 420, "marca": "ARCKHÉ · DO CHAT AO AGENTE", "selo": "EVENTOS ARCKHÉ",
      "camera": camera, "telas": telas, "hero": [],
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

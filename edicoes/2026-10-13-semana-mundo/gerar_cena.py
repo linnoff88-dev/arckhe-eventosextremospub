@@ -143,14 +143,14 @@ paineis = [
                it("f9", "furacão", "🌀 mar quente alimenta furacão"), it("f9", "alerta", "📣 alerta antes = proteção")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "O QUE VOCÊ FAZ",
      "itens": [it("f10", "CEP", "📱 CEP por mensagem → 40199"), it("f10", "painel", "📊 painel de chuva em tempo real"),
-               it("f10", "inema.club", "🆓 projetos gratuitos no inema.club")], "borda": "rgba(255,210,63,.8)"},
+               it("f10", "ARCKHÉ AI", "🆓 projetos gratuitos no ARCKHÉ AI")], "borda": "rgba(255,210,63,.8)"},
     {"ini": ini("f11"), "fim": em("f11", "manda") - .05, "k": "COMENTA AQUI 👇",
      "itens": [it("f11", "assustou", "😨 qual te assustou mais?")], "borda": "rgba(255,210,63,.8)"},
 ]
 
 cta = {"ini": em("f11", "manda"), "fim": DUR, "a": "MANDA PRA QUEM ACHA QUE FOI UMA SEMANA NORMAL",
        "b": "Terremoto, furacão, enchente e fogo: tudo com fonte."}
-club = {"ini": em("f11", "manda") + .4, "fim": DUR, "a": "inema.club", "b": "cursos e projetos gratuitos"}
+club = {"ini": em("f11", "manda") + .4, "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos e projetos gratuitos"}
 
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "Panamá: AP e Al Jazeera, 09–11/10 · Isaias: NBC, CBS e Weather.com, 10–12/10 · Tailândia: DDPM e AFP, 07–08/10 · mapa: <b>NASA</b> Blue Marble"},
@@ -169,7 +169,7 @@ CORES = {"chuva": "#5ec8ff", "agua": "#5ec8ff", "furacao": "#ff8c1a", "tufao": "
          "fumaca": "#ff8c1a", "quente": "#ff2a1f", "recorde": "#ff2a1f", "nino": "#ff2a1f", "calor": "#ff2a1f", "oceanos": "#5ec8ff",
          "enchente": "#3c96ff", "seca": "#ff8c1a", "mortos": "#ff2a1f", "comenta": "#ffd23f", "combustivel": "#ff8c1a"}
 LUGAR = {"tailandia", "japao", "oshima", "bangkok", "mexico", "jalisco", "florida", "alabama", "georgia", "california", "europa",
-         "panama", "herrera", "destin", "rufisque", "vallarta", "dacar", "senegal", "amazonia", "manaus", "pacifico", "golfo", "inemaclub", "planeta", "mundo",
+         "panama", "herrera", "destin", "rufisque", "vallarta", "dacar", "senegal", "amazonia", "manaus", "pacifico", "golfo", "ARCKHÉclub", "planeta", "mundo",
          "polo", "simon", "isaias", "dujuan", "copernicus"}
 NUM = re.compile(r"\d")
 legenda = []
@@ -186,7 +186,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "largo", "padding_dir": 640, "coluna": not AVATAR, "duracao": DUR,
-     "marca": "INEMA · A SEMANA NO MUNDO", "selo": "NASA · NOAA · COPERNICUS · " + DATA[:5],
+     "marca": "ARCKHÉ · A SEMANA NO MUNDO", "selo": "NASA · NOAA · COPERNICUS · " + DATA[:5],
      "camera": camera, "sat": SAT, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

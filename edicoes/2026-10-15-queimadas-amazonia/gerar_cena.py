@@ -211,7 +211,7 @@ paineis = [
 
 cta = {"ini": em("f13", "Manda"), "fim": DUR, "a": "MANDA PRA QUEM ACHA QUE A AMAZÔNIA ESTÁ LONGE",
        "b": "Fogo, fumaça e seca: 38.721 focos em 2026 até 14/10."}
-club = {"ini": em("f13", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+club = {"ini": em("f13", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 INPE = "<b>INPE</b> Programa Queimadas, satélite de referência (AQUA), bioma Amazônia, contagem própria dos arquivos anuais e mensais · foco de calor não é igual a incêndio"
 fontes = [
@@ -229,7 +229,7 @@ CORES = {"fogo": "#ff5a14", "focos": "#ff5a14", "fumaca": "#ff8c1a", "seca": "#f
          "emergencia": "#ff2a1f", "pessimo": "#ff2a1f", "elnino": "#ff2a1f", "nino": "#ff2a1f", "caiu": "#5ec8ff", "menor": "#5ec8ff",
          "comentarios": "#FACC15", "longe": "#FACC15", "regiao": "#FACC15", "cidade": "#FACC15", "pff2": "#FACC15"}
 LUGAR = {"amazonia", "para", "amazonas", "amapa", "mato", "grosso", "rondonia", "altamira", "sao", "felix", "xingu", "itaituba",
-         "apui", "manaus", "inemaclub", "norte", "brasil"}
+         "apui", "manaus", "ARCKHÉclub", "norte", "brasil"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -245,7 +245,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "largo", "padding_dir": 640, "coluna": not AVATAR and not os.environ.get("PREVIA_AVATAR"), "duracao": DUR,
-     "marca": "INEMA · QUEIMADAS NA AMAZÔNIA", "selo": "INPE · " + DATA[:5],
+     "marca": "ARCKHÉ · QUEIMADAS NA AMAZÔNIA", "selo": "INPE · " + DATA[:5],
      "camera": camera, "sat": SAT, "imagens": imagens, "pontos": pontos, "estados": estados, "pinos": pinos, "telas": telas,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

@@ -237,8 +237,8 @@ paineis += [
 pinos += [{'nome':'Cascavel (PR)','sub':'75,9 km/h · aeroporto','lon':-53.45,'lat':-24.96,'ini':ini('f4')+.2,'fim':ini('f5'),'h':50},
  {'nome':'Rio Branco (AC)','sub':'38 °C · aeroporto','lon':-67.81,'lat':-9.87,'ini':ini('f7')+.2,'fim':ini('f8'),'h':50}]
 paineis.sort(key=lambda p:p['ini'])
-cta={'ini':ini('f12'),'fim':DUR,'a':'APRENDA IA','b':'inema.club','img':False}
-club={'ini':em('f12','inema'),'fim':DUR,'a':'inema.club','b':'aprenda de graça sobre inteligência artificial'}
+cta={'ini':ini('f12'),'fim':DUR,'a':'APRENDA IA','b':'ARCKHÉ AI','img':False}
+club={'ini':em('f12','ARCKHÉ'),'fim':DUR,'a':'ARCKHÉ AI','b':'aprenda de graça sobre inteligência artificial'}
 fontes=[{'ini':0,'fim':ini('f2'),'html':'<b>CEMADEN</b>: chuva medida até 18/11 05h30 · <b>NASA/NOAA</b>: GOES-19 de 17/11 05h a 18/11 05h'}]
 for j in range(2,9):
  fid=f'f{j}'
@@ -250,7 +250,7 @@ for j in range(2,9):
  fontes.append({'ini':ini(fid),'fim':ini(f'f{j+1}'),'html':txt})
 fontes += [{'ini':ini('f9'),'fim':ini('f10'),'html':'Previsão <b>Open-Meteo</b> · 18 a 24/11 · 27 capitais · mm somados, não média do Brasil'},
  {'ini':ini('f10'),'fim':ini('f11'),'html':'<b>CEMADEN</b>: 16.656,90 mm·estação em 24 h · <b>Open-Meteo</b>: 685,2 mm somados em 7 dias nas capitais'},
- {'ini':ini('f11'),'fim':DUR,'html':'CLIMA 24 H · edição 18/11/2026 · inema.club'}]
+ {'ini':ini('f11'),'fim':DUR,'html':'CLIMA 24 H · edição 18/11/2026 · ARCKHÉ AI'}]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
 AM = "#FACC15"
@@ -262,7 +262,7 @@ CORES = {"enxurrada": "#5ec8ff", "desalojados": "#ff2a1f", "severo": "#ff2a1f", 
 LUGAR = {"riachao", "jacuipe", "antonio", "dias", "verde", "cascavel", "acre", "branco","cristalia", "rio", "maria", "medianeira", "terca", "laranja", "parana", "candiba", "matias", "cardoso", "mallet", "niquelandia", "tocantins", "paraiba", "nova", "olinda", "cariri", "brejo", "bahia", "mundo", "novo", "sertao", "domingo", "guarani", "mata", "sabara", "lagoa", "sooretama", "londrina", "gerais", "goiania", "colniza", "mato", "grosso", "campo", "uberlandia", "noroeste", "estado", "minas", "vicosa", "luzia", "bh", "belo", "horizonte",
          "congonhas", "maranhao", "ceara", "piaui", "sexta", "sabado", "centrooeste", "grande", "sao", "paulo", "mogi", "cruzes", "zona", "leste", "capital", "tiradentes", "maua", "defesa", "civil", "porto",
          "velho", "aeroporto", "norte", "espirito", "santo", "pedro", "canario", "para", "teresina", "centrooeste", "quinta",
-         "domingo", "segunda", "hoje", "amanha", "capitais", "cidades", "inemaclub", "cidade", "regiao", "pais"}
+         "domingo", "segunda", "hoje", "amanha", "capitais", "cidades", "ARCKHÉclub", "cidade", "regiao", "pais"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -281,7 +281,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_topo": 520, "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · CLIMA 24 H", "selo": "CEMADEN · INMET · INPE · " + DATA[:5],
+     "marca": "ARCKHÉ · CLIMA 24 H", "selo": "CEMADEN · INMET · INPE · " + DATA[:5],
      "camera": camera, "sat": SAT, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

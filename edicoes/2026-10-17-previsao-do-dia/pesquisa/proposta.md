@@ -10,4 +10,4 @@
 8. f8 segunda: geada (foto Codex, ilustração), abaixo de zero no topo da serra (contador até 0).
 9. f9 terça: frio perde força; à noite chuva volta ao PR e oeste de SC.
 10. f10 quarta/quinta: nova baixa pressão, temporais; gráfico 7 dias da chuva somada nas capitais do Sul (53 mm na sexta).
-11. f11 engajamento; f12 CTA inema.club.
+11. f11 engajamento; f12 CTA ARCKHÉ AI.

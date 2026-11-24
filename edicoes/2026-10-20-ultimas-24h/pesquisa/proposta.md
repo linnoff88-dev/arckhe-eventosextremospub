@@ -17,6 +17,6 @@ O frio de segunda já entrou ontem pelo RS (-1,2 em Soledade); hoje o ângulo é
 | f7 7 dias | domingo 25 o mais chuvoso (142,1); Sul acumula mais (195,0); Teresina (40,3) e Cuiabá (40,4) passam dos 40 | | Open-Meteo | previsão |
 | f8 volumes | MG mais de 840 (848,4 sem Rio Xopoto); Brasil mais de 3.600 (3.600,7 sem 2 sensores); capitais 593 mm em 7 dias (593,4) | | CEMADEN, Open-Meteo | medido + previsão |
 | f9 | "De que região e de que cidade você é?" | — | — | — |
-| f10 | inema.club | — | — | — |
+| f10 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: fogo sem comparação com 18/10 (222 no AQUA, dado suspeito); somas do CEMADEN sem comparação com ontem (784 estações hoje × 1.054); calor do NE (Teresina 38 °C no METAR) fora da fala por tempo, entra só a previsão dos 40 °C; SP (alagamentos) descartado — fatos de 16/10 e fonte fora da lista; sem relato de vítimas, desalojados ou estragos na janela nas fontes da lista.

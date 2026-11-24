@@ -12,4 +12,4 @@ Gancho: núcleo de chuva no Maranhão pode dar 50 mm hoje (o modelo previa 5 a 1
 8. f8 calor Nordeste 34 a 38 °C, seco no fim de semana.
 9. f9 até segunda (Finados): colunas 3D Open-Meteo entre GO, MG, SP, RJ e ES.
 10. f10 frio: sábado que vem pode ter geada nos Campos de Palmas, perto de zero (foto do Codex, ilustração).
-11. f11 engajamento; f12 CTA inema.club.
+11. f11 engajamento; f12 CTA ARCKHÉ AI.

@@ -16,6 +16,6 @@ Capa (Codex): supercélula sobre lavoura no PR, "ALERTA LARANJA / EM 590 CIDADES
 | f7 7 dias | domingo 25 o mais chuvoso (176,7); Sudeste 189,0; Florianópolis 81,7; Teresina 39,9 °C | | Open-Meteo | previsão |
 | f8 volumes | PR 3.480,8; Brasil 12.615,8 sem 5 sensores; capitais 757,8 em 7 dias | | CEMADEN, Open-Meteo | medido + previsão |
 | f9 | "De que região e de que cidade você é?" | — | — | — |
-| f10 | inema.club | — | — | — |
+| f10 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: 5 sensores isolados descartados das somas (lista em dados.md); NOAA METAR fora (504) e INMET estações sem token, sem temperatura medida; sem relato de vítimas, desalojados ou estragos nas fontes da lista.

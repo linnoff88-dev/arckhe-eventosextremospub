@@ -9,7 +9,7 @@ Raiz do projeto: {RAIZ} (leia CLAUDE.md e README.md antes de tudo; as Lessons do
 
 ## O QUE É O IMPACTO SUL (Nei, 07/11/2026)
 Short 9:16 diário às 21 h sobre o tempo no SUL do Brasil (RS, SC, PR): o que de mais forte aconteceu HOJE ({DATA_BR}) e o que vem
-nas próximas horas e dias. Nome na tela: "INEMA · IMPACTO SUL". Tom de ALERTA (eventos extremos), não boletim morno.
+nas próximas horas e dias. Nome na tela: "ARCKHÉ · IMPACTO SUL". Tom de ALERTA (eventos extremos), não boletim morno.
 
 ## A FONTE DA VERDADE
 - fonte/transcript.txt = a transcrição de TODOS os vídeos publicados hoje por um perfil de meteorologia do Sul (um bloco
@@ -53,13 +53,13 @@ nas próximas horas e dias. Nome na tela: "INEMA · IMPACTO SUL". Tom de ALERTA 
      estado por estado (RS, SC, PR), com lugar e número; o dia do pico do risco.
    - penúltima (engajamento): "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui."
      (card: "DE ONDE VOCÊ É?" / "COMO ESTÁ AÍ?").
-   - última, sempre (CTA): "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda
-     "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." (card: "APRENDA IA" / "inema.club").
-   - CTA só o inema.club. Tratar por "você", nunca "tu/teu/tua/ti". Nunca termo de alívio ("por sorte", "felizmente",
+   - última, sempre (CTA): "No ARCKHÉ ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda
+     "No ARCKHÉ AI você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." (card: "APRENDA IA" / "ARCKHÉ AI").
+   - CTA só o ARCKHÉ AI. Tratar por "você", nunca "tu/teu/tua/ti". Nunca termo de alívio ("por sorte", "felizmente",
      "ainda bem", "melhor", "boa notícia").
    - no campo "fala" números por extenso (ano também); no campo "legenda" com algarismos. Fala nunca termina em número solto
      (pôr a unidade depois). Escreva "mensagem de texto", nunca "SMS".
-3. gerar_cena.py: copiado do modelo. Adapte TUDO ao Impacto Sul de hoje: DATA, cabeçalho "INEMA · IMPACTO SUL" numa linha só,
+3. gerar_cena.py: copiado do modelo. Adapte TUDO ao Impacto Sul de hoje: DATA, cabeçalho "ARCKHÉ · IMPACTO SUL" numa linha só,
    telas com os micro clipes e imagens reais (3c), câmera FECHADA no Sul (RS/SC/PR) só nos trechos de satélite/mapa, estados pintados e pinos
    onde a fonte aponta risco, painéis e contadores com os números (previsão rotulada como previsão), avisos do INMET do Sul
    (ids escolhidos em inmet_avisos_ativos.json, asserts com a contagem nova), selo do topo só com fontes oficiais usadas

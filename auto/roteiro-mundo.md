@@ -27,8 +27,8 @@ Raiz do projeto: {RAIZ} (leia CLAUDE.md e README.md antes de tudo; as Lessons do
    - falas do meio: um evento por fala, com número, país e lugar, do mais grave ao menos grave; diga quando foi ("na quinta", "desde domingo").
    - uma fala "E agora?" com o que continua em andamento ou o que vem (tempestade prevista, alerta oficial vigente), dito como previsão.
    - penúltima: "De que região e de que cidade você é? Comenta aqui."
-   - última, sempre: "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." (card: "APRENDA IA" / "inema.club").
-   - CTA só o inema.club (nunca "segue o canal", "se inscreva"). Tratar por "você", nunca "tu/teu/tua/ti". Tragédia: nunca termo positivo ou de alívio ("por sorte", "felizmente", "ainda bem", "melhor", "boa notícia").
+   - última, sempre: "No ARCKHÉ ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda "No ARCKHÉ AI você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." (card: "APRENDA IA" / "ARCKHÉ AI").
+   - CTA só o ARCKHÉ AI (nunca "segue o canal", "se inscreva"). Tratar por "você", nunca "tu/teu/tua/ti". Tragédia: nunca termo positivo ou de alívio ("por sorte", "felizmente", "ainda bem", "melhor", "boa notícia").
    - no campo "fala" números por extenso (a voz lê, ano também por extenso); no campo "legenda" com algarismos.
 3. gerar_cena.py: copiado do modelo (mapa do mundo, 9:16). Adapte TUDO: DATA, câmeras por fala voando de país em país, pinos e rótulos de cada evento, painéis com contadores (o número certo de cada evento), fontes de cada trecho, cta. Mantenha o comportamento de --canto (usa avatar/tempos.json, layout canto). Cada `em(fid, palavra)` precisa achar a palavra na legenda daquela fala. Satélite: se usar imagem do GIBS de um evento, só a camada liberada, guardada em sat/.
 4. Versão mapa, na pasta da edição:

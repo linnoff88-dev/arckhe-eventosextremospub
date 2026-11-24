@@ -11,5 +11,5 @@ Gancho: 2.645 cidades do Brasil em aviso de tempestade hoje (INMET 56422), difer
 9. Colunas 3D 100/150/200 mm, faixas regionais previstas até 25/11, sem atribuição municipal.
 10. Muita chuva norte MG/sul BA/TO/GO/MT.
 11. Pergunta com pausa de 1 s.
-12. CTA exato inema.club.
+12. CTA exato ARCKHÉ AI.
 Roteiro: 229 palavras, 12 falas. Uma composição por fala. Avatar/tempos.json via --canto mantido.

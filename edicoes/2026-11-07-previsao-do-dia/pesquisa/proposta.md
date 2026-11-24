@@ -9,4 +9,4 @@
 7. f7 Aviso de tempestade de hoje: 2.980 cidades (contador, estados pintados).
 8. f8 Domingo: o tempo firma no oeste do Sul, garoa no centro-leste; temperatura cai em 2.060 cidades.
 9. f9 Segunda e terça seco e frio de manhã; quarta voltam as pancadas (gráfico dos 7 dias).
-10. f10 Engajamento. 11. f11 CTA inema.club.
+10. f10 Engajamento. 11. f11 CTA ARCKHÉ AI.

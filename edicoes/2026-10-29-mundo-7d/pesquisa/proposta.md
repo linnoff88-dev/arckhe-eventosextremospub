@@ -11,6 +11,6 @@ Ordem:
 6. f7: Tailândia: 978 mil atingidos desde setembro; Phuket em alerta vermelho nesta quinta (DDPM/Nation Thailand).
 7. f8: E agora? In-fa, categoria 4, mais de 240 km/h, aviso de tufão; perto de Agrihan na sexta (NWS Guam).
 8. f9: Nepal: alerta de neve e avalanches até sábado, licenças de trilha suspensas (Al Jazeera/Reuters).
-9. f10: pergunta; f11: CTA inema.club.
+9. f10: pergunta; f11: CTA ARCKHÉ AI.
 
 Fora: Tibete (saiu da janela), Capadócia (causa não confirmada), Nepal–China (agosto), Isaias (09/10), Espanha (sem fonte confirmada), Vance (fraco), terremotos com alerta verde. Brasil: nada entre os mais graves.

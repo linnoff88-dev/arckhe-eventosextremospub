@@ -13,4 +13,4 @@ Gancho (não repete: 06/11 Sul sábado, 07/11 Paraná 100 mm, 08/11 Minas 421): 
 9. f9 calor dispara: Curitiba 17 → 28 °C no domingo
 10. f10 atenção dia 19: 100 a 150 mm no Sul, solo encharcado, rios cheios
 11. f11 engajamento
-12. f12 CTA inema.club
+12. f12 CTA ARCKHÉ AI

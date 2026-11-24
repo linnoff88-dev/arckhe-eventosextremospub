@@ -14,4 +14,4 @@ Ordem:
 8. f8 frio: INMET 1.191 cidades do Sul — mapa do Sul pintado (frio).
 9. f9 Curitiba 17 °C máx, 10 °C mín na segunda (Open-Meteo) — mapa Curitiba → ilustração frio.
 10. f10 engajamento — clipe de alagamento.
-11. f11 CTA inema.club.
+11. f11 CTA ARCKHÉ AI.

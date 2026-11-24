@@ -45,7 +45,7 @@ Entregar ao bot v3: 2026-10-13-mundo-7d/video-avatar-v2.mp4, 2026-10-14-mundo-7d
 - Aberta: outros vídeos com "mortos" só no bot (2026-10-10-el-nino-explicado, 2026-10-12-mundo-clima, 2026-10-13-semana-mundo) — perguntar se refaz.
 
 ## Próxima ação exata
-Conferir quadros/LUFS do 14/10, enviar os 3 ao bot v3 (node ~/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs <mp4> "<legenda>"), commitar scripts e edições (autor inematds) + push.
+Conferir quadros/LUFS do 14/10, enviar os 3 ao bot v3 (node ~/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs <mp4> "<legenda>"), commitar scripts e edições (autor linnoff88-dev) + push.
 
 ## Mapa de retomada
 - `CLAUDE.md` — regra e lições

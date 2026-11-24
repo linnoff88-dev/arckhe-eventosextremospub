@@ -11,4 +11,4 @@
 8. f8 domingo: chuva avança no Nordeste (colunas 3D da chuva prevista, Open-Meteo 12–26/11).
 9. f9 15 dias: chuva acima da média no CO, SE, Sul e NE; Amazônia abaixo (colunas no centro-sul).
 10. f10 nova massa de ar frio a partir do dia 20.
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

@@ -15,6 +15,6 @@ Gancho: "Frio abaixo de zero no Rio Grande do Sul. Temporal no extremo sul da Ba
 | f7 7 dias | domingo 25 o mais chuvoso (229,2); Sul acumula mais (313,1); Curitiba mais de 150 (150,9); Teresina passa dos 40 (40,2) | | Open-Meteo | previsão |
 | f8 volumes | MG mais de 2.400 (2.453,7 sem Rio Xopoto); Brasil quase 9.000 (8.985,7 sem 2 sensores); capitais 674 mm em 7 dias (674,8) | | CEMADEN, Open-Meteo | medido + previsão |
 | f9 | "De que região e de que cidade você é?" | — | — | — |
-| f10 | inema.club | — | — | — |
+| f10 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: fogo fora (AQUA caiu de 1.226 para 222 sem explicação segura; não dá para dizer "caiu" como alívio); NC News (fora da lista) só contexto; Passo Fundo 5 °C do METAR fora para não brigar com a estação da MetSul (2,8 °C); "feridos" é dito como fato, sem termo de alívio ("sem feridos" em Medeiros Neto não entra).

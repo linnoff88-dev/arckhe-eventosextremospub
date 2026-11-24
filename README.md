@@ -1,6 +1,6 @@
-﻿# eventosextremospub
+# eventosextremospub
 
-[![Eventos Extremos](guia/assets/banner.jpg)](https://inematds.github.io/eventosextremospub/guia/)
+[![Eventos Extremos](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ O eventosextremospub Ã© um conjunto de scripts que transforma um alerta de tem
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/eventosextremospub/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## Detalhes
 
@@ -33,7 +33,7 @@ O projeto tem trÃªs partes:
 
 - O quadro 0 jÃ¡ vem cheio: data **dd/mm/aaaa** e a manchete viral com o nÃºmero mais forte que tenha fonte (ex.: "ATÃ‰ 300 MM").
 - SÃ³ nÃºmeros com fonte, e a fonte aparece na tela.
-- A fala Ã© no tom do Nei: direta, tratando por "vocÃª", pergunta ao espectador ("pra onde vocÃª vai?"), preparaÃ§Ã£o prÃ¡tica e o fecho sÃ³ no inema.club (sem "segue o canal").
+- A fala Ã© no tom do Nei: direta, tratando por "vocÃª", pergunta ao espectador ("pra onde vocÃª vai?"), preparaÃ§Ã£o prÃ¡tica e o fecho sÃ³ no ARCKHÉ AI (sem "segue o canal").
 
 ## O processo, do inÃ­cio ao fim
 
@@ -44,14 +44,14 @@ Rodadas automÃ¡ticas (`auto/rodar.sh <dia> <modo>`, timers em `auto/systemd`):
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
 | 1 | Timer dispara | `systemctl --user list-timers` â†’ `auto/rodar.sh <dia> <modo>` (uma rodada por vez, trava `auto/.rodando`; datas em `auto/pular.txt` sÃ£o puladas) | âš™ï¸ |
-| 2 | Fonte | Impacto Sul: `auto/fonte-sul.sh` (vÃ­deos do dia do TikTok @temponosul listados por `auto/tiktok_lista.mjs`, inemavox baixa e transcreve); PrevisÃ£o: `auto/fonte-previsao.sh` (Ãºltimo vÃ­deo de previsÃ£o, legenda do YT â†’ Groq â†’ Whisper); Dia: `auto/boletim.sh`; demais: `coleta/ultimas24h.py` + satÃ©lite GIBS | âš™ï¸ |
+| 2 | Fonte | Impacto Sul: `auto/fonte-sul.sh` (vÃ­deos do dia do TikTok @temponosul listados por `auto/tiktok_lista.mjs`, ARCKHÉvox baixa e transcreve); PrevisÃ£o: `auto/fonte-previsao.sh` (Ãºltimo vÃ­deo de previsÃ£o, legenda do YT â†’ Groq â†’ Whisper); Dia: `auto/boletim.sh`; demais: `coleta/ultimas24h.py` + satÃ©lite GIBS | âš™ï¸ |
 | 3 | Roteiro + cena + versÃ£o mapa | `claude -p` com `auto/roteiro-<modo>.md` â†’ `falas.json`, `gerar_cena.py`, `video.mp4`, `yt.txt`. PrevisÃ£o e semana seguem "CHAMADA E TOM FORTES" (gancho = 1 fato, 1 lugar, 1 nÃºmero, quando). Login vencido â†’ nova tentativa em 5 min | ðŸ¤– |
 | 4 | PortÃµes | tom "vocÃª", sem "tu"/alÃ­vio/"segue o canal", sem a palavra morte, < 3 min | âš™ï¸ |
 | 5 | Avatar | `auto/avatar.sh` (estÃºdio HeyGen, assinatura) â†’ `video-avatar.mp4`; falhou â†’ versÃ£o mapa | âš™ï¸ |
 | 6 | YouTube | `yt-pubx publicar --canal lives10` (Short, tÃ­tulo do `yt.txt` + #Shorts) | âš™ï¸ |
 | 7 | Bot v3 | vÃ­deo + link + pontos do `yt.txt` | âš™ï¸ |
-| 8 | Instagram + TikTok | sÃ³ o vÃ­deo COM avatar (Nei, 05/11/2026), `auto/metritds.sh <ediÃ§Ã£o> <vÃ­deo>` â†’ release `social` deste repo â†’ `claude -p` agenda no Instagram eventos.extremos (Reel atÃ© 180 s) e no TikTok eventos.extremos, marca eventosextremos (metritds; nunca no inema.tds) em agora + 10 min â†’ faixa azul no v3. `SEM_TIKTOK=1` pula | âš™ï¸ðŸ¤– |
-| 9 | git | arquivos leves da ediÃ§Ã£o, autor inematds, push | âš™ï¸ |
+| 8 | Instagram + TikTok | sÃ³ o vÃ­deo COM avatar (Nei, 05/11/2026), `auto/metritds.sh <ediÃ§Ã£o> <vÃ­deo>` â†’ release `social` deste repo â†’ `claude -p` agenda no Instagram eventos.extremos (Reel atÃ© 180 s) e no TikTok eventos.extremos, marca eventosextremos (metritds; nunca no ARCKHÉ.tds) em agora + 10 min â†’ faixa azul no v3. `SEM_TIKTOK=1` pula | âš™ï¸ðŸ¤– |
+| 9 | git | arquivos leves da ediÃ§Ã£o, autor linnoff88-dev, push | âš™ï¸ |
 | 10 | Limpeza | `auto/limpa-videos.sh --aplicar` todo dia Ã s 04:40 (timer `limpa-videos`): apaga os `.mp4` das ediÃ§Ãµes com mais de 10 dias (Nei, 09/11/2026); roteiro, dados e o que o git rastreia ficam. Sem `--aplicar` sÃ³ mostra | âš™ï¸ |
 
 Desde 09/11/2026 os passos pesados (Whisper local das fontes, voz local, retempo, render do mapa e do avatar, prÃ©via) passam pela vaga da mÃ¡quina (`motor/vaga.sh` â†’ `~/projetos/wifi/scripts/fila-vaga`, no lugar do `.render.lock` quando a fila existe; saÃ­da 75 = mÃ¡quina ocupada, avisa e sai) e cada rodada grava inÃ­cio e fim no placar (`~/projetos/wifi/scripts/rodada hoje`).
@@ -73,7 +73,7 @@ motor/montar.sh $E $E/video.mp4                                   # vÃ­deo fin
 
 Outra regiÃ£o: `python3 motor/prep_geo.py --regiao nne` gera `motor/geo-nne.js` (Norte + Nordeste) e `--regiao br` gera `motor/geo-br.js` (PacÃ­fico + Brasil, sÃ³ estados, pintados por `estados` na cena); qualquer camada do GIBS sai com `coleta/gibs_camada.py`; a coleta usa `inmet_avisos.py --ufs ... --nome alertas_nne.json`, `satelite_gibs.py --bbox ...` (sem `--de/--ate` baixa sÃ³ a base) e `openmeteo_calor.py` (mÃ¡xima, umidade e chuva); o render recebe `GEO=geo-nne.js`.
 
-A voz usa o motor do [cardshorts](https://github.com/inematds/cardshorts) (Chatterbox + Whisper locais).
+A voz usa o motor do [cardshorts](https://github.com/linnoff88-dev/cardshorts) (Chatterbox + Whisper locais).
 
 ## EdiÃ§Ãµes
 
@@ -87,4 +87,4 @@ LicenÃ§a MIT. Dados de terceiros seguem as licenÃ§as das fontes (INMET, NASA
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe

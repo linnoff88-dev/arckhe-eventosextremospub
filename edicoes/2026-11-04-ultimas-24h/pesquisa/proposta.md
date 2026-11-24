@@ -16,4 +16,4 @@ Capa (Codex): rua alagada no norte gaúcho; "165 MM / NO RIO GRANDE DO SUL / E A
 | f8 7 dias | domingo mais chuvoso (146,9); Norte acumula mais (191,6); Teresina 40,5 sáb | | Open-Meteo | previsão |
 | f9 volumes | 21.988,8 ("mais de 21.900"); RS 13.562,8 ("mais de 13.500"); 697,0 ("quase 700") | | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | pergunta região/cidade | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |

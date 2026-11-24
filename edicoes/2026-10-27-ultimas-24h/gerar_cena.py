@@ -277,8 +277,8 @@ paineis = [
      "borda": "rgba(250,204,21,.8)"},
 ]
 
-cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "inema.club"}
-club = {"ini": em("f11", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
+club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
     {"ini": CAPA, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 26/10 5h a 27/10 5h · <b>Cemig</b> (O Tempo) · <b>CEMADEN</b>"},
@@ -301,7 +301,7 @@ CORES = {"chuvoso": "#5ec8ff", "pluviometros": "#5ec8ff", "chuva": "#5ec8ff", "m
          "comenta": AM, "inteligencia": AM, "artificial": AM}
 LUGAR = {"sul", "norte", "nordeste", "minas", "bahia", "ibicui", "camacan", "rio", "petropolis", "campos", "teresina", "boa", "vista",
          "maranhao", "santo", "angelo", "serras", "sudeste", "capitais", "brasil", "hoje", "terca", "quinta", "sexta", "domingo",
-         "cemig", "inemaclub", "cidade", "regiao"}
+         "cemig", "ARCKHÉclub", "cidade", "regiao"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -317,7 +317,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · CLIMA 24 H", "selo": "INMET · CEMADEN · NOAA · " + DATA[:5],
+     "marca": "ARCKHÉ · CLIMA 24 H", "selo": "INMET · CEMADEN · NOAA · " + DATA[:5],
      "camera": camera, "sat": SAT, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

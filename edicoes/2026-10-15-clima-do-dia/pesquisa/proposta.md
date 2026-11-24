@@ -12,6 +12,6 @@ Gancho: o frio. Massa de ar frio chega ao Sul e a Serra Catarinense pode ter −
 8. f8 domingo: 0 a 3 °C e geada nos Campos de Palmas; ar frio até Goiânia e Brasília.
 9. f9 segunda/terça: geada pode causar danos aos pomares de maçã da serra (foto Codex, ilustração).
 10. f10 próxima massa fria no fim de semana seguinte.
-11. f11 engajamento; f12 CTA inema.club.
+11. f11 engajamento; f12 CTA ARCKHÉ AI.
 
 Sem colunas 3D: o boletim não deu volume de chuva grande em milímetros. Sem oceano: não falou de El Niño/Pacífico/Atlântico.

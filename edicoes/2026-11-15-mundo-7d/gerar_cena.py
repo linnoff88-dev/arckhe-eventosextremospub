@@ -97,8 +97,8 @@ paineis=[
  {"ini":ini("f8"),"fim":fim("f8"),"k":"E AGORA? · PREVISÃO · IMD, 15/11","itens":[it("f8","tempestade","Tempestade ciclônica prevista"),it("f8","Bengala","Golfo de Bengala"),it("f8","segunda","Segunda · 16/11")],"l":"Previsão oficial · não é impacto já ocorrido"},
  {"ini":ini("f9"),"fim":fim("f9"),"k":"COMENTA AQUI","itens":[it("f9","região","De que região você é?"),it("f9","cidade","E de que cidade?")]}
 ]
-cta={"ini":ini("f10"),"fim":DUR,"a":"APRENDA IA","b":"inema.club"}
-club={"ini":em("f10","inema"),"fim":DUR,"a":"inema.club","b":"APRENDA IA · DE GRAÇA"}
+cta={"ini":ini("f10"),"fim":DUR,"a":"APRENDA IA","b":"ARCKHÉ AI"}
+club={"ini":em("f10","ARCKHÉ"),"fim":DUR,"a":"ARCKHÉ AI","b":"APRENDA IA · DE GRAÇA"}
 fontes=[
  {"ini":0,"fim":fim("f1"),"html":"OCHA, 13/11 · AHA/DDPM, 9/11 · estimativa Gaza e acumulado Tailândia"},
  {"ini":ini("f2"),"fim":fim("f2"),"html":"OCHA OPT · relatório 13/11/2026 · estimativa por alertas até 9/11"},
@@ -108,11 +108,11 @@ fontes=[
  {"ini":ini("f6"),"fim":fim("f6"),"html":"BOM · observações 10/11/2026 e arquivo 19/11/2024 · ABC, 14/11"},
  {"ini":ini("f7"),"fim":fim("f7"),"html":"Períodos: OCHA OPT · AHA/DDPM · OCHA ROSEA · pesquisa/noticias.md"},
  {"ini":ini("f8"),"fim":fim("f8"),"html":"IMD / RSMC New Delhi · outlook 00 UTC, 15/11/2026 · previsão"},
- {"ini":ini("f9"),"fim":DUR,"html":"INEMA · inema.club · mapa: NASA Blue Marble · imagens: ilustração"},
+ {"ini":ini("f9"),"fim":DUR,"html":"ARCKHÉ · ARCKHÉ AI · mapa: NASA Blue Marble · imagens: ilustração"},
 ]
 AM="#FACC15"
 CORES={"vitimas":"#ff8c1a","recorde":"#5ec8ff","atingidas":"#5ec8ff","atingidos":"#5ec8ff","calor":"#ff8c1a","chuvas":"#5ec8ff","estimativa":"#ff8c1a","possivelmente":"#ff8c1a"}
-LUGAR={"gaza","tailandia","somalia","jowhar","madeira","portugal","weipa","australia","bengala","inema","inemaclub","regiao","cidade"}
+LUGAR={"gaza","tailandia","somalia","jowhar","madeira","portugal","weipa","australia","bengala","ARCKHÉ","ARCKHÉclub","regiao","cidade"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -129,7 +129,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C={"layout":"canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo":640 if CANTO else 820,
-   "duracao":DUR,"padding_topo":0 if AVATAR else 560,"marca":"INEMA · CLIMA NO MUNDO","selo":"ONU · BOM · IPMA · 15/11",
+   "duracao":DUR,"padding_topo":0 if AVATAR else 560,"marca":"ARCKHÉ · CLIMA NO MUNDO","selo":"ONU · BOM · IPMA · 15/11",
    "camera":camera,"sat":SAT,"telas":telas,"imagens":imagens,"pontos":pontos,"pinos":pinos,"hero":hero,
    "paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
 (AQUI/"cena.js").write_text("window.CENA="+json.dumps(C,ensure_ascii=False)+";")

@@ -11,6 +11,6 @@
 8. f8: frio: sábado 5 a 7 °C no Sul; domingo geada perto de zero na Serra Catarinense → foto de geada (ilustração).
 9. f9: segunda negativo no alto da serra; ar frio chega a SP, Goiânia e Brasília → estados pintados de frio, pinos.
 10. f10 engajamento (DE ONDE VOCÊ É? / COMO ESTÁ AÍ?).
-11. f11 CTA inema.club.
+11. f11 CTA ARCKHÉ AI.
 
 Fora do vídeo (não ajuda a contar o dia): focos do INPE, volumes somados das capitais, tendência de 15 dias.

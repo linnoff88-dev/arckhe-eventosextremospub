@@ -10,6 +10,6 @@ Ordem:
 5. f6: Tailândia: enchente ainda atinge mais de 1,1 milhão de pessoas em 16 províncias e Bangkok (DDPM 23/10). Em andamento; vítimas fora (64 × 82 divergem).
 6. f7: E agora? Champi rumo ao sul do Japão no sábado; até 900 mm somados nas montanhas do norte de Taiwan (CWA).
 7. f8: E agora? Vance pode virar grande furacão nesta noite; ondas perigosas no sul do México no fim de semana (NOAA/NHC aviso 10).
-8. f9: pergunta; f10: CTA inema.club.
+8. f9: pergunta; f10: CTA ARCKHÉ AI.
 
 Fora: Canadá (sem mudança, causa não é do tempo), calor do verão na Europa (balanço da estação), ciclone Arnab (só fontes fora da lista), Irã (fontes fora da lista), Nepal–Tibete (agosto), Brasil (nada entre os mais graves).

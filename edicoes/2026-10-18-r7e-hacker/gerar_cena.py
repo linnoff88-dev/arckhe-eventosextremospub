@@ -67,7 +67,7 @@ telas = [
     TELA("capa/painel.png", ini("f4") - .1, ini("f5")),
     TELA("capa/ajustes.png", ini("f5") - .1, ini("f6")),
     TELA("capa/aviso.png", ini("f6") - .1, ini("f7")),
-    TELA("prints/club-c.png", ini("f7") - .1, DUR + 1, "inema.club", .04),
+    TELA("prints/club-c.png", ini("f7") - .1, DUR + 1, "ARCKHÉ AI", .04),
 ]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
@@ -92,14 +92,14 @@ paineis = [
                it("f6", "celular", "📱 chega no celular")]},
 ]
 cta = {"ini": em("f7", "pede"), "fim": DUR, "a": "QUER O PASSO A PASSO? 👇", "b": "me pede o link aqui nos comentários"}
-club = {"ini": em("f7", "inema.club"), "fim": DUR, "a": "inema.club", "b": "as 3 proteções, passo a passo"}
+club = {"ini": em("f7", "ARCKHÉ AI"), "fim": DUR, "a": "ARCKHÉ AI", "b": "as 3 proteções, passo a passo"}
 
 fontes = [{"ini": .3, "fim": DUR, "html": "<b>ataque ao OpenCode</b> · relatos de usuários afetados, out/2026 · imagens: ilustração"}]
 
 CORES = {"hackers": "#ff2a1f", "roubaram": "#ff2a1f", "chaves": "#FACC15", "chave": "#FACC15", "opencode": "#FACC15",
          "noite": "#ff2a1f", "proxima": "#ff2a1f", "senha": "#FACC15", "teto": "#FACC15", "especialista": "#FACC15",
          "limite": "#FACC15", "alarme": "#FACC15", "cancela": "#FACC15", "susto": "#ff2a1f", "aviso": "#FACC15",
-         "us1700": "#ff2a1f", "1700": "#ff2a1f", "inemaclub": "#FACC15", "comentarios": "#FACC15", "link": "#FACC15"}
+         "us1700": "#ff2a1f", "1700": "#ff2a1f", "ARCKHÉclub": "#FACC15", "comentarios": "#FACC15", "link": "#FACC15"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -115,7 +115,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto", "padding_baixo": 640, "duracao": DUR, "padding_topo": 0,
-     "marca": "INEMA · CHAVES DE IA", "selo": "ALERTA INEMA",
+     "marca": "ARCKHÉ · CHAVES DE IA", "selo": "ALERTA ARCKHÉ",
      "camera": camera, "telas": telas, "hero": [],
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

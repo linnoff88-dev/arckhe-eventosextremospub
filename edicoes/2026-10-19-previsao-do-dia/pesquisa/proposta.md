@@ -15,4 +15,4 @@ Gancho: até 300 mm no Paraná até o fim do mês (estimativa), baixa pressão n
 | f9 | sudoeste do PR mais atingido (Pato Branco, Francisco Beltrão), risco de enchente no rio Iguaçu | pinos + foto enchente (ilustração) |
 | f10 | oeste de SC e noroeste gaúcho; 150 a 200 mm até 31/10 no oeste catarinense | estados/área, contador 150→200 mm |
 | f11 | engajamento | card DE ONDE VOCÊ É? / COMO ESTÁ AÍ? |
-| f12 | CTA inema.club | card APRENDA IA |
+| f12 | CTA ARCKHÉ AI | card APRENDA IA |

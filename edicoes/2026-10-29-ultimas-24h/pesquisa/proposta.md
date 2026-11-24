@@ -18,6 +18,6 @@ Capa (Codex): cidade sob tempestade com raio; "ALERTA LARANJA / 918 CIDADES / CH
 | f8 7 dias | sexta mais chuvosa (143,3); SE acumula mais (236,9); BH mais de 100 mm (107,6); Teresina quase 40 °C (39,9 em 4/11) | | Open-Meteo | previsão |
 | f9 volumes | 5.975,4 sem 2 isolados ("quase 6 mil"); BA 1.659,3; capitais 750,7 em 7 dias | | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: Visconde do Rio Branco 121,6 e Sertãozinho 83,2 isolados, fora (ver dados.md). Sexta: dois avisos amarelos com sobreposição, não somados.

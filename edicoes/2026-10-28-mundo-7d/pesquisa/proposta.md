@@ -12,7 +12,7 @@ Ordem:
 7. f8: Tailândia: 978 mil pessoas em 20 províncias (DDPM 27/10).
 8. f9: E agora? In-fa, mais de 240 km/h, perto das Marianas do Norte na sexta (NWS Guam, Typhoon Watch).
 9. f10: E agora? Nepal: alerta de neve e avalanches de quinta a sábado, licenças de trilha suspensas (Al Jazeera/Reuters).
-10. f11: pergunta; f12: CTA inema.club.
+10. f11: pergunta; f12: CTA ARCKHÉ AI.
 
 Fora: Grécia (sem fonte da lista hoje), Vance (depressão fraca), Santa Fe, Vanuatu e Bonin (menores), trem na Espanha (não é clima), números indianos de 5–9 vítimas (fontes fora da lista e divergentes). Brasil: nada entre os mais graves.
 Falas: 227 palavras.

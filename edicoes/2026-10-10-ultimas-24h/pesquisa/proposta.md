@@ -14,6 +14,6 @@ Gancho: "Num mesmo dia o Brasil teve fumaça que fechou escola, chuva de quase 9
 | Sul | rios acima da cota | Uruguai e Jacuí; SC 536 desalojados na semana | Defesa Civil RS/SC | oficial |
 | próximas horas | sábado/domingo | tempestade laranja em 439 cidades; Teresina 39,5 °C; até 200 mm no Sul até quarta | INMET, Open-Meteo, Meteored | aviso/modelo |
 | engajamento | "Como tá aí agora? Fumaça, calor ou chuva?" | — | — | — |
-| fecho | inema.club | — | — | — |
+| fecho | ARCKHÉ AI | — | — | — |
 
 Ressalvas: não usar Aquidabã (SE) 315,8 mm (sensor suspeito); focos = AQUA (não somar satélites); umidade calculada do METAR; balanço da madrugada no Sul ainda não saiu (checar de manhã).

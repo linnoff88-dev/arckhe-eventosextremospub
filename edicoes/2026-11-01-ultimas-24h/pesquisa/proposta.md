@@ -18,6 +18,6 @@ Capa (Codex): temporal noturno em cidade de Minas; "107 MM / EM MINAS / E ALERTA
 | f8 7 dias | quinta mais chuvosa (135,1); Sul acumula mais (202,4); Teresina 40,5 no sábado | | Open-Meteo | previsão |
 | f9 volumes | 7.127,3 sem o isolado ("mais de 7.100"); MG 4.338 ("mais de 4.300"); capitais 652,4 em 7 dias ("mais de 650") | | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: Visconde do Rio Branco 102,8 isolado, fora. Palmeiras de Goiás 88,8 sensor único: só na soma. CEMADEN sem AC, AL, AM e AP na recoleta (soma de 22 UFs).

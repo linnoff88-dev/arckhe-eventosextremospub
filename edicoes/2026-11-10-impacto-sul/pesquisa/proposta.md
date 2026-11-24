@@ -12,4 +12,4 @@ Ordem:
 6. f6 Paraná entre quarta e quinta; quinta 856 cidades do Sul em aviso → mapa do Sul pintado.
 7. f7 volumes menores, mas primavera + El Niño = pancadas fortes → modelo de chuva + ilustração.
 8. f8 Florianópolis 20 mm na quinta (Open-Meteo) → mapa → ilustração.
-9. f9 engajamento; f10 CTA inema.club.
+9. f9 engajamento; f10 CTA ARCKHÉ AI.

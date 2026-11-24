@@ -16,7 +16,7 @@ Gancho: "112 milímetros no noroeste do Paraná, rajada de 70 km/h em Campo Gran
 | f8 7 dias | previsão | quinta mais chuvosa (148 mm somados); Sudeste acumula mais (172); Teresina > 39 °C em 5 dias | Open-Meteo | previsão |
 | f9 volumes | somados | PR 4.317 mm em 153 pluviômetros; 7 dias: 539 mm nas capitais | CEMADEN, Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ordem: Sul (chuva) → Centro-Oeste/SP (vento) → Nordeste (fogo) → Norte/NE (calor) → alertas de hoje e amanhã → previsão → volumes.
 Ressalvas: Visconde do Rio Branco (258,6 mm) descartado (sensor isolado, descartado também ontem); rajadas convertidas sem arredondar para cima (70,4 → 70; 68,5 → 68); focos contados pelo AQUA (pontos = VIIRS); a soma dos pluviômetros não é chuva média; 1.342 (laranja) e 2.701 (amarelo) não se somam.

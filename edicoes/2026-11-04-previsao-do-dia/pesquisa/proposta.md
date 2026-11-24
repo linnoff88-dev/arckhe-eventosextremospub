@@ -10,4 +10,4 @@
 7. f7 SP e MG centro-leste: 80 a 100 mm.
 8. f8 calor: Nordeste 44–45 °C; MT, MS e Pará; sexta mais quente.
 9. f9 próximos dias: quinta à tarde melhora; sábado nova frente fria; domingo geada fraca na serra (gráfico 7 dias Open-Meteo).
-10. f10 engajamento. 11. f11 CTA inema.club.
+10. f10 engajamento. 11. f11 CTA ARCKHÉ AI.

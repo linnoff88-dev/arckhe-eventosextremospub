@@ -12,4 +12,4 @@ Gancho: "Amanhã, sexta: 794 cidades de Minas em alerta de tempestade" (INMET 56
 8. f8 fim de semana: sol e calor no Sul, SP e MS, acima dos 30 °C.
 9. f9 domingo 15: dia de maior risco de temporal, chuva volta ao Sul à tarde/noite — gráfico do Sul (7 dias).
 10. f10 semana que vem: pancadas mais frequentes; Cuiabá soma 119 mm em 7 dias — colunas 3D.
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

@@ -14,4 +14,4 @@ hoje = o nível GRANDE PERIGO no sábado, no corredor de tornados (oeste do Sul)
 8. f8 "se você está" no oeste de SC, noroeste gaúcho, sudoeste do PR: corredor de tornados (câmera inclinada)
 9. f9 domingo firma e esfria: temperatura cai em 2.060 cidades (contador)
 10. f10 segunda/terça sol, quarta/quinta pancadas (gráfico 7 dias)
-11. f11 engajamento · f12 CTA inema.club
+11. f11 engajamento · f12 CTA ARCKHÉ AI

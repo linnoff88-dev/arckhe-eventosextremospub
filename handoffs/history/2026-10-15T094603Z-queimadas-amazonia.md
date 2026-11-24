@@ -7,7 +7,7 @@ Dados/plano: snapshot 2026-10-15T090808Z. Edição: `edicoes/2026-10-15-queimada
 - [confirmed] 6 fotos Codex em capa/ revisadas (capa com texto certo, terço direito livre).
 - [confirmed] motor/mapa.html: `g.marcar` no grafico + `body.lg .painel.g{width:1180px}`.
 - [running] narração `narrar.py` (build-narrar.log; GPU dividida com diários) → tempos.json ainda não existe.
-- [running] systemd `queimadas-avatar` (avatar-e-publica.sh, DISPLAY=:99): avatar enviado (video_id.txt), baixando; depois gerar_cena --avatar → compor → lives10 → inemaytbot → bot v3 720p. Estado em AVATAR-STATUS.txt.
+- [running] systemd `queimadas-avatar` (avatar-e-publica.sh, DISPLAY=:99): avatar enviado (video_id.txt), baixando; depois gerar_cena --avatar → compor → lives10 → ARCKHÉytbot → bot v3 720p. Estado em AVATAR-STATUS.txt.
 - Pendência separada (Nei: "guarda pra outro momento"): gráfico focos × temperatura × área queimada → `~/projetos/wifi/pendencias.md`.
 
 ## Próxima ação

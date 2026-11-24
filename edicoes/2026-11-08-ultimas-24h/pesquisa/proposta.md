@@ -16,6 +16,6 @@ Capa (Codex): tornado à noite sobre cidade do interior do Sul, às escuras; "2 
 | f8 7 dias | frio hoje em 2.060; segunda mais chuvosa; Norte acumula mais; Teresina 39,6 °C | 2.060; 187,6; 289,4; 39,6 | INMET 56281; Open-Meteo | previsão |
 | f9 volumes | mais de 36 mil mm somados (MG 10.138,6); capitais 937 mm em 7 dias | 36.799; 937,0 | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | pergunta região/cidade | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Descartado: Serra (ES) Cantinho do Céu 102,38 mm (acc24 = acc96, vizinhas secas: leitura suspeita; fora da soma). Guaxupé (MG) 97,2 mm só no painel. F1 em Interlagos parada ~1h30: item de painel no vento. Sem balanço oficial de desalojados nos tornados: não citado.

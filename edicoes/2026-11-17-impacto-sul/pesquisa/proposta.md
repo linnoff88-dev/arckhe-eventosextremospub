@@ -12,6 +12,6 @@ Número corresponde ao aviso laranja 56442 para quarta, diferente dos três ganc
 8. Quarta: 1.039 cidades em laranja e até 100 km/h previstos.
 9. Proteção contra água e fios.
 10. Pergunta obrigatória, precedida por pausa de 1 s.
-11. CTA obrigatório inema.club.
+11. CTA obrigatório ARCKHÉ AI.
 
 22 cenas fortes, cada uma obrigatória também no modo --canto. Janelas de 2,5–3,1 s, com seleção por proximidade temática e preenchimento só com registros brasileiros. Único mapa conjunto de 3 s durante f5 localiza RS/SC/PR e as áreas do aviso. As demais localizações aparecem sobre a imagem por painel de fonte; imagens de hoje usadas sob previsão vêm identificadas como registros, sem fingir ser imagens de amanhã. Nenhum mapa externo/cartaz externo entra. Sem satélite de preenchimento.

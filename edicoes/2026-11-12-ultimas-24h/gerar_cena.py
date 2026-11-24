@@ -241,8 +241,8 @@ paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "BA · CHUVA FORTE NO EXTREMO SUL (24 H)",
      "contador": {"de": 0, "ate": 124, "dec": 0, "ini": em("f2", "124") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": "MM EM SANTA CRUZ CABRÁLIA"},
      "itens": [{"t": em("f2", "Porto"), "txt": "🌧️ Porto Seguro 117 mm · Prado 53 mm · Alcobaça 41 mm"},
-               {"t": em("f2", "Inema"), "txt": "⚠️ Inema: alerta de alagamento, enxurrada e deslizamento até 12h de hoje"}],
-     "l": "CEMADEN, leituras até 12/11 05h30 · alerta: Inema (Correio, 11/11)", "borda": "rgba(60,150,255,.7)"},
+               {"t": em("f2", "ARCKHÉ"), "txt": "⚠️ ARCKHÉ: alerta de alagamento, enxurrada e deslizamento até 12h de hoje"}],
+     "l": "CEMADEN, leituras até 12/11 05h30 · alerta: ARCKHÉ (Correio, 11/11)", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "FOGO · QUARTA, 11/11",
      "contador": {"de": 0, "ate": ref, "dec": 0, "ini": em("f3", "1.038") - 1.0, "dur": 1.0, "cor": "#ff5a14", "unid": f"FOCOS NO BRASIL · TERÇA: {REF_ONTEM}"},
      "ranking": {"itens": [{"nome": SIGLA[u], "v": v} for u, v in RKF], "cor": "#ff5a14", "unid": "focos", "ini": em("f3", "Maranhão") - .6, "dur": 1.0},
@@ -282,12 +282,12 @@ paineis = [
 ]
 assert conta(56381, ["SP", "MG"]) == [644, 553] and sum(UF[c[:2]] == "PR" for c in TEMP) == 379, (conta(56381, ["SP", "MG"]), sum(UF[c[:2]] == "PR" for c in TEMP))
 
-cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "inema.club"}
-club = {"ini": em("f11", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
+club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
     {"ini": CAPA, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 11/11 05h a 12/11 05h · <b>CEMADEN</b> · <b>INPE</b>"},
-    {"ini": ini("f2"), "fim": ini("f3"), "html": "<b>CEMADEN</b>: pluviômetros, chuva em 24 h até 12/11 · alerta do <b>Inema</b> (governo da BA)"},
+    {"ini": ini("f2"), "fim": ini("f3"), "html": "<b>CEMADEN</b>: pluviômetros, chuva em 24 h até 12/11 · alerta do <b>ARCKHÉ</b> (governo da BA)"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INPE</b>: focos de 11/11 e 10/11 no AQUA tarde, satélite de referência"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>CEMADEN</b>: pluviômetros, chuva em 24 h até 12/11"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Temperaturas medidas nos aeroportos: METAR da <b>NOAA</b> (11/11)"},
@@ -304,9 +304,9 @@ CORES = {"chuvoso": "#5ec8ff", "pluviometros": "#5ec8ff", "chuva": "#5ec8ff", "m
          "tempestade": "#ff8c1a", "granizo": "#ff8c1a", "aviso": AM, "amarelo": AM, "alerta": "#ff2a1f", "vento": "#ff8c1a",
          "graus": "#ff2a1f", "fogo": "#ff2a1f", "focos": "#ff2a1f", "triplicou": "#ff2a1f", "calor": "#ff2a1f",
          "comenta": AM, "inteligencia": AM, "artificial": AM}
-LUGAR = {"bahia", "sul", "santa", "cruz", "cabralia", "porto", "seguro", "inema", "maranhao", "rondonia", "colorado", "oeste",
+LUGAR = {"bahia", "sul", "santa", "cruz", "cabralia", "porto", "seguro", "ARCKHÉ", "maranhao", "rondonia", "colorado", "oeste",
          "teresina", "piaui", "paulo", "afonso", "campo", "grande", "aeroportos", "litoral", "centrooeste", "quarta", "terca",
-         "segunda", "sabado", "hoje", "capitais", "cidades", "inemaclub", "cidade", "regiao", "brasil"}
+         "segunda", "sabado", "hoje", "capitais", "cidades", "ARCKHÉclub", "cidade", "regiao", "brasil"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -325,7 +325,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · CLIMA 24 H", "selo": "CEMADEN · INMET · INPE · " + DATA[:5],
+     "marca": "ARCKHÉ · CLIMA 24 H", "selo": "CEMADEN · INMET · INPE · " + DATA[:5],
      "camera": camera, "sat": SAT, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

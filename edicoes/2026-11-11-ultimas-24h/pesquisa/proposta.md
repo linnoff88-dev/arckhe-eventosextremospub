@@ -16,6 +16,6 @@ Capa (Codex): avenida de Belém sob temporal, árvore caída, telhado arrancado;
 | f8 7 dias | Norte acumula mais; terça 17/11 dia mais chuvoso; Teresina passa de 40 °C no sábado | 262,2; 202,8; 40,1 | Open-Meteo | previsão |
 | f9 volumes | quase 8 mil mm somados (sem Ituporanga); capitais quase 900 mm em 7 dias | 7.862,9; 895,9 | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | pergunta região/cidade | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Descartado: Ituporanga (SC) 99,5 mm (defeito: outras estações da cidade com ~1 mm). Abaetetuba 76,6 (sem estação vizinha que confirme). Frio de 0,9 °C em SC (segunda, já usado ontem). 250 mm previstos entre Ilhéus e Porto Seguro: entra só no painel do "hoje" com fonte Climatempo via g1? — não: fica fora da fala para não passar de 230 palavras; vai no item do painel como previsão.

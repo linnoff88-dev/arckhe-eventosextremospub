@@ -124,8 +124,8 @@ paineis=[
  painel('f9',f'VITÓRIA · TENDÊNCIA {TEND} · PODE MUDAR',254.1,'MM','254','Dias 8 a 15 · projeção do modelo, sem certeza','#ffd23f'),
  dict(ini=ini('f10'),fim=fim('f10'),k=f'TENDÊNCIA {TEND} · PODE MUDAR',itens=[dict(t=em('f10','Amazônia'),txt='Amazônia: mais chuva na projeção'),dict(t=em('f10','Piauí'),txt='Piauí: calor persistente no modelo')],borda='#ffd23f'),
  dict(ini=ini('f11'),fim=fim('f11'),k='COMENTA AQUI 👇',itens=[dict(t=em('f11','região'),txt='Sua região'),dict(t=em('f11','cidade'),txt='Sua cidade'),dict(t=em('f11','tempo'),txt='Como está o tempo aí?')],borda='#ffd23f')]
-cta=dict(ini=ini('f12'),fim=DUR,a='APRENDA IA',b='inema.club')
-club=dict(ini=em('f12','inema'),fim=DUR,a='inema.club',b='aprenda de graça sobre inteligência artificial')
+cta=dict(ini=ini('f12'),fim=DUR,a='APRENDA IA',b='ARCKHÉ AI')
+club=dict(ini=em('f12','ARCKHÉ'),fim=DUR,a='ARCKHÉ AI',b='aprenda de graça sobre inteligência artificial')
 OM=f'<b>Open-Meteo</b> · previsão lida em {DATA}'
 fontes=[dict(ini=-.5,fim=ini('f2'),html='INMET · aviso 56415, lido em 15/11/2026 · tempestade, perigo potencial · válido na segunda 16/11'),dict(ini=ini('f2'),fim=ini('f8'),html=f'{OM} · previsto 16–22/11 · pontos da grade de 1,5° · não é média estadual'),dict(ini=ini('f8'),fim=ini('f9'),html='INMET · aviso 56415 · 16/11, 00h–23h59 · 2.938 municípios únicos · lido em 15/11/2026'),dict(ini=ini('f9'),fim=ini('f11'),html=f'{OM} · <b>TENDÊNCIA 23–30/11</b>, dias 8 a 15 · pode mudar')]
 
@@ -133,7 +133,7 @@ fontes=[dict(ini=-.5,fim=ini('f2'),html='INMET · aviso 56415, lido em 15/11/202
 CORES = {"chuva": "#5ec8ff", "milimetros": "#5ec8ff", "frio": "#9fd8ff", "minima": "#9fd8ff", "maxima": "#9fd8ff", "despenca": "#9fd8ff",
          "graus": "#ff2a1f", "calor": "#ff2a1f", "alerta": "#ff8c1a", "tempestade": "#ff8c1a", "atencao": "#ff2a1f", "forte": "#ff2a1f",
          "disparar": "#5ec8ff", "acumulada": "#5ec8ff", "tendencia": "#ffd23f", "mudar": "#ffd23f", "comenta": "#ffd23f", "tregua": "#ff2a1f"}
-LUGAR = {"brasil", "goias", "serra", "gaucha", "paulista", "nordeste", "piaui", "minas", "centrooeste", "parana", "mato", "grosso", "norte", "tocantins", "vitoria", "amazonia", "interior", "inemaclub", "cidade", "regiao", "cidades"}
+LUGAR = {"brasil", "goias", "serra", "gaucha", "paulista", "nordeste", "piaui", "minas", "centrooeste", "parana", "mato", "grosso", "norte", "tocantins", "vitoria", "amazonia", "interior", "ARCKHÉclub", "cidade", "regiao", "cidades"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -154,6 +154,6 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 
-C={"layout":"canto" if CANTO else "avatar" if AVATAR else "cheio","padding_baixo":640 if CANTO else 820,"padding_topo":560,"duracao":DUR,"marca":"INEMA · ALERTA DA SEMANA","selo":f"PREVISÃO · {SEM}","camera":camera,"sat":SAT,"estados":estados,"colunas":colunas,"pinos":pinos,"hero":hero,"paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
+C={"layout":"canto" if CANTO else "avatar" if AVATAR else "cheio","padding_baixo":640 if CANTO else 820,"padding_topo":560,"duracao":DUR,"marca":"ARCKHÉ · ALERTA DA SEMANA","selo":f"PREVISÃO · {SEM}","camera":camera,"sat":SAT,"estados":estados,"colunas":colunas,"pinos":pinos,"hero":hero,"paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
 (AQUI/'cena.js').write_text('window.CENA='+json.dumps(C,ensure_ascii=False)+';')
 print(f'cena.js ok · {DUR}s · {len(legenda)} legendas · semana {SEM} · tendência {TEND} · {len(ALERTA)} UFs no aviso')

@@ -17,7 +17,7 @@ Capa (Codex): cidade do interior do Sul com nuvem prateleira e raios; "ALERTA / 
 | f9 7 dias | domingo frio em 2.060 cidades; quinta mais chuvosa; Sudeste acumula mais; Teresina 40 °C segunda | 2.060; 40 | INMET 56281; Open-Meteo | previsão |
 | f10 volumes | quase 8 mil mm somados; mais de 3.600 em SC; capitais mais de 890 em 7 dias | 7.977; 3.689; 890,3 | CEMADEN; Open-Meteo | medido + previsão |
 | f11 | pergunta região/cidade | — | — | — |
-| f12 | inema.club | — | — | — |
+| f12 | ARCKHÉ AI | — | — | — |
 
 Descartado: Salvador/Doron 119,4 mm (isolado, 2º dia seguido). Rajada máxima do METAR (50 km/h) fraca demais para o vídeo.
 Tupanciretã: g1 diz que a Defesa Civil apura se entra na conta — a fala diz "pode somar", nunca afirma.

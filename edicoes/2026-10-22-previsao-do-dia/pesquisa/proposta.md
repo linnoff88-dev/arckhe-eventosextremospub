@@ -11,4 +11,4 @@
 9. Já houve 500 mm em estações; o Paraná já sofre com enchentes (foto ilustração).
 10. Tendência: domingo a chuva diminui no oeste do Sul; atenção no Planalto Norte e no Vale do Itajaí; extremo sul gaúcho com pouca chuva.
 11. Engajamento.
-12. CTA inema.club.
+12. CTA ARCKHÉ AI.

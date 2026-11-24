@@ -18,6 +18,6 @@ Capa (Codex): fogo na floresta do Pará com fumaça; "902 FOCOS / FOGO NO PARÁ 
 | f8 7 dias | sexta mais chuvosa (139,4); CO acumula mais (227,5); Boa Vista 39,3 °C quinta | | Open-Meteo | previsão |
 | f9 volumes | 6.595,5 sem 4 isolados; BA 3.551,2; capitais 686,0 em 7 dias | | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: 4 sensores isolados fora (ver dados.md). Capim Grosso 117,2 (pluviômetro único, sem horária) não citado. Minas sem luz: sem atualização confiável, fora.

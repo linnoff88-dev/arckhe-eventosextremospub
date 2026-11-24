@@ -14,7 +14,7 @@ Gancho: "71 árvores no chão numa cidade de SP, 38 graus em Teresina e umidade 
 | hoje | tempestade laranja | 996 cidades (449 Sul+MS, 547 MG/SP/RJ), vento até 100 km/h, granizo; Teresina 38 hoje | INMET 56036+56044, Open-Meteo | aviso/modelo |
 | amanhã | Paraná inteiro em laranja | 601 cidades (PR 399); Curitiba 44 mm | INMET 56037, Open-Meteo | aviso/modelo |
 | engajamento | "Chuva, vento ou calor? Comenta a sua cidade" | — | — | — |
-| fecho | inema.club | — | — | — |
+| fecho | ARCKHÉ AI | — | — | — |
 
 Ordem: estrago confirmado (SP) → medição de chuva/vento (SP) → calor (PI/PA) → seco (CE) → alertas de hoje e amanhã.
 Ressalvas: Visconde do Rio Branco (148,6 mm) e Matias Barbosa (60 mm) descartados (sensor isolado); focos do INPE fora (passagem do AQUA incompleta); Cruzeiro fora (data da enchente incerta); umidade de Juazeiro calculada do METAR; 996 = soma de dois avisos laranja sem município repetido.

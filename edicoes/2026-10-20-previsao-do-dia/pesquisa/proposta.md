@@ -11,4 +11,4 @@
 9. Riscos: enchente, enxurrada, deslizamento; rios Iguaçu e Paraná (foto ilustração).
 10. Curitiba: 48 mm no sábado e 46 no domingo (Open-Meteo); domingo a chuva diminui aos poucos.
 11. Engajamento: de onde você está assistindo?
-12. CTA inema.club.
+12. CTA ARCKHÉ AI.

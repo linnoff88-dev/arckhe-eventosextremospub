@@ -146,7 +146,7 @@ paineis = [
 
 cta = {"ini": ini("f10"), "fim": DUR, "a": "MANDA PRA QUEM ACHA QUE É BRINCADEIRA",
        "b": "El Niño muda a chuva, a roça e o bolso de todo mundo."}
-club = {"ini": em("f10", "inema"), "fim": DUR, "a": "inema.club", "b": "cursos gratuitos de tecnologia e IA"}
+club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos gratuitos de tecnologia e IA"}
 
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "<b>NOAA</b>/CPC, discussão de 08/10/2026: 83% de chance de El Niño histórico (o mais forte desde 1950) em out–dez"},
@@ -161,7 +161,7 @@ CORES = {"elnino": "#ff2a1f", "nino": "#ff2a1f", "mar": "#5ec8ff", "quente": "#f
          "seca": "#ff8c1a", "fogo": "#ff5a14", "enchente": "#3c96ff", "chove": "#3c96ff", "dezembro": "#ff2a1f",
          "pico": "#ff2a1f", "forte": "#ff2a1f", "agua": "#5ec8ff", "comenta": "#ffd23f", "gratuito": "#ffd23f",
          "brincadeira": "#ffd23f", "piada": "#ffd23f", "novela": "#ffd23f"}
-LUGAR = {"norte", "nordeste", "sul", "peru", "pacifico", "brasil", "taquari", "sertao", "inema", "regiao", "cidade", "america"}
+LUGAR = {"norte", "nordeste", "sul", "peru", "pacifico", "brasil", "taquari", "sertao", "ARCKHÉ", "regiao", "cidade", "america"}
 NUM = re.compile(r"\d|^(mil|novecentos|cinquenta|cinco|quarenta|cento|noventa|nove)$")
 legenda = []
 for t in T:
@@ -179,7 +179,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · EL NIÑO", "selo": "NOAA · NASA · INPE · " + DATA[:5],
+     "marca": "ARCKHÉ · EL NIÑO", "selo": "NOAA · NASA · INPE · " + DATA[:5],
      "camera": camera, "sat": SAT, "estados": estados, "pinos": pinos, "hero": hero, "paineis": paineis, "cta": cta,
      "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

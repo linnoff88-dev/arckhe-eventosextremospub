@@ -12,4 +12,4 @@ Gancho: El Niño com 2,9 °C acima da média, o mais forte já registrado (desde
 8. f8 risco de tempo severo, granizo e vento (foto Codex do granizo, selo ilustração).
 9. f9 MT, TO, PA, Matopiba abaixo da média, veranico.
 10. f10 Nordeste com calor acima da média.
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

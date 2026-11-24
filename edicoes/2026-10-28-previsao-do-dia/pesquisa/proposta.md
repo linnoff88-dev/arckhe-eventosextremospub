@@ -10,4 +10,4 @@
 7. f7 temporais mais fortes SE/CO: foto ilustrativa + colunas 3D da chuva prevista em 7 dias nas capitais (BH 93 mm).
 8. f8 fim de semana: quente e abafado, pancadas; litoral chuva mais cedo; gráfico 7 dias.
 9. f9 3–4/11: frente fria com temporais no Sul (projeção).
-10. f10 engajamento; f11 CTA inema.club.
+10. f10 engajamento; f11 CTA ARCKHÉ AI.

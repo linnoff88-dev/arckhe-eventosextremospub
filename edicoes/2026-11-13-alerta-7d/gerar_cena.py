@@ -198,8 +198,8 @@ paineis = [
      "borda": "rgba(255,210,63,.8)"},
 ]
 
-cta = {"ini": ini("f9"), "fim": DUR, "a": "APRENDA IA", "b": "inema.club"}
-club = {"ini": em("f9", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+cta = {"ini": ini("f9"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
+club = {"ini": em("f9", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 OM = f"<b>Open-Meteo</b>, previsão lida em {DATA}"
 fontes = [
@@ -214,7 +214,7 @@ CORES = {"chuva": "#5ec8ff", "milimetros": "#5ec8ff", "alagada": "#5ec8ff", "raj
          "graus": "#ff2a1f", "calor": "#ff2a1f", "dispara": "#ff2a1f", "alerta": "#ff8c1a", "tempestade": "#ff8c1a", "atencao": "#ff2a1f",
          "prepare": "#ff2a1f", "pior": "#ff2a1f", "comenta": "#ffd23f", "arvores": "#5ec8ff", "encosta": "#ff8c1a", "rio": "#5ec8ff"}
 LUGAR = {"sao", "paulo", "espirito", "santo", "goias", "belo", "horizonte", "brasilia", "centronorte", "norte", "sul", "grande",
-         "cuiaba", "goiania", "piaui", "inemaclub", "cidade", "regiao", "cidades", "quinta", "domingo", "terca", "sexta", "inmet"}
+         "cuiaba", "goiania", "piaui", "ARCKHÉclub", "cidade", "regiao", "cidades", "quinta", "domingo", "terca", "sexta", "inmet"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -230,7 +230,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · ALERTA DA SEMANA", "selo": f"ALERTA · {SEM}",
+     "marca": "ARCKHÉ · ALERTA DA SEMANA", "selo": f"ALERTA · {SEM}",
      "camera": camera, "sat": SAT, "estados": estados, "colunas": colunas, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

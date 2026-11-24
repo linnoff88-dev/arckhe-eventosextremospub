@@ -97,8 +97,8 @@ paineis=[
  {"ini":ini("f8"),"fim":fim("f8"),"k":"E AGORA? · PREVISÃO TMD 17/11","itens":[it("f8","chuva","Chuva intensa · sul da Tailândia"),it("f8","quarta","18–22/11 · quarta a domingo"),it("f8","risco","Risco de novas enchentes")],"l":"Aviso 313/2026 · previsão, não impacto observado"},
  {"ini":ini("f9"),"fim":fim("f9"),"k":"COMENTA AQUI","itens":[it("f9","região","De que região você é?"),it("f9","cidade","E de que cidade?")]}
 ]
-cta={"ini":ini("f10"),"fim":DUR,"a":"APRENDA IA","b":"inema.club"}
-club={"ini":em("f10","inema"),"fim":DUR,"a":"inema.club","b":"APRENDA IA · DE GRAÇA"}
+cta={"ini":ini("f10"),"fim":DUR,"a":"APRENDA IA","b":"ARCKHÉ AI"}
+club={"ini":em("f10","ARCKHÉ"),"fim":DUR,"a":"ARCKHÉ AI","b":"APRENDA IA · DE GRAÇA"}
 fontes=[
  {"ini":0,"fim":fim("f1"),"html":"AHA/DDPM: corte 15/11 · OCHA 13/11: Gaza estimativa"},
  {"ini":ini("f2"),"fim":fim("f2"),"html":"AHA Centre · DDPM · 15/11 18h UTC+7 · publicado 16/11"},
@@ -108,10 +108,10 @@ fontes=[
  {"ini":ini("f6"),"fim":fim("f6"),"html":"IPMA 11/11 · 09 UTC 10/11 a 09 UTC 11/11 · provisório"},
  {"ini":ini("f7"),"fim":fim("f7"),"html":"Períodos e URLs completos: pesquisa/noticias.md"},
  {"ini":ini("f8"),"fim":fim("f8"),"html":"TMD · aviso 313/2026 de 17/11 · PREVISÃO 18–22/11"},
- {"ini":ini("f9"),"fim":DUR,"html":"INEMA · inema.club · NASA Blue Marble · imagens: ilustração"}]
+ {"ini":ini("f9"),"fim":DUR,"html":"ARCKHÉ · ARCKHÉ AI · NASA Blue Marble · imagens: ilustração"}]
 AM="#FACC15"
 CORES={"vitimas":"#ff8c1a","recorde":"#5ec8ff","atingidas":"#5ec8ff","atingidos":"#5ec8ff","calor":"#ff8c1a","chuvas":"#5ec8ff","estimativa":"#ff8c1a","possivelmente":"#ff8c1a"}
-LUGAR={"eua","estados","unidos","gaza","somalia","jowhar","madeira","portugal","tailandia","ayutthaya","inema","inemaclub","regiao","cidade"}
+LUGAR={"eua","estados","unidos","gaza","somalia","jowhar","madeira","portugal","tailandia","ayutthaya","ARCKHÉ","ARCKHÉclub","regiao","cidade"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -128,7 +128,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C={"layout":"canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo":640 if CANTO else 820,
-   "duracao":DUR,"padding_topo":0 if AVATAR else 560,"marca":"INEMA · CLIMA NO MUNDO","selo":"NOAA · ONU · IPMA · 17/11",
+   "duracao":DUR,"padding_topo":0 if AVATAR else 560,"marca":"ARCKHÉ · CLIMA NO MUNDO","selo":"NOAA · ONU · IPMA · 17/11",
    "camera":camera,"sat":SAT,"telas":telas,"imagens":imagens,"pontos":pontos,"pinos":pinos,"hero":hero,
    "paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
 (AQUI/"cena.js").write_text("window.CENA="+json.dumps(C,ensure_ascii=False)+";")

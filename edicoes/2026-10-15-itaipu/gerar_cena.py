@@ -208,13 +208,13 @@ paineis = [
     {"ini": ini("f11") + FOTO, "fim": em("f11", "conta") - .05, "k": "O QUE VOCÊ FAZ",
      "itens": [it("f11", "avisos", "📢 avisos da Defesa Civil"), it("f11", "40199", "📱 CEP por SMS no 40199"),
                it("f11", "ir", "🧭 saiba para onde ir")], "borda": B_RED},
-    {"ini": em("f11", "conta"), "fim": em("f11", "inema.club") - .05, "k": "COMENTA AQUI 👇",
+    {"ini": em("f11", "conta"), "fim": em("f11", "ARCKHÉ AI") - .05, "k": "COMENTA AQUI 👇",
      "itens": [it("f11", "região", "🗺️ de que região você é?"), it("f11", "cidade", "🏙️ de que cidade?")], "borda": B_YEL},
 ]
 
-cta = {"ini": em("f11", "inema.club"), "fim": DUR, "a": "MANDA PRA QUEM MORA NA BEIRA DO PARANÁ",
+cta = {"ini": em("f11", "ARCKHÉ AI"), "fim": DUR, "a": "MANDA PRA QUEM MORA NA BEIRA DO PARANÁ",
        "b": "Itaipu: estudo hipotético + chuva de 2026 quase 3× a de 2024."}
-club = {"ini": em("f11", "inema.club"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+club = {"ini": em("f11", "ARCKHÉ AI"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 ESTUDO = "<b>Levis &amp; Palú (UFPR)</b>, Simulação de Ruptura Hipotética da UHE Itaipu, ABRHidro 2024 · cenário acadêmico, não é mapa de evacuação"
 fontes = [
@@ -234,7 +234,7 @@ CORES = {"rompesse": "#ff2a1f", "ruptura": "#ff2a1f", "pior": "#ff2a1f", "falhan
          "alerta": "#ff2a1f", "nino": "#ff2a1f", "elnino": "#ff2a1f", "tregua": "#5ec8ff", "tendencia": "#FACC15",
          "regiao": "#FACC15", "cidade": "#FACC15", "comentarios": "#FACC15"}
 LUGAR = {"itaipu", "ufpr", "ciudad", "del", "este", "paraguai", "foz", "iguacu", "puerto", "iguazu", "argentina", "presidente",
-         "franco", "encarnacion", "posadas", "yacyreta", "cascavel", "cataratas", "parana", "sul", "inemaclub", "noaa"}
+         "franco", "encarnacion", "posadas", "yacyreta", "cascavel", "cataratas", "parana", "sul", "ARCKHÉclub", "noaa"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -250,7 +250,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "largo", "padding_dir": 640, "coluna": not AVATAR and not os.environ.get("PREVIA_AVATAR"), "duracao": DUR,
-     "marca": "INEMA · E SE ITAIPU ROMPESSE?", "selo": "ESTUDO UFPR + CHUVA · " + DATA[:5],
+     "marca": "ARCKHÉ · E SE ITAIPU ROMPESSE?", "selo": "ESTUDO UFPR + CHUVA · " + DATA[:5],
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "rios": rios, "pontos": [], "pinos": pinos, "telas": telas,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

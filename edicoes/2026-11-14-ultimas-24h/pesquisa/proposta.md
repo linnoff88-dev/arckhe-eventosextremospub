@@ -21,7 +21,7 @@ Capa (Codex): estrada de terra na mata do noroeste de MT com enxurrada; "112 MM 
 | f9 7 dias | N e CO acumulam mais; segunda mais chuvosa; Teresina perto de 40 | 223,9/216,3; 165,7; 39,6 | Open-Meteo | previsão |
 | f10 volumes | mais de 11 mil mm, mais da metade em MG; capitais mais de 820 em 7 dias | 11.083,6; 5.558,7; 827,6 | CEMADEN; Open-Meteo | medido + previsão |
 | f11 | pergunta região/cidade | — | — | — |
-| f12 | inema.club | — | — | — |
+| f12 | ARCKHÉ AI | — | — | — |
 
 Descartado: Visconde do Rio Branco (MG) 123,6 (tarde isolada); Pedro Alexandre (BA) 13.124 mm (defeito); Maragogi (AL) 134,89 (isolada); granizo em Santa Maria de Jetibá (ES) — só fonte regional fora da lista. Arredondamento só para baixo (94,6 → 94; 61,8 → 61; 70,4 → 70).
 Soma dos pluviômetros sem as 3 leituras suspeitas: 11.083,6 mm (1.297 estações); MG 5.558,7 = 50,2% → "mais da metade em Minas".

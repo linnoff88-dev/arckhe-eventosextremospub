@@ -12,7 +12,7 @@ Ordem:
 7. f8: Tailândia: 978 mil pessoas em 20 províncias (DDPM 27/10, número novo; águas baixando).
 8. f9: E agora? Arnab na costa na quarta de manhã, rajadas até 140 km/h (IMD via Al Jazeera).
 9. f10: E agora? Nepal: alerta de neve e avalanches de quinta a sábado (Al Jazeera); Grécia: risco de nova enchente (Guardian/MetDesk).
-10. f11: pergunta; f12: CTA inema.club.
+10. f11: pergunta; f12: CTA ARCKHÉ AI.
 
 Fora: Novo México (já no ar em 25/10; números novos só em fontes fora da lista), Vance (enfraqueceu a 65 km/h), Queensland, Penang, Utah, Califórnia (menores), Largs (não confirmado), Brasil (nada entre os mais graves).
 Falas: 229 palavras.

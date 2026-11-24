@@ -15,4 +15,4 @@ Gancho: granizo já caiu no PR e SC; até domingo pode chover até 200 mm no Sul
 | f9 | domingo de eleição: chuva forte na Grande SP e litoral; perde força no oeste do PR | estados SP |
 | f10 | esfria: terça SP 11 °C de manhã e geada na Serra Catarinense | foto geada (ilustração) |
 | f11 | de onde você está assistindo? como está o tempo aí? | card DE ONDE VOCÊ É? / COMO ESTÁ AÍ? |
-| f12 | CTA inema.club | card APRENDA IA |
+| f12 | CTA ARCKHÉ AI | card APRENDA IA |

@@ -14,8 +14,8 @@ class Teste(unittest.TestCase):
   self.assertIn('bypassPermissions',cmd); self.assertIn('--model',cmd); self.assertIn('--effort',cmd)
  def test_so_conector_correto_e_leitura_na_agenda(self):
   c=ia.carregar()['etapas']['metricool_agenda']
-  cmd=ia.comando(c,'mcp__metricool-inematds__getBrandSettings mcp__metricool-inematds__getScheduledPosts',True,Path('/tmp/saida'))
-  self.assertIn('read-only',cmd); self.assertIn('mcp_servers.metricool-inematds.enabled=true',cmd)
+  cmd=ia.comando(c,'mcp__metricool-linnoff88-dev__getBrandSettings mcp__metricool-linnoff88-dev__getScheduledPosts',True,Path('/tmp/saida'))
+  self.assertIn('read-only',cmd); self.assertIn('mcp_servers.metricool-linnoff88-dev.enabled=true',cmd)
   self.assertNotIn('createScheduledPost',' '.join(cmd))
  def test_intervalo_por_marca(self):
   self.assertEqual(intervalo.livre(10000,[10000,13600]),17200)

@@ -10,6 +10,6 @@
 9. Sábado: PI acima de 40 °C como previsão.
 10. Tendência de queda da temperatura no Sul na próxima semana.
 11. Pergunta de origem e tempo local com pausa.
-12. CTA obrigatório inema.club.
+12. CTA obrigatório ARCKHÉ AI.
 
 12 falas, 229 palavras. Sem oceano ou acumulado grande no roteiro: não há cena de SST nem colunas quantitativas sem base. Pintura de estados de risco a partir dos avisos de tempestade 56422/56423 de 16/11 e 56428/56429/56430 de 17/11, identificados na tela como INMET, sem acrescentar contagem ao boletim. Números meteorológicos: Meteorologia · 16/11/2026. Uma mudança visual por fala. Layout --canto preserva retempo via avatar/tempos.json.

@@ -1,6 +1,6 @@
 {
- "marca": "INEMA · O FIM DO SAAS",
- "selo": "ALERTA INEMA",
+ "marca": "ARCKHÉ · O FIM DO SAAS",
+ "selo": "ALERTA ARCKHÉ",
  "telas": [
   {
    "src": "capa/abertura-desce.png",
@@ -25,12 +25,12 @@
   {
    "src": "prints/prof2030-c.png",
    "de": "f6",
-   "selo": "inematds.github.io/prof2030"
+   "selo": "linnoff88-dev.github.io/
   },
   {
    "src": "prints/club-c.png",
    "de": "f7",
-   "selo": "inema.club"
+   "selo": "ARCKHÉ AI"
   }
  ],
  "paineis": [
@@ -164,12 +164,12 @@
  "club": {
   "em": [
    "f7",
-   "inema.club"
+   "ARCKHÉ AI"
   ],
-  "a": "inema.club",
+  "a": "ARCKHÉ AI",
   "b": "formação Profissional 2030, grátis"
  },
- "fonte": "<b>opinião do Nei Maldaner</b> · formação Profissional 2030 no inema.club · imagens: ilustração",
+ "fonte": "<b>opinião do Nei Maldaner</b> · formação Profissional 2030 no ARCKHÉ AI · imagens: ilustração",
  "cores": {
   "saas": "#ff2a1f",
   "morrendo": "#ff2a1f",

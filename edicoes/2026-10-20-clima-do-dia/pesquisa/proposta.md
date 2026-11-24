@@ -10,4 +10,4 @@ Gancho: El Niño no nível mais forte já registrado (Pacífico +4 °C). Ordem:
 7. f7 calor predomina no centro e norte.
 8. f8 centro-sul abaixo da média até dezembro, sem onda de calor do MT e SP para baixo.
 9. f9 geada ainda possível (foto ilustração) e tempo severo.
-10. f10 engajamento · f11 CTA inema.club.
+10. f10 engajamento · f11 CTA ARCKHÉ AI.

@@ -18,7 +18,7 @@
 
 ## Previsão de hoje (10/11)
 - Climatempo: litoral e sul da Bahia com risco de chuva extrema (entre Ilhéus e Porto Seguro); temporais em MG (norte), GO, MT, DF e Norte. 09/11 14h17 — https://www.climatempo.com.br/noticia/primavera/previsao-brasil-10-11-litoral-e-sul-da-bahia-tem-risco-de-chuva-extrema-e-temporais
-- g1 BA: INEMA alerta chuva e ventos de até 50 km/h em Salvador e no litoral. 09/11 — https://g1.globo.com/ba/bahia/noticia/2026/11/09/inema-alerta-para-chuvas-e-ventos-de-ate-50-kmh-em-salvador-e-no-litoral-da-bahia.ghtml
+- g1 BA: ARCKHÉ alerta chuva e ventos de até 50 km/h em Salvador e no litoral. 09/11 — https://g1.globo.com/ba/bahia/noticia/2026/11/09/ARCKHÉ-alerta-para-chuvas-e-ventos-de-ate-50-kmh-em-salvador-e-no-litoral-da-bahia.ghtml
 
 ## Outros (não usados ou só contexto)
 - Brejinho de Nazaré (TO): portal da cidade desabou na TO-070 com o temporal de domingo (8/11) — fora da janela. g1 TO, 09/11.

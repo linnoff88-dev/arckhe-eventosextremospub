@@ -11,4 +11,4 @@
 8. f8 frio: 8 a 10 graus de sábado a terça; geada fraca e isolada na segunda na Serra e nos Campos de Palmas → foto da geada (ilustração).
 9. f9 próxima semana: chuva volta terça à noite ao PR; temporais quarta e quinta no sudoeste e centro-oeste paranaense → gráfico 7 dias (Sul).
 10. f10 atenção: partes do Paraná já passaram de 400 mm em 15 dias de outubro.
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

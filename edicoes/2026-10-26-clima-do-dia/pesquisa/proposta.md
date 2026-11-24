@@ -12,4 +12,4 @@ Gancho: 2,9 °C no Morro da Igreja (SC) hoje cedo. Fio: frio no Sul × calor de 
 8. f8 terça: abaixo de zero na serra, geada em São Joaquim (foto da geada no pomar, ilustração).
 9. f9 quinta: chuva forte em MG, RJ e sul do ES; volta ao Sul; INMET 2.777 cidades.
 10. f10 até 9/11: mais de 100 mm no Sul, Sudeste e Centro-Oeste → colunas 3D (Open-Meteo, soma prevista 26/10–9/11).
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

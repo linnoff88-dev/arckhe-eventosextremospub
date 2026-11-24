@@ -8,4 +8,4 @@ Cinco eventos; dez falas, 208 palavras faladas. Short 1080×1920. Sem soma entre
 4. Somália (f5): quase 170 mil atingidos em outubro, com alagamentos persistentes em Jowhar; data do balanço explícita.
 5. Madeira (f6): recorde nacional 502,7 mm diários contra 497,5 mm de 2023, no mesmo posto; medição encerrada em 11/11.
 
-f7 diferencia os períodos; f8 traz previsão oficial TMD emitida hoje para chuva sul da Tailândia entre 18–22/11; f9 pergunta região/cidade com pausa de um segundo; f10 CTA exato do inema.club. Não incluir Weipa com pico fora da janela nem números insuficientes para completar a seleção. Avatar e publicação pertencem ao rodar.sh.
+f7 diferencia os períodos; f8 traz previsão oficial TMD emitida hoje para chuva sul da Tailândia entre 18–22/11; f9 pergunta região/cidade com pausa de um segundo; f10 CTA exato do ARCKHÉ AI. Não incluir Weipa com pico fora da janela nem números insuficientes para completar a seleção. Avatar e publicação pertencem ao rodar.sh.

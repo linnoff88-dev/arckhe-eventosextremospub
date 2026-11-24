@@ -11,4 +11,4 @@ Gancho: calorão do feriadão antecede tempestades severas com granizo no Sul na
 7. f7 terça: risco aumenta, PR já de manhã — gráfico 7 dias (Sul 46 mm somados na quarta).
 8. f8 quarta: frente fria, tempestades severas, aviso 1.631 cidades — foto do granizo (ilustração).
 9. f9 tendência: novas tempestades 7 e 8/11, chuva volumosa PR, Grande Curitiba, oeste de SC (câmera inclinada).
-10. f10 engajamento; f11 CTA inema.club.
+10. f10 engajamento; f11 CTA ARCKHÉ AI.

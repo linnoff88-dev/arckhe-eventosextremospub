@@ -12,4 +12,4 @@
 9. f9 15 dias acima da média em quase todo o país, Amazônia abaixo → colunas no centro-sul.
 10. f10 depois do dia 20 o ar frio volta ao Sul e a SP.
 11. f11 engajamento: de onde você está assistindo / como está o tempo aí.
-12. f12 CTA inema.club.
+12. f12 CTA ARCKHÉ AI.

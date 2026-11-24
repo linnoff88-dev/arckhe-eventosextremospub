@@ -9,6 +9,6 @@ Ordem:
 4. f6 — Indonésia: 4 brigadistas vítimas no incêndio do parque do vulcão Bromo, quinta 15/10 (Mongabay/BNPB). Novo.
 5. f7 — México: Trudy chegou à categoria 2 no domingo e se desfez nesta terça (NHC, El Informador).
 6. f8–f9 — E agora? Champi mantém a força até quinta (NOAA); Taiwan com chuva forte a extrema sexta e sábado (CWA); Tailândia em alerta até 25/10 em Bangkok e 35 províncias (DDPM).
-7. f10 pergunta; f11 CTA inema.club.
+7. f10 pergunta; f11 CTA ARCKHÉ AI.
 
 Fora: Istambul (7 × 8 vítimas, fontes divergem), Colômbia (mina, sem ligação com chuva), avalanche (matéria antiga), Brasil (nada entre os mais graves da semana).

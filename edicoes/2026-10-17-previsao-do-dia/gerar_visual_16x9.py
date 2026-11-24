@@ -120,7 +120,7 @@ S['11'] = [
     carimbo('Comenta aqui', 'COMENTA', 0.3),
 ]
 S['12'] = [
-    {'type': 'cta', 'at': 'No inema ponto', 'src': m('geada-close.png'), 'url': '**inema.club**', 'url_at': 'inema ponto club',
+    {'type': 'cta', 'at': 'No ARCKHÉ ponto', 'src': m('geada-close.png'), 'url': '**ARCKHÉ AI**', 'url_at': 'ARCKHÉ ponto club',
      'sub': 'aprenda **inteligência artificial**', 'sub_at': 'inteligência artificial'},
 ]
 

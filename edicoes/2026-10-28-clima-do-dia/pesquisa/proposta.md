@@ -13,4 +13,4 @@ Gancho: o contraste de amanhã — São Paulo não passa de 21 °C e o Pará pod
 9. f9 · 15 dias: Minas até 180 mm acima do normal → colunas 3D Open-Meteo (29/10 a 12/11).
 10. f10 · Amazônia e Pará abaixo do normal, Amapá o que mais sofre.
 11. f11 · engajamento.
-12. f12 · CTA inema.club.
+12. f12 · CTA ARCKHÉ AI.

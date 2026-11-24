@@ -171,7 +171,7 @@ paineis = [
 
 cta = {"ini": em("f14", "Manda"), "fim": DUR, "a": "MANDA PRA QUEM ACHA QUE A AMAZÔNIA ESTÁ LONGE",
        "b": "Fumaça, frete e chuva: a floresta mexe com o país inteiro."}
-club = {"ini": em("f14", "inema"), "fim": DUR, "a": "inema.club", "b": "cursos gratuitos de tecnologia e IA"}
+club = {"ini": em("f14", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos gratuitos de tecnologia e IA"}
 
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "<b>INPE</b> Programa Queimadas: focos do satélite de referência (AQUA), bioma Amazônia · pontos = VIIRS, 01 a 11/10 · imagem: <b>NASA</b> VIIRS NOAA-20, 10/10/2026"},
@@ -191,7 +191,7 @@ CORES = {"fogo": "#ff5a14", "focos": "#ff5a14", "fumaca": "#ff8c1a", "seca": "#f
          "furacao": "#ff8c1a", "calor": "#ff2a1f", "comenta": "#ffd23f", "gratis": "#ffd23f", "graca": "#ffd23f", "longe": "#ffd23f",
          "chuva": "#5ec8ff", "cheia": "#3c96ff", "baixando": "#ff8c1a", "pff2": "#ffd23f"}
 LUGAR = {"amazonia", "manaus", "para", "amazonas", "mexico", "california", "europa", "estados", "unidos", "pacifico", "brasil",
-         "negro", "acre", "branco", "inemaclub", "planeta", "mundo", "isaias", "simon", "centrosul"}
+         "negro", "acre", "branco", "ARCKHÉclub", "planeta", "mundo", "isaias", "simon", "centrosul"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -207,7 +207,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "largo", "padding_dir": 640, "coluna": not AVATAR, "duracao": DUR,
-     "marca": "INEMA · AMAZÔNIA E O MUNDO", "selo": "INPE · NOAA · COPERNICUS · " + DATA[:5],
+     "marca": "ARCKHÉ · AMAZÔNIA E O MUNDO", "selo": "INPE · NOAA · COPERNICUS · " + DATA[:5],
      "camera": camera, "sat": SAT, "imagens": imagens, "pontos": pontos, "rios": rios, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

@@ -15,4 +15,4 @@ Gancho: granizo ontem no Crato (CE) + alerta de tempestade hoje em 1.487 cidades
 | f9 | fim de semana: chuva ganha força no Nordeste | colunas 3D (soma prevista 11–21/11) girando no Nordeste |
 | f10 | até 21/11 acima da média no centro-sul; Vale do Itajaí domingo e segunda | colunas 3D no centro-sul, pino Vale do Itajaí |
 | f11 | engajamento | card DE ONDE VOCÊ É? / COMO ESTÁ AÍ? |
-| f12 | CTA inema.club | card APRENDA IA |
+| f12 | CTA ARCKHÉ AI | card APRENDA IA |

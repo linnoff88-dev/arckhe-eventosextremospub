@@ -126,8 +126,8 @@ painel('f8','ATÉ DEZEMBRO · TEMPERATURA',[('Centro-Sul','CENTRO-SUL: NORMAL OU
 painel('f9','SUL · RISCO',[('severo','FRIO + CALOR: RISCO DE TEMPO SEVERO'),('avisos','CONSULTE OS AVISOS LOCAIS')],MET+' · INMET 17/11')
 painel('f10','DEZEMBRO · TENDÊNCIA',[('tendência','DETALHES PODEM MUDAR')],MET)
 painel('f11','COMENTA AQUI',[('onde','DE ONDE VOCÊ É?'),('tempo','COMO ESTÁ AÍ?')],MET)
-cta={'ini':ini('f12'),'fim':DUR,'a':'APRENDA IA','b':'inema.club'}
-club={'ini':em('f12','inema'),'fim':DUR,'a':'inema.club','b':'aprenda sobre inteligência artificial'}
+cta={'ini':ini('f12'),'fim':DUR,'a':'APRENDA IA','b':'ARCKHÉ AI'}
+club={'ini':em('f12','ARCKHÉ'),'fim':DUR,'a':'ARCKHÉ AI','b':'aprenda sobre inteligência artificial'}
 fontes=[dict(ini=2,fim=ini('f3'),html=MET),dict(ini=ini('f3'),fim=em('f3','previsão'),html='NOAA/GOES-19 · '+brt(TS[BONS[0]])+' a '+brt(TS[BONS[-1]])),dict(ini=em('f3','previsão'),fim=ini('f9'),html=MET),dict(ini=ini('f9'),fim=ini('f10'),html=MET+' · INMET 17/11 · áreas de risco'),dict(ini=ini('f10'),fim=DUR,html=MET)]
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
 AM = "#FACC15"
@@ -136,7 +136,7 @@ CORES = {"chuva": "#5ec8ff", "chove": "#5ec8ff", "umidade": "#5ec8ff", "pancadas
          "alerta": "#ff8c1a", "vento": "#ff8c1a", "calor": "#ff8c1a", "acima": "#ff2a1f", "abaixo": "#ff8c1a", "baixa": "#ff8c1a",
          "comenta": AM, "inteligencia": AM, "artificial": AM}
 LUGAR = {"sul", "sao", "paulo", "minas", "brasil", "nordeste", "piaui", "serra", "curitiba", "porto", "alegre", "oeste", "paulista",
-         "rio", "sertao", "maranhao", "pernambuco", "paraiba", "bahia", "amazonia", "pais", "inemaclub", "onde"}
+         "rio", "sertao", "maranhao", "pernambuco", "paraiba", "bahia", "amazonia", "pais", "ARCKHÉclub", "onde"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -155,6 +155,6 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {'layout':'canto' if CANTO else 'avatar' if AVATAR else 'cheio','padding_baixo':640 if CANTO else 820,'padding_topo':520,'duracao':DUR,
-'marca':'INEMA · CLIMA DO DIA','selo':'17/11 · Meteorologia · INMET', 'camera':camera,'sat':SAT,'imagens':imagens,'colunas':colunas,'telas':telas,'estados':estados,'pinos':pinos,'hero':hero,'paineis':paineis,'cta':cta,'club':club,'fontes':fontes,'legenda':legenda}
+'marca':'ARCKHÉ · CLIMA DO DIA','selo':'17/11 · Meteorologia · INMET', 'camera':camera,'sat':SAT,'imagens':imagens,'colunas':colunas,'telas':telas,'estados':estados,'pinos':pinos,'hero':hero,'paineis':paineis,'cta':cta,'club':club,'fontes':fontes,'legenda':legenda}
 (AQUI/'cena.js').write_text('window.CENA='+json.dumps(C,ensure_ascii=False)+';')
 print(f'cena.js ok · {DUR}s · {len(BONS)} quadros IR · avisos hoje {len(HOJE)} / amanhã {len(AMANHA)}')

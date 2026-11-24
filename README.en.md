@@ -1,6 +1,6 @@
 # eventosextremospub
 
-[![Eventos Extremos](guia/assets/banner-en.jpg)](https://inematds.github.io/eventosextremospub/guia/en/)
+[![Eventos Extremos](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ eventosextremospub is a set of scripts that turns a severe-weather alert into a 
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://inematds.github.io/eventosextremospub/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/
 
 ## Details
 
@@ -33,7 +33,7 @@ The project has three parts:
 
 - Frame 0 already opens full: date **dd/mm/yyyy** and the viral headline with the strongest number that has a source (e.g. "UP TO 300 MM").
 - Only numbers with a source, and the source appears on screen.
-- The script follows Nei's tone: direct, using the informal "tu", a question to the viewer ("where are you going to go?"), practical preparation and the closing at inema.club.
+- The script follows Nei's tone: direct, using the informal "tu", a question to the viewer ("where are you going to go?"), practical preparation and the closing at ARCKHÉ AI.
 
 ## Usage (one edition)
 
@@ -50,7 +50,7 @@ node motor/render.mjs $E --quadros 0,10,30                        # frame previe
 motor/montar.sh $E $E/video.mp4                                   # final video
 ```
 
-The voice uses the [cardshorts](https://github.com/inematds/cardshorts) engine (local Chatterbox + Whisper).
+The voice uses the [cardshorts](https://github.com/linnoff88-dev/cardshorts) engine (local Chatterbox + Whisper).
 
 ## Editions
 

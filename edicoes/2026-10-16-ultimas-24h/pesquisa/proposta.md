@@ -16,7 +16,7 @@ Gancho: "A enxurrada arrastou 29 carros em São Paulo. Angra dos Reis, 92 milím
 | f8 7 dias | previsão | qui 22/10 a mais chuvosa (294 mm somados); Sudeste acumula mais (349); Teresina passa dos 40 °C (40,7) | Open-Meteo | previsão |
 | f9 volumes | somados | SP mais de 7.400 mm (415 pluviômetros, sem Mauá); Brasil mais de 20 mil (20.638 sem 2 sensores); 7 dias: 788 mm nas capitais | CEMADEN, Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ordem: impacto (SP) → MS → RJ → fogo no Norte → alertas → previsão → volumes.
 Ressalvas: Mauá (391,8) e Visconde do Rio Branco (275,8) descartados e fora das somas; Campo Grande dito "temporal de quinta" (o grosso caiu 15/10 à tarde, METAR SBCG); rajada sem arredondar para cima (61,1 → 61); focos contados pelo AQUA (pontos = VIIRS); a soma dos pluviômetros não é chuva média; o amarelo de tempestade (2.590) e o laranja (563) não se somam. Calor (Petrolina 39 °C) ficou de fora para caber no tempo; o Nordeste entra pela previsão de Teresina. Nada de termo de alívio.

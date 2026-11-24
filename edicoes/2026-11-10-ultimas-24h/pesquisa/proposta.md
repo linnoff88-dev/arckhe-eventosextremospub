@@ -17,6 +17,6 @@ Capa (Codex): avenida de Goiânia alagada com asfalto cedido, carro submerso; "G
 | f9 7 dias | CO acumula mais; seg 16/11 mais chuvosa; Teresina 39,8 na sexta | 283,6; 160,8; 39,8 | Open-Meteo | previsão |
 | f10 volumes | mais de 15 mil mm somados (sem Aquidabã); capitais 873 mm em 7 dias | 15.476,1; 873,0 | CEMADEN; Open-Meteo | medido + previsão |
 | f11 | pergunta região/cidade | — | — | — |
-| f12 | inema.club | — | — | — |
+| f12 | ARCKHÉ AI | — | — | — |
 
 Descartado: Aquidabã (SE) 954,6 mm (defeito de sensor). Raio em Bela Vista de Goiás e tornado de Santo Augusto (RS): sábado, fora da janela. Portal derrubado em Brejinho de Nazaré (TO): domingo. Postes da ponte Luzilândia–São Bernardo (PI): bom, mas sem espaço no limite de 230 palavras. Curitiba 9 °C (METAR 00h): cortado por espaço.

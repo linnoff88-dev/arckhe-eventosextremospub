@@ -17,7 +17,7 @@ Capa (Codex): rua com telhados arrancados depois do vendaval; "TEMPORAIS / NO SU
 | f9 7 dias | quinta (12/11) mais chuvosa; Norte acumula mais; domingo frio em 2.060 cidades | 2.060 | Open-Meteo; INMET 56281; MetSul | previsão |
 | f10 volumes | mais de 12.700 mm somados; mais de 7 mil em MG; capitais mais de 760 em 7 dias | | CEMADEN; Open-Meteo | medido + previsão |
 | f11 | pergunta região/cidade | — | — | — |
-| f12 | inema.club | — | — | — |
+| f12 | ARCKHÉ AI | — | — | — |
 
 Descartado: Salvador 120,2 mm (pluviômetro isolado, demais estações em zero).
 

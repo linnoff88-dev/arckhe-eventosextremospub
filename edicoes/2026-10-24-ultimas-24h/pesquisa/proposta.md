@@ -17,6 +17,6 @@ Capa (Codex): nuvem prateleira sobre cidade do interior de SC, "ALERTA VERMELHO 
 | f8 7 dias | sex 30/10 209,2 e dom 25/10 207,5 (os mais chuvosos); Sudeste 318,0; Cuiabá 40,2 °C dom | | Open-Meteo | previsão |
 | f9 volumes | PR 2.709,9 (143 pluviômetros); Brasil 14.506,3 sem 4 sensores; capitais 959,8 em 7 dias | | CEMADEN, Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: 4 sensores isolados descartados das somas (lista em dados.md); fogo fora da pauta (AQUA de 23/10 com só 487 focos, Pará 35, parece falha de cobertura); INMET estações sem token (temperatura veio do METAR); sem relato de vítimas, desalojados ou estragos na janela nas fontes da lista.

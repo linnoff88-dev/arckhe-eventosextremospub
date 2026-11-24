@@ -8,4 +8,4 @@
 
 **Diferença de ontem:** ontem (08/11) o gancho foi "100 mm de chuva em Belo Horizonte nesta semana" (chuva, MG, Sudeste). Hoje: contagem oficial de cidades em alerta, amanhã, Centro-Norte (Tocantins/Goiás/Piauí). Outro lugar, outro número, outro tipo.
 
-**Ordem:** f1 654 cidades amanhã → f2 Tocantins 139 cidades + 135 mm → f3 sexta 45 mm, Palmas 82 → f4 Goiás 171/178 cidades, Goiânia ~80 mm → f5 sul da BA 105 mm + aviso 71 cidades → f6 Teresina ~40 °C sexta → f7 Sul: frio 8 °C amanhã, rajada ~70 km/h em Florianópolis na próxima segunda → f8 o que fazer → f9 pergunta → f10 inema.club.
+**Ordem:** f1 654 cidades amanhã → f2 Tocantins 139 cidades + 135 mm → f3 sexta 45 mm, Palmas 82 → f4 Goiás 171/178 cidades, Goiânia ~80 mm → f5 sul da BA 105 mm + aviso 71 cidades → f6 Teresina ~40 °C sexta → f7 Sul: frio 8 °C amanhã, rajada ~70 km/h em Florianópolis na próxima segunda → f8 o que fazer → f9 pergunta → f10 ARCKHÉ AI.

@@ -16,4 +16,4 @@ Capa (Codex): terminal de aeroporto destruído; "TORNADO / EM CHAPECÓ / VENTO D
 | f8 7 dias | domingo mais chuvoso (167,2); Norte acumula mais (210,6); Teresina 41,2 sáb | 41 | Open-Meteo | previsão |
 | f9 volumes | 23.775 ("mais de 23.700"); 712 ("mais de 700") | | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | pergunta região/cidade | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |

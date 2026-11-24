@@ -12,4 +12,4 @@ Gancho: alerta vermelho de tempestade do INMET para sábado em 325 cidades do Su
 8. f8 — SP 30 → 18 °C de sábado para domingo; Rio 35 → 25 °C.
 9. f9 — geada no domingo na campanha; segunda abaixo de zero na serra catarinense (foto Codex geada).
 10. f10 — semana fria; chuva volta ao Nordeste entre 10 e 20/11.
-11. f11 — engajamento. 12. f12 — CTA inema.club.
+11. f11 — engajamento. 12. f12 — CTA ARCKHÉ AI.

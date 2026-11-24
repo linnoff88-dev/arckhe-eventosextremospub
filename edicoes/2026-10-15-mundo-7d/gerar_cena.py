@@ -135,8 +135,8 @@ paineis = [
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
      "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
-cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "inema.club"}
-club = {"ini": em("f10", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
+club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
     {"ini": CAPA, "fim": ini("f2"), "html": "Istambul: AP, 15/10 · Trudy: <b>NOAA</b>/NHC, 15/10 · Tailândia: Ministério do Interior via Reuters, 12/10 · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
@@ -154,7 +154,7 @@ CORES = {"chuva": "#5ec8ff", "agua": "#5ec8ff", "enchente": "#3c96ff", "furacao"
          "focos": "#ff5a14", "terremoto": "#ff2a1f", "tsunami": "#ff2a1f", "vitimas": "#ff2a1f", "desaparecidos": "#ff2a1f",
          "rajadas": "#5ec8ff", "tufao": "#ff8c1a", "comenta": AM, "inteligencia": AM, "artificial": AM}
 LUGAR = {"tailandia", "bangkok", "florida", "panama", "mexico", "jalisco", "guerrero", "brasil", "argentina", "iguacu", "ensenada",
-         "rachel", "isaias", "trudy", "istambul", "turquia", "guam", "champi", "pacifico", "inemaclub", "regiao", "cidade"}
+         "rachel", "isaias", "trudy", "istambul", "turquia", "guam", "champi", "pacifico", "ARCKHÉclub", "regiao", "cidade"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -170,7 +170,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR, "padding_topo": 0 if AVATAR else 560,
-     "marca": "INEMA · O CLIMA NO MUNDO", "selo": "NOAA · AP · " + DATA[:5],
+     "marca": "ARCKHÉ · O CLIMA NO MUNDO", "selo": "NOAA · AP · " + DATA[:5],
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

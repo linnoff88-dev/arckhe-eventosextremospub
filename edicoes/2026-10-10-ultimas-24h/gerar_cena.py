@@ -174,7 +174,7 @@ paineis = [
 ]
 
 cta = {"ini": ini("f10"), "fim": DUR, "a": "TODO DIA: O CLIMA DAS ÚLTIMAS 24 HORAS", "b": "Segue o canal pra não ser pego de surpresa."}
-club = {"ini": em("f10", "inema"), "fim": DUR, "a": "inema.club", "b": "cursos gratuitos de tecnologia e IA"}
+club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos gratuitos de tecnologia e IA"}
 
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 09/10 06h a 10/10 06h · rajada: METAR do aeroporto de São José dos Campos (<b>NOAA</b>)"},
@@ -192,7 +192,7 @@ CORES = {"fumaca": "#ff8c1a", "fogo": "#ff5a14", "focos": "#ff5a14", "temporal":
          "umidade": "#ff8c1a", "calor": "#ff2a1f", "alerta": "#ff2a1f", "tempestade": "#ff2a1f", "inundacao": "#3c96ff",
          "desalojados": "#3c96ff", "rajada": "#5ec8ff", "pior": "#ff2a1f", "comenta": "#ffd23f", "gratuito": "#ffd23f", "laranja": "#ff8c1a"}
 LUGAR = {"manaus", "para", "brasilia", "saopaulo", "sao", "paulo", "jose", "campos", "nazare", "paulista", "sul", "uruguai", "jacui",
-         "santa", "catarina", "teresina", "belem", "nordeste", "brasil", "inemaclub", "cidade", "mato", "grosso"}
+         "santa", "catarina", "teresina", "belem", "nordeste", "brasil", "ARCKHÉclub", "cidade", "mato", "grosso"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -208,7 +208,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · CLIMA 24 H", "selo": "INMET · INPE · NOAA · " + DATA[:5],
+     "marca": "ARCKHÉ · CLIMA 24 H", "selo": "INMET · INPE · NOAA · " + DATA[:5],
      "camera": camera, "sat": SAT, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

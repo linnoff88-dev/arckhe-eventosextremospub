@@ -2434,7 +2434,7 @@
  },
  {
   "id": "f12",
-  "fala": "O que você faz? Cadastra o seu CEP para receber os alertas da Defesa Civil: manda o CEP por mensagem de texto para quatro zero um nove nove. E aprende a ler os dados do clima: no inema.club tem projetos gratuitos com painel de chuva e alerta em tempo real.",
+  "fala": "O que você faz? Cadastra o seu CEP para receber os alertas da Defesa Civil: manda o CEP por mensagem de texto para quatro zero um nove nove. E aprende a ler os dados do clima: no ARCKHÉ AI tem projetos gratuitos com painel de chuva e alerta em tempo real.",
   "ini": 205.828,
   "fim": 224.046,
   "palavras": [
@@ -2604,7 +2604,7 @@
     "f": 219.028
    },
    {
-    "w": "Inema",
+    "w": "ARCKHÉ",
     "t": 219.028,
     "f": 219.288
    },

@@ -10,4 +10,4 @@
 8. f8 fim de semana e segunda: calor e pancadas à tarde/noite; RS seco; segunda chuva no oeste do PR e SC — gráfico 7 dias.
 9. f9 3 e 4/11: frente fria bem organizada — tempestades e volumes altos (foto ilustração).
 10. f10 colunas 3D: 7 dias, Curitiba 66 mm, BH 76 (Open-Meteo).
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

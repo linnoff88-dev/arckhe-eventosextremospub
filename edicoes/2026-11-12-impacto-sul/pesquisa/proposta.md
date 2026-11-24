@@ -13,4 +13,4 @@ Ordem:
 7. f7 alerta INMET esta noite: 612 cidades do PR e SC (mapa).
 8. f8 previsão: noite e começo da sexta, até 50 mm, vento, granizo (radar e estrada).
 9. f9 depois o calor: Porto Alegre perto de 30 °C no sábado (mapa).
-10. f10 engajamento · f11 CTA inema.club.
+10. f10 engajamento · f11 CTA ARCKHÉ AI.

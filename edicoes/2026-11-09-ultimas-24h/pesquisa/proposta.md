@@ -16,6 +16,6 @@ Capa (Codex): rua da Baixada após o temporal, árvore sobre a fiação, casas �
 | f8 7 dias | quarta mais chuvosa; Norte acumula mais; Teresina 39,6 °C na sexta | 143,9; 249,3; 39,6 | Open-Meteo | previsão |
 | f9 volumes | mais de 11 mil mm somados; capitais 772 mm em 7 dias | 11.711,9; 772,7 | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | pergunta região/cidade | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Descartado: vítima de Guaratiba e balanço estadual de 138 ocorrências (só em veículo fora da lista; não achei em g1/Agência Brasil/governo). Itaboraí/Magé/São Gonçalo e o total de 200 mil sem luz no RJ (Diário do Rio, fora da lista). BH 14 ocorrências (Estado de Minas, fora da lista). Pinhais (PR) 59,58 mm (acc24 = acc96, suspeito).

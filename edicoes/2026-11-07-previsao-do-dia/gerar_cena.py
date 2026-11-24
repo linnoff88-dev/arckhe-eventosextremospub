@@ -240,8 +240,8 @@ for a in paineis:
         c = a["contador"]
         assert a["ini"] - .01 <= c["ini"] and c["ini"] + c["dur"] <= a["fim"] + .01, ("contador fora do painel", a["k"], c, a["ini"], a["fim"])
 
-cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "inema.club"}
-club = {"ini": em("f11", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
+club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 GOES = f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE}"
 fontes = [
@@ -265,7 +265,7 @@ CORES = {"chuva": "#5ec8ff", "pancadas": "#5ec8ff", "frente": "#5ec8ff", "fria":
          "temporais": "#ff8c1a", "vendaval": "#ff8c1a", "vento": "#ff8c1a", "aviso": "#ff8c1a", "alerta": "#ff2a1f",
          "atencao": "#ff2a1f", "redobrada": "#ff2a1f", "cair": "#5ec8ff", "seco": "#ff8c1a", "comenta": AM, "inteligencia": AM, "artificial": AM}
 LUGAR = {"parana", "sul", "catarina", "santa", "oeste", "sudoeste", "noroeste", "gaucho", "meiooeste", "centroleste", "vale", "itajai",
-         "rio", "sabado", "domingo", "hoje", "segunda", "terca", "quarta", "inemaclub", "onde", "inmet"}
+         "rio", "sabado", "domingo", "hoje", "segunda", "terca", "quarta", "ARCKHÉclub", "onde", "inmet"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -283,7 +283,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
+     "marca": "ARCKHÉ · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
      "camera": camera, "sat": SAT, "imagens": [], "colunas": colunas, "rios": rios, "telas": telas, "estados": estados, "pinos": pinos,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

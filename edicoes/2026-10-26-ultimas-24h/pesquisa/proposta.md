@@ -17,6 +17,6 @@ Capa (Codex): avenida de BH com árvore caída e fios no chão; "636 MIL SEM LUZ
 | f8 7 dias | qua 149,4 e qui 152,2 os mais chuvosos; SE 233,2; Teresina 39,6 °C | 40 | Open-Meteo | previsão |
 | f9 volumes | Brasil 22.500,8 (sem 2 isolados); MG 8.213,9; capitais 757,5 em 7 dias | | CEMADEN, Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: "150 km/h em Patos de Minas" fora (sem medição anexada). Sensores isolados fora das somas: Visconde do Rio Branco (MG) 137,4 e Salvador "Doron" 94,6. Vigia que caiu no córrego em BH foi encontrado; sem vítimas do temporal na janela. Sem laranja/vermelho do INMET hoje.

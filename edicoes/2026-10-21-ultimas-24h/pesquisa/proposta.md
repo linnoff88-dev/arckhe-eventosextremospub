@@ -16,6 +16,6 @@ Capa (Codex): tempestade sobre o interior do Paraná, "ATÉ 300 MM / DE CHUVA NO
 | f7 7 dias | domingo 25 o mais chuvoso (187,5); Sul acumula mais (189,8); Curitiba 141,6; Teresina > 40 °C | | Open-Meteo | previsão |
 | f8 volumes | BA 576,3 (mais de 570); Brasil 2.306,9 sem 3 sensores (mais de 2.300); capitais 671,8 em 7 dias (mais de 670) | | CEMADEN, Open-Meteo | medido + previsão |
 | f9 | "De que região e de que cidade você é?" | — | — | — |
-| f10 | inema.club | — | — | — |
+| f10 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: fogo sem comparação com 19/10; Mauá (154,4 mm) descartado (sensor com leituras falsas, vizinhos secos); Aquidabã (SE) fora (estação isolada); sem relato de vítimas, desalojados ou estragos na janela nas fontes da lista.

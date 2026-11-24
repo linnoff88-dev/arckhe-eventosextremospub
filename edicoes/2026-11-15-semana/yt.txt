@@ -5,4 +5,4 @@ Interior do PI: máxima prevista 40,5 °C quinta; sudeste do TO: 138,8 mm na sem
 Dias 8 a 15, 23–30/11: TENDÊNCIA, pode mudar. Vitória pode somar 254,1 mm; modelo aponta mais chuva na Amazônia e calor persistente no Piauí.
 Fonte numérica: Open-Meteo best_match, lido em 15/11/2026, grade de 1,5° e capitais. Valores pontuais, sem representar toda a UF. https://api.open-meteo.com/v1/forecast
 Contexto: MetSul, 15/11/2026, temporais localizados no Sul. https://metsul.com/semana-de-risco-tera-chuva-frequente-e-muitos-temporais/
-No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.
+No ARCKHÉ AI você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.

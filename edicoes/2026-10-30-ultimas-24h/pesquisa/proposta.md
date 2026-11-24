@@ -18,6 +18,6 @@ Capa (Codex): queimada na borda da floresta; "O FOGO DOBROU / 1.078 FOCOS / EM U
 | f8 7 dias | hoje mais chuvoso (105,2); CO acumula mais (167,0); BH 83; Teresina 40,2 °C em 5/11 | | Open-Meteo | previsão |
 | f9 volumes | 21.406,1 sem o isolado ("mais de 21 mil"); SP 7.117,7; capitais 523,8 em 7 dias | | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: Visconde do Rio Branco 179 isolado, fora (ver dados.md). Xambioá 68 sensor único, só na soma.

@@ -226,8 +226,8 @@ paineis = [
      "borda": "rgba(250,204,21,.8)"},
 ]
 
-cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "inema.club"}
-club = {"ini": em("f11", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
+club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 13/10 05h a 14/10 05h · chuva: <b>CEMADEN</b> · vento e calor: METAR (<b>NOAA</b>)"},
@@ -248,7 +248,7 @@ CORES = {"chuvoso": "#5ec8ff", "pluviometros": "#5ec8ff", "previsao": "#f472b6",
          "seco": "#ff8c1a", "graus": "#ff2a1f", "alerta": "#ff8c1a", "laranja": "#ff8c1a", "amarelo": AM, "comenta": AM, "inteligencia": AM,
          "artificial": AM}
 LUGAR = {"parana", "santa", "cruz", "monte", "castelo", "paranavai", "londrina", "campo", "grande", "ribeirao", "preto", "brasil", "bahia",
-         "minas", "teresina", "itaituba", "para", "sudeste", "capitais", "quinta", "inemaclub", "cidade", "regiao"}
+         "minas", "teresina", "itaituba", "para", "sudeste", "capitais", "quinta", "ARCKHÉclub", "cidade", "regiao"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -264,7 +264,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · CLIMA 24 H", "selo": "CEMADEN · INPE · INMET · NOAA · " + DATA[:5],
+     "marca": "ARCKHÉ · CLIMA 24 H", "selo": "CEMADEN · INPE · INMET · NOAA · " + DATA[:5],
      "camera": camera, "sat": SAT, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

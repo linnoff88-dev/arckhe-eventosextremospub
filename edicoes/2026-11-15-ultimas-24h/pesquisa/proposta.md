@@ -19,6 +19,6 @@ Capa (Codex): avenida do norte do Paraná em temporal; "RAJADA DE 70 KM/H / NO P
 | f9 7 dias | CO acumula mais; segunda mais chuvosa; Teresina perto de 40 | 264,3; 218,1; 39,7 | Open-Meteo | previsão |
 | f10 volumes | mais de 7 mil mm, quase 1/3 na BA; capitais mais de 880 em 7 dias | 7.387,4; 2.211,7; 880,2 | CEMADEN; Open-Meteo | medido + previsão |
 | f11 | pergunta região/cidade | — | — | — |
-| f12 | inema.club | — | — | — |
+| f12 | ARCKHÉ AI | — | — | — |
 
 Descartado: Pedro Alexandre (BA) 9.535,6 mm (defeito); Visconde do Rio Branco (MG) 87,4 (a tarde isolada de 14/11); Santa Rosa do Piauí 47,6 (isolada; só fica na soma). Arredondamento só para baixo (69,8 → 69; 40,4 → 40; 38 kt = 70,4 → 70).

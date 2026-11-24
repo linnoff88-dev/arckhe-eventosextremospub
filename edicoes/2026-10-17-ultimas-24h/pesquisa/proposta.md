@@ -16,7 +16,7 @@ Gancho: "Uma casa desabou em Niterói e dois irmãos foram tirados dos escombros
 | f8 7 dias | sexta 23/10 a mais chuvosa; Norte acumula mais; Teresina passa dos 40 °C | 122,1; 149,3; 40,5 | Open-Meteo | previsão |
 | f9 volumes | SP mais de 7.300 (sem Mauá); Brasil mais de 20 mil (sem 3 sensores); 7 dias 438 mm nas capitais | 7.345; 20.621; 438 | CEMADEN, Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ordem: impacto (Niterói) → Rio → litoral de SP → Curitiba → fogo no Maranhão/Pará → alertas → previsão → volumes.
 Ressalvas: o g1 não liga o desabamento à chuva → "em meio às chuvas" / "estágio de atenção pela chuva", sem dizer que a chuva derrubou; SMS → "mensagem de texto"; sensores de Mauá, Visconde do Rio Branco e Angra (Colégio Naval) descartados e fora das somas; São Vicente e Sapucaia não citados; Campo Grande (quinta) já foi ao ar; o amarelo (2.343) não se soma ao laranja (370); frio de 2 °C é previsão "em pontos altos do RS". Nada de termo de alívio (não citar "sem feridos" em Curitiba como alívio — só não citar).

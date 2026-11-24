@@ -11,4 +11,4 @@
 8. f8 vales de risco (Iguaçu, Itajaí, Rio do Peixe, Uruguai) → foto de alagamento (ilustração).
 9. f9 domingo de eleição: chuva forte em SP.
 10. f10 segunda/terça frio: São Joaquim 4 °C, geada → foto de geada (ilustração).
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

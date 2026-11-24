@@ -1096,7 +1096,7 @@
  },
  {
   "id": "f11",
-  "fala": "No inema ponto club tem curso gratuito pra você.",
+  "fala": "No ARCKHÉ ponto club tem curso gratuito pra você.",
   "ini": 85.928,
   "fim": 89.408,
   "palavras": [
@@ -1106,7 +1106,7 @@
     "f": 86.108
    },
    {
-    "w": "inema",
+    "w": "ARCKHÉ",
     "t": 86.108,
     "f": 86.488
    },

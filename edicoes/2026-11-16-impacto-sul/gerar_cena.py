@@ -150,8 +150,8 @@ fontes=[{'ini':0,'fim':ini('f2'),'html':'<b>INMET · 16/11/2026</b> · aviso 564
 {'ini':ini('f5'),'fim':ini('f8'),'html':'<b>INMET · 16/11/2026</b> · avisos 56425 / 56428 · previsão'},
 {'ini':ini('f8'),'fim':ini('f9'),'html':'<b>INMET · 16/11/2026</b> · aviso 56433 · previsão'},
 {'ini':ini('f9'),'fim':DUR,'html':f'<b>{MET}</b> · imagens dos estragos anteriores'}]
-cta={'ini':ini('f11'),'fim':DUR,'a':'APRENDA IA','b':'inema.club'}
-club={'ini':em('f11','inema'),'fim':DUR,'a':'inema.club','b':'aprenda de graça · inteligência artificial'}
+cta={'ini':ini('f11'),'fim':DUR,'a':'APRENDA IA','b':'ARCKHÉ AI'}
+club={'ini':em('f11','ARCKHÉ'),'fim':DUR,'a':'ARCKHÉ AI','b':'aprenda de graça · inteligência artificial'}
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
 AM = "#FACC15"
@@ -160,7 +160,7 @@ CORES = {"chuva": "#5ec8ff", "gelo": "#5ec8ff", "nino": "#5ec8ff",
          "tempestade": "#ff2a1f", "tempestades": "#ff2a1f", "granizo": "#ff2a1f", "estragos": "#ff2a1f", "telhados": "#ff2a1f",
          "vento": "#ff8c1a", "aviso": "#ff8c1a", "dispara": "#ff8c1a", "atencao": "#ff8c1a", "atento": "#ff8c1a", "comenta": AM,
          "inteligencia": AM, "artificial": AM}
-LUGAR = {"sul", "rio", "grande", "oeste", "norte", "santa", "catarina", "parana", "paraguai", "inemaclub", "cidade"}
+LUGAR = {"sul", "rio", "grande", "oeste", "norte", "santa", "catarina", "parana", "paraguai", "ARCKHÉclub", "cidade"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -179,7 +179,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 
-C={"layout":"canto" if CANTO else "avatar" if AVATAR else "cheio","padding_baixo":640 if CANTO else 820,"duracao":DUR,"marca":"INEMA · IMPACTO SUL","selo":"16/11 · INMET","camera":camera,"sat":SAT,"imagens":[],"colunas":[],"telas":telas,"estados":estados,"pinos":pinos,"hero":[],"paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
+C={"layout":"canto" if CANTO else "avatar" if AVATAR else "cheio","padding_baixo":640 if CANTO else 820,"duracao":DUR,"marca":"ARCKHÉ · IMPACTO SUL","selo":"16/11 · INMET","camera":camera,"sat":SAT,"imagens":[],"colunas":[],"telas":telas,"estados":estados,"pinos":pinos,"hero":[],"paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
 (AQUI/'cena.js').write_text('window.CENA='+json.dumps(C,ensure_ascii=False)+';')
 print(f'cena.js: {DUR:.2f} s; {len(telas)} telas; todas as 11 cenas fortes em 12 clipes; mapa parado: {MAP0:.2f}–{MAP1:.2f} s')
 

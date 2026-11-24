@@ -12,4 +12,4 @@ Quadro 0: capa Codex "EL NIÑO / MAIS FORTE / QUE EM 2015 / +2,9 °C" (2 s) → 
 8. f8 MT, TO e Matopiba: começa com chuva, depois risco de veranico.
 9. f9 frio: geada isolada ontem e hoje no Sul, 0 a 4 °C; centro-sul abaixo do normal até o fim de novembro.
 10. f10 lavoura (foto Codex, ilustração): frio, falta de sol e solo encharcado atrapalham soja, milho e feijão; verão com Sul acima da média.
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

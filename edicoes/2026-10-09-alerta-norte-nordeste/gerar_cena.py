@@ -197,7 +197,7 @@ paineis = [
 
 cta = {"ini": em("f9", "prepara"), "fim": DUR, "a": "PREPARA TAMBÉM O TEU TRABALHO",
        "b": "Cursos gratuitos de tecnologia e IA para aprender uma profissão nova."}
-club = {"ini": em("f9", "inema"), "fim": DUR, "a": "inema.club", "b": "grátis · manda pra quem mora no Norte e no Nordeste"}
+club = {"ini": em("f9", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "grátis · manda pra quem mora no Norte e no Nordeste"}
 
 fontes = [
     {"ini": .5, "fim": ini("f3"), "html": "<b>INMET</b>, avisos 56030 (amarelo, 1.210 cidades) e 56017 (laranja, 474) · baixa umidade · sexta 09/10 · fundo: satélite GOES-19 (NOAA) via <b>NASA</b> GIBS, 08/10 14h30"},
@@ -215,13 +215,13 @@ CORES = {"seco": "#ff8c1a", "laranja": "#ff8c1a", "deserto": "#ff8c1a", "calor":
          "tempestade": "#ffd60a", "granizo": "#ffd60a", "dezembro": "#ff2a1f", "pico": "#ff2a1f", "pior": "#ff2a1f",
          "comenta": "#ffd23f", "gratuito": "#ffd23f", "club": "#ffd23f", "agua": "#5ec8ff", "chuva": "#5ec8ff"}
 LUGAR = {"norte", "nordeste", "bahia", "piaui", "ceara", "paraiba", "amazonia", "manaus", "amazonas", "acre", "rondonia",
-         "inema", "regiao", "cidade"}
+         "ARCKHÉ", "regiao", "cidade"}
 NUM = re.compile(r"\d|^(mil|duzentas|dez|quatrocentas|setenta|quatro|doze|quarenta|sete|setecentos|trinta|um|cinco|vinte)$")
 legenda = []
 for t in T:
     bloco = []
     for i, p in enumerate(t["palavras"]):
-        w = re.sub(r"^(IMET|Inmet|INMET)", "INMET", p["w"]).replace("Inema", "inema").replace("Inpe", "INPE")
+        w = re.sub(r"^(IMET|Inmet|INMET)", "INMET", p["w"]).replace("ARCKHÉ", "ARCKHÉ").replace("Inpe", "INPE")
         w = re.sub(r"^Ni[nñ]h?o", "Niño", w)
         if t["id"] == "f5" and w.startswith("2020"):  # a fala diz 2024 (conferido no áudio original); o Whisper cortou
             w = w.replace("2020", "2024")
@@ -241,7 +241,7 @@ for a, b in zip(legenda, legenda[1:]):
 rios = [{"nome": "Negro", "ini": ini("f5") + .2, "fim": ini("f6") + .3, "dur": 2.4, "largura": 8},
         {"nome": "Amazonas", "ini": ini("f5") + .8, "fim": ini("f6") + .3, "dur": 2.4, "largura": 6}]
 
-C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR, "marca": "INEMA · ALERTA N/NE", "selo": "INMET · INPE · SEX 09/10",
+C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR, "marca": "ARCKHÉ · ALERTA N/NE", "selo": "INMET · INPE · SEX 09/10",
      "camera": camera, "alertas": alertas, "colunas": colunas, "rios": rios, "pontos": pontos, "sat": SAT,
      "pinos": pinos, "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

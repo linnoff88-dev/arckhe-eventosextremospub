@@ -13,4 +13,4 @@ Quadro 0: capa do Codex — granizo na estrada gaúcha, "GRANIZO NO SUL E 40 °C
 9. f9 · domingo de eleição: Sul e SP instáveis, chuva forte no Paraná.
 10. f10 · depois esfria; terça pode gear na Serra Catarinense (foto da geada, ilustração).
 11. f11 · engajamento: de onde você está assistindo, como está o tempo aí.
-12. f12 · CTA inema.club.
+12. f12 · CTA ARCKHÉ AI.

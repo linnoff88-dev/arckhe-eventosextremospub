@@ -16,6 +16,6 @@ Capa (Codex): avenida alagada na Grande SP sob temporal; "TEMPORAL NA / GRANDE S
 | f8 7 dias | CO acumula mais; domingo e segunda mais chuvosos; Teresina perto de 40 °C | 270,9; 153,6/153,5; 39,5 | Open-Meteo | previsão |
 | f9 volumes | mais de 12 mil mm somados, quase 1/3 em SP; capitais mais de 790 mm em 7 dias | 12.342,9; 3.824,4; 793,6 | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | pergunta região/cidade | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Descartado: Pedro Alexandre (BA) 13.184 mm (sensor com defeito). Guaxupé (MG) 78,6 mm (estação única). Aquidabã (SE). Fogo caiu de 1.038 para 614: não dito como "caiu" (seria termo de alívio), só o número e o Pará.

@@ -14,4 +14,4 @@ Ordem (uma troca visual por fala):
 - f8 Vale do Itajaí: rio 7,30 m em Rio do Sul, barragem de Ituporanga 109% vertendo (foto Codex ilustração).
 - f9 chuva volta ao Sul qui–sex; fim de semana bom volume no Vale → colunas 3D (Open-Meteo, soma prevista) com número.
 - f10 10 a 20/11: chuva acima da média no centro do país e no Nordeste.
-- f11 engajamento, f12 CTA inema.club.
+- f11 engajamento, f12 CTA ARCKHÉ AI.

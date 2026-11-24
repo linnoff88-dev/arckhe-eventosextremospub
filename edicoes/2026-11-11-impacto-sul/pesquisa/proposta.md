@@ -11,4 +11,4 @@ Gancho: "Alerta de tempestade em 257 cidades catarinenses até quinta" (INMET 56
 6. f6 o que o aviso prevê: 50 mm/dia, vento 60 km/h, granizo → radar + ilustrações.
 7. f7 oeste do Paraná, quinta: 286 cidades → mapa PR, contador 286.
 8. f8 Curitiba 19 mm na quinta; volumes não altos, mas pancada isolada com raios e granizo → mapa Curitiba + modelo.
-9. f9 engajamento; f10 CTA inema.club.
+9. f9 engajamento; f10 CTA ARCKHÉ AI.

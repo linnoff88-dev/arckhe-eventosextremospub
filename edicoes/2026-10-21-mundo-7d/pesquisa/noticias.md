@@ -59,5 +59,5 @@ Brutos em bruto/ (RSS do Google News gn_*.xml, GDACS, NHC, NWS, HTML das matéri
 - Colômbia: mina ilegal (sem ligação clara com a chuva) → fora.
 
 ## Buscas / fontes que falharam
-- WebSearch não acha nada de 2026 em vários temas; bloqueia filtro por apnews/bbc/reuters/lemonde/francetvinfo. Contorno: RSS do Google News + decodificação dos links (batchexecute, /tmp/inema-gn/gn.py) + curl das matérias.
+- WebSearch não acha nada de 2026 em vários temas; bloqueia filtro por apnews/bbc/reuters/lemonde/francetvinfo. Contorno: RSS do Google News + decodificação dos links (batchexecute, /tmp/ARCKHÉ-gn/gn.py) + curl das matérias.
 - Le Monde, NYT e Bangkok Post bloqueiam robô (só a manchete).

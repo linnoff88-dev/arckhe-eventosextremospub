@@ -17,6 +17,6 @@ Capa (Codex): BH à noite sob raios, bairros apagados; "60 MIL RAIOS / TEMPORAL 
 | f8 7 dias | sexta a mais chuvosa (207,8); Sudeste 235,5; Teresina 39,5 °C | | Open-Meteo | previsão |
 | f9 volumes | 8.757,4 (sem 2 isolados); MG 3.173,7; capitais 775,8 em 7 dias | | CEMADEN, Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: "150 km/h em Patos de Minas" fora (sem medição). Sensores isolados fora das somas: Visconde do Rio Branco "Rio Xopoto" 338,0 e Salvador "Doron" 63,4. Sem laranja/vermelho do INMET hoje. Sem notícia de estrago em Ibicuí: dito só o volume.

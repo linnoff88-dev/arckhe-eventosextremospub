@@ -15,6 +15,6 @@ Gancho: "Granizo e ventania em Linhares, no Espírito Santo. Casas destelhadas n
 | f7 7 dias | sexta 23 a mais chuvosa (160,8; Sul 88,2); Norte acumula mais (158,9); Teresina passa dos 40 (40,2) | 160,8; 158,9; 40,2 | Open-Meteo | previsão |
 | f8 volumes | MG mais de 3.700 (sem Rio Xopoto); Brasil mais de 9.800 (sem 2 sensores); 7 dias 546 mm nas capitais | 3.756,7; 9.812,2; 546 | CEMADEN, Open-Meteo | medido + previsão |
 | f9 | "De que região e de que cidade você é?" | — | — | — |
-| f10 | inema.club | — | — | — |
+| f10 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: BH (206 mm no mês) fora — só fonte fora da lista e número duvidoso; Ilhabela e SP fora (sexta, já ao ar ontem); frio do RS (3 °C, Leouve) trocado pelo INMET (geada no PR e norte de SC, ~3 °C); "focos" pelo satélite de referência, não as 21 mil detecções; sem termo de alívio (não citar "sem feridos").

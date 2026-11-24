@@ -1,6 +1,6 @@
 {
- "marca": "INEMA · GESTÃO 2027",
- "selo": "ALERTA INEMA",
+ "marca": "ARCKHÉ · GESTÃO 2027",
+ "selo": "ALERTA ARCKHÉ",
  "telas": [
   {
    "src": "capa/abertura-desce.png",
@@ -17,7 +17,7 @@
   {
    "src": "prints/emp27-c.png",
    "de": "f4",
-   "selo": "inematds.github.io/empresas-2027-v62"
+   "selo": "linnoff88-dev.github.io/
   },
   {
    "src": "capa/aulas.png",
@@ -30,7 +30,7 @@
   {
    "src": "prints/club-c.png",
    "de": "f7",
-   "selo": "inema.club"
+   "selo": "ARCKHÉ AI"
   }
  ],
  "paineis": [
@@ -158,12 +158,12 @@
  "club": {
   "em": [
    "f7",
-   "inema.club"
+   "ARCKHÉ AI"
   ],
-  "a": "inema.club",
+  "a": "ARCKHÉ AI",
   "b": "formação Empresas de 2027"
  },
- "fonte": "<b>opinião do Nei Maldaner</b> · formação Empresas de 2027 no inema.club · imagens: ilustração",
+ "fonte": "<b>opinião do Nei Maldaner</b> · formação Empresas de 2027 no ARCKHÉ AI · imagens: ilustração",
  "cores": {
   "demissao": "#ff2a1f",
   "massa": "#ff2a1f",

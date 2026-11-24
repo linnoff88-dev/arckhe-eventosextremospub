@@ -260,8 +260,8 @@ for a in paineis:
             c["dur"] -= a["ini"] - c["ini"]; c["ini"] = a["ini"]
         assert c["dur"] > .3 and c["ini"] + c["dur"] <= a["fim"], ("contador fora do painel", a["k"])
 
-cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "inema.club"}
-club = {"ini": em("f12", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
+club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
     {"ini": CAPA, "fim": ini("f3"), "html": f"<b>{MET}</b> · temperaturas da manhã · foto da geada: ilustração"},
@@ -283,7 +283,7 @@ CORES = {"chuva": "#5ec8ff", "rio": "#5ec8ff", "metros": "#5ec8ff", "milimetros"
          "frente": "#96d2ff", "comenta": AM, "inteligencia": AM, "artificial": AM}
 LUGAR = {"sul", "sudeste", "norte", "brasil", "nordeste", "centro", "parana", "santa", "catarina", "catarinense", "serra", "morro", "igreja",
          "sao", "joaquim", "florianopolis", "paulo", "belo", "horizonte", "pernambuco", "bahia", "campanha", "gaucha", "vale", "itajai",
-         "ituporanga", "inemaclub", "onde"}
+         "ituporanga", "ARCKHÉclub", "onde"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -302,7 +302,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · CLIMA DO DIA", "selo": DATA[:5] + " · INMET · Open-Meteo · NOAA",
+     "marca": "ARCKHÉ · CLIMA DO DIA", "selo": DATA[:5] + " · INMET · Open-Meteo · NOAA",
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

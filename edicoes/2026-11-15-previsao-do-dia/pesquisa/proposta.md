@@ -13,6 +13,6 @@ Gancho único: mais de 300 mm podem atingir pontos do oeste do Sul até 30/11. N
 9. Sexta/fim de semana: frente fria, potencial severo condicionado à confirmação.
 10. Acumulado até 30/11: 100–150 mm e pico pontual acima de 300; colunas 3D de referência das faixas, posições indicativas, sem inventar mm por município. Contadores chegam aos números ao serem ditos.
 11. Pergunta de comentários com pausa de um segundo.
-12. CTA completo inema.club, banner do motor.
+12. CTA completo ARCKHÉ AI, banner do motor.
 
 Meta: 12 falas, 190–230 palavras, Short 1080x1920. Testar gerar_cena.py e --canto com tempos da narração via TEMPOS, renderizar com fila de máquina, ffprobe e conferir oito ou mais quadros. Avatar/publicação ficam para auto/rodar.sh.

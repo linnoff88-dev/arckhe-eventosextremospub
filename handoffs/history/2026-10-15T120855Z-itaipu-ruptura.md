@@ -4,7 +4,7 @@
 ~/projetos/eventosextremospub. Nei pediu vídeo a partir do PDF Estudo_Risco_Rompimento_Itaipu.pdf: chamada viral, impacto, onde estão os riscos, chuva atual × 2024 e previsões; publicar no lives10 e mandar no bot.
 
 ## Objetivo atual
-video-avatar.mp4 publicado no lives10, link no inemaytbot, arquivo 720p no bot v3. Pronto = linha "fim" em edicoes/2026-10-15-itaipu/AVATAR-STATUS.txt com "publicado no lives10".
+video-avatar.mp4 publicado no lives10, link no ARCKHÉytbot, arquivo 720p no bot v3. Pronto = linha "fim" em edicoes/2026-10-15-itaipu/AVATAR-STATUS.txt com "publicado no lives10".
 
 ## Estado aceito
 - [confirmed] pesquisa (web.md, coletar.py, bruto/grade.json, resumo.txt), falas.json (11 falas, ~250 s), gerar_cena.py, 6 imagens Codex em capa/ — edicoes/2026-10-15-itaipu/
@@ -29,7 +29,7 @@ video-avatar.mp4 publicado no lives10, link no inemaytbot, arquivo 720p no bot v
 - Não rodado: compor com avatar, LUFS, publicação — esperando avatar
 
 ## Estado em execução
-- systemd user units: `itaipu-avatar` (auto/avatar.sh: estúdio + download + retempo), `itaipu-publica` (avatar-e-publica.sh: espera itaipu-avatar, gerar_cena --avatar, compor, LUFS, yt-pubx lives10, inemaytbot, bot v3). Parar: `systemctl --user stop <unit>`
+- systemd user units: `itaipu-avatar` (auto/avatar.sh: estúdio + download + retempo), `itaipu-publica` (avatar-e-publica.sh: espera itaipu-avatar, gerar_cena --avatar, compor, LUFS, yt-pubx lives10, ARCKHÉytbot, bot v3). Parar: `systemctl --user stop <unit>`
 
 ## Perguntas abertas e adiados
 - nenhuma

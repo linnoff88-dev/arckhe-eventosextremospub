@@ -12,7 +12,7 @@ Gancho: 300 cidades do Paraná sob aviso de tempestade esta noite. Ângulo novo 
 8. Segunda no litoral: RS 22 municípios e SC 10 sob aviso; mapa parado de 3 s.
 9. Risco deve aumentar terça/quarta e novamente sexta.
 10. Pergunta, precedida por pausa de 1 s.
-11. CTA gratuito inema.club, integral.
+11. CTA gratuito ARCKHÉ AI, integral.
 
 11 falas, 210 palavras. Montagem adaptada aos tempos reais: todas as 19 cenas principais mantidas no layout canto. Cada cena dura ao menos 2,5 s; clipes de aproximadamente 3,1 s dão folga. A distribuição semântica prefere o assunto correspondente, usando pergunta e CTA para os impactos adicionais. A câmera permanece parada e fechada no Sul. Fontes de números: Meteorologia · 15/11/2026 e INMET; NOAA apenas na base geográfica de satélite, sem timelapse dispensável.
 

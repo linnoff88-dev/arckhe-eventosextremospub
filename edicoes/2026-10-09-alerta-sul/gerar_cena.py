@@ -201,7 +201,7 @@ paineis = [
 
 cta = {"ini": ini("f8"), "fim": DUR, "a": "PREPARA TAMBÉM O TEU TRABALHO",
        "b": "Cursos gratuitos de tecnologia e IA para aprender uma profissão nova."}
-club = {"ini": em("f8", "inema"), "fim": DUR, "a": "inema.club", "b": "grátis · manda pra quem mora no Sul"}
+club = {"ini": em("f8", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "grátis · manda pra quem mora no Sul"}
 
 fontes = [
     {"ini": .5, "fim": ini("f3"), "html": "300 mm = acumulado em 7 dias, <b>MetSul</b> 07/10 · linhas brancas = vento previsto (<b>Open-Meteo</b>) · <b>INMET</b>, avisos 56007 (vermelho), 55982 (laranja), 56005 (amarelo) · sexta 09/10 · municípios contados nos avisos ativos"},
@@ -216,13 +216,13 @@ fontes = [
 CORES = {"vermelho": "#ff2a1f", "perigo": "#ff2a1f", "vento": "#ffffff", "chuva": "#5ec8ff", "uruguai": "#5ec8ff",
          "cheia": "#5ec8ff", "milimetros": "#5ec8ff", "sabado": "#ff8c1a", "domingo": "#ffd60a", "segunda": "#ffd60a",
          "alagar": "#5ec8ff", "gratuito": "#ffd23f", "club": "#ffd23f", "sul": "#ff2a1f", "telhado": "#ff2a1f"}
-LUGAR = {"macambara", "chapeco", "sao", "borja", "parana", "catarina", "santa", "rio", "grande", "fronteira", "inema"}
+LUGAR = {"macambara", "chapeco", "sao", "borja", "parana", "catarina", "santa", "rio", "grande", "fronteira", "ARCKHÉ"}
 NUM = re.compile(r"\d|^(quinhentas|vinte|nove|trezentas|quinze|cento|oitenta|seis|dezesseis|treze|duzentos|sete|cento)$")
 legenda = []
 for t in T:
     bloco = []
     for i, p in enumerate(t["palavras"]):
-        w = re.sub(r"^(IMET|Inmet|INMET)", "INMET", p["w"]).replace("Inema", "inema")
+        w = re.sub(r"^(IMET|Inmet|INMET)", "INMET", p["w"]).replace("ARCKHÉ", "ARCKHÉ")
         if w.startswith(".") and bloco:  # ".club" gruda na palavra anterior
             bloco[-1]["w"] += w.rstrip(".,")
             continue

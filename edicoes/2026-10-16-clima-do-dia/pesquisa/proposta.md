@@ -13,4 +13,4 @@ Gancho: grande massa de ar frio, geada no domingo e −3 °C na serra na segunda
 9. f9 segunda: menos de 10 °C em SP, sul de Minas e sul do MS; geada segue na serra.
 10. f10 quarta: chuva volta ao Sul; nova massa de ar frio no fim do mês, com geada.
 11. f11 engajamento (de onde você está, como está o tempo aí).
-12. f12 CTA inema.club.
+12. f12 CTA ARCKHÉ AI.

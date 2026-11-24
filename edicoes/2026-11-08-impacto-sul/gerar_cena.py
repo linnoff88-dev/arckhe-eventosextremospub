@@ -346,8 +346,8 @@ for a in paineis:
         c = a["contador"]
         assert a["ini"] - .01 <= c["ini"] and c["ini"] + c["dur"] <= a["fim"], ("contador fora do painel", a["k"])
 
-cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "inema.club"}
-club = {"ini": em("f11", "inema"), "fim": DUR, "a": "inema.club", "b": "aprenda sobre inteligência artificial"}
+cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
+club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
     {"ini": CAPA, "fim": ini("f3"), "html": f"<b>{MET}</b>"},
@@ -367,7 +367,7 @@ CORES = {"chuva": "#5ec8ff", "milimetros": "#5ec8ff", "alagar": "#5ec8ff", "agua
          "atencao": "#ff8c1a", "instabilidade": "#ff8c1a", "agravam": "#ff2a1f", "retirados": "#ff2a1f", "invadiu": "#ff2a1f",
          "comenta": AM, "inteligencia": AM, "artificial": AM}
 LUGAR = {"sul", "rio", "vale", "itajai", "lontras", "abdon", "batista", "santo", "augusto", "palmeira", "missoes",
-         "gaucho", "santa", "catarina", "parana", "curitiba", "inemaclub", "cidade", "noroeste"}
+         "gaucho", "santa", "catarina", "parana", "curitiba", "ARCKHÉclub", "cidade", "noroeste"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -386,7 +386,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "INEMA · IMPACTO SUL", "selo": DATA[:5] + " · INMET · CEMADEN · Open-Meteo",
+     "marca": "ARCKHÉ · IMPACTO SUL", "selo": DATA[:5] + " · INMET · CEMADEN · Open-Meteo",
      "camera": camera, "sat": SAT, "imagens": [], "colunas": [], "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")

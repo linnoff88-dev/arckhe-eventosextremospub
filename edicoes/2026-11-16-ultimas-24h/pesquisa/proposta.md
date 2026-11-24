@@ -8,4 +8,4 @@ Hoje: aviso INMET amarelo de tempestade para 2.938 municípios; amanhã, dois av
 
 Volume observado: recomputar os acc24hr, sem sensor anômalo 8327 e sem relógios posteriores ao corte 08h30 UTC. Resultado 30.042,18 mm·estação / 2.181 sensores / 26 UFs. Observado e previsto são somas de amostras diferentes: o vídeo não faz comparação de evolução entre os totais.
 
-12 falas, 222 palavras; pergunta sobre região/cidade, pausa de 1 s, CTA exclusivo inema.club. Short vertical com abertura datada, contadores sincronizados, gráfico de sete dias, soma por UF, satélite real e fontes visíveis. Sem uso de APIs fora das gratuitas meteorológicas, sem chaves, sem publicação/avatar/git nesta execução.
+12 falas, 222 palavras; pergunta sobre região/cidade, pausa de 1 s, CTA exclusivo ARCKHÉ AI. Short vertical com abertura datada, contadores sincronizados, gráfico de sete dias, soma por UF, satélite real e fontes visíveis. Sem uso de APIs fora das gratuitas meteorológicas, sem chaves, sem publicação/avatar/git nesta execução.

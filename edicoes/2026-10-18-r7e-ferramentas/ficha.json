@@ -1,5 +1,5 @@
 {
- "marca": "INEMA · A ERA DAS FERRAMENTAS",
+ "marca": "ARCKHÉ · A ERA DAS FERRAMENTAS",
  "selo": "OPINIÃO · NEI",
  "telas": [
   {
@@ -29,7 +29,7 @@
   {
    "src": "prints/club-c.png",
    "de": "f7",
-   "selo": "inema.club"
+   "selo": "ARCKHÉ AI"
   }
  ],
  "paineis": [
@@ -162,9 +162,9 @@
  "club": {
   "em": [
    "f7",
-   "inema.club"
+   "ARCKHÉ AI"
   ],
-  "a": "inema.club",
+  "a": "ARCKHÉ AI",
   "b": "aprenda a pedir pra IA"
  },
  "fonte": "<b>opinião do Nei Maldaner</b> · imagens: ilustração",

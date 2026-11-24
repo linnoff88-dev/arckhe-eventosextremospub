@@ -139,7 +139,7 @@
  },
  {
   "id": "f2",
-  "fala": "Em Santa Cruz Cabrália, cento e vinte e quatro milímetros em vinte e quatro horas. Em Porto Seguro, cento e dezessete milímetros. O Inema mantém alerta de alagamento e deslizamento.",
+  "fala": "Em Santa Cruz Cabrália, cento e vinte e quatro milímetros em vinte e quatro horas. Em Porto Seguro, cento e dezessete milímetros. O ARCKHÉ mantém alerta de alagamento e deslizamento.",
   "ini": 9.022,
   "fim": 22.519,
   "palavras": [
@@ -219,7 +219,7 @@
     "f": 19.102
    },
    {
-    "w": "Inema",
+    "w": "ARCKHÉ",
     "t": 19.102,
     "f": 19.502
    },
@@ -1056,7 +1056,7 @@
  },
  {
   "id": "f11",
-  "fala": "No inema ponto club você pode aprender sobre inteligência artificial.",
+  "fala": "No ARCKHÉ ponto club você pode aprender sobre inteligência artificial.",
   "ini": 93.06,
   "fim": 97.554,
   "palavras": [
@@ -1066,7 +1066,7 @@
     "f": 93.26
    },
    {
-    "w": "Inema",
+    "w": "ARCKHÉ",
     "t": 93.26,
     "f": 93.6
    },

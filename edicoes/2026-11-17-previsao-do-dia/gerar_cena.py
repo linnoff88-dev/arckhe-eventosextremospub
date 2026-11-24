@@ -138,8 +138,8 @@ for p in paineis:
   c=p["contador"];assert c["ini"]+c["dur"]<=p["fim"]
   if p is not paineis[0]: assert p["ini"]<=c["ini"]
 for a,b in zip(paineis,paineis[1:]):assert a["fim"]<=b["ini"]
-cta={"ini":ini("f11"),"fim":DUR,"a":"APRENDA IA","b":"inema.club"}
-club={"ini":em("f11","inema"),"fim":DUR,"a":"inema.club","b":"aprenda de graça · inteligência artificial"}
+cta={"ini":ini("f11"),"fim":DUR,"a":"APRENDA IA","b":"ARCKHÉ AI"}
+club={"ini":em("f11","ARCKHÉ"),"fim":DUR,"a":"ARCKHÉ AI","b":"aprenda de graça · inteligência artificial"}
 GOES=f"GOES-19 / NOAA via NASA GIBS · observado {IR_DE} a {IR_ATE}"
 fontes=[{"ini":0,"fim":ini("f2"),"html":MET+" · capa: ilustração"},
  {"ini":ini("f2"),"fim":ini("f3"),"html":MET+" · "+GOES},
@@ -160,7 +160,7 @@ CORES = {"chuva": "#5ec8ff", "pancadas": "#5ec8ff", "chove": "#5ec8ff", "milimet
          "comenta": AM, "inteligencia": AM, "artificial": AM}
 LUGAR = {"sul", "mato", "grosso", "sao", "paulo", "oeste", "nordeste", "piaui", "ceara", "pernambuco", "teresina", "brasil",
          "campanha", "extremo", "gaucho", "palmas", "belo", "horizonte", "hoje", "noite", "sabado", "domingo", "segunda", "terca",
-         "quarta", "sexta", "inemaclub", "onde"}
+         "quarta", "sexta", "ARCKHÉclub", "onde"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
@@ -178,7 +178,7 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo":640 if CANTO else 820,
-     "padding_topo":560,"duracao":DUR,"marca":"INEMA · PREVISÃO DO DIA","selo":"17/11/2026",
+     "padding_topo":560,"duracao":DUR,"marca":"ARCKHÉ · PREVISÃO DO DIA","selo":"17/11/2026",
      "camera":camera,"sat":SAT,"imagens":imagens,"colunas":colunas,"rios":rios,"telas":telas,"estados":estados,"pinos":pinos,
      "hero":hero,"paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
 (AQUI/"cena.js").write_text("window.CENA="+json.dumps(C,ensure_ascii=False)+";")

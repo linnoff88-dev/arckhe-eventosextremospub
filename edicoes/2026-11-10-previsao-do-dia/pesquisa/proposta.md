@@ -13,4 +13,4 @@ Ordem:
 7. f7 7 dias: colunas 3D, Cuiabá 83 mm.
 8. f8 fim de semana: ar quente do Paraguai; gráfico Sul + máxima Porto Alegre 31 °C sábado.
 9. f9 dias 15–16: frente fria e possível ciclone extratropical.
-10. f10 engajamento; f11 CTA inema.club.
+10. f10 engajamento; f11 CTA ARCKHÉ AI.

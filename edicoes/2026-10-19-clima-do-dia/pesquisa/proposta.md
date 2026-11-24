@@ -11,4 +11,4 @@ Gancho: geada no Sul, -2,1 °C em Urubici. Ordem:
 8. f8 quarta: chuva volta ao Sul, tempestade em 407 cidades → quinta 2.745 no Brasil (INMET).
 9. f9 colunas 3D: até domingo Curitiba 150 mm, Florianópolis quase 100 mm (Open-Meteo, previsão).
 10. f10 fim do mês: nova geada em São Joaquim, 26 e 27/10.
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

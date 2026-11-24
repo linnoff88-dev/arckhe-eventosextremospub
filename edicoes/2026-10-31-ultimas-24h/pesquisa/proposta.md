@@ -18,6 +18,6 @@ Capa (Codex): temporal sobre cidade amazônica; "TEMPORAL / EM MANAUS / E ALERTA
 | f8 7 dias | quarta mais chuvosa (125,3; Sul 90,9); Sudeste acumula mais (157,7); Teresina 40 °C na quinta | | Open-Meteo | previsão |
 | f9 volumes | 12.833 sem o isolado ("mais de 12 mil e 800"); MG 6.730,9 ("mais de 6.700"); capitais 563,5 em 7 dias ("mais de 560") | | CEMADEN; Open-Meteo | medido + previsão |
 | f10 | "De que região e de que cidade você é?" | — | — | — |
-| f11 | inema.club | — | — | — |
+| f11 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: Visconde do Rio Branco 134 isolado, fora (ver dados.md). Nova Canaã do Norte e Ituporanga sensores únicos: só na soma.

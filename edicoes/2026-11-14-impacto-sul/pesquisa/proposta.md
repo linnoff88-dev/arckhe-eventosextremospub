@@ -12,4 +12,4 @@ Ordem:
 6. f6 esta noite: INMET 330 cidades, vento até 60 km/h.
 7. f7 domingo: 399 PR + 270 SC — mapa 3 s com estados pintados.
 8. f8 previsão: chuva quase todo dia à tarde, El Niño; atenção oeste PR/SC.
-9. f9 engajamento. 10. f10 CTA inema.club.
+9. f9 engajamento. 10. f10 CTA ARCKHÉ AI.
