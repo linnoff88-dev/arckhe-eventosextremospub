@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "Duas mil quinhentas e noventa e cinco cidades em alerta de tempestade no sábado. É a previsão desta quinta-feira, cinco de novembro.",
-  "legenda": "2.595 cidades em alerta de tempestade no sábado. É a previsão desta quinta-feira, 5 de novembro."
+  "fala": "Duas mil quinhentas e noventa e cinco cidades em alerta de tempestade no sábado. É a previsêo desta quinta-feira, cinco de novembro.",
+  "legenda": "2.595 cidades em alerta de tempestade no sábado. É a previsêo desta quinta-feira, 5 de novembro."
  },
  {
   "id": "f2",
@@ -16,18 +16,18 @@
  },
  {
   "id": "f4",
-  "fala": "No Paraná, ainda pode ter temporal localizado nesta manhã. Depois, a máxima deve chegar perto de trinta graus.",
-  "legenda": "No Paraná, ainda pode ter temporal localizado nesta manhã. Depois, a máxima deve chegar perto de 30 graus."
+  "fala": "No Paraná, ainda pode ter temporal localizado nesta manhê. Depois, a máxima deve chegar perto de trinta graus.",
+  "legenda": "No Paraná, ainda pode ter temporal localizado nesta manhê. Depois, a máxima deve chegar perto de 30 graus."
  },
  {
   "id": "f5",
-  "fala": "Hoje, o aviso de tempestade do INMET pega duas mil trezentas e oito cidades, a maioria em Minas, São Paulo e Paraná.",
-  "legenda": "Hoje, o aviso de tempestade do INMET pega 2.308 cidades, a maioria em Minas, São Paulo e Paraná."
+  "fala": "Hoje, o aviso de tempestade do INMET pega duas mil trezentas e oito cidades, a maioria em Minas, Sêo Paulo e Paraná.",
+  "legenda": "Hoje, o aviso de tempestade do INMET pega 2.308 cidades, a maioria em Minas, Sêo Paulo e Paraná."
  },
  {
   "id": "f6",
-  "fala": "Na sexta, o dia deve ser quente e abafado no Paraná. Em São Paulo, as pancadas chegam de manhã.",
-  "legenda": "Na sexta, o dia deve ser quente e abafado no Paraná. Em São Paulo, as pancadas chegam de manhã."
+  "fala": "Na sexta, o dia deve ser quente e abafado no Paraná. Em Sêo Paulo, as pancadas chegam de manhê.",
+  "legenda": "Na sexta, o dia deve ser quente e abafado no Paraná. Em Sêo Paulo, as pancadas chegam de manhê."
  },
  {
   "id": "f7",
@@ -41,8 +41,8 @@
  },
  {
   "id": "f9",
-  "fala": "As duzentas e noventa e cinco cidades de Santa Catarina estão no aviso de sábado. No domingo, a temperatura cai em duas mil e sessenta cidades.",
-  "legenda": "As 295 cidades de Santa Catarina estão no aviso de sábado. No domingo, a temperatura cai em 2.060 cidades."
+  "fala": "As duzentas e noventa e cinco cidades de Santa Catarina estêo no aviso de sábado. No domingo, a temperatura cai em duas mil e sessenta cidades.",
+  "legenda": "As 295 cidades de Santa Catarina estêo no aviso de sábado. No domingo, a temperatura cai em 2.060 cidades."
  },
  {
   "id": "f10",

@@ -458,7 +458,7 @@
  },
  {
   "id": "f5",
-  "fala": "A previsão é de mais geada em novembro, de Guarapuava a Palmas, na serra catarinense e no norte gaúcho.",
+  "fala": "A previsêo é de mais geada em novembro, de Guarapuava a Palmas, na serra catarinense e no norte gaúcho.",
   "ini": 28.903,
   "fim": 36.258,
   "palavras": [
@@ -468,7 +468,7 @@
     "f": 29.023
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 29.023,
     "f": 29.723
    },
@@ -659,7 +659,7 @@
  },
  {
   "id": "f7",
-  "fala": "Em novembro, a chuva fica acima da média no Sul, em Mato Grosso do Sul, São Paulo, Minas e no sul de Goiás.",
+  "fala": "Em novembro, a chuva fica acima da média no Sul, em Mato Grosso do Sul, Sêo Paulo, Minas e no sul de Goiás.",
   "ini": 42.65,
   "fim": 50.655,
   "palavras": [
@@ -739,7 +739,7 @@
     "f": 47.23
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 47.39,
     "f": 47.75
    },

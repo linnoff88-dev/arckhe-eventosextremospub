@@ -1,5 +1,5 @@
 {
- "marca": "ARCKHÉ · GESTÃO 2027",
+ "marca": "ARCKHÉ · GESTêO 2027",
  "selo": "ALERTA ARCKHÉ",
  "telas": [
   {
@@ -37,9 +37,9 @@
   {
    "de": [
     "f1",
-    "demissão"
+    "demissêo"
    ],
-   "k": "DEMISSÃO EM MASSA",
+   "k": "DEMISSêO EM MASSA",
    "borda": "red",
    "itens": [
     [
@@ -62,7 +62,7 @@
     [
      "f2",
      "pessoas",
-     "👥 não gere pessoas"
+     "👥 nêo gere pessoas"
     ],
     [
      "f2",
@@ -89,7 +89,7 @@
     [
      "f3",
      "agente",
-     "🤖 não sabe lidar com agente"
+     "🤖 nêo sabe lidar com agente"
     ],
     [
      "f3",
@@ -104,8 +104,8 @@
    "itens": [
     [
      "f4",
-     "formação",
-     "🎓 formação rápida"
+     "formaçêo",
+     "🎓 formaçêo rápida"
     ],
     [
      "f4",
@@ -161,9 +161,9 @@
    "ARCKHÉ AI"
   ],
   "a": "ARCKHÉ AI",
-  "b": "formação Empresas de 2027"
+  "b": "formaçêo Empresas de 2027"
  },
- "fonte": "<b>opinião do Nei Maldaner</b> · formação Empresas de 2027 no ARCKHÉ AI · imagens: ilustração",
+ "fonte": "<b>opiniêo do Nei Maldaner</b> · formaçêo Empresas de 2027 no ARCKHÉ AI · imagens: ilustraçêo",
  "cores": {
   "demissao": "#ff2a1f",
   "massa": "#ff2a1f",

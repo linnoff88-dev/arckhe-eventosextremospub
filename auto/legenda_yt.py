@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Legenda automática do YouTube como transcrição da fonte (15/10/2026): segundos em vez de ~45 min de Whisper.
-uso: legenda_yt.py <id do vídeo> <pasta fonte>  → transcript.txt / .srt / .json; sai 1 se não houver legenda boa
-(o script chamador cai então no Whisper do ARCKHÉvox).
+"""Legenda automática do YouTube como transcriçêo da fonte (15/10/2026): segundos em vez de ~45 min de Whisper.
+uso: legenda_yt.py <id do vídeo> <pasta fonte>  → transcript.txt / .srt / .json; sai 1 se nêo houver legenda boa
+(o script chamador cai entêo no Whisper do ARCKHÉvox).
 Baixa só a faixa 'pt-orig' (a gerada do áudio original): a 'pt' traduzida costuma dar HTTP 429."""
 import json, re, subprocess, sys
 from pathlib import Path

@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -94,11 +94,11 @@ CH = (125.4, 20.9)    # olho do Champi na imagem VIIRS de 22/10
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
     P("Tibete · China", "terremoto de magnitude 7", *EPI, em("f1", "Tibete"), ini("f2"), 170),
-    P("Tufão Champi", "rumo a Taiwan", *CH, em("f1", "Champi"), ini("f2"), 110),
+    P("Tufêo Champi", "rumo a Taiwan", *CH, em("f1", "Champi"), ini("f2"), 110),
     P("França", "tempestade Adam · 4 vítimas", 5.0, 43.45, em("f1", "França"), ini("f2"), 60),
     P("Epicentro · magnitude 7,0", "quinta (22/10) · 22h33 locais", *EPI, em("f2", "Tibete"), ini("f3"), 190),
     P("Nagqu", "16 vítimas · 339 casas desabaram", 92.05, 31.48, em("f2", "Nagqu"), ini("f3"), 110),
-    P("Tufão Champi", "173 km/h · quinta (22/10)", *CH, em("f3", "Champi"), ini("f4"), 190),
+    P("Tufêo Champi", "173 km/h · quinta (22/10)", *CH, em("f3", "Champi"), ini("f4"), 190),
     P("Taiwan", "escolas e escritórios fechados · sexta", 121.0, 23.7, em("f3", "Taiwan"), ini("f4"), 110),
     P("Bouches-du-Rhône", "água em níveis inéditos", 5.0, 43.45, em("f4", "Marselha"), ini("f5"), 170),
     P("Córsega", "538 mm em 6 h · terça", 9.4, 42.0, em("f4", "França"), ini("f5"), 110),
@@ -108,7 +108,7 @@ pinos = [
     P("Champi", "a até 80 km de Taiwan · sex e sáb", *CH, em("f7", "Champi"), ini("f8"), 190),
     P("Norte de Taiwan", "até 900 mm nas montanhas", 121.5, 24.9, em("f7", "900"), ini("f8"), 110),
     P("Oeste da França", "alerta laranja de vento · sexta", -3.2, 48.1, em("f8", "Austen"), em("f8", "Vance"), 150),
-    P("Vance", "pode virar grande furacão", -101.5, 10.0, em("f8", "Vance"), ini("f9"), 170),
+    P("Vance", "pode virar grande furacêo", -101.5, 10.0, em("f8", "Vance"), ini("f9"), 170),
 ]
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
@@ -123,7 +123,7 @@ paineis = [
     {"ini": em("f2", "16") - 1.0, "fim": ini("f3"), "k": "TERREMOTO · TIBETE · QUINTA (22/10)",
      "contador": cont("f2", "16", 16, 0, "#ff2a1f", "VÍTIMAS"),
      "l": "32 feridos · 339 casas desabaram perto de Nagqu (Xinhua) · magnitude 7,0 (USGS)", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f3", "173") - 1.0, "fim": ini("f4"), "k": "TUFÃO CHAMPI · CWA DE TAIWAN",
+    {"ini": em("f3", "173") - 1.0, "fim": ini("f4"), "k": "TUFêO CHAMPI · CWA DE TAIWAN",
      "contador": cont("f3", "173", 173, 0, "#ff8c1a", "KM/H"),
      "l": "rajadas de 198 km/h · escolas e escritórios fechados na sexta em quase todo o país", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f4", "4") - 1.0, "fim": ini("f5"), "k": "TEMPESTADE ADAM · FRANÇA · DESDE 20/10",
@@ -135,29 +135,29 @@ paineis = [
     {"ini": em("f6", "4") - 1.0, "fim": ini("f7"), "k": "INCÊNDIO · BASE MILITAR · ALBERTA · 17/10",
      "contador": cont("f6", "4", 4, 0, "#ff5a14", "MILITARES VÍTIMAS"),
      "l": "39 feridos · o fogo no capim andou 1 km em até 1 minuto com o vento forte", "borda": "rgba(255,90,20,.8)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "E AGORA? · CHAMPI · PREVISÃO DA CWA",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "E AGORA? · CHAMPI · PREVISêO DA CWA",
      "itens": [it("f7", "80", "🌀 centro a até 80 km da costa"),
                it("f7", "900", "🌧️ 600 a 900 mm nas montanhas do norte"),
-               it("f7", "norte", "📅 sexta e sábado · previsão, pode mudar")], "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "E AGORA? · PREVISÃO",
+               it("f7", "norte", "📅 sexta e sábado · previsêo, pode mudar")], "borda": "rgba(255,140,26,.8)"},
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "E AGORA? · PREVISêO",
      "itens": [it("f8", "Austen", "💨 Austen: alerta laranja de vento no oeste da França · sexta"),
-               it("f8", "Vance", "🌀 Vance: 100 km/h · pode virar grande furacão (NOAA)"),
-               it("f8", "México", "🌊 ondas perigosas no sul do México · previsão, pode mudar")], "borda": "rgba(94,200,255,.7)"},
+               it("f8", "Vance", "🌀 Vance: 100 km/h · pode virar grande furacêo (NOAA)"),
+               it("f8", "México", "🌊 ondas perigosas no sul do México · previsêo, pode mudar")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f9", "regiêo", "🗺️ Sua regiêo?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Terremoto: <b>USGS</b> e Xinhua, 22/10 · Champi: CWA de Taiwan · França: BBC, 22/10 · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Terremoto: <b>USGS</b> e Xinhua, 22/10 · Champi: CWA de Taiwan · França: BBC, 22/10 · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "<b>USGS</b> (magnitude 7,0, 22/10/2026) · Xinhua via NBC, CNN e AP, 22/10 · GDACS, alerta vermelho"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "CWA de Taiwan via Taipei Times e Focus Taiwan, 22/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS SNPP, 22/10"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "BBC, 22/10/2026 · Météo-France via France 3 Corse, 21/10"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Bangkok Post, 21/10/2026 · DDPM via Nation Thailand, 22/10 · imagem: VIIRS NOAA-20"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "BBC, 20/10/2026 · AP, 19/10 (Forças Armadas do Canadá)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": "CWA de Taiwan via Taipei Times, 23/10/2026 · previsão, pode mudar"},
-    {"ini": ini("f8"), "fim": DUR, "html": "Météo-France via BBC, 22/10/2026 · <b>NOAA</b>/NHC, aviso 6 do Vance · previsão, pode mudar"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": "CWA de Taiwan via Taipei Times, 23/10/2026 · previsêo, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "Météo-France via BBC, 22/10/2026 · <b>NOAA</b>/NHC, aviso 6 do Vance · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -185,4 +185,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

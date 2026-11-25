@@ -1,6 +1,6 @@
 {
  "marca": "ARCKHÉ · A ERA DAS FERRAMENTAS",
- "selo": "OPINIÃO · NEI",
+ "selo": "OPINIêO · NEI",
  "telas": [
   {
    "src": "capa/abertura-desce.png",
@@ -76,7 +76,7 @@
   },
   {
    "de": "f3",
-   "k": "NÃO SABE PEDIR?",
+   "k": "NêO SABE PEDIR?",
    "borda": "red",
    "itens": [
     [
@@ -167,7 +167,7 @@
   "a": "ARCKHÉ AI",
   "b": "aprenda a pedir pra IA"
  },
- "fonte": "<b>opinião do Nei Maldaner</b> · imagens: ilustração",
+ "fonte": "<b>opiniêo do Nei Maldaner</b> · imagens: ilustraçêo",
  "cores": {
   "ferramentas": "#FACC15",
   "acabou": "#ff2a1f",

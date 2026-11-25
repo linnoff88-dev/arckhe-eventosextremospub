@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -95,7 +95,7 @@ imagens = [I(BC_IMG, BC_BOX, ini("f4") - .2, ini("f5") + .4),
            I(BC_IMG, BC_BOX, em("f8", "Canadá") - .2, ini("f9") + .4)]
 pontos = []
 
-AREEIRO = (-16.93, 32.73)     # Chão do Areeiro, Madeira: 502,7 mm em 24 h (IPMA)
+AREEIRO = (-16.93, 32.73)     # Chêo do Areeiro, Madeira: 502,7 mm em 24 h (IPMA)
 SQUAMISH = (-123.16, 49.72)   # rio Squamish: acidente de barco, 3 vítimas
 PEMBERTON = (-122.80, 50.32)  # vila em alerta de retirada
 WEIPA = (141.87, -12.63)      # Weipa, Cabo York, Queensland
@@ -118,7 +118,7 @@ pinos = [
     P("Deir al-Balah", "duna desabou sobre barracas", *BERKA, em("f3", "duna"), ini("f4"), 120),
     P("Rio Squamish", "acidente de barco · 3 vítimas", *SQUAMISH, em("f4", "Squamish"), ini("f5"), 140),
     P("Pemberton", "alerta de retirada", *PEMBERTON, em("f4", "Pemberton"), ini("f5"), 220),
-    P("Chão do Areeiro · Madeira", "502,7 mm em 24 horas", *AREEIRO, em("f5", "Madeira"), em("f5", "Itália") + .6, 160),
+    P("Chêo do Areeiro · Madeira", "502,7 mm em 24 horas", *AREEIRO, em("f5", "Madeira"), em("f5", "Itália") + .6, 160),
     P("Toscana", "alerta vermelho de chuva", *FLORENCA, em("f5", "Toscana"), ini("f6"), 160),
     P("Vêneto", "alerta vermelho de chuva", *VENEZA, em("f5", "Vêneto"), ini("f6"), 90),
     P("Aceh · Indonésia", "estado de emergência", *BANDA, em("f6", "Aceh"), ini("f7"), 120),
@@ -176,27 +176,27 @@ paineis = [
     {"ini": em("f7", "novembro") - 1.0, "fim": ini("f8"), "k": "AUSTRÁLIA · TERÇA (10/11)",
      "contador": {"de": 0, "ate": 39.9, "dec": 1, "ini": em("f7", "novembro") - 1.0, "dur": 1.0, "cor": "#ff2a1f", "unid": "°C · DIA MAIS QUENTE DE NOVEMBRO"},
      "l": "Recorde de novembro em Weipa", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f8", "agora") - .2, "fim": em("f8", "100") - 1.0, "k": "E AGORA? · PREVISÃO (IMD)",
+    {"ini": em("f8", "agora") - .2, "fim": em("f8", "100") - 1.0, "k": "E AGORA? · PREVISêO (IMD)",
      "itens": [it("f8", "ciclone", "🌀 ciclone pode se formar até segunda (16/11)"),
                it("f8", "Odisha", "⚠️ Odisha, Índia: em alerta")], "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f8", "100") - 1.0, "fim": ini("f9"), "k": "E AGORA? · CANADÁ · SÁBADO (14/11)",
      "contador": cont("f8", "100", 100, 0, "#5ec8ff", "MM PREVISTOS · MAIS DE"),
-     "l": "Centro e sul da ilha de Vancouver · previsão", "borda": "rgba(94,200,255,.8)"},
+     "l": "Centro e sul da ilha de Vancouver · previsêo", "borda": "rgba(94,200,255,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f9", "regiêo", "🗺️ Sua regiêo?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "IPMA · DNoticias · The Canadian Press · ABC Austrália · capa: ilustração · mapa: <b>NASA</b>"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "IPMA · DNoticias · The Canadian Press · ABC Austrália · capa: ilustraçêo · mapa: <b>NASA</b>"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Bernama via Malay Mail · The Star, 13/11/2026"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "AFP via France 24, 12/11 · Al Jazeera, 11/11/2026"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "The Canadian Press via Globe and Mail, 13/11 · CBC, 14/11 · imagem: <b>NASA</b> GIBS, MODIS, 12/11/2026"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "IPMA via DNoticias (11/11) e Madeira Island News (13/11) · The Guardian, 13/11/2026"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "The Jakarta Post, 13/11 · BNPB via Bernama/The Star, 11/11/2026"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "ABC News (Austrália), 14/11/2026 · Bureau of Meteorology"},
-    {"ini": ini("f8"), "fim": DUR, "html": "Meteorologia da Índia (IMD) via Odisha TV, 14/11 · The Guardian, 13/11/2026 · previsão"},
+    {"ini": ini("f8"), "fim": DUR, "html": "Meteorologia da Índia (IMD) via Odisha TV, 14/11 · The Guardian, 13/11/2026 · previsêo"},
 ]
 
 AM = "#FACC15"
@@ -225,4 +225,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

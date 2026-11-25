@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Alerta vermelho no Sul. Hoje, sexta, quinhentas e vinte e nove cidades estão no grau máximo de perigo do Inmet.",
+  "fala": "Alerta vermelho no Sul. Hoje, sexta, quinhentas e vinte e nove cidades estêo no grau máximo de perigo do Inmet.",
   "ini": 0.0,
   "fim": 7.91,
   "palavras": [
@@ -46,7 +46,7 @@
     "f": 5.64
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 5.64,
     "f": 6.3
    },
@@ -147,7 +147,7 @@
  },
  {
   "id": "f3",
-  "fala": "E isso não é só previsão. Ontem o vento chegou a cento e nove quilômetros por hora em Maçambará, e em Chapecó dezesseis casas ficaram sem telhado.",
+  "fala": "E isso nêo é só previsêo. Ontem o vento chegou a cento e nove quilômetros por hora em Maçambará, e em Chapecó dezesseis casas ficaram sem telhado.",
   "ini": 14.79,
   "fim": 24.99,
   "palavras": [
@@ -162,7 +162,7 @@
     "f": 16.48
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 16.48,
     "f": 16.62
    },
@@ -182,7 +182,7 @@
     "f": 16.98
    },
    {
-    "w": "previsão.",
+    "w": "previsêo.",
     "t": 16.98,
     "f": 17.34
    },
@@ -285,12 +285,12 @@
  },
  {
   "id": "f4",
-  "fala": "São Borja recebeu cento e treze milímetros de chuva num dia só. E o Rio Uruguai já está em cheia na fronteira.",
+  "fala": "Sêo Borja recebeu cento e treze milímetros de chuva num dia só. E o Rio Uruguai já está em cheia na fronteira.",
   "ini": 24.99,
   "fim": 31.89,
   "palavras": [
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 25.46,
     "f": 25.8
    },
@@ -674,12 +674,12 @@
  },
  {
   "id": "f7",
-  "fala": "Então pensa agora: se a tua rua alagar, pra onde tu vai? Carrega o celular, separa documento, remédio e lanterna. E acompanha a Defesa Civil.",
+  "fala": "Entêo pensa agora: se a tua rua alagar, pra onde tu vai? Carrega o celular, separa documento, remédio e lanterna. E acompanha a Defesa Civil.",
   "ini": 48.85,
   "fim": 60.25,
   "palavras": [
    {
-    "w": "Então",
+    "w": "Entêo",
     "t": 49.16,
     "f": 49.62
    },
@@ -807,7 +807,7 @@
  },
  {
   "id": "f8",
-  "fala": "E se o tempo mexer com a tua vida, prepara também o teu trabalho. No ARCKHÉ ponto club tem curso gratuito pra aprender uma profissão nova. Manda isso pra quem mora no Sul.",
+  "fala": "E se o tempo mexer com a tua vida, prepara também o teu trabalho. No ARCKHÉ ponto club tem curso gratuito pra aprender uma profissêo nova. Manda isso pra quem mora no Sul.",
   "ini": 60.25,
   "fim": 71.168,
   "palavras": [
@@ -927,7 +927,7 @@
     "f": 68.0
    },
    {
-    "w": "profissão",
+    "w": "profissêo",
     "t": 68.0,
     "f": 68.38
    },

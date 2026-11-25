@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, quarta-feira, vinte e oito de outubro. Hoje os temporais devem se concentrar no Centro-Oeste e no Sudeste, com alerta em mil quatrocentas e cinquenta e nove cidades.",
+  "fala": "Previsêo do dia, quarta-feira, vinte e oito de outubro. Hoje os temporais devem se concentrar no Centro-Oeste e no Sudeste, com alerta em mil quatrocentas e cinquenta e nove cidades.",
   "ini": 0.0,
   "fim": 13.02,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.52
    },
@@ -453,7 +453,7 @@
  },
  {
   "id": "f5",
-  "fala": "Na quinta e na sexta, um cavado, uma área de baixa pressão, deve levar chuva a parte do Sul, mais à tarde e à noite.",
+  "fala": "Na quinta e na sexta, um cavado, uma área de baixa pressêo, deve levar chuva a parte do Sul, mais à tarde e à noite.",
   "ini": 37.194,
   "fim": 44.708,
   "palavras": [
@@ -513,7 +513,7 @@
     "f": 40.114
    },
    {
-    "w": "pressão,",
+    "w": "pressêo,",
     "t": 40.114,
     "f": 40.554
    },
@@ -586,7 +586,7 @@
  },
  {
   "id": "f6",
-  "fala": "Para quinta, o aviso de chuvas intensas já cobre duas mil trezentas e trinta e oito cidades, a maioria em São Paulo e Minas.",
+  "fala": "Para quinta, o aviso de chuvas intensas já cobre duas mil trezentas e trinta e oito cidades, a maioria em Sêo Paulo e Minas.",
   "ini": 44.708,
   "fim": 54.008,
   "palavras": [
@@ -671,7 +671,7 @@
     "f": 52.148
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 52.148,
     "f": 52.408
    },
@@ -694,7 +694,7 @@
  },
  {
   "id": "f7",
-  "fala": "Os temporais mais fortes devem ficar no Sudeste e no Centro-Oeste. Em Belo Horizonte, a previsão soma noventa e três milímetros em sete dias.",
+  "fala": "Os temporais mais fortes devem ficar no Sudeste e no Centro-Oeste. Em Belo Horizonte, a previsêo soma noventa e três milímetros em sete dias.",
   "ini": 54.008,
   "fim": 63.981,
   "palavras": [
@@ -779,7 +779,7 @@
     "f": 60.388
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 60.388,
     "f": 60.988
    },
@@ -935,7 +935,7 @@
  },
  {
   "id": "f9",
-  "fala": "E por volta de três e quatro de novembro, uma frente fria pode chegar ao Sul com temporais e tempestades. Ainda é projeção.",
+  "fala": "E por volta de três e quatro de novembro, uma frente fria pode chegar ao Sul com temporais e tempestades. Ainda é projeçêo.",
   "ini": 71.234,
   "fim": 80.494,
   "palavras": [
@@ -1050,7 +1050,7 @@
     "f": 78.294
    },
    {
-    "w": "projeção.",
+    "w": "projeçêo.",
     "t": 78.294,
     "f": 78.934
    }

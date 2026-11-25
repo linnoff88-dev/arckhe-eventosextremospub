@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Duas mil seiscentas e quarenta e cinco cidades do Brasil em aviso de tempestade hoje. É a previsão desta segunda, dezesseis de novembro.",
+  "fala": "Duas mil seiscentas e quarenta e cinco cidades do Brasil em aviso de tempestade hoje. É a previsêo desta segunda, dezesseis de novembro.",
   "ini": 0.0,
   "fim": 10.64,
   "palavras": [
@@ -66,7 +66,7 @@
     "f": 5.92
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 5.92,
     "f": 6.52
    },
@@ -99,7 +99,7 @@
  },
  {
   "id": "f2",
-  "fala": "Calor, umidade e pressão em queda devem alimentar temporais. O risco deve crescer nesta semana.",
+  "fala": "Calor, umidade e pressêo em queda devem alimentar temporais. O risco deve crescer nesta semana.",
   "ini": 10.64,
   "fim": 17.303,
   "palavras": [
@@ -119,7 +119,7 @@
     "f": 11.92
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 11.92,
     "f": 12.46
    },
@@ -501,12 +501,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, terça, a chuva pode chegar cedo ao Rio Grande do Sul. O risco de temporais deve aumentar no Sul.",
+  "fala": "Amanhê, terça, a chuva pode chegar cedo ao Rio Grande do Sul. O risco de temporais deve aumentar no Sul.",
   "ini": 46.767,
   "fim": 53.731,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 46.767,
     "f": 47.307
    },

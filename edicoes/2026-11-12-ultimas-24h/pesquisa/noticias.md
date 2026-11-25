@@ -7,6 +7,6 @@
 | Mesmo alerta do ARCKHÉ repercutido | 117 mm | Correio das Cidades | https://www.correiodascidades.com.br/v1/2026/11/12/chuva-supera-117-mm-em-24-horas-e-ARCKHÉ-mantem-alerta-no-sul-e-extremo-sul-da-bahia/ | 12/11 |
 | INMET: Goiânia em aviso amarelo de tempestade para 12/11 (até 50 mm, granizo) | — | O Tempo | https://www.otempo.com.br/tempo/2026/11/11/inmet-poe-goiania-e-mais-2-cidades-em-alerta-amarelo-para-tempestade-com-ate-50-mm-de-chuva-e-granizo | 11/11 |
 
-Observação: os 117 mm das notícias são da janela anterior (10→11/11). O vídeo usa só os números do CEMADEN da nossa janela (11/11 05h30 → 12/11 05h30, BRT): Santa Cruz Cabrália 124,14 mm e Porto Seguro 117,19 mm. As notícias entram como contexto (alerta do ARCKHÉ, solo encharcado), não como número do dia.
+Observaçêo: os 117 mm das notícias sêo da janela anterior (10→11/11). O vídeo usa só os números do CEMADEN da nossa janela (11/11 05h30 → 12/11 05h30, BRT): Santa Cruz Cabrália 124,14 mm e Porto Seguro 117,19 mm. As notícias entram como contexto (alerta do ARCKHÉ, solo encharcado), nêo como número do dia.
 
 Sem notícia confirmada de vítimas, desalojados ou estragos nas últimas 24 h (buscas em g1, Defesa Civil, Campo Grande, Manaus, Goiânia: nada de 11/11).

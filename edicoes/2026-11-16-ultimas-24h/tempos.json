@@ -94,7 +94,7 @@
  },
  {
   "id": "f2",
-  "fala": "Em Paranã, no Tocantins, um pluviômetro marcou cento e noventa e sete vírgula seis milímetros em vinte e quatro horas. Outro confirmou cento e noventa e dois milímetros.",
+  "fala": "Em Paranê, no Tocantins, um pluviômetro marcou cento e noventa e sete vírgula seis milímetros em vinte e quatro horas. Outro confirmou cento e noventa e dois milímetros.",
   "ini": 7.246,
   "fim": 19.289,
   "palavras": [
@@ -502,7 +502,7 @@
  },
  {
   "id": "f8",
-  "fala": "E hoje? Aviso amarelo de tempestade em duas mil novecentas e trinta e oito cidades. Amanhã, novos avisos incluem o Sul.",
+  "fala": "E hoje? Aviso amarelo de tempestade em duas mil novecentas e trinta e oito cidades. Amanhê, novos avisos incluem o Sul.",
   "ini": 48.797,
   "fim": 57.225,
   "palavras": [
@@ -557,7 +557,7 @@
     "f": 53.957
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 54.377,
     "f": 55.057
    },
@@ -831,7 +831,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 80.448,
   "fim": 84.187,
   "palavras": [
@@ -846,7 +846,7 @@
     "f": 80.708
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 80.708,
     "f": 81.148
    },

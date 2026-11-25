@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Tem gente achando que El Niño é brincadeira, nome de novela. Só que da última vez que ele passou por aqui, a Amazônia secou como quase nunca se viu, e o Rio Grande do Sul ficou debaixo d'água. E agora ele voltou, mais forte. Neste vídeo eu te explico, sem complicação, o que ele é, de onde vem, e o que muda na tua vida.",
+  "fala": "Tem gente achando que El Niño é brincadeira, nome de novela. Só que da última vez que ele passou por aqui, a Amazônia secou como quase nunca se viu, e o Rio Grande do Sul ficou debaixo d'água. E agora ele voltou, mais forte. Neste vídeo eu te explico, sem complicaçêo, o que ele é, de onde vem, e o que muda na tua vida.",
   "ini": 0.0,
   "fim": 16.55,
   "palavras": [
@@ -261,7 +261,7 @@
     "f": 13.4
    },
    {
-    "w": "complicação",
+    "w": "complicaçêo",
     "t": 13.4,
     "f": 13.88
    },
@@ -339,7 +339,7 @@
  },
  {
   "id": "f2",
-  "fala": "Primeiro, o nome. Há uns quatrocentos anos, pescadores da América do Sul perceberam que, de tempos em tempos, a água do mar ficava quente perto do Natal. E chamaram aquilo de El Niño, o Menino, por causa do Menino Jesus. Então El Niño não é uma pessoa, nem um furacão. É o mar do Pacífico esquentando.",
+  "fala": "Primeiro, o nome. Há uns quatrocentos anos, pescadores da América do Sul perceberam que, de tempos em tempos, a água do mar ficava quente perto do Natal. E chamaram aquilo de El Niño, o Menino, por causa do Menino Jesus. Entêo El Niño nêo é uma pessoa, nem um furacêo. É o mar do Pacífico esquentando.",
   "ini": 16.55,
   "fim": 32.45,
   "palavras": [
@@ -544,7 +544,7 @@
     "f": 27.88
    },
    {
-    "w": "Então,",
+    "w": "Entêo,",
     "t": 27.88,
     "f": 28.64
    },
@@ -559,7 +559,7 @@
     "f": 29.12
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 29.12,
     "f": 29.24
    },
@@ -589,7 +589,7 @@
     "f": 30.3
    },
    {
-    "w": "furacão.",
+    "w": "furacêo.",
     "t": 30.3,
     "f": 30.78
    },
@@ -880,7 +880,7 @@
  },
  {
   "id": "f4",
-  "fala": "E onde o mar esquenta, o ar sobe e vira nuvem e chuva. Então a chuva muda de lugar no mundo inteiro. Por isso um mar quente do outro lado da América mexe com o tempo aqui no Brasil. Isso acontece a cada dois a sete anos, e dura quase um ano. Quando é o contrário, o mar mais frio, o nome é La Niña.",
+  "fala": "E onde o mar esquenta, o ar sobe e vira nuvem e chuva. Entêo a chuva muda de lugar no mundo inteiro. Por isso um mar quente do outro lado da América mexe com o tempo aqui no Brasil. Isso acontece a cada dois a sete anos, e dura quase um ano. Quando é o contrário, o mar mais frio, o nome é La Niña.",
   "ini": 46.09,
   "fim": 61.53,
   "palavras": [
@@ -950,7 +950,7 @@
     "f": 49.3
    },
    {
-    "w": "Então,",
+    "w": "Entêo,",
     "t": 49.34,
     "f": 49.64
    },
@@ -1634,7 +1634,7 @@
  },
  {
   "id": "f7",
-  "fala": "E no último, em dois mil e vinte e três, o Rio Negro, em Manaus, bateu recorde de seca, e no ano seguinte desceu ainda mais, ao menor nível desde mil novecentos e dois. E no Rio Grande do Sul, a enchente de maio de dois mil e vinte e quatro matou cento e oitenta e cinco pessoas. Os cientistas calcularam que o El Niño deixou aquela chuva duas a três vezes mais provável. Não foi só ele, mas ele ajudou.",
+  "fala": "E no último, em dois mil e vinte e três, o Rio Negro, em Manaus, bateu recorde de seca, e no ano seguinte desceu ainda mais, ao menor nível desde mil novecentos e dois. E no Rio Grande do Sul, a enchente de maio de dois mil e vinte e quatro matou cento e oitenta e cinco pessoas. Os cientistas calcularam que o El Niño deixou aquela chuva duas a três vezes mais provável. Nêo foi só ele, mas ele ajudou.",
   "ini": 91.31,
   "fim": 113.17,
   "palavras": [
@@ -1924,7 +1924,7 @@
     "f": 111.18
    },
    {
-    "w": "Não",
+    "w": "Nêo",
     "t": 111.32,
     "f": 111.72
    },
@@ -1962,12 +1962,12 @@
  },
  {
   "id": "f8",
-  "fala": "Então, o que muda no Brasil? No Norte e no Nordeste, a chuva some. O rio baixa, o barco não passa, a terra racha e o fogo pega fácil. A fumaça já está aí: nesta semana Manaus teve o pior ar do país e fechou escola.",
+  "fala": "Entêo, o que muda no Brasil? No Norte e no Nordeste, a chuva some. O rio baixa, o barco nêo passa, a terra racha e o fogo pega fácil. A fumaça já está aí: nesta semana Manaus teve o pior ar do país e fechou escola.",
   "ini": 113.17,
   "fim": 125.29,
   "palavras": [
    {
-    "w": "Então,",
+    "w": "Entêo,",
     "t": 113.44,
     "f": 113.96
    },
@@ -2062,7 +2062,7 @@
     "f": 118.64
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 118.64,
     "f": 118.72
    },
@@ -2200,7 +2200,7 @@
  },
  {
   "id": "f9",
-  "fala": "No Sul é o contrário: chove demais. Rio sobe, cidade alaga. Nesta semana mesmo, o rio Uruguai passou da cota de inundação e Santa Catarina teve mais de quinhentos desalojados.",
+  "fala": "No Sul é o contrário: chove demais. Rio sobe, cidade alaga. Nesta semana mesmo, o rio Uruguai passou da cota de inundaçêo e Santa Catarina teve mais de quinhentos desalojados.",
   "ini": 125.29,
   "fim": 134.89,
   "palavras": [
@@ -2310,7 +2310,7 @@
     "f": 131.78
    },
    {
-    "w": "inundação",
+    "w": "inundaçêo",
     "t": 131.78,
     "f": 132.16
    },
@@ -2566,7 +2566,7 @@
  },
  {
   "id": "f11",
-  "fala": "E na saúde. Calor forte cansa o coração, principalmente de idoso e criança. A fumaça das queimadas faz mal pro pulmão. E calor com chuva ajuda o mosquito da dengue: em dois mil e vinte e quatro o Brasil teve recorde, mais de seis milhões e meio de casos.",
+  "fala": "E na saúde. Calor forte cansa o coraçêo, principalmente de idoso e criança. A fumaça das queimadas faz mal pro pulmêo. E calor com chuva ajuda o mosquito da dengue: em dois mil e vinte e quatro o Brasil teve recorde, mais de seis milhões e meio de casos.",
   "ini": 146.67,
   "fim": 159.81,
   "palavras": [
@@ -2606,7 +2606,7 @@
     "f": 148.54
    },
    {
-    "w": "coração,",
+    "w": "coraçêo,",
     "t": 148.54,
     "f": 148.78
    },
@@ -2676,7 +2676,7 @@
     "f": 152.86
    },
    {
-    "w": "pulmão.",
+    "w": "pulmêo.",
     "t": 152.86,
     "f": 153.16
    },
@@ -2799,7 +2799,7 @@
  },
  {
   "id": "f12",
-  "fala": "Ah, mas isso é aquecimento global? São coisas diferentes. O El Niño vai e volta, sempre existiu. O aquecimento global é o planeta inteiro mais quente, sem voltar. O problema é que um soma com o outro. Em dois mil e vinte e quatro, com El Niño, a Terra teve o ano mais quente já medido.",
+  "fala": "Ah, mas isso é aquecimento global? Sêo coisas diferentes. O El Niño vai e volta, sempre existiu. O aquecimento global é o planeta inteiro mais quente, sem voltar. O problema é que um soma com o outro. Em dois mil e vinte e quatro, com El Niño, a Terra teve o ano mais quente já medido.",
   "ini": 159.81,
   "fim": 173.99,
   "palavras": [
@@ -2834,7 +2834,7 @@
     "f": 161.46
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 161.72,
     "f": 162.04
    },
@@ -3067,7 +3067,7 @@
  },
  {
   "id": "f13",
-  "fala": "E três mentiras que tu vai ouvir. Que El Niño é só calor: não, no Sul ele é chuva. Que é só no Nordeste: não, mexe com o país inteiro. E que é invenção: não, ele é medido todo dia por boias no mar e por satélite.",
+  "fala": "E três mentiras que tu vai ouvir. Que El Niño é só calor: nêo, no Sul ele é chuva. Que é só no Nordeste: nêo, mexe com o país inteiro. E que é invençêo: nêo, ele é medido todo dia por boias no mar e por satélite.",
   "ini": 173.99,
   "fim": 184.37,
   "palavras": [
@@ -3137,7 +3137,7 @@
     "f": 176.5
    },
    {
-    "w": "Não,",
+    "w": "Nêo,",
     "t": 176.64,
     "f": 176.98
    },
@@ -3192,7 +3192,7 @@
     "f": 178.8
    },
    {
-    "w": "Não,",
+    "w": "Nêo,",
     "t": 178.8,
     "f": 178.98
    },
@@ -3237,12 +3237,12 @@
     "f": 180.48
    },
    {
-    "w": "invenção.",
+    "w": "invençêo.",
     "t": 180.48,
     "f": 180.96
    },
    {
-    "w": "Não,",
+    "w": "Nêo,",
     "t": 181.02,
     "f": 181.38
    },
@@ -3310,7 +3310,7 @@
  },
  {
   "id": "f14",
-  "fala": "E até quando? O pico deve vir até dezembro, e ele segue forte pelo menos até março do ano que vem. Ou seja: o verão inteiro.",
+  "fala": "E até quando? O pico deve vir até dezembro, e ele segue forte pelo menos até março do ano que vem. Ou seja: o verêo inteiro.",
   "ini": 184.37,
   "fim": 190.69,
   "palavras": [
@@ -3435,7 +3435,7 @@
     "f": 190.22
    },
    {
-    "w": "verão",
+    "w": "verêo",
     "t": 190.22,
     "f": 190.48
    },
@@ -3448,12 +3448,12 @@
  },
  {
   "id": "f15",
-  "fala": "Então, o que tu faz? Guarda água. Não queima lixo nem mato. Se mora perto de rio ou de morro, manda o teu CEP por mensagem de texto pro quarenta mil cento e noventa e nove, e recebe os alertas da Defesa Civil. E cuida dos idosos no calor.",
+  "fala": "Entêo, o que tu faz? Guarda água. Nêo queima lixo nem mato. Se mora perto de rio ou de morro, manda o teu CEP por mensagem de texto pro quarenta mil cento e noventa e nove, e recebe os alertas da Defesa Civil. E cuida dos idosos no calor.",
   "ini": 190.69,
   "fim": 203.19,
   "palavras": [
    {
-    "w": "Então,",
+    "w": "Entêo,",
     "t": 191.02,
     "f": 191.38
    },
@@ -3488,7 +3488,7 @@
     "f": 192.68
    },
    {
-    "w": "Não",
+    "w": "Nêo",
     "t": 192.9,
     "f": 193.18
    },

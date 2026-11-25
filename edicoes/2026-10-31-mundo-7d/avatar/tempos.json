@@ -124,7 +124,7 @@
  },
  {
   "id": "f2",
-  "fala": "Foi na sexta, em Ganjam, no estado de Odisha, com a chuva do ciclone Arnab. Já são quatro vítimas em Odisha, e quarenta mil pessoas estão em abrigos.",
+  "fala": "Foi na sexta, em Ganjam, no estado de Odisha, com a chuva do ciclone Arnab. Já sêo quatro vítimas em Odisha, e quarenta mil pessoas estêo em abrigos.",
   "ini": 9.63,
   "fim": 18.25,
   "palavras": [
@@ -149,7 +149,7 @@
     "f": 11.08
    },
    {
-    "w": "Ganjã,",
+    "w": "Ganjê,",
     "t": 11.08,
     "f": 11.42
    },
@@ -209,7 +209,7 @@
     "f": 14.68
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 14.68,
     "f": 14.84
    },
@@ -254,7 +254,7 @@
     "f": 17.26
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 17.26,
     "f": 17.62
    },
@@ -272,7 +272,7 @@
  },
  {
   "id": "f3",
-  "fala": "Na Síria, segundo o governo, a água atinge Raca, Hassaca e Alepo desde quarta; quatro estão desaparecidos e sessenta foram resgatados.",
+  "fala": "Na Síria, segundo o governo, a água atinge Raca, Hassaca e Alepo desde quarta; quatro estêo desaparecidos e sessenta foram resgatados.",
   "ini": 18.25,
   "fim": 25.55,
   "palavras": [
@@ -352,7 +352,7 @@
     "f": 23.12
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 23.12,
     "f": 23.26
    },
@@ -385,7 +385,7 @@
  },
  {
   "id": "f4",
-  "fala": "Nas Filipinas, o vulcão Mayon segue em alerta três depois da erupção de sexta, com cinzas a três quilômetros, e setecentas e oitenta e cinco escolas foram afetadas.",
+  "fala": "Nas Filipinas, o vulcêo Mayon segue em alerta três depois da erupçêo de sexta, com cinzas a três quilômetros, e setecentas e oitenta e cinco escolas foram afetadas.",
   "ini": 25.55,
   "fim": 33.79,
   "palavras": [
@@ -405,7 +405,7 @@
     "f": 26.72
    },
    {
-    "w": "vulcão",
+    "w": "vulcêo",
     "t": 26.72,
     "f": 27.02
    },
@@ -445,7 +445,7 @@
     "f": 28.88
    },
    {
-    "w": "erupção",
+    "w": "erupçêo",
     "t": 28.88,
     "f": 29.2
    },
@@ -513,7 +513,7 @@
  },
  {
   "id": "f5",
-  "fala": "No Pacífico, o supertufão In fa passou pelo norte das Marianas com mais de duzentos e quarenta quilômetros por hora.",
+  "fala": "No Pacífico, o supertufêo In fa passou pelo norte das Marianas com mais de duzentos e quarenta quilômetros por hora.",
   "ini": 33.79,
   "fim": 40.13,
   "palavras": [
@@ -533,7 +533,7 @@
     "f": 34.96
    },
    {
-    "w": "supertufão",
+    "w": "supertufêo",
     "t": 34.96,
     "f": 35.54
    },
@@ -998,7 +998,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 65.17,
   "fim": 67.59,
   "palavras": [
@@ -1013,7 +1013,7 @@
     "f": 65.58
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 65.58,
     "f": 65.94
    },

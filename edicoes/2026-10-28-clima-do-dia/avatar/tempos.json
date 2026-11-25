@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Quarta-feira, vinte e oito de outubro. Amanhã, São Paulo não passa de vinte e um graus, e o Pará pode chegar a quarenta graus.",
+  "fala": "Quarta-feira, vinte e oito de outubro. Amanhê, Sêo Paulo nêo passa de vinte e um graus, e o Pará pode chegar a quarenta graus.",
   "ini": 0.0,
   "fim": 5.87,
   "palavras": [
@@ -31,12 +31,12 @@
     "f": 1.7
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 1.8,
     "f": 2.28
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 2.28,
     "f": 2.4
    },
@@ -46,7 +46,7 @@
     "f": 2.66
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 2.66,
     "f": 2.8
    },
@@ -217,7 +217,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, as pancadas ficam no Mato Grosso, em Goiás, no Tocantins, no Maranhão e na Bahia. No Sul, a chuva é isolada.",
+  "fala": "Hoje, as pancadas ficam no Mato Grosso, em Goiás, no Tocantins, no Maranhêo e na Bahia. No Sul, a chuva é isolada.",
   "ini": 10.69,
   "fim": 17.71,
   "palavras": [
@@ -282,7 +282,7 @@
     "f": 14.72
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 14.72,
     "f": 15.1
    },
@@ -335,7 +335,7 @@
  },
  {
   "id": "f4",
-  "fala": "Na quinta, a chuva aumenta. Pode chover forte no Triângulo Mineiro, no sul de Minas, em São Paulo e na cidade do Rio.",
+  "fala": "Na quinta, a chuva aumenta. Pode chover forte no Triângulo Mineiro, no sul de Minas, em Sêo Paulo e na cidade do Rio.",
   "ini": 17.71,
   "fim": 23.97,
   "palavras": [
@@ -420,7 +420,7 @@
     "f": 22.58
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 22.58,
     "f": 22.72
    },
@@ -458,7 +458,7 @@
  },
  {
   "id": "f5",
-  "fala": "O INMET tem alerta de chuvas intensas para amanhã em dois mil trezentos e trinta e oito municípios. No Sul, pode ter granizo.",
+  "fala": "O INMET tem alerta de chuvas intensas para amanhê em dois mil trezentos e trinta e oito municípios. No Sul, pode ter granizo.",
   "ini": 23.97,
   "fim": 31.45,
   "palavras": [
@@ -503,7 +503,7 @@
     "f": 26.98
    },
    {
-    "w": "amanhã",
+    "w": "amanhê",
     "t": 26.98,
     "f": 27.38
    },

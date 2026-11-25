@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Sete de novembro de dois mil e vinte e seis. Em Gaza, a chuva alagou setenta mil barracas. Na Malásia, mais de quatro mil pessoas estão em abrigos. E na Índia, o ciclone Murasu deixou oito vítimas em terra e sete no mar.",
+  "fala": "Sete de novembro de dois mil e vinte e seis. Em Gaza, a chuva alagou setenta mil barracas. Na Malásia, mais de quatro mil pessoas estêo em abrigos. E na Índia, o ciclone Murasu deixou oito vítimas em terra e sete no mar.",
   "ini": 0.0,
   "fim": 11.83,
   "palavras": [
@@ -106,7 +106,7 @@
     "f": 6.62
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 6.62,
     "f": 6.96
    },
@@ -877,7 +877,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? No centro do Vietnã, a previsão é de chuva torrencial de domingo até quarta, com mais de setecentos milímetros em alguns pontos.",
+  "fala": "E agora? No centro do Vietnê, a previsêo é de chuva torrencial de domingo até quarta, com mais de setecentos milímetros em alguns pontos.",
   "ini": 54.87,
   "fim": 62.67,
   "palavras": [
@@ -912,7 +912,7 @@
     "f": 56.6
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 56.6,
     "f": 57.0
    },
@@ -922,7 +922,7 @@
     "f": 57.26
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 57.26,
     "f": 57.62
    },
@@ -1010,7 +1010,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 62.67,
   "fim": 65.51,
   "palavras": [
@@ -1025,7 +1025,7 @@
     "f": 63.18
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 63.18,
     "f": 63.58
    },

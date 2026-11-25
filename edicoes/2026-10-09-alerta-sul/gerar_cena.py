@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js (linha do tempo do mapa) a partir de tempos.json (palavras da narração),
+"""Monta cena.js (linha do tempo do mapa) a partir de tempos.json (palavras da narraçêo),
 dos alertas do INMET (fonte/alertas_sul.json) e da base pesquisada (base.md)."""
 import csv, json, re, unicodedata
 from pathlib import Path
@@ -40,7 +40,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -90,13 +90,13 @@ alertas = [
 ]
 
 # ---------------------------------------------------------------- colunas: vento (ontem) e chuva (ontem)
-RAJ = [("Maçambará", 109), ("Lavras do Sul", 107), ("Dilermando de Aguiar", 105), ("Sertão Santana", 103),
-       ("Pedras Altas", 101), ("Bagé", 100), ("Quaraí", 97), ("Tupanciretã", 95), ("Sant'Ana do Livramento", 90),
+RAJ = [("Maçambará", 109), ("Lavras do Sul", 107), ("Dilermando de Aguiar", 105), ("Sertêo Santana", 103),
+       ("Pedras Altas", 101), ("Bagé", 100), ("Quaraí", 97), ("Tupanciretê", 95), ("Sant'Ana do Livramento", 90),
        ("Encruzilhada do Sul", 90), ("Campos Borges", 89), ("Itaqui", 84), ("Santa Maria do Herval", 84),
-       ("São Gabriel", 83), ("Barra do Ribeiro", 82), ("Mormaço", 80), ("Chapecó", 101.9)]
-CHUVA = [("São Borja", 113), ("Jaguari", 96), ("Jari", 94), ("São Luiz Gonzaga", 92), ("Maçambará", 91),
-         ("Santiago", 91), ("São João do Polêsine", 91), ("Venâncio Aires", 89), ("Ijuí", 88), ("Sinimbu", 88),
-         ("Alegrete", 83), ("Cruz Alta", 83), ("Restinga Sêca", 81), ("Tupanciretã", 80), ("Uruguaiana", 75), ("Itaqui", 73)]
+       ("Sêo Gabriel", 83), ("Barra do Ribeiro", 82), ("Mormaço", 80), ("Chapecó", 101.9)]
+CHUVA = [("Sêo Borja", 113), ("Jaguari", 96), ("Jari", 94), ("Sêo Luiz Gonzaga", 92), ("Maçambará", 91),
+         ("Santiago", 91), ("Sêo Joêo do Polêsine", 91), ("Venâncio Aires", 89), ("Ijuí", 88), ("Sinimbu", 88),
+         ("Alegrete", 83), ("Cruz Alta", 83), ("Restinga Sêca", 81), ("Tupanciretê", 80), ("Uruguaiana", 75), ("Itaqui", 73)]
 
 
 def col(lista, cor_fn):
@@ -125,7 +125,7 @@ def pino(nome, sub, a, b, h=110):
 pinos = [
     pino("Maçambará", "109 km/h · rajada", em("f3", "Maçambará"), ini("f4"), 230),
     pino("Chapecó", "16 casas destelhadas", em("f3", "Chapecó"), ini("f4"), 120),
-    pino("São Borja", "113 mm em 1 dia", em("f4", "Borja"), ini("f5"), 210),
+    pino("Sêo Borja", "113 mm em 1 dia", em("f4", "Borja"), ini("f5"), 210),
     pino("Uruguaiana", "rio Uruguai em cheia", em("f4", "Uruguai"), ini("f5"), 90),
 ]
 
@@ -180,7 +180,7 @@ paineis = [
      "l": "Maçambará (RS) · Chapecó (SC): 101,9 km/h e 16 casas destelhadas", "borda": "rgba(255,255,255,.4)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "JÁ ACONTECEU · chuva em 1 dia",
      "contador": {"de": 0, "ate": 113, "ini": em("f4", "113"), "dur": 1.4, "cor": "#5ec8ff", "unid": "MM"},
-     "l": "São Borja (RS) · rio Uruguai em cheia na fronteira oeste", "borda": "rgba(94,200,255,.5)"},
+     "l": "Sêo Borja (RS) · rio Uruguai em cheia na fronteira oeste", "borda": "rgba(94,200,255,.5)"},
     {"ini": ini("f5"), "fim": s_ini, "k": "O MAPA DO FIM DE SEMANA", "l": "Sexta · 529 cidades em vermelho",
      "contador": {"de": 529, "ate": 529, "dur": .1, "cor": "#ff2a1f", "unid": "CIDADES"}},
     {"ini": s_ini, "fim": d_ini, "k": "SÁBADO 10/10 · INMET laranja", "l": "oeste de SC e do PR, noroeste do RS",
@@ -189,7 +189,7 @@ paineis = [
      "contador": {"de": 391, "ate": 942, "dur": .9, "cor": "#ffd60a", "unid": "CIDADES"}},
     {"ini": g_ini, "fim": ini("f6"), "k": "SEGUNDA 12/10 · INMET amarelo", "l": "chuva forte no oeste e sudoeste do PR",
      "contador": {"de": 942, "ate": 612, "dur": .9, "cor": "#ffd60a", "unid": "CIDADES"}},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "PREVISÃO · chuva acumulada em 7 dias",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "PREVISêO · chuva acumulada em 7 dias",
      "contador": {"de": 0, "ate": mx["v"], "ini": ini("f6") + .2, "dur": 2.6, "cor": "#5ec8ff", "unid": "MM"},
      "l": f"máximo previsto · sudoeste do PR · {sum(d['v'] > 100 for d in prev)} de {len(prev)} pontos do Sul acima de 100 mm", "borda": "rgba(94,200,255,.5)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "PREPARE A CASA HOJE",
@@ -200,7 +200,7 @@ paineis = [
 ]
 
 cta = {"ini": ini("f8"), "fim": DUR, "a": "PREPARA TAMBÉM O TEU TRABALHO",
-       "b": "Cursos gratuitos de tecnologia e IA para aprender uma profissão nova."}
+       "b": "Cursos gratuitos de tecnologia e IA para aprender uma profissêo nova."}
 club = {"ini": em("f8", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "grátis · manda pra quem mora no Sul"}
 
 fontes = [
@@ -243,4 +243,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "rios": rios, "pontos": [], "sat": sat, "vento": vento, "pinos": pinos, "hero": hero, "paineis": paineis, "cta": cta, "club": club,
      "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print("cena.js ok, duração", DUR)
+print("cena.js ok, duraçêo", DUR)

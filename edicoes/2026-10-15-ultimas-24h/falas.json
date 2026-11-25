@@ -1,13 +1,13 @@
 [
  {
   "id": "f1",
-  "fala": "Quinta-feira, quinze de outubro. No temporal de São Paulo, rajada de oitenta e oito quilômetros por hora e cento e quatro milímetros em Goiás.",
-  "legenda": "Quinta-feira, 15 de outubro. No temporal de São Paulo, rajada de 88 km/h e 104 milímetros em Goiás."
+  "fala": "Quinta-feira, quinze de outubro. No temporal de Sêo Paulo, rajada de oitenta e oito quilômetros por hora e cento e quatro milímetros em Goiás.",
+  "legenda": "Quinta-feira, 15 de outubro. No temporal de Sêo Paulo, rajada de 88 km/h e 104 milímetros em Goiás."
  },
  {
   "id": "f2",
-  "fala": "Na Brasilândia, zona norte de São Paulo, à tarde, os bombeiros atenderam dezessete chamados de enchente.",
-  "legenda": "Na Brasilândia, zona norte de São Paulo, à tarde, os bombeiros atenderam 17 chamados de enchente."
+  "fala": "Na Brasilândia, zona norte de Sêo Paulo, à tarde, os bombeiros atenderam dezessete chamados de enchente.",
+  "legenda": "Na Brasilândia, zona norte de Sêo Paulo, à tarde, os bombeiros atenderam 17 chamados de enchente."
  },
  {
   "id": "f3",
@@ -31,8 +31,8 @@
  },
  {
   "id": "f7",
-  "fala": "E hoje? Alerta laranja de tempestade em duas mil cento e sessenta e três cidades, vento até cem quilômetros por hora e granizo. Na Grande São Paulo, a chuva pode chegar a oitenta milímetros.",
-  "legenda": "E hoje? Alerta laranja de tempestade em 2.163 cidades, vento até 100 km/h e granizo. Na Grande São Paulo, a chuva pode chegar a 80 milímetros."
+  "fala": "E hoje? Alerta laranja de tempestade em duas mil cento e sessenta e três cidades, vento até cem quilômetros por hora e granizo. Na Grande Sêo Paulo, a chuva pode chegar a oitenta milímetros.",
+  "legenda": "E hoje? Alerta laranja de tempestade em 2.163 cidades, vento até 100 km/h e granizo. Na Grande Sêo Paulo, a chuva pode chegar a 80 milímetros."
  },
  {
   "id": "f8",
@@ -41,13 +41,13 @@
  },
  {
   "id": "f9",
-  "fala": "Volumes somados: os pluviômetros de São Paulo juntaram mais de dois mil e cem milímetros em um dia. No Brasil, mais de sete mil e oitocentos. Nas capitais, a previsão soma seiscentos e catorze em sete dias.",
-  "legenda": "Volumes somados: os pluviômetros de São Paulo juntaram mais de 2.100 milímetros em um dia. No Brasil, mais de 7.800. Nas capitais, a previsão soma 614 em 7 dias."
+  "fala": "Volumes somados: os pluviômetros de Sêo Paulo juntaram mais de dois mil e cem milímetros em um dia. No Brasil, mais de sete mil e oitocentos. Nas capitais, a previsêo soma seiscentos e catorze em sete dias.",
+  "legenda": "Volumes somados: os pluviômetros de Sêo Paulo juntaram mais de 2.100 milímetros em um dia. No Brasil, mais de 7.800. Nas capitais, a previsêo soma 614 em 7 dias."
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui."
  },
  {
   "id": "f11",

@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -58,7 +58,7 @@ BR = {"lon": -52.0, "lat": -14.0, "zoom": 3.4}
 camera = [{"t": 0, **BR, "pitch": 30, "bearing": 0}, {"t": DUR, **BR, "pitch": 40, "bearing": 20}]
 
 
-def TELA(src, a, b, selo="ilustração", zoom=.07):
+def TELA(src, a, b, selo="ilustraçêo", zoom=.07):
     return {"src": src, "ini": a, "fim": b, "fade": .3, "zoom": zoom, **({"selo": selo} if selo else {})}
 
 
@@ -107,7 +107,7 @@ paineis = [
 cta = {"ini": em("f8", "conta"), "fim": DUR, "a": "EM QUAL SEQUÊNCIA VOCÊ ESTÁ? 👇", "b": "1 terminal · 2 Jarvis · 3 filas · 4 redes"}
 club = {"ini": em("f8", "aberto"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aberto e gratuito"}
 
-fontes = [{"ini": .3, "fim": DUR, "html": "<b>eventos.ARCKHÉ.pro</b>/do-chat-ao-agente · imagens: ilustração · prints da página"}]
+fontes = [{"ini": .3, "fim": DUR, "html": "<b>eventos.ARCKHÉ.pro</b>/do-chat-ao-agente · imagens: ilustraçêo · prints da página"}]
 
 CORES = {"chat": "#FACC15", "agentes": "#FACC15", "terminal": "#FACC15", "oswork": "#FACC15", "jarvis": "#FACC15",
          "telegram": "#FACC15", "filas": "#FACC15", "ARCKHÉccbot": "#FACC15", "redes": "#FACC15", "automatico": "#FACC15",
@@ -132,4 +132,4 @@ C = {"layout": "canto" if CANTO else "cheio", "padding_baixo": 640 if CANTO else
      "camera": camera, "telas": telas, "hero": [],
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(telas)} telas · {len(paineis)} painéis · {len(legenda)} blocos")
+print(f"cena.js ok, duraçêo {DUR} · {len(telas)} telas · {len(paineis)} painéis · {len(legenda)} blocos")

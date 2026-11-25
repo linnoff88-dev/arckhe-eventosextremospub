@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Previsão do Dia 17/11/2026. Gera cena.js; --canto usa avatar/tempos.json.
+"""Previsêo do Dia 17/11/2026. Gera cena.js; --canto usa avatar/tempos.json.
 Fontes e rastreabilidade em pesquisa/boletim.md. TEMPOS=tempos.json permite validar --canto antes do avatar."""
 import os
 import difflib, json, re, sys, unicodedata
@@ -9,7 +9,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "17/11/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -48,7 +48,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -56,7 +56,7 @@ fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 LAR, AMA, VERM, AZUL, FRIO = [255, 140, 26], [250, 204, 21], [255, 42, 31], [60, 150, 255], [150, 210, 255]
 
-# Câmeras acompanham o roteiro, inclusive composição posterior com avatar.
+# Câmeras acompanham o roteiro, inclusive composiçêo posterior com avatar.
 K=lambda t,r,pitch=0,bearing=0: {"t":t,**r,"pitch":pitch,"bearing":bearing}
 SUL={"lon":-52.7,"lat":-27.7,"zoom":6.05}
 BR={"lon":-51,"lat":-18,"zoom":5.1}
@@ -85,9 +85,9 @@ SAT={"fundo":{"src":"sat/web/mundo.jpg","bbox":[-180,-60,180,75],"tint":[170,170
  "ir":{"frames":[f"sat/web/ir{i:02d}.jpg" for i in BONS],"tempos":[brt(TS[i]) for i in BONS],"ini":ini("f2"),"fim":fim("f2"),"dur":fim("f2")-ini("f2"),"alfa":.9,"rotulo":"GOES-19 · observado 24 h"}}
 imagens=[]
 rios=[]
-telas=[{"src":"capa-dia/abertura.png","ini":0,"fim":CAPA,"fade":0,"zoom":.015,"selo":"ilustração"},
- {"src":"capa-dia/granizo.png","ini":GRAN,"fim":fim("f3"),"fade":.12,"zoom":.025,"selo":"ilustração"},
- {"src":"capa-dia/enchente.png","ini":ENCH,"fim":fim("f9"),"fade":.12,"zoom":.025,"selo":"ilustração · risco previsto"}]
+telas=[{"src":"capa-dia/abertura.png","ini":0,"fim":CAPA,"fade":0,"zoom":.015,"selo":"ilustraçêo"},
+ {"src":"capa-dia/granizo.png","ini":GRAN,"fim":fim("f3"),"fade":.12,"zoom":.025,"selo":"ilustraçêo"},
+ {"src":"capa-dia/enchente.png","ini":ENCH,"fim":fim("f9"),"fade":.12,"zoom":.025,"selo":"ilustraçêo · risco previsto"}]
 UF={"11":"RO","12":"AC","13":"AM","14":"RR","15":"PA","16":"AP","17":"TO","21":"MA","22":"PI","23":"CE","24":"RN","25":"PB","26":"PE","27":"AL","28":"SE","29":"BA","31":"MG","32":"ES","33":"RJ","35":"SP","41":"PR","42":"SC","43":"RS","50":"MS","51":"MT","52":"GO","53":"DF"}
 AV=json.loads((B/"inmet_avisos_ativos.json").read_text())
 aviso={int(a["id"]):a for g in ("hoje","futuro") for a in AV.get(g,[])}
@@ -99,15 +99,15 @@ for aid,total,dia in [(56434,3438,"2026-11-17"),(56430,569,"2026-11-17"),(56433,
 estados=[{"id":"hoje-sul","ini":ini("f3"),"fim":GRAN,"ufs":ufs_av(56430),"cor":LAR,"alfa":.32},
  {"id":"hoje-br","ini":ini("f5"),"fim":ini("f6"),"ufs":ufs_av(56434),"cor":AMA,"alfa":.32},
  {"id":"quarta","ini":ini("f6"),"fim":ini("f7"),"ufs":ufs_av(56433),"cor":LAR,"alfa":.32}]
-# Três colunas iguais de 300 mm ilustram o patamar regional (não pontual).
+# Três colunas iguais de 300 mm ilustram o patamar regional (nêo pontual).
 colunas=[{"id":"acumulado24","ini":ini("f8"),"fim":ini("f9"),"raio":22000,"escala":650,
  "dados":[{"id":i,"p":xy,"v":300,"cor":LAR} for i,xy in enumerate([[-53.5,-27],[-54,-28.1],[-53,-25.9]])],"ordem":{},"varredura":1}]
 def pin(nome,sub,lon,lat,fid,palavra=None,h=80,ate=None):
  return {"nome":nome,"sub":sub,"lon":lon,"lat":lat,"ini":em(fid,palavra) if palavra else ini(fid)+.8,"fim":ate or fim(fid),"h":h}
 pinos=[pin("Sul · calor previsto","Hoje: próximo ou acima de 30 °C",-52.5,-28,"f1"),
- pin("Baixa pressão","RS / Paraguai / Argentina",-55,-29,"f2"),
+ pin("Baixa pressêo","RS / Paraguai / Argentina",-55,-29,"f2"),
  pin("Oeste do Sul","pancadas irregulares hoje",-53,-27,"f3",ate=GRAN),
- pin("Chapecó / São Miguel","maior chance de chuva hoje",-53,-26.8,"f4"),
+ pin("Chapecó / Sêo Miguel","maior chance de chuva hoje",-53,-26.8,"f4"),
  pin("MS / GO / MT / MG","pancadas e temporais possíveis",-51,-19,"f5"),
  pin("Oeste do Sul","quarta e quinta: temporais possíveis",-53,-27,"f6"),
  pin("Oeste SC · NO RS · SO PR","20–22/11 · risco de tempo severo",-53,-27.4,"f7")]
@@ -122,14 +122,14 @@ ROTD=[DIAS[datetime.strptime(d,"%Y-%m-%d").weekday()] for d in P7["dias"]]
 series=[{"nome":nome,"cor":cor,"v":[d["por_regiao_mm"][r] for d in P7["por_dia"]]} for r,nome,cor in [("S","Sul","#5ec8ff"),("SE","Sudeste","#3c96ff"),("CO","Centro-Oeste","#FACC15")]]
 paineis=[
  {"ini":CAPA,"fim":ini("f2"),"k":"HOJE · SUL · CALOR PREVISTO","contador":conta(30,"f1","30","°C OU MAIS","#ff8c1a"),"l":"Temperaturas próximas ou acima de 30 °C · varia conforme a área"},
- {"ini":ini("f2"),"fim":ini("f3"),"k":"O SISTEMA · PREVISÃO","itens":[{"t":em("f2","baixa"),"txt":"Baixa pressão"},{"t":em("f2","pancadas"),"txt":"Pancadas irregulares e temporais"}],"l":"RS / Paraguai / Argentina · satélite observado"},
+ {"ini":ini("f2"),"fim":ini("f3"),"k":"O SISTEMA · PREVISêO","itens":[{"t":em("f2","baixa"),"txt":"Baixa pressêo"},{"t":em("f2","pancadas"),"txt":"Pancadas irregulares e temporais"}],"l":"RS / Paraguai / Argentina · satélite observado"},
  {"ini":ini("f3"),"fim":GRAN,"k":"HOJE · RISCO PREVISTO","itens":[{"t":ini("f3"),"txt":"RS · oeste de SC / PR"},{"t":em("f3","trovoadas"),"txt":"Trovoadas · granizo · ventania"}],"l":"INMET 56430 · 569 municípios · UFs parcialmente abrangidas"},
  {"ini":ini("f4"),"fim":ini("f5"),"k":"HOJE · SANTA CATARINA","itens":[{"t":em("f4","Chapecó"),"txt":"Oeste: maior chance de chuva"},{"t":em("f4","Lages"),"txt":"Lages: chance pequena hoje"}]},
  {"ini":ini("f5"),"fim":ini("f6"),"k":"HOJE · CENTRO-OESTE / MG","itens":[{"t":ini("f5"),"txt":"MS: temporais à tarde e noite"},{"t":em("f5","Goiás"),"txt":"GO · MT · MG: pancadas"}],"l":"INMET 56434 · 3.438 municípios no aviso · abrangência parcial nas UFs"},
- {"ini":ini("f6"),"fim":ini("f7"),"k":"18–19/11 · PREVISÃO","grafico":{"rotulos":ROTD,"series":series,"previsto_a_partir":0,"ini":ini("f6")+.2,"dur":1.3},"l":"Chuva 17–23/11 somada nas capitais por região (mm). Não é média regional. Oeste do Sul: temporais possíveis."},
- {"ini":ini("f7"),"fim":ini("f8"),"k":"20–22/11 · TEMPO SEVERO","itens":[{"t":em("f7","sexta"),"txt":"Sexta e fim de semana"},{"t":em("f7","severas"),"txt":"Oeste SC · NO RS · SO PR"},{"t":em("f7","tornados"),"txt":"Inclui risco de tornados"}],"l":"Previsão sujeita a atualização"},
+ {"ini":ini("f6"),"fim":ini("f7"),"k":"18–19/11 · PREVISêO","grafico":{"rotulos":ROTD,"series":series,"previsto_a_partir":0,"ini":ini("f6")+.2,"dur":1.3},"l":"Chuva 17–23/11 somada nas capitais por regiêo (mm). Nêo é média regional. Oeste do Sul: temporais possíveis."},
+ {"ini":ini("f7"),"fim":ini("f8"),"k":"20–22/11 · TEMPO SEVERO","itens":[{"t":em("f7","sexta"),"txt":"Sexta e fim de semana"},{"t":em("f7","severas"),"txt":"Oeste SC · NO RS · SO PR"},{"t":em("f7","tornados"),"txt":"Inclui risco de tornados"}],"l":"Previsêo sujeita a atualizaçêo"},
  {"ini":ini("f8"),"fim":ini("f9"),"k":"ATÉ 24/11 · ACUMULADO PREVISTO","contador":conta(300,"f8","300","MM OU MAIS","#ff8c1a"),"l":"Faixa de 200–300 mm ou mais · oeste SC, NO RS, SO PR · colunas regionais indicativas"},
- {"ini":ini("f9"),"fim":ENCH,"k":"ATENÇÃO · SOLO ENCHARCADO","itens":[{"t":ini("f9"),"txt":"Se os volumes se confirmarem"}],"l":"Risco de enchentes · acompanhe a Defesa Civil"},
+ {"ini":ini("f9"),"fim":ENCH,"k":"ATENÇêO · SOLO ENCHARCADO","itens":[{"t":ini("f9"),"txt":"Se os volumes se confirmarem"}],"l":"Risco de enchentes · acompanhe a Defesa Civil"},
  {"ini":ini("f10"),"fim":ini("f11"),"k":"COMENTA AQUI","itens":[{"t":em("f10","onde"),"txt":"DE ONDE VOCÊ É?"},{"t":em("f10","tempo"),"txt":"COMO ESTÁ AÍ?"}]}]
 for p in paineis:
  p["borda"]="rgba(94,200,255,.8)"
@@ -141,14 +141,14 @@ for a,b in zip(paineis,paineis[1:]):assert a["fim"]<=b["ini"]
 cta={"ini":ini("f11"),"fim":DUR,"a":"APRENDA IA","b":"ARCKHÉ AI"}
 club={"ini":em("f11","ARCKHÉ"),"fim":DUR,"a":"ARCKHÉ AI","b":"aprenda de graça · inteligência artificial"}
 GOES=f"GOES-19 / NOAA via NASA GIBS · observado {IR_DE} a {IR_ATE}"
-fontes=[{"ini":0,"fim":ini("f2"),"html":MET+" · capa: ilustração"},
+fontes=[{"ini":0,"fim":ini("f2"),"html":MET+" · capa: ilustraçêo"},
  {"ini":ini("f2"),"fim":ini("f3"),"html":MET+" · "+GOES},
- {"ini":ini("f3"),"fim":ini("f4"),"html":MET+" · INMET 56430 · granizo: ilustração"},
+ {"ini":ini("f3"),"fim":ini("f4"),"html":MET+" · INMET 56430 · granizo: ilustraçêo"},
  {"ini":ini("f4"),"fim":ini("f5"),"html":MET},
  {"ini":ini("f5"),"fim":ini("f6"),"html":MET+" · INMET 56434"},
  {"ini":ini("f6"),"fim":ini("f7"),"html":MET+" · Open-Meteo 17–23/11 · INMET 56433 (18/11)"},
  {"ini":ini("f7"),"fim":ini("f9"),"html":MET},
- {"ini":ini("f9"),"fim":ini("f10"),"html":MET+" · enchente: ilustração de risco"},
+ {"ini":ini("f9"),"fim":ini("f10"),"html":MET+" · enchente: ilustraçêo de risco"},
  {"ini":ini("f10"),"fim":DUR,"html":MET}]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -178,8 +178,8 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo":640 if CANTO else 820,
-     "padding_topo":560,"duracao":DUR,"marca":"ARCKHÉ · PREVISÃO DO DIA","selo":"17/11/2026",
+     "padding_topo":560,"duracao":DUR,"marca":"ARCKHÉ · PREVISêO DO DIA","selo":"17/11/2026",
      "camera":camera,"sat":SAT,"imagens":imagens,"colunas":colunas,"rios":rios,"telas":telas,"estados":estados,"pinos":pinos,
      "hero":hero,"paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
 (AQUI/"cena.js").write_text("window.CENA="+json.dumps(C,ensure_ascii=False)+";")
-print(f"cena.js ok · duração {DUR} · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · layout {C['layout']}")
+print(f"cena.js ok · duraçêo {DUR} · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · layout {C['layout']}")

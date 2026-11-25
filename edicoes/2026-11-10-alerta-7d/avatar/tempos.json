@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Atenção: na quinta, duas mil quinhentas e setenta e quatro cidades estão em alerta de tempestade. É o alerta da semana, terça, dez de novembro.",
+  "fala": "Atençêo: na quinta, duas mil quinhentas e setenta e quatro cidades estêo em alerta de tempestade. É o alerta da semana, terça, dez de novembro.",
   "ini": 0.0,
   "fim": 7.95,
   "palavras": [
    {
-    "w": "Atenção!",
+    "w": "Atençêo!",
     "t": 0.0,
     "f": 0.66
    },
@@ -36,7 +36,7 @@
     "f": 3.6
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 3.6,
     "f": 3.86
    },
@@ -109,12 +109,12 @@
  },
  {
   "id": "f2",
-  "fala": "São Paulo tem seiscentas e quarenta e cinco delas. Minas, quatrocentas e noventa e quatro. O Paraná, trezentas e vinte e duas cidades.",
+  "fala": "Sêo Paulo tem seiscentas e quarenta e cinco delas. Minas, quatrocentas e noventa e quatro. O Paraná, trezentas e vinte e duas cidades.",
   "ini": 7.95,
   "fim": 15.71,
   "palavras": [
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 7.98,
     "f": 8.28
    },
@@ -265,7 +265,7 @@
  },
  {
   "id": "f4",
-  "fala": "E a tempestade já começa amanhã: oitocentas e quarenta e duas cidades em alerta. Em setenta e oito, no Centro-Oeste, o alerta é de perigo, com vento de até cem quilômetros por hora.",
+  "fala": "E a tempestade já começa amanhê: oitocentas e quarenta e duas cidades em alerta. Em setenta e oito, no Centro-Oeste, o alerta é de perigo, com vento de até cem quilômetros por hora.",
   "ini": 21.69,
   "fim": 30.79,
   "palavras": [
@@ -295,7 +295,7 @@
     "f": 23.12
    },
    {
-    "w": "amanhã.",
+    "w": "amanhê.",
     "t": 23.12,
     "f": 23.5
    },
@@ -737,7 +737,7 @@
  },
  {
   "id": "f8",
-  "fala": "Se prepare: não fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
+  "fala": "Se prepare: nêo fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
   "ini": 52.59,
   "fim": 60.89,
   "palavras": [
@@ -752,7 +752,7 @@
     "f": 53.32
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 53.52,
     "f": 53.82
    },
@@ -855,7 +855,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
   "ini": 60.89,
   "fim": 64.69,
   "palavras": [
@@ -870,7 +870,7 @@
     "f": 61.56
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 61.56,
     "f": 61.92
    },

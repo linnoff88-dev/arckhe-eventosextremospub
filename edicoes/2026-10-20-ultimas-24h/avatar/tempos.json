@@ -119,7 +119,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na segunda, Urupema, em Santa Catarina, marcou dois graus abaixo de zero. Guarapuava, no Paraná, teve a menor temperatura de outubro desde mil novecentos e noventa e sete, quando a estação foi instalada.",
+  "fala": "Na segunda, Urupema, em Santa Catarina, marcou dois graus abaixo de zero. Guarapuava, no Paraná, teve a menor temperatura de outubro desde mil novecentos e noventa e sete, quando a estaçêo foi instalada.",
   "ini": 6.61,
   "fim": 18.25,
   "palavras": [
@@ -249,7 +249,7 @@
     "f": 17.12
    },
    {
-    "w": "estação",
+    "w": "estaçêo",
     "t": 17.12,
     "f": 17.56
    },
@@ -995,7 +995,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 71.73,
   "fim": 74.67,
   "palavras": [
@@ -1010,7 +1010,7 @@
     "f": 72.52
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 72.52,
     "f": 72.88
    },

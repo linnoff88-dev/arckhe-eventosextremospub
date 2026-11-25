@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 12/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Brasil em 24 horas" de 12/10/2026 a partir de tempos.json (palavras da narraçêo),
 do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET, da Defesa Civil de SP, do CEMADEN e do METAR (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -81,7 +81,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) na abertura
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -121,11 +121,11 @@ estados = [
 pinos = [
     {"nome": "Cesário Lange", "sub": "71 árvores derrubadas", "lon": -47.95, "lat": -23.23, "ini": em("f2", "Cesário"), "fim": ini("f3"), "h": 200},
     {"nome": "Estiva Gerbi", "sub": "71,6 mm em 24 h", "lon": -46.95, "lat": -22.27, "ini": em("f3", "Estiva"), "fim": ini("f4"), "h": 170},
-    {"nome": "Ribeirão Preto", "sub": "rajada de 59 km/h", "lon": -47.81, "lat": -21.18, "ini": em("f3", "Ribeirão"), "fim": ini("f4"), "h": 120},
+    {"nome": "Ribeirêo Preto", "sub": "rajada de 59 km/h", "lon": -47.81, "lat": -21.18, "ini": em("f3", "Ribeirêo"), "fim": ini("f4"), "h": 120},
     {"nome": "Teresina", "sub": "38 °C ontem", "lon": -42.8, "lat": -5.09, "ini": em("f4", "Teresina"), "fim": ini("f5"), "h": 170},
     {"nome": "Itaituba", "sub": "38 °C ontem", "lon": -55.98, "lat": -4.28, "ini": em("f4", "Itaituba"), "fim": ini("f5"), "h": 170},
     {"nome": "Juazeiro do Norte", "sub": "umidade 15%", "lon": -39.32, "lat": -7.21, "ini": em("f5", "Juazeiro"), "fim": ini("f6"), "h": 170},
-    {"nome": "Curitiba", "sub": "até 44 mm amanhã (previsão)", "lon": -49.27, "lat": -25.43, "ini": em("f7", "Curitiba"), "fim": ini("f8"), "h": 170},
+    {"nome": "Curitiba", "sub": "até 44 mm amanhê (previsêo)", "lon": -49.27, "lat": -25.43, "ini": em("f7", "Curitiba"), "fim": ini("f8"), "h": 170},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -136,12 +136,12 @@ hero = [{"ini": 0, "fim": ini("f2") - .05,
                  '<div class="t4" style="font-size:44px;line-height:1.35">🌳 71 árvores · 🌡️ 38 °C · 🏜️ 15%</div>'}]
 
 paineis = [
-    {"ini": ini("f2"), "fim": ini("f3"), "k": "SÃO PAULO · TEMPORAL DE DOMINGO",
+    {"ini": ini("f2"), "fim": ini("f3"), "k": "SêO PAULO · TEMPORAL DE DOMINGO",
      "contador": {"de": 0, "ate": 71, "dec": 0, "ini": em("f2", "71"), "dur": 1.4, "cor": "#3fdc6a", "unid": "ÁRVORES"},
-     "l": "no chão em Cesário Lange · 29 alertas da Defesa Civil", "borda": "rgba(63,220,106,.7)"},
+     "l": "no chêo em Cesário Lange · 29 alertas da Defesa Civil", "borda": "rgba(63,220,106,.7)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "INTERIOR DE SP · CHUVA EM 24 H",
      "contador": {"de": 0, "ate": 71, "dec": 0, "ini": em("f3", "71"), "dur": 1.4, "cor": "#5ec8ff", "unid": "MM"},
-     "l": "em Estiva Gerbi · rajada de 59 km/h em Ribeirão Preto", "borda": "rgba(60,150,255,.7)"},
+     "l": "em Estiva Gerbi · rajada de 59 km/h em Ribeirêo Preto", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "CALOR MEDIDO ONTEM",
      "contador": {"de": 30, "ate": 38, "dec": 0, "ini": em("f4", "38"), "dur": 1.2, "cor": "#ff2a1f", "unid": "°C"},
      "l": "Teresina (PI) · Itaituba (PA)", "borda": "rgba(255,42,31,.7)"},
@@ -151,9 +151,9 @@ paineis = [
     {"ini": ini("f6"), "fim": ini("f7"), "k": "HOJE · ALERTA LARANJA DE TEMPESTADE",
      "contador": {"de": 0, "ate": 996, "dec": 0, "ini": em("f6", "996"), "dur": 1.2, "cor": "#ff2a1f", "unid": "CIDADES"},
      "l": "PR · SC · RS · MS · MG · SP · RJ — vento de 60 a 100 km/h e granizo", "borda": "rgba(255,42,31,.7)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "AMANHÃ, 13/10 · ALERTA LARANJA",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "AMANHê, 13/10 · ALERTA LARANJA",
      "itens": [{"t": em("f7", "Paraná"), "txt": "⛈️ 601 cidades: o Paraná inteiro + SP · MS · SC"},
-               {"t": em("f7", "Curitiba"), "txt": "🌧️ Curitiba: até 44 mm (previsão)"}],
+               {"t": em("f7", "Curitiba"), "txt": "🌧️ Curitiba: até 44 mm (previsêo)"}],
      "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "COMENTA AQUI 👇",
      "itens": [{"t": em("f8", "Chuva"), "txt": "🌧️ Chuva?"}, {"t": em("f8", "vento"), "txt": "💨 Vento?"},
@@ -167,11 +167,11 @@ club = {"ini": em("f9", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos 
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 11/10 05h a 12/10 05h · árvores: <b>Defesa Civil de SP</b> · 38 °C e umidade: METAR (<b>NOAA</b>), 11/10"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "<b>Defesa Civil do Estado de SP</b> (Agência SP, 11/10): 29 alertas até 18h35 · Cesário Lange: 71 quedas de árvores, família de 4 pessoas desalojada"},
-    {"ini": ini("f3"), "fim": ini("f4"), "html": "Pluviômetro do <b>CEMADEN</b> em Estiva Gerbi (Centro): 71,6 mm em 24 h até 12/10 05h30 · rajada: METAR do aeroporto de Ribeirão Preto (<b>NOAA</b>), 11/10 17h24"},
+    {"ini": ini("f3"), "fim": ini("f4"), "html": "Pluviômetro do <b>CEMADEN</b> em Estiva Gerbi (Centro): 71,6 mm em 24 h até 12/10 05h30 · rajada: METAR do aeroporto de Ribeirêo Preto (<b>NOAA</b>), 11/10 17h24"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "METAR dos aeroportos de Teresina e Itaituba (<b>NOAA</b>), 11/10 entre 16h e 17h"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Umidade calculada do METAR do aeroporto de Juazeiro do Norte (<b>NOAA</b>), 11/10 16h: 37 °C, orvalho 6 °C"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INMET</b>, avisos laranja de tempestade para 12/10: 449 municípios (PR, SC, RS, MS) + 547 (MG, SP, RJ)"},
-    {"ini": ini("f7"), "fim": DUR, "html": "<b>INMET</b>, aviso laranja de tempestade para 13/10 (601 municípios, 399 no PR) · Curitiba: previsão <b>Open-Meteo</b> para 13/10"},
+    {"ini": ini("f7"), "fim": DUR, "html": "<b>INMET</b>, aviso laranja de tempestade para 13/10 (601 municípios, 399 no PR) · Curitiba: previsêo <b>Open-Meteo</b> para 13/10"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -199,4 +199,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · tempestade hoje {HOJE} · amanhã {AMANHA}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · tempestade hoje {HOJE} · amanhê {AMANHA}")

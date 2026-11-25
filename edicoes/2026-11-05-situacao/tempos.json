@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Situação dos eventos extremos, quinta-feira, cinco de novembro. Ontem, dois tornados em dezoito minutos atingiram o oeste de Santa Catarina.",
+  "fala": "Situaçêo dos eventos extremos, quinta-feira, cinco de novembro. Ontem, dois tornados em dezoito minutos atingiram o oeste de Santa Catarina.",
   "ini": 0.0,
   "fim": 11.515,
   "palavras": [
    {
-    "w": "Situação",
+    "w": "Situaçêo",
     "t": 0.0,
     "f": 0.52
    },
@@ -114,7 +114,7 @@
  },
  {
   "id": "f2",
-  "fala": "O primeiro chegou a Chapecó perto das dez e meia da manhã, com rajadas de até cento e vinte e seis quilômetros por hora.",
+  "fala": "O primeiro chegou a Chapecó perto das dez e meia da manhê, com rajadas de até cento e vinte e seis quilômetros por hora.",
   "ini": 11.515,
   "fim": 19.315,
   "palavras": [
@@ -164,7 +164,7 @@
     "f": 14.715
    },
    {
-    "w": "manhã,",
+    "w": "manhê,",
     "t": 14.715,
     "f": 15.055
    },
@@ -840,7 +840,7 @@
  },
  {
   "id": "f9",
-  "fala": "Lá em cima, o vento muda de direção e de força com a altura, e o ar começa a girar, como um rolo deitado.",
+  "fala": "Lá em cima, o vento muda de direçêo e de força com a altura, e o ar começa a girar, como um rolo deitado.",
   "ini": 76.71,
   "fim": 84.374,
   "palavras": [
@@ -880,7 +880,7 @@
     "f": 78.79
    },
    {
-    "w": "direção",
+    "w": "direçêo",
     "t": 78.79,
     "f": 79.35
    },
@@ -968,7 +968,7 @@
  },
  {
   "id": "f10",
-  "fala": "A corrente que sobe levanta esse rolo, e ele fica em pé dentro da nuvem. Quando esse giro desce e toca o chão, nasce o tornado.",
+  "fala": "A corrente que sobe levanta esse rolo, e ele fica em pé dentro da nuvem. Quando esse giro desce e toca o chêo, nasce o tornado.",
   "ini": 84.374,
   "fim": 93.603,
   "palavras": [
@@ -1083,7 +1083,7 @@
     "f": 90.674
    },
    {
-    "w": "chão,",
+    "w": "chêo,",
     "t": 90.674,
     "f": 91.014
    },

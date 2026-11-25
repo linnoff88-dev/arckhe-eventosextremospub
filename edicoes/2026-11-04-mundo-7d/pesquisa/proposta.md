@@ -1,6 +1,6 @@
 # Proposta — O clima no mundo · 7 dias (29/10 a 04/11/2026)
 
-Abertura (f1): o fato mais NOVO — enchente histórica na Flórida (até 627 mm em Brevard, NOAA; 2 vítimas em Palm Bay) — mais o ciclone Murasu na Índia (segundo em uma semana, terça) e o Equador com 11 vítimas das chuvas do El Niño. A última edição (31/10) abriu com Odisha + Síria; hoje nenhum dos dois abre. Capa do Codex: bairro alagado na Flórida, "627 MM DE CHUVA".
+Abertura (f1): o fato mais NOVO — enchente histórica na Flórida (até 627 mm em Brevard, NOAA; 2 vítimas em Palm Bay) — mais o ciclone Murasu na Índia (segundo em uma semana, terça) e o Equador com 11 vítimas das chuvas do El Niño. A última ediçêo (31/10) abriu com Odisha + Síria; hoje nenhum dos dois abre. Capa do Codex: bairro alagado na Flórida, "627 MM DE CHUVA".
 
 Ordem (do mais grave ao menos grave, depois do gancho):
 1. Equador — 11 vítimas desde o fim de agosto, 48.958 atingidos, 24 rios transbordados nesta quarta (SNGR/COE via Primicias).
@@ -13,4 +13,4 @@ Ordem (do mais grave ao menos grave, depois do gancho):
 8. Grécia — Agneta: 60 carros arrastados em Rodes.
 E agora: In-fa a 145 km/h, vira para nordeste e enfraquece até sexta (NOAA); baixa ao sul das Bermudas com 50% de chance de virar tempestade em 7 dias (NHC).
 
-Fora: Venezuela (fonte única, provável reimpressão), Nepal–Tibete (agosto), Colômbia (sem vítimas confirmadas), títulos republicados da ABC, Tailândia sem número novo.
+Fora: Venezuela (fonte única, provável reimpressêo), Nepal–Tibete (agosto), Colômbia (sem vítimas confirmadas), títulos republicados da ABC, Tailândia sem número novo.

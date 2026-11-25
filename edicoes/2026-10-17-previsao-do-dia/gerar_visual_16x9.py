@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Roteiro visual VIRAL 16:9 da Previsão do Dia 17/10/2026 (refaz do Short ZqAXBCjfGtY com o mesmo avatar).
+"""Roteiro visual VIRAL 16:9 da Previsêo do Dia 17/10/2026 (refaz do Short ZqAXBCjfGtY com o mesmo avatar).
 Deixas = trechos literais da fala gravada (eventosextremospub/edicoes/2026-10-17-previsao-do-dia/falas.json).
-A fonte (canal de meteorologia) nunca é citada; números de INMET e Open-Meteo como no yt.txt da edição."""
+A fonte (canal de meteorologia) nunca é citada; números de INMET e Open-Meteo como no yt.txt da ediçêo."""
 import json
 from pathlib import Path
 
@@ -30,7 +30,7 @@ def lado(at, txt, y=0.3, cor='var(--amber)'):   # carimbo acima da caixa do avat
 
 S = {}
 S['1'] = [
-    {'type': 'capa', 'at': '@start', 'src': m('capa.png'), 'zoom': [1.0, 1.04], 'selo': 'PREVISÃO DO DIA', 'selo_at': 'sábado'},
+    {'type': 'capa', 'at': '@start', 'src': m('capa.png'), 'zoom': [1.0, 1.04], 'selo': 'PREVISêO DO DIA', 'selo_at': 'sábado'},
     foto('A segunda pode', m('geada-close.png'), titulo='**geada** na segunda', titulo_at='com geada'),
     foto('abaixo de zero', m('frio-serra.png'), titulo='**abaixo de 0 °C**', titulo_at='abaixo de zero',
          pontos=[{'at': 'Serra Catarinense', 'focus': [0.35, 0.45], 'zoom': 1.22}]),
@@ -49,7 +49,7 @@ S['3'] = [
      'pinos': [{'lon': -52, 'lat': -30, 'txt': 'PANCADAS', 'at': 'gaúcho', 'sub': 'centro-leste **gaúcho**', 'sub_at': 'gaúcho'}],
      'fonte': INMET},
     {'type': 'bignum', 'at': 'No litoral', 'de': 0, 'ate': 115, 'unid': ' cidades', 'k': 'alerta de ventos costeiros · SC e RS',
-     'hit_at': 'cidades estão em', 'src': m('vento-litoral.png'), 'fonte': INMET},
+     'hit_at': 'cidades estêo em', 'src': m('vento-litoral.png'), 'fonte': INMET},
     lado('ventos costeiros', 'VENTO', 0.3, 'var(--rose)'),
 ]
 S['4'] = [
@@ -61,14 +61,14 @@ S['4'] = [
 ]
 S['5'] = [
     {'type': 'bignum', 'at': 'No Rio de', 'de': 0, 'ate': 26, 'unid': ' mm', 'k': 'chuva prevista hoje · Rio de Janeiro',
-     'hit_at': 'milímetros de chuva', 'l': 'no **Rio de Janeiro**', 'l_at': 'a previsão', 'src': m('chuva-rio.png'), 'fonte': OM},
+     'hit_at': 'milímetros de chuva', 'l': 'no **Rio de Janeiro**', 'l_at': 'a previsêo', 'src': m('chuva-rio.png'), 'fonte': OM},
     lado('chuva hoje', 'HOJE', 0.3),
 ]
 S['6'] = [
     foto('No domingo, as', m('pancadas-cerrado.png'), titulo='**domingo**: pancadas', titulo_at='se concentram'),
     {'type': 'mapa', 'at': 'no sudeste', 'base': 'brasil-uf', 'extent': [-74, -34, -34, 6],
      'camera': [{'at': 'no sudeste', 'centro': [-54, -14], 'zoom': 1.0}],
-     'destaques': [{'nome': 'Minas Gerais', 'at': 'no sudeste'}, {'nome': 'São Paulo', 'at': 'no sudeste'},
+     'destaques': [{'nome': 'Minas Gerais', 'at': 'no sudeste'}, {'nome': 'Sêo Paulo', 'at': 'no sudeste'},
                    {'nome': 'Goiás', 'at': 'Centro-Oeste'}, {'nome': 'Mato Grosso', 'at': 'Centro-Oeste'},
                    {'nome': 'Pará', 'at': 'norte'}, {'nome': 'Amazonas', 'at': 'norte'}],
      'pinos': [{'lon': -45, 'lat': -20, 'txt': 'SUDESTE', 'at': 'no sudeste'},
@@ -104,7 +104,7 @@ S['9'] = [
 ]
 S['10'] = [
     {'type': 'cinetica', 'at': 'Quarta e quinta', 'src': m('baixa-pressao.png'),
-     'palavras': [{'t': 'NOVA BAIXA', 'at': 'nova baixa'}, {'t': 'PRESSÃO', 'at': 'pressão', 'hl': True}]},
+     'palavras': [{'t': 'NOVA BAIXA', 'at': 'nova baixa'}, {'t': 'PRESSêO', 'at': 'pressêo', 'hl': True}]},
     foto('pode trazer temporais', m('chuva-parana.png'), focus=[0.4, 0.45], zoom=[1.1, 1.22],
          titulo='**temporais** no PR e em SC', titulo_at='trazer temporais',
          pontos=[{'at': 'aos dois estados', 'focus': [0.6, 0.5], 'zoom': 1.24}]),
@@ -112,7 +112,7 @@ S['10'] = [
     {'type': 'bignum', 'at': 'Na sexta', 'de': 0, 'ate': 53, 'unid': ' mm', 'k': 'capitais do Sul · sexta',
      'hit_at': 'cinquenta e três', 'l': 'nas **capitais do Sul**', 'l_at': 'somam', 'src': m('baixa-pressao.png'), 'fonte': OM},
     lado('capitais do sul', 'SEXTA', 0.3),
-    lado('previstos', 'PREVISÃO', 0.46),
+    lado('previstos', 'PREVISêO', 0.46),
 ]
 S['11'] = [
     {'type': 'rosto', 'at': 'De onde você', 'txt': 'de onde você **assiste**?', 'txt_at': 'está assistindo'},

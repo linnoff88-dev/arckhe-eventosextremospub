@@ -1,13 +1,13 @@
 [
  {
   "id": "f1",
-  "fala": "Mil duzentas e setenta e três cidades em alerta de tempestade hoje, da Bahia a Goiás. É a previsão desta segunda, nove de novembro.",
-  "legenda": "1.273 cidades em alerta de tempestade hoje, da Bahia a Goiás. É a previsão desta segunda, 9 de novembro."
+  "fala": "Mil duzentas e setenta e três cidades em alerta de tempestade hoje, da Bahia a Goiás. É a previsêo desta segunda, nove de novembro.",
+  "legenda": "1.273 cidades em alerta de tempestade hoje, da Bahia a Goiás. É a previsêo desta segunda, 9 de novembro."
  },
  {
   "id": "f2",
-  "fala": "Ar seco segura o tempo no Sul e em São Paulo. Mas no Centro-Oeste e no Sudeste, o calor arma pancadas com trovoada.",
-  "legenda": "Ar seco segura o tempo no Sul e em São Paulo. Mas no Centro-Oeste e no Sudeste, o calor arma pancadas com trovoada."
+  "fala": "Ar seco segura o tempo no Sul e em Sêo Paulo. Mas no Centro-Oeste e no Sudeste, o calor arma pancadas com trovoada.",
+  "legenda": "Ar seco segura o tempo no Sul e em Sêo Paulo. Mas no Centro-Oeste e no Sudeste, o calor arma pancadas com trovoada."
  },
  {
   "id": "f3",
@@ -21,13 +21,13 @@
  },
  {
   "id": "f5",
-  "fala": "Em sete dias, a previsão soma noventa e dois milímetros em Palmas e passa de setenta em Goiânia e Brasília.",
-  "legenda": "Em 7 dias, a previsão soma 92 milímetros em Palmas e passa de 70 em Goiânia e Brasília."
+  "fala": "Em sete dias, a previsêo soma noventa e dois milímetros em Palmas e passa de setenta em Goiânia e Brasília.",
+  "legenda": "Em 7 dias, a previsêo soma 92 milímetros em Palmas e passa de 70 em Goiânia e Brasília."
  },
  {
   "id": "f6",
-  "fala": "Amanhã, o alerta de tempestade segue para seiscentas e cinquenta e quatro cidades, de Goiás ao Piauí.",
-  "legenda": "Amanhã, o alerta de tempestade segue para 654 cidades, de Goiás ao Piauí."
+  "fala": "Amanhê, o alerta de tempestade segue para seiscentas e cinquenta e quatro cidades, de Goiás ao Piauí.",
+  "legenda": "Amanhê, o alerta de tempestade segue para 654 cidades, de Goiás ao Piauí."
  },
  {
   "id": "f7",
@@ -41,8 +41,8 @@
  },
  {
   "id": "f9",
-  "fala": "Atenção depois do dia dezenove: a chuva pode voltar ao Sul com cem a cento e cinquenta milímetros, sobre solo encharcado e rios cheios.",
-  "legenda": "Atenção depois do dia 19: a chuva pode voltar ao Sul com 100 a 150 milímetros, sobre solo encharcado e rios cheios."
+  "fala": "Atençêo depois do dia dezenove: a chuva pode voltar ao Sul com cem a cento e cinquenta milímetros, sobre solo encharcado e rios cheios.",
+  "legenda": "Atençêo depois do dia 19: a chuva pode voltar ao Sul com 100 a 150 milímetros, sobre solo encharcado e rios cheios."
  },
  {
   "id": "f10",

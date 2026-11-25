@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Dezoito de outubro de dois mil e vinte e seis. Super tufão Champi em Guam, alerta vermelho de chuva na Espanha e setenta e uma vítimas na Tailândia.",
+  "fala": "Dezoito de outubro de dois mil e vinte e seis. Super tufêo Champi em Guam, alerta vermelho de chuva na Espanha e setenta e uma vítimas na Tailândia.",
   "ini": 0.0,
   "fim": 11.245,
   "palavras": [
@@ -36,7 +36,7 @@
     "f": 3.6
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 3.6,
     "f": 4.22
    },
@@ -46,7 +46,7 @@
     "f": 4.76
    },
    {
-    "w": "-Inguã,",
+    "w": "-Inguê,",
     "t": 4.76,
     "f": 5.14
    },
@@ -320,7 +320,7 @@
  },
  {
   "id": "f4",
-  "fala": "Na Espanha, a tempestade Adam deixou uma vítima perto de Barcelona no sábado. Neste domingo, Valência, Alicante e Ibiza estão em alerta vermelho.",
+  "fala": "Na Espanha, a tempestade Adam deixou uma vítima perto de Barcelona no sábado. Neste domingo, Valência, Alicante e Ibiza estêo em alerta vermelho.",
   "ini": 27.88,
   "fim": 38.796,
   "palavras": [
@@ -420,7 +420,7 @@
     "f": 36.74
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 36.74,
     "f": 37.1
    },
@@ -443,7 +443,7 @@
  },
  {
   "id": "f5",
-  "fala": "O Champi passou ao sul de Guam neste fim de semana e virou super tufão: duzentos e quarenta quilômetros por hora. Os Estados Unidos decretaram emergência.",
+  "fala": "O Champi passou ao sul de Guam neste fim de semana e virou super tufêo: duzentos e quarenta quilômetros por hora. Os Estados Unidos decretaram emergência.",
   "ini": 38.796,
   "fim": 49.955,
   "palavras": [
@@ -513,7 +513,7 @@
     "f": 42.156
    },
    {
-    "w": "supertufão,",
+    "w": "supertufêo,",
     "t": 42.156,
     "f": 42.976
    },
@@ -566,7 +566,7 @@
  },
  {
   "id": "f6",
-  "fala": "No México, o furacão Trudy, categoria dois, castigou a costa de Colima e Jalisco neste domingo e agora se afasta.",
+  "fala": "No México, o furacêo Trudy, categoria dois, castigou a costa de Colima e Jalisco neste domingo e agora se afasta.",
   "ini": 49.955,
   "fim": 57.543,
   "palavras": [
@@ -586,7 +586,7 @@
     "f": 51.035
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 51.035,
     "f": 51.535
    },
@@ -1008,7 +1008,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 87.418,
   "fim": 91.615,
   "palavras": [
@@ -1023,7 +1023,7 @@
     "f": 87.678
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 87.678,
     "f": 88.258
    },

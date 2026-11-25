@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Um terremoto de magnitude sete vírgula sete. Um furacão que deixou novecentas mil casas sem luz. E uma enchente que já atingiu mais de três milhões de pessoas. Tudo isso numa semana só. Neste vídeo eu junto, no mapa, o que de mais grave aconteceu no mundo entre seis e treze de outubro, do pior para o menos pior.",
+  "fala": "Um terremoto de magnitude sete vírgula sete. Um furacêo que deixou novecentas mil casas sem luz. E uma enchente que já atingiu mais de três milhões de pessoas. Tudo isso numa semana só. Neste vídeo eu junto, no mapa, o que de mais grave aconteceu no mundo entre seis e treze de outubro, do pior para o menos pior.",
   "ini": 0.0,
   "fim": 21.296,
   "palavras": [
@@ -41,7 +41,7 @@
     "f": 3.3
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 3.3,
     "f": 3.88
    },
@@ -299,7 +299,7 @@
  },
  {
   "id": "f2",
-  "fala": "Primeiro lugar: a Tailândia. A enchente começou em dezesseis de setembro e seguiu nesta semana. O governo conta quarenta e quatro mortos; a agência AFP já fala em sessenta. São mais de três milhões de pessoas atingidas, em vinte e uma províncias e em Bangkok.",
+  "fala": "Primeiro lugar: a Tailândia. A enchente começou em dezesseis de setembro e seguiu nesta semana. O governo conta quarenta e quatro mortos; a agência AFP já fala em sessenta. Sêo mais de três milhões de pessoas atingidas, em vinte e uma províncias e em Bangkok.",
   "ini": 21.296,
   "fim": 38.821,
   "palavras": [
@@ -439,7 +439,7 @@
     "f": 32.396
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 32.736,
     "f": 33.336
    },
@@ -512,7 +512,7 @@
  },
  {
   "id": "f3",
-  "fala": "Segundo: o furacão Isaias. Na noite de nove de outubro ele entrou na Flórida, perto de Destin, com rajadas de cento e oitenta e oito quilômetros por hora. Foi o primeiro furacão a tocar os Estados Unidos em dois anos. Quatro mortos, na Flórida e no Alabama, e cerca de novecentos mil clientes sem luz.",
+  "fala": "Segundo: o furacêo Isaias. Na noite de nove de outubro ele entrou na Flórida, perto de Destin, com rajadas de cento e oitenta e oito quilômetros por hora. Foi o primeiro furacêo a tocar os Estados Unidos em dois anos. Quatro mortos, na Flórida e no Alabama, e cerca de novecentos mil clientes sem luz.",
   "ini": 38.821,
   "fim": 61.189,
   "palavras": [
@@ -527,7 +527,7 @@
     "f": 39.601
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 39.601,
     "f": 40.161
    },
@@ -652,7 +652,7 @@
     "f": 51.281
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 51.281,
     "f": 51.901
    },
@@ -1191,7 +1191,7 @@
  },
  {
   "id": "f6",
-  "fala": "Quinto: no Pacífico do México, o furacão Simon chegou à categoria quatro, com ventos de duzentos e vinte quilômetros por hora, e passou colado à costa de Jalisco. Aeroporto de Puerto Vallarta fechado, aulas suspensas e milhares de pessoas retiradas. Desta vez os danos foram menores, sem mortes confirmadas.",
+  "fala": "Quinto: no Pacífico do México, o furacêo Simon chegou à categoria quatro, com ventos de duzentos e vinte quilômetros por hora, e passou colado à costa de Jalisco. Aeroporto de Puerto Vallarta fechado, aulas suspensas e milhares de pessoas retiradas. Desta vez os danos foram menores, sem mortes confirmadas.",
   "ini": 101.803,
   "fim": 122.994,
   "palavras": [
@@ -1226,7 +1226,7 @@
     "f": 103.903
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 103.903,
     "f": 104.343
    },
@@ -1945,7 +1945,7 @@
  },
  {
   "id": "f9",
-  "fala": "Por que isso importa? Para cada grau a mais, o ar segura uns sete por cento mais água. Então a chuva vem mais forte, e o mar quente faz o furacão crescer mais rápido. O terremoto não tem nada a ver com o clima, mas mostra a mesma coisa: quem recebe o alerta antes, se protege.",
+  "fala": "Por que isso importa? Para cada grau a mais, o ar segura uns sete por cento mais água. Entêo a chuva vem mais forte, e o mar quente faz o furacêo crescer mais rápido. O terremoto nêo tem nada a ver com o clima, mas mostra a mesma coisa: quem recebe o alerta antes, se protege.",
   "ini": 160.842,
   "fim": 180.033,
   "palavras": [
@@ -2035,7 +2035,7 @@
     "f": 166.722
    },
    {
-    "w": "Então",
+    "w": "Entêo",
     "t": 167.022,
     "f": 167.602
    },
@@ -2095,7 +2095,7 @@
     "f": 170.822
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 170.822,
     "f": 171.222
    },
@@ -2125,7 +2125,7 @@
     "f": 173.382
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 173.382,
     "f": 173.522
    },

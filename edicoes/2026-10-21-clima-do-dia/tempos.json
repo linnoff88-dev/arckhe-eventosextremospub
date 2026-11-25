@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Quarta-feira, vinte e um de outubro. Já caiu granizo nesta manhã no Rio Grande do Sul, e o calor pode chegar a quarenta graus no centro do país.",
+  "fala": "Quarta-feira, vinte e um de outubro. Já caiu granizo nesta manhê no Rio Grande do Sul, e o calor pode chegar a quarenta graus no centro do país.",
   "ini": 0.0,
   "fim": 10.087,
   "palavras": [
@@ -51,7 +51,7 @@
     "f": 4.2
    },
    {
-    "w": "manhã",
+    "w": "manhê",
     "t": 4.2,
     "f": 4.62
    },
@@ -777,7 +777,7 @@
  },
  {
   "id": "f8",
-  "fala": "Em sete dias, Curitiba deve somar cem milímetros de chuva, e São Paulo, noventa e dois milímetros.",
+  "fala": "Em sete dias, Curitiba deve somar cem milímetros de chuva, e Sêo Paulo, noventa e dois milímetros.",
   "ini": 58.611,
   "fim": 65.449,
   "palavras": [
@@ -837,7 +837,7 @@
     "f": 62.691
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 62.691,
     "f": 62.991
    },
@@ -860,7 +860,7 @@
  },
  {
   "id": "f9",
-  "fala": "No domingo, dia de eleição, o Sul e São Paulo ficam mais instáveis, com chuva forte no Paraná.",
+  "fala": "No domingo, dia de eleiçêo, o Sul e Sêo Paulo ficam mais instáveis, com chuva forte no Paraná.",
   "ini": 65.449,
   "fim": 71.941,
   "palavras": [
@@ -885,7 +885,7 @@
     "f": 66.629
    },
    {
-    "w": "eleição,",
+    "w": "eleiçêo,",
     "t": 66.629,
     "f": 67.109
    },
@@ -905,7 +905,7 @@
     "f": 68.049
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 68.049,
     "f": 68.209
    },

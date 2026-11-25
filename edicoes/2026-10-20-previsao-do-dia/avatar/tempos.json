@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, terça-feira, vinte de outubro. O Paraná pode passar de trezentos milímetros de chuva até domingo.",
+  "fala": "Previsêo do dia, terça-feira, vinte de outubro. O Paraná pode passar de trezentos milímetros de chuva até domingo.",
   "ini": 0.0,
   "fim": 5.89,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.46
    },
@@ -104,7 +104,7 @@
  },
  {
   "id": "f2",
-  "fala": "O motivo: hoje uma alta pressão segura as nuvens. Na quarta, uma baixa pressão se aprofunda e puxa umidade da Amazônia.",
+  "fala": "O motivo: hoje uma alta pressêo segura as nuvens. Na quarta, uma baixa pressêo se aprofunda e puxa umidade da Amazônia.",
   "ini": 5.89,
   "fim": 12.79,
   "palavras": [
@@ -134,7 +134,7 @@
     "f": 7.48
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 7.48,
     "f": 7.84
    },
@@ -174,7 +174,7 @@
     "f": 10.26
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 10.26,
     "f": 10.58
    },
@@ -875,7 +875,7 @@
  },
  {
   "id": "f9",
-  "fala": "Risco de alagamento, enxurrada e deslizamento. Os rios Iguaçu e Paraná, que já tiveram enchente, pedem atenção.",
+  "fala": "Risco de alagamento, enxurrada e deslizamento. Os rios Iguaçu e Paraná, que já tiveram enchente, pedem atençêo.",
   "ini": 54.29,
   "fim": 60.67,
   "palavras": [
@@ -960,7 +960,7 @@
     "f": 60.42
    },
    {
-    "w": "atenção",
+    "w": "atençêo",
     "t": 60.42,
     "f": 60.62
    }
@@ -968,7 +968,7 @@
  },
  {
   "id": "f10",
-  "fala": "Em Curitiba, a previsão é de quarenta e oito milímetros no sábado. No domingo, a chuva deve perder força à tarde.",
+  "fala": "Em Curitiba, a previsêo é de quarenta e oito milímetros no sábado. No domingo, a chuva deve perder força à tarde.",
   "ini": 60.67,
   "fim": 67.91,
   "palavras": [
@@ -988,7 +988,7 @@
     "f": 62.0
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 62.0,
     "f": 62.42
    },

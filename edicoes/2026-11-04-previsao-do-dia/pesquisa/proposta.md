@@ -1,9 +1,9 @@
-# Pauta · Previsão do Dia 04/11/2026
+# Pauta · Previsêo do Dia 04/11/2026
 
 0. Capa Codex: "AVISO VERMELHO NO SUL · RAJADAS ACIMA DE 100 KM/H".
 1. f1 gancho: data + aviso vermelho no Sul + rajadas > 100 km/h (pino Sul, estados RS/SC/PR em vermelho).
-2. f2 sistema: baixa pressão → frente fria à noite; complexo de tempestades sobre o RS (IR GOES-19 24 h).
-3. f3 hoje RS/SC: temporais, vendaval, chuva forte, piores à tarde e à noite (foto de vendaval do Codex, "ilustração").
+2. f2 sistema: baixa pressêo → frente fria à noite; complexo de tempestades sobre o RS (IR GOES-19 24 h).
+3. f3 hoje RS/SC: temporais, vendaval, chuva forte, piores à tarde e à noite (foto de vendaval do Codex, "ilustraçêo").
 4. f4 aviso vermelho INMET: 705 cidades (RS 332, SC todas as 295) → total 2.026 cidades em aviso de tempestade no país.
 5. f5 quinta madrugada: frente avança, chuva no PR, rajadas > 100 km/h.
 6. f6 volumes: > 100 mm no oeste do Sul, até 200 mm em alguns modelos (colunas 3D, câmera inclinada girando).

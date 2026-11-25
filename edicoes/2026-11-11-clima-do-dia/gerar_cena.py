@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 11/11/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 11/11/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md: granizo ontem no Crato, núcleos de trovoada no Centro-Oeste,
-rio alto em Blumenau, nordestão no litoral do Sul, frio na serra, chuva ganhando força no Nordeste no fim de semana,
-chuva acima da média no centro-sul até 21/11), dos avisos do INMET de hoje e de amanhã (tempestade: 1487 cidades hoje,
-2084 amanhã), do timelapse do GOES-19 (NASA GIBS) e da chuva prevista de 11 a 21/11 na grade do Brasil (Open-Meteo,
+rio alto em Blumenau, nordestêo no litoral do Sul, frio na serra, chuva ganhando força no Nordeste no fim de semana,
+chuva acima da média no centro-sul até 21/11), dos avisos do INMET de hoje e de amanhê (tempestade: 1487 cidades hoje,
+2084 amanhê), do timelapse do GOES-19 (NASA GIBS) e da chuva prevista de 11 a 21/11 na grade do Brasil (Open-Meteo,
 om/prev15_grade.json, gravado por coleta/previsao15d.py --dia 2026-11-10).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "ALERTA DE / TEMPESTADE / HOJE / 1.487 CIDADES"), data grande,
-foto do granizo (Codex, ilustração) na palavra "granizo", Brasil com os estados do aviso de tempestade (contador 1487),
+foto do granizo (Codex, ilustraçêo) na palavra "granizo", Brasil com os estados do aviso de tempestade (contador 1487),
 IR do GOES-19 no Centro-Oeste (Brasília, Goiânia, Cuiabá), Goiás 246 → total 1487, Nordeste (Crato, Fortaleza),
-Blumenau e litoral do Sul inclinados (vento 40–60 km/h), capitais (27 °C SP, 29 °C POA), aviso de amanhã (2084),
-serra catarinense (São Joaquim < 10 °C, 5–8 °C na sexta), colunas 3D da chuva prevista até 21/11 girando no Nordeste
+Blumenau e litoral do Sul inclinados (vento 40–60 km/h), capitais (27 °C SP, 29 °C POA), aviso de amanhê (2084),
+serra catarinense (Sêo Joaquim < 10 °C, 5–8 °C na sexta), colunas 3D da chuva prevista até 21/11 girando no Nordeste
 e depois no centro-sul (Vale do Itajaí).
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
@@ -61,7 +61,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -69,14 +69,14 @@ fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 LAR, AMA, VERM, AZUL, FRIO = [255, 140, 26], [250, 204, 21], [255, 42, 31], [60, 150, 255], [150, 210, 255]
 
-# ---------------------------------------------------------------- avisos do INMET (hoje 11/11 e amanhã 12/11)
+# ---------------------------------------------------------------- avisos do INMET (hoje 11/11 e amanhê 12/11)
 AV = json.loads((B / "inmet_avisos_ativos.json").read_text())
 aviso = {a["id"]: a for g in ("hoje", "futuro") for a in AV.get(g, [])}
 geo = lambda i: set(aviso[i]["geocodes"].split(","))
 for i, d in ((56376, "2026-11-11"), (56378, "2026-11-11"), (56381, "2026-11-12")):
     assert aviso[i]["descricao"] == "Tempestade" and aviso[i]["inicio"].startswith(d), i
-TEMP = geo(56376) | geo(56378)     # tempestade hoje: 1487 cidades (união dos dois avisos)
-AMANHA = geo(56381)                # tempestade amanhã: 2084 cidades
+TEMP = geo(56376) | geo(56378)     # tempestade hoje: 1487 cidades (uniêo dos dois avisos)
+AMANHA = geo(56381)                # tempestade amanhê: 2084 cidades
 assert (len(TEMP), len(AMANHA)) == (1487, 2084), (len(TEMP), len(AMANHA))   # as falas f1 e f7 dizem 1487 e 2084
 UFCOD = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE", "24": "RN",
          "25": "PB", "26": "PE", "27": "AL", "28": "SE", "29": "BA", "31": "MG", "32": "ES", "33": "RJ", "35": "SP", "41": "PR", "42": "SC",
@@ -84,7 +84,7 @@ UFCOD = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP",
 UF_H = Counter(UFCOD[c[:2]] for c in TEMP)
 UF_A = Counter(UFCOD[c[:2]] for c in AMANHA)
 assert (UF_H["GO"], UF_H["SC"], UF_H["PR"]) == (246, 257, 256), UF_H     # f3: "Goiás tem 246 cidades em alerta"
-assert (UF_A["SP"], UF_A["MG"]) == (644, 553), UF_A                       # f7: "mais em São Paulo e Minas"
+assert (UF_A["SP"], UF_A["MG"]) == (644, 553), UF_A                       # f7: "mais em Sêo Paulo e Minas"
 HOJE_UF = [u for u, k in UF_H.items() if k >= 25]     # SC PR GO SP MT TO MS MG PA MA RS
 AMANHA_UF = [u for u, k in UF_A.items() if k >= 25]   # SP MG PR GO MT TO MS RJ
 
@@ -93,11 +93,11 @@ BR = {"lon": -53.0, "lat": -14.0, "zoom": 3.75}
 BRL = {"lon": -52.0, "lat": -16.0, "zoom": 3.65}       # f1: Brasil com os estados do aviso de tempestade
 CO = {"lon": -51.5, "lat": -15.5, "zoom": 4.7}         # f2: núcleos de trovoada (Brasília, Goiânia, Cuiabá) + IR
 CS = {"lon": -50.5, "lat": -21.5, "zoom": 4.3}         # f3: Goiás → Santa Catarina e Paraná
-NE = {"lon": -39.5, "lat": -6.0, "zoom": 5.3}          # f4: Crato, Fortaleza e o sertão
+NE = {"lon": -39.5, "lat": -6.0, "zoom": 5.3}          # f4: Crato, Fortaleza e o sertêo
 SC = {"lon": -49.0, "lat": -27.6, "zoom": 6.1}         # f5: Blumenau e o litoral (inclinada)
-SSE = {"lon": -48.5, "lat": -26.5, "zoom": 4.9}        # f6: São Paulo e Porto Alegre
-SE = {"lon": -47.5, "lat": -20.5, "zoom": 4.5}         # f7: aviso de amanhã (SP, MG)
-SERRA = {"lon": -49.9, "lat": -28.3, "zoom": 6.3}      # f8: São Joaquim
+SSE = {"lon": -48.5, "lat": -26.5, "zoom": 4.9}        # f6: Sêo Paulo e Porto Alegre
+SE = {"lon": -47.5, "lat": -20.5, "zoom": 4.5}         # f7: aviso de amanhê (SP, MG)
+SERRA = {"lon": -49.9, "lat": -28.3, "zoom": 6.3}      # f8: Sêo Joaquim
 NEC = {"lon": -42.0, "lat": -12.5, "zoom": 4.6}        # f9: colunas no Nordeste (MA, PI, PE, BA)
 CSC = {"lon": -51.0, "lat": -21.5, "zoom": 4.3}        # f10: colunas no centro-sul
 K = lambda t, r, pitch=0, bearing=0: {"t": t, **r, "pitch": pitch, "bearing": bearing}
@@ -159,7 +159,7 @@ VSC = VUF("SC")
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa e granizo
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/granizo.png", "ini": GRA, "fim": HOJE, "fade": .25, "zoom": .05, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": GRA, "fim": HOJE, "fade": .25, "zoom": .05, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- estados
 estados = [
@@ -188,16 +188,16 @@ pinos = [
     {"nome": "Fortaleza", "sub": "pancadas hoje", "lon": -38.54, "lat": -3.73, "ini": em("f4", "Fortaleza"), "fim": ini("f5"), "h": 200},
     {"nome": "Blumenau", "sub": "o rio ainda está alto", "lon": -49.07, "lat": -26.92, "ini": em("f5", "Blumenau"), "fim": ini("f6"), "h": 200},
     {"nome": "Litoral do Sul", "sub": "vento nordeste 40–60 km/h", "lon": -48.6, "lat": -28.4, "ini": em("f5", "litoral"), "fim": ini("f6"), "h": 140},
-    {"nome": "São Paulo", "sub": "27 °C hoje", "lon": -46.63, "lat": -23.55, "ini": em("f6", "Paulo"), "fim": ini("f7"), "h": 200},
+    {"nome": "Sêo Paulo", "sub": "27 °C hoje", "lon": -46.63, "lat": -23.55, "ini": em("f6", "Paulo"), "fim": ini("f7"), "h": 200},
     {"nome": "Porto Alegre", "sub": "29 °C hoje", "lon": -51.23, "lat": -30.03, "ini": em("f6", "Porto"), "fim": ini("f7"), "h": 160},
-    {"nome": "São Paulo", "sub": f"{UF_A['SP']} cidades em alerta amanhã", "lon": -48.5, "lat": -22.3, "ini": em("f7", "Paulo"), "fim": ini("f8"), "h": 180},
-    {"nome": "Minas Gerais", "sub": f"{UF_A['MG']} cidades em alerta amanhã", "lon": -44.5, "lat": -18.5, "ini": em("f7", "Minas"), "fim": ini("f8"), "h": 220},
-    {"nome": "São Joaquim (SC)", "sub": "mínima abaixo de 10 °C", "lon": -49.93, "lat": -28.29, "ini": em("f8", "Joaquim"), "fim": ini("f9"), "h": 200},
+    {"nome": "Sêo Paulo", "sub": f"{UF_A['SP']} cidades em alerta amanhê", "lon": -48.5, "lat": -22.3, "ini": em("f7", "Paulo"), "fim": ini("f8"), "h": 180},
+    {"nome": "Minas Gerais", "sub": f"{UF_A['MG']} cidades em alerta amanhê", "lon": -44.5, "lat": -18.5, "ini": em("f7", "Minas"), "fim": ini("f8"), "h": 220},
+    {"nome": "Sêo Joaquim (SC)", "sub": "mínima abaixo de 10 °C", "lon": -49.93, "lat": -28.29, "ini": em("f8", "Joaquim"), "fim": ini("f9"), "h": 200},
     {"nome": f"{NE_TOP[1]} mm até 21/11", "sub": f"soma prevista ({NE_TOP[0]['uf']}) · Open-Meteo", "lon": NE_TOP[0]["p"][0], "lat": NE_TOP[0]["p"][1],
      "ini": em("f9", "Nordeste"), "fim": ini("f10"), "h": 260},
     {"nome": f"{VTOPO} mm até 21/11", "sub": f"maior soma prevista ({TOPO['uf']}) · Open-Meteo", "lon": TOPO["p"][0], "lat": TOPO["p"][1],
      "ini": em("f10", "centro-sul"), "fim": ini("f11"), "h": 150},
-    {"nome": "Vale do Itajaí", "sub": "atenção domingo e segunda", "lon": -49.07, "lat": -26.92, "ini": em("f10", "Itajaí"), "fim": ini("f11"), "h": 200},
+    {"nome": "Vale do Itajaí", "sub": "atençêo domingo e segunda", "lon": -49.07, "lat": -26.92, "ini": em("f10", "Itajaí"), "fim": ini("f11"), "h": 200},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -227,29 +227,29 @@ paineis = [
      "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "NORDESTE · HOJE",
      "itens": [{"t": em("f4", "Crato"), "txt": "⛈️ do Crato a Fortaleza"},
-               {"t": em("f4", "sertão"), "txt": "🌵 pancadas no sertão"},
+               {"t": em("f4", "sertêo"), "txt": "🌵 pancadas no sertêo"},
                {"t": em("f4", "passa"), "txt": "⚠️ chuva acima do previsto"}],
      "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "SUL · RIO ALTO E VENTO",
      "contador": conta(60, "f5", "60", "#ff8c1a", "KM/H NO LITORAL", de=40, lead=.8),
      "l": "Blumenau: o rio ainda está alto", "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "MÁXIMAS DE HOJE",
-     "itens": [{"t": em("f6", "27"), "txt": "🌤️ São Paulo 27 °C"},
+     "itens": [{"t": em("f6", "27"), "txt": "🌤️ Sêo Paulo 27 °C"},
                {"t": em("f6", "29"), "txt": "🌤️ Porto Alegre 29 °C"}],
      "l": "Rio 28 · BH 25 · Curitiba 26 · Floripa 24", "borda": "rgba(250,204,21,.8)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "INMET · TEMPESTADE AMANHÃ",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "INMET · TEMPESTADE AMANHê",
      "contador": conta(len(AMANHA), "f7", "2084", "#ff2a1f", "CIDADES · 12/11"),
      "l": f"SP {UF_A['SP']} · MG {UF_A['MG']} · PR {UF_A['PR']} · GO {UF_A['GO']}", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "FRIO NA SERRA",
-     "itens": [{"t": em("f8", "Joaquim"), "txt": "❄️ São Joaquim abaixo de 10 °C"},
+     "itens": [{"t": em("f8", "Joaquim"), "txt": "❄️ Sêo Joaquim abaixo de 10 °C"},
                {"t": em("f8", "sexta"), "txt": "🥶 sexta: de 5 a 8 °C na serra"}],
-     "l": "previsão", "borda": "rgba(150,210,255,.8)"},
+     "l": "previsêo", "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "FIM DE SEMANA · NORDESTE",
-     "itens": [{"t": em("f9", "Maranhão"), "txt": "🌧️ Maranhão e Piauí"},
-               {"t": em("f9", "Pernambuco"), "txt": "🌧️ sertão de Pernambuco"},
+     "itens": [{"t": em("f9", "Maranhêo"), "txt": "🌧️ Maranhêo e Piauí"},
+               {"t": em("f9", "Pernambuco"), "txt": "🌧️ sertêo de Pernambuco"},
                {"t": em("f9", "Bahia"), "txt": "🌧️ Bahia"}],
      "l": "colunas: chuva prevista somada até 21/11", "borda": "rgba(60,150,255,.8)"},
-    {"ini": ini("f10"), "fim": ini("f11"), "k": "ATÉ 21/11 (PREVISÃO)",
+    {"ini": ini("f10"), "fim": ini("f11"), "k": "ATÉ 21/11 (PREVISêO)",
      "itens": [{"t": em("f10", "acima"), "txt": "🌧️ chuva acima da média no centro-sul"},
                {"t": em("f10", "Itajaí"), "txt": "⚠️ Vale do Itajaí: domingo e segunda"}],
      "l": f"Open-Meteo: até {VTOPO} mm em {TOPO['uf']} · {VSC} mm em SC", "borda": "rgba(60,150,255,.8)"},
@@ -270,13 +270,13 @@ cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": HOJE, "html": f"<b>{MET}</b> · foto do granizo: ilustração"},
+    {"ini": CAPA, "fim": HOJE, "html": f"<b>{MET}</b> · foto do granizo: ilustraçêo"},
     {"ini": HOJE, "fim": ini("f2"), "html": f"<b>INMET</b>, avisos de tempestade de 11/11 · <b>{MET}</b>"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": f"<b>{MET}</b> · satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE}"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INMET</b>, avisos de tempestade de 11/11"},
     {"ini": ini("f4"), "fim": ini("f7"), "html": f"<b>{MET}</b>"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>INMET</b>, aviso de tempestade de 12/11"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · previsão"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · previsêo"},
     {"ini": ini("f9"), "fim": ini("f11"), "html": f"<b>{MET}</b> · <b>Open-Meteo</b>, chuva prevista somada de 11 a 21/11"},
     {"ini": ini("f11"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
@@ -312,6 +312,6 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
-      f"INMET tempestade hoje {len(TEMP)} (GO {UF_H['GO']}) · amanhã {len(AMANHA)} · colunas {len(col)} (topo {VTOPO} mm em {TOPO['uf']}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+      f"INMET tempestade hoje {len(TEMP)} (GO {UF_H['GO']}) · amanhê {len(AMANHA)} · colunas {len(col)} (topo {VTOPO} mm em {TOPO['uf']}) · "
       f"NE {NE_TOP[1]} mm ({NE_TOP[0]['uf']}) · SC {VSC} mm")

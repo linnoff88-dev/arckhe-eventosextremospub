@@ -1,13 +1,13 @@
 # Boletim de meteorologia · 27/10/2026 (terça)
 
-Fonte: fonte/transcript.txt (2303 palavras, sem data dita; "geada hoje", "de hoje até o dia 1º" batem com 27/10). Tempos aproximados pela posição no texto e pelas telas (fonte/telas/tempos.txt).
+Fonte: fonte/transcript.txt (2303 palavras, sem data dita; "geada hoje", "de hoje até o dia 1º" batem com 27/10). Tempos aproximados pela posiçêo no texto e pelas telas (fonte/telas/tempos.txt).
 
 ## O sistema que manda
 - ~00:35–02:00 El Niño: Niño 3.4 com quase 3 (2,9 °C acima da média) na superfície; nas boias passa de 3,2–3,3. "O mais forte já registrado de 1950 até hoje". Já é super El Niño.
 - ~02:00 Trimestral: já está em 2,2 (3º mais forte); em ASO deve vir 2,6–2,7 e igualar/passar 2015 (o mais forte); 1997 2,4; 1983 2,1.
 - ~03:00 SOI bem negativo, cerca de −18,6: acoplado com a atmosfera.
 - ~03:30 Área imensa de água quente: mais de 20 milhões de km², de meio a 1 grau acima da média, há quase 6 meses (desde o fim de maio). Atlântico também quente.
-- ~04:30 Água fria perto do Sul (mancha fria no mar) é que deixa o inverno e a primavera mais frios no Sul — não o El Niño. A anomalia real do GHRSST (25/10) mostra a mancha fria perto da Bacia do Prata.
+- ~04:30 Água fria perto do Sul (mancha fria no mar) é que deixa o inverno e a primavera mais frios no Sul — nêo o El Niño. A anomalia real do GHRSST (25/10) mostra a mancha fria perto da Bacia do Prata.
 - El Niño dura até metade / julho do ano que vem; receio do repique entre março e junho de 2027.
 - Niño 1+2 com 4,5 a 5; Niño 3 com 3,7.
 
@@ -16,7 +16,7 @@ Fonte: fonte/transcript.txt (2303 palavras, sem data dita; "geada hoje", "de hoj
 - ~07:00 Semana: até 1/11 frio; centro-sul abaixo do normal até 25/11 (meio a 1,5 grau abaixo); sem onda de calor prolongada em novembro entre MS, SP e o Sul.
 - ~09:00 Sul: abaixo da média até 10 de dezembro (talvez algum calorzinho no meio de novembro).
 - ~10:00 Risco de geada entre Guarapuava e Palmas, faixa da serra de SC, topo (norte) do RS e talvez Campanha.
-- Falta de sol, nebulosidade e chuva frequente atrapalham as culturas de verão (horta, abóbora, melancia).
+- Falta de sol, nebulosidade e chuva frequente atrapalham as culturas de verêo (horta, abóbora, melancia).
 
 ## Nordeste
 - ~11:00 Temperatura acima da média o período todo; chove menos, mais quente.

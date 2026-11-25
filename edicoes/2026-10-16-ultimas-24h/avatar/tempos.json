@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Sexta-feira, dezesseis de outubro. A enxurrada arrastou vinte e nove carros em São Paulo. Angra dos Reis, noventa e dois milímetros.",
+  "fala": "Sexta-feira, dezesseis de outubro. A enxurrada arrastou vinte e nove carros em Sêo Paulo. Angra dos Reis, noventa e dois milímetros.",
   "ini": 0.0,
   "fim": 6.77,
   "palavras": [
@@ -61,7 +61,7 @@
     "f": 3.94
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 3.94,
     "f": 4.06
    },
@@ -504,7 +504,7 @@
  },
  {
   "id": "f7",
-  "fala": "E hoje? Alerta laranja de tempestade em quinhentas e sessenta e três cidades, vento até cem quilômetros por hora. Amanhã, vento forte no litoral do Sul.",
+  "fala": "E hoje? Alerta laranja de tempestade em quinhentas e sessenta e três cidades, vento até cem quilômetros por hora. Amanhê, vento forte no litoral do Sul.",
   "ini": 34.47,
   "fim": 43.19,
   "palavras": [
@@ -584,7 +584,7 @@
     "f": 40.28
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 40.58,
     "f": 41.22
    },
@@ -765,7 +765,7 @@
  },
  {
   "id": "f9",
-  "fala": "Volumes somados: os pluviômetros de São Paulo juntaram mais de sete mil e quatrocentos milímetros em um dia. No Brasil, mais de vinte mil. Em sete dias, as capitais devem somar setecentos e oitenta e oito milímetros de chuva.",
+  "fala": "Volumes somados: os pluviômetros de Sêo Paulo juntaram mais de sete mil e quatrocentos milímetros em um dia. No Brasil, mais de vinte mil. Em sete dias, as capitais devem somar setecentos e oitenta e oito milímetros de chuva.",
   "ini": 52.95,
   "fim": 66.93,
   "palavras": [
@@ -795,7 +795,7 @@
     "f": 55.48
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 55.48,
     "f": 55.58
    },
@@ -938,7 +938,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 66.93,
   "fim": 69.39,
   "palavras": [
@@ -953,7 +953,7 @@
     "f": 67.36
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 67.36,
     "f": 67.76
    },

@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Atenção, oeste de Santa Catarina: até duzentos e trinta e nove milímetros previstos de amanhã até terça. Se prepare. Alerta da semana, terça, dezessete de novembro.",
+  "fala": "Atençêo, oeste de Santa Catarina: até duzentos e trinta e nove milímetros previstos de amanhê até terça. Se prepare. Alerta da semana, terça, dezessete de novembro.",
   "ini": 0.0,
   "fim": 10.41,
   "palavras": [
    {
-    "w": "Atenção!",
+    "w": "Atençêo!",
     "t": 0.0,
     "f": 0.6
    },
@@ -56,7 +56,7 @@
     "f": 5.2
    },
    {
-    "w": "amanhã",
+    "w": "amanhê",
     "t": 5.2,
     "f": 5.58
    },
@@ -222,12 +222,12 @@
  },
  {
   "id": "f3",
-  "fala": "Amanhã, quarta, o INMET mantém aviso laranja de tempestade no Sul. Há risco de granizo e interrupção de energia.",
+  "fala": "Amanhê, quarta, o INMET mantém aviso laranja de tempestade no Sul. Há risco de granizo e interrupçêo de energia.",
   "ini": 17.41,
   "fim": 23.61,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 17.64,
     "f": 18.22
    },
@@ -307,7 +307,7 @@
     "f": 22.7
    },
    {
-    "w": "interrupção",
+    "w": "interrupçêo",
     "t": 22.7,
     "f": 23.22
    },
@@ -448,7 +448,7 @@
  },
  {
   "id": "f5",
-  "fala": "No norte mineiro, cento e cinquenta e sete vírgula um milímetros previstos até terça. Goiás, Tocantins e Bahia também exigem atenção com temporais nesta quarta.",
+  "fala": "No norte mineiro, cento e cinquenta e sete vírgula um milímetros previstos até terça. Goiás, Tocantins e Bahia também exigem atençêo com temporais nesta quarta.",
   "ini": 34.01,
   "fim": 42.77,
   "palavras": [
@@ -528,7 +528,7 @@
     "f": 41.14
    },
    {
-    "w": "atenção",
+    "w": "atençêo",
     "t": 41.14,
     "f": 41.3
    },
@@ -674,7 +674,7 @@
  },
  {
   "id": "f7",
-  "fala": "No oeste do Pará, até trinta e nove vírgula oito graus previstos na quinta. Atenção se você trabalha ao ar livre.",
+  "fala": "No oeste do Pará, até trinta e nove vírgula oito graus previstos na quinta. Atençêo se você trabalha ao ar livre.",
   "ini": 49.73,
   "fim": 56.37,
   "palavras": [
@@ -734,7 +734,7 @@
     "f": 54.1
    },
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 54.56,
     "f": 55.08
    },
@@ -772,7 +772,7 @@
  },
  {
   "id": "f8",
-  "fala": "Antes do temporal, tire o carro de perto de árvores. Não atravesse rua alagada. Acompanhe os avisos da Defesa Civil.",
+  "fala": "Antes do temporal, tire o carro de perto de árvores. Nêo atravesse rua alagada. Acompanhe os avisos da Defesa Civil.",
   "ini": 56.37,
   "fim": 63.53,
   "palavras": [
@@ -827,7 +827,7 @@
     "f": 58.9
    },
    {
-    "w": "Não",
+    "w": "Nêo",
     "t": 59.04,
     "f": 59.52
    },

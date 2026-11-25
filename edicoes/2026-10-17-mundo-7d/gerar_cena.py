@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -86,25 +86,25 @@ pontos = []
 
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
-    P("Champi · Guam", "tufão categoria 4", 144.9, 13.1, em("f1", "Champi"), ini("f2"), 110),
-    P("Trudy · México", "furacão", -105.0, 17.5, em("f1", "Trudy"), ini("f2"), 110),
+    P("Champi · Guam", "tufêo categoria 4", 144.9, 13.1, em("f1", "Champi"), ini("f2"), 110),
+    P("Trudy · México", "furacêo", -105.0, 17.5, em("f1", "Trudy"), ini("f2"), 110),
     P("Tailândia", "71 vítimas", 100.5, 13.75, em("f1", "Tailândia"), ini("f2"), 110),
     P("Bangkok · Tailândia", "71 vítimas desde setembro", 100.5, 13.75, em("f2", "Tailândia"), ini("f3"), 170),
     P("Ensenada · Baixa Califórnia", "7 vítimas · 3 desaparecidos", -116.6, 31.75, em("f3", "Ensenada"), ini("f4"), 170),
     P("Istambul · Turquia · qua e qui", "4 vítimas · +2.700 retirados", 28.97, 41.01, em("f4", "Istambul"), ini("f5"), 170),
     P("San Clemente · Califórnia", "incêndio Norte · desde sexta", -117.61, 33.43, em("f5", "incêndio"), ini("f6"), 170),
-    P("Tufão Champi · sábado", "225 km/h · categoria 4", 144.9, 13.1, em("f6", "Champi"), ini("f7"), 150),
-    P("Guam e Rota", "alerta de tufão", 144.8, 13.45, em("f7", "Guam"), ini("f8"), 170),
-    P("Furacão Trudy · sábado", "155 km/h · categoria 2", -105.0, 17.5, em("f8", "Trudy"), ini("f9"), 150),
-    P("Manzanillo · Colima", "alerta de furacão", -104.3, 19.05, em("f9", "Colima"), ini("f10"), 120),
-    P("Cabo Corrientes · Jalisco", "alerta de furacão", -105.68, 20.4, em("f9", "Jalisco"), ini("f10"), 120),
+    P("Tufêo Champi · sábado", "225 km/h · categoria 4", 144.9, 13.1, em("f6", "Champi"), ini("f7"), 150),
+    P("Guam e Rota", "alerta de tufêo", 144.8, 13.45, em("f7", "Guam"), ini("f8"), 170),
+    P("Furacêo Trudy · sábado", "155 km/h · categoria 2", -105.0, 17.5, em("f8", "Trudy"), ini("f9"), 150),
+    P("Manzanillo · Colima", "alerta de furacêo", -104.3, 19.05, em("f9", "Colima"), ini("f10"), 120),
+    P("Cabo Corrientes · Jalisco", "alerta de furacêo", -105.68, 20.4, em("f9", "Jalisco"), ini("f10"), 120),
 ]
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
-                 '<div class="t1">TUFÃO</div><div class="t2" style="font-size:112px">CATEGORIA 4</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">ao lado de Guam · 225 km/h · 🌀 furacão Trudy no México · 71 vítimas na Tailândia</div>'}]
+                 '<div class="t1">TUFêO</div><div class="t2" style="font-size:112px">CATEGORIA 4</div>'
+                 '<div class="t4" style="font-size:44px;line-height:1.35">ao lado de Guam · 225 km/h · 🌀 furacêo Trudy no México · 71 vítimas na Tailândia</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 cont = lambda fid, pal, ate, dec, cor, unid: {"de": 0, "ate": ate, "dec": dec, "ini": em(fid, pal) - 1.0, "dur": 1.0, "cor": cor, "unid": unid}
@@ -121,34 +121,34 @@ paineis = [
     {"ini": ini("f5"), "fim": ini("f6"), "k": "INCÊNDIO NORTE · SUL DA CALIFÓRNIA · EUA",
      "itens": [it("f5", "calor", "🌡️ calor e vento forte desde sexta (16/10)"), it("f5", "casas", "🔥 pelo menos 6 casas queimadas"),
                it("f5", "16", "🏃 quase 16 mil pessoas na zona de retirada")], "borda": "rgba(255,90,20,.8)"},
-    {"ini": em("f6", "225") - 1.0, "fim": ini("f7"), "k": "E AGORA? · TUFÃO CHAMPI · NOAA/NWS",
+    {"ini": em("f6", "225") - 1.0, "fim": ini("f7"), "k": "E AGORA? · TUFêO CHAMPI · NOAA/NWS",
      "contador": cont("f6", "225", 225, 0, "#ff8c1a", "KM/H"),
      "l": "categoria 4 · a ~40 km de Guam neste sábado (15h40 de Brasília) · ganhou força muito rápido", "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "TUFÃO CHAMPI · GUAM · PREVISÃO",
-     "itens": [it("f7", "super", "🌀 passa ao sul de Guam e pode virar super tufão"),
-               it("f7", "abrigarem", "🏠 alerta de tufão: todos ao abrigo"),
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "TUFêO CHAMPI · GUAM · PREVISêO",
+     "itens": [it("f7", "super", "🌀 passa ao sul de Guam e pode virar super tufêo"),
+               it("f7", "abrigarem", "🏠 alerta de tufêo: todos ao abrigo"),
                it("f7", "10", "🌊 ondas de até 10 m (35 pés) · 100 a 200 mm de chuva")], "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f8", "155") - 1.0, "fim": ini("f9"), "k": "FURACÃO TRUDY · MÉXICO · NOAA/NHC",
+    {"ini": em("f8", "155") - 1.0, "fim": ini("f9"), "k": "FURACêO TRUDY · MÉXICO · NOAA/NHC",
      "contador": cont("f8", "155", 155, 0, "#ff8c1a", "KM/H"),
      "l": "categoria 2 · a 180 km de Manzanillo · sábado 15h (México) · aviso 18", "borda": "rgba(255,42,31,.7)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "FURACÃO TRUDY · PREVISÃO DO NHC",
-     "itens": [it("f9", "Colima", "⚠️ alerta de furacão: Manzanillo a Cabo Corrientes"),
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "FURACêO TRUDY · PREVISêO DO NHC",
+     "itens": [it("f9", "Colima", "⚠️ alerta de furacêo: Manzanillo a Cabo Corrientes"),
                it("f9", "noite", "📍 perto da costa nesta noite e no domingo"),
                it("f9", "300", "🌧️ 100 a 200 mm, até ~300 mm em Michoacán, Colima e Jalisco")], "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f10", "região", "🗺️ Sua região?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f10", "regiêo", "🗺️ Sua regiêo?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Champi: <b>NOAA</b>/NWS Guam, 17/10 · Trudy: <b>NOAA</b>/NHC, 17/10 · Tailândia: Reuters · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Champi: <b>NOAA</b>/NWS Guam, 17/10 · Trudy: <b>NOAA</b>/NHC, 17/10 · Tailândia: Reuters · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Ministério do Interior da Tailândia via Reuters, 12/10/2026 (71 vítimas desde 16/09) · DDPM via Khaosod, 14/10 (2,45 milhões atingidos) · imagem: VIIRS NOAA-20"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Governo de Ensenada, 14/10/2026 (via Infobae e Excelsior)"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Istambul: AP, 16/10/2026 (ministro do Interior da Turquia) · AP e dpa, 15/10"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Incêndio Norte: AP (via ABC), 17/10/2026 · ABC News e Orange County Fire Authority, 17/10"},
-    {"ini": ini("f6"), "fim": ini("f8"), "html": "<b>NOAA</b>/NWS Guam: alerta de tufão, enchente e ressaca, 17 e 18/10 (hora de Guam) · GDACS, alerta vermelho · previsão, pode mudar"},
-    {"ini": ini("f8"), "fim": DUR, "html": "Centro Nacional de Furacões (<b>NOAA</b>/NHC), aviso 18 do Trudy, 17/10/2026 · previsão, pode mudar"},
+    {"ini": ini("f6"), "fim": ini("f8"), "html": "<b>NOAA</b>/NWS Guam: alerta de tufêo, enchente e ressaca, 17 e 18/10 (hora de Guam) · GDACS, alerta vermelho · previsêo, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "Centro Nacional de Furacões (<b>NOAA</b>/NHC), aviso 18 do Trudy, 17/10/2026 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -176,4 +176,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

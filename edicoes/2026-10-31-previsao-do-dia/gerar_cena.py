@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Monta cena.js da "Previsão do dia" de 31/10/2026 a partir de tempos.json (palavras da narração),
-da previsão do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
-e da previsão Open-Meteo das capitais (pesquisa/bruto).
+"""Monta cena.js da "Previsêo do dia" de 31/10/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
+e da previsêo Open-Meteo das capitais (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
-Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "CALORÃO AGORA · TEMPESTADE SEVERA NA QUARTA, 4/11"), infravermelho
+Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "CALORêO AGORA · TEMPESTADE SEVERA NA QUARTA, 4/11"), infravermelho
 do GOES-19 (novembro com frentes frias mais fortes), hoje no Sul seco com pancadas no litoral de SC, aviso de chuvas intensas
 de hoje (423, MG 273), domingo com 30 °C à tarde no oeste do Sul, Finados com aviso de tempestade (2.474), gráfico dos 7 dias
-(Sul pula para 46 mm na quarta), quarta com frente fria + foto do granizo (ilustração) + aviso de tempestade (1.631),
+(Sul pula para 46 mm na quarta), quarta com frente fria + foto do granizo (ilustraçêo) + aviso de tempestade (1.631),
 7 e 8/11 com câmera inclinada girando sobre o PR e o oeste de SC.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
@@ -18,7 +18,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "31/10/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -73,7 +73,7 @@ SC = {"lon": -49.6, "lat": -27.2, "zoom": 5.8}       # f3: hoje Sul seco, pancad
 SE = {"lon": -46.5, "lat": -18.0, "zoom": 4.7}       # f4: pancadas fortes em GO e MG, aviso 423 (MG 273)
 DOM = {"lon": -51.5, "lat": -25.0, "zoom": 4.6}      # f5: domingo PR e SP, oeste do Sul 13/30 °C
 FIN = {"lon": -54.0, "lat": -25.5, "zoom": 4.7}      # f6: Finados, Paraguai/PR/oeste de SC, aviso 2.474
-TER = {"lon": -51.5, "lat": -25.5, "zoom": 5.0}      # f7: terça risco no PR já de manhã + gráfico dos 7 dias
+TER = {"lon": -51.5, "lat": -25.5, "zoom": 5.0}      # f7: terça risco no PR já de manhê + gráfico dos 7 dias
 QUA = {"lon": -52.0, "lat": -27.0, "zoom": 4.8}      # f8: quarta, frente fria, aviso 1.631
 TEND = {"lon": -51.6, "lat": -25.9, "zoom": 5.5}     # f9: 7 e 8/11 chuva volumosa no PR e oeste de SC
 K = lambda t, r, pitch=0, bearing=0: {"t": t, **r, "pitch": pitch, "bearing": bearing}
@@ -98,7 +98,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) (f1–f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 130]
 assert len(BONS) >= 36, BONS
@@ -117,10 +117,10 @@ SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint
               "ini": CAPA - .3, "fim": IRF, "dur": IRF - CAPA, "alfa": .9, "rotulo": "GOES-19 · últimas 24 h"}}
 IR_DE, IR_ATE = brt(TS[BONS[0]]), brt(TS[BONS[-1]])
 
-# a previsão não deu volumes por ponto: sem colunas 3D hoje (o volume previsto vai no gráfico dos 7 dias)
+# a previsêo nêo deu volumes por ponto: sem colunas 3D hoje (o volume previsto vai no gráfico dos 7 dias)
 colunas = []
 
-# ---------------------------------------------------------------- previsão Open-Meteo (7 dias): gráfico
+# ---------------------------------------------------------------- previsêo Open-Meteo (7 dias): gráfico
 P7 = json.loads((B / "previsao7d.json").read_text())
 HOJE = "2026-10-31"
 assert P7["dias"][0] == HOJE and len(P7["dias"]) == 7
@@ -140,7 +140,7 @@ rios = []
 GFIM = C1631 - 1.1
 assert GFIM - GRANIZO > 1.0, (GRANIZO, C1631)
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/granizo.png", "ini": GRANIZO - .1, "fim": GFIM, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": GRANIZO - .1, "fim": GFIM, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -176,18 +176,18 @@ estados = [
 ]
 
 pinos = [
-    {"nome": "Sul do Brasil", "sub": "tempestade severa na quarta, 4/11 (previsão)", "lon": -52.0, "lat": -27.5, "ini": em("f1", "Sul"), "fim": ini("f2"), "h": 200},
+    {"nome": "Sul do Brasil", "sub": "tempestade severa na quarta, 4/11 (previsêo)", "lon": -52.0, "lat": -27.5, "ini": em("f1", "Sul"), "fim": ini("f2"), "h": 200},
     {"nome": "Litoral catarinense", "sub": "pancadas isoladas hoje", "lon": -48.6, "lat": -27.6, "ini": em("f3", "litoral"), "fim": ini("f4"), "h": 60},
     {"nome": "Vale do Itajaí", "sub": "pancadas isoladas hoje", "lon": -49.3, "lat": -26.9, "ini": em("f3", "Vale"), "fim": ini("f4"), "h": 220},
     {"nome": "Goiás", "sub": "pancadas fortes hoje", "lon": -49.6, "lat": -16.0, "ini": em("f4", "Goiás"), "fim": ini("f5"), "h": 120},
     {"nome": "Minas Gerais", "sub": "273 cidades em aviso hoje", "lon": -44.5, "lat": -18.5, "ini": em("f4", "Minas"), "fim": ini("f5"), "h": 200},
-    {"nome": "Paraná e São Paulo", "sub": "pancadas no domingo", "lon": -50.0, "lat": -23.5, "ini": em("f5", "Paraná"), "fim": ini("f6"), "h": 200},
-    {"nome": "Oeste do Sul", "sub": "13 °C de manhã · 30 °C à tarde", "lon": -53.4, "lat": -27.6, "ini": em("f5", "oeste"), "fim": ini("f6"), "h": 80},
-    {"nome": "Paraguai", "sub": "temporais em Finados (previsão)", "lon": -56.5, "lat": -24.0, "ini": em("f6", "Paraguai"), "fim": ini("f7"), "h": 160},
-    {"nome": "Oeste catarinense", "sub": "temporais em Finados (previsão)", "lon": -52.7, "lat": -26.9, "ini": em("f6", "oeste"), "fim": ini("f7"), "h": 60},
-    {"nome": "Paraná", "sub": "risco já de manhã na terça (previsão)", "lon": -51.5, "lat": -24.6, "ini": em("f7", "Paraná"), "fim": ini("f8"), "h": 160},
-    {"nome": "Oeste do Sul", "sub": "granizo e vendaval na quarta (previsão)", "lon": -53.0, "lat": -27.2, "ini": em("f8", "frente"), "fim": GRANIZO, "h": 180},
-    {"nome": "Paraná e oeste de SC", "sub": "chuva volumosa em 7 e 8/11 (previsão)", "lon": -52.0, "lat": -25.8, "ini": em("f9", "Paraná"), "fim": ini("f10"), "h": 300},
+    {"nome": "Paraná e Sêo Paulo", "sub": "pancadas no domingo", "lon": -50.0, "lat": -23.5, "ini": em("f5", "Paraná"), "fim": ini("f6"), "h": 200},
+    {"nome": "Oeste do Sul", "sub": "13 °C de manhê · 30 °C à tarde", "lon": -53.4, "lat": -27.6, "ini": em("f5", "oeste"), "fim": ini("f6"), "h": 80},
+    {"nome": "Paraguai", "sub": "temporais em Finados (previsêo)", "lon": -56.5, "lat": -24.0, "ini": em("f6", "Paraguai"), "fim": ini("f7"), "h": 160},
+    {"nome": "Oeste catarinense", "sub": "temporais em Finados (previsêo)", "lon": -52.7, "lat": -26.9, "ini": em("f6", "oeste"), "fim": ini("f7"), "h": 60},
+    {"nome": "Paraná", "sub": "risco já de manhê na terça (previsêo)", "lon": -51.5, "lat": -24.6, "ini": em("f7", "Paraná"), "fim": ini("f8"), "h": 160},
+    {"nome": "Oeste do Sul", "sub": "granizo e vendaval na quarta (previsêo)", "lon": -53.0, "lat": -27.2, "ini": em("f8", "frente"), "fim": GRANIZO, "h": 180},
+    {"nome": "Paraná e oeste de SC", "sub": "chuva volumosa em 7 e 8/11 (previsêo)", "lon": -52.0, "lat": -25.8, "ini": em("f9", "Paraná"), "fim": ini("f10"), "h": 300},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -203,11 +203,11 @@ def conta(ate, fid, palavra, cor, unid, dec=0, de=0, k=1):
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,   # a data grande e o fato da capa ficam toda a f1
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISÃO DO DIA</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISêO DO DIA</div>'
                  '<div class="t1" style="font-size:80px;color:#FACC15">TEMPESTADE SEVERA</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">com granizo no Sul na quarta, 4/11 · previsão</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">com granizo no Sul na quarta, 4/11 · previsêo</div>'}]
 paineis = [
-    {"ini": ini("f2"), "fim": ini("f3"), "k": "NOVEMBRO (PREVISÃO)",
+    {"ini": ini("f2"), "fim": ini("f3"), "k": "NOVEMBRO (PREVISêO)",
      "itens": [{"t": em("f2", "frentes"), "txt": "🌀 Frentes frias mais fortes"}, {"t": em("f2", "granizo"), "txt": "🧊 Granizo e chuva intensa"},
                {"t": em("f2", "tornado"), "txt": "🌪️ Vendaval e até tornado"}],
      "borda": "rgba(255,42,31,.8)"},
@@ -219,7 +219,7 @@ paineis = [
      "l": "MG 273 · ES 78 · RJ 56 · BA 16 (INMET)", "borda": "rgba(250,204,21,.8)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "DOMINGO, 1/11 · OESTE DO SUL",
      "contador": conta(30, "f5", "30", "#ff2a1f", "°C À TARDE"),
-     "l": "manhãs de 13 °C · pancadas no PR e em SP", "borda": "rgba(255,42,31,.8)"},
+     "l": "manhês de 13 °C · pancadas no PR e em SP", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "FINADOS, 2/11 · TEMPESTADE",
      "contador": conta(2474, "f6", "2.474", "#ff8c1a", "CIDADES EM AVISO"),
      "l": "SP 645 · RS 497 · MG 441 · PR 399 · SC 295 (INMET)", "borda": "rgba(255,140,26,.85)"},
@@ -256,7 +256,7 @@ fontes = [
     {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>{MET}</b>"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso amarelo de tempestade para 02/11 (2.474 municípios)"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · {OM}, 31/10 a 06/11"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de tempestade para 04/11 (1.631 municípios) · foto do granizo: ilustração"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de tempestade para 04/11 (1.631 municípios) · foto do granizo: ilustraçêo"},
     {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b>, tendência para 7 e 8/11"},
     {"ini": ini("f10"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
@@ -287,9 +287,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
+     "marca": "ARCKHÉ · PREVISêO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
      "camera": camera, "sat": SAT, "imagens": [], "colunas": colunas, "rios": rios, "telas": telas, "estados": estados, "pinos": pinos,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"hoje {HOJE_} · domingo {DOM_} · finados {FIN_} · terça {TER_} · quarta {QUA_} · Sul {SULV}")

@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -102,10 +102,10 @@ rios = [{"nome": "Negro", "ini": ini("f9") + .2, "fim": fim("f11"), "dur": 2.4, 
 
 pinos = [
     {"nome": "Pacífico", "sub": "El Niño: 83% de chance de ser histórico", "lon": -125.0, "lat": 0.0, "ini": em("f3", "Niño"), "fim": ini("f4"), "h": 140},
-    {"nome": "Furacão Isaias · EUA", "sub": "≥ 4 mortos · ~480 mil sem luz", "lon": -86.5, "lat": 30.4, "ini": em("f4", "Isaias"), "fim": ini("f5"), "h": 120},
-    {"nome": "Furacão Simon · México", "sub": "aulas suspensas em 22 municípios", "lon": -105.3, "lat": 19.6, "ini": em("f4", "Simon"), "fim": ini("f5"), "h": 90},
+    {"nome": "Furacêo Isaias · EUA", "sub": "≥ 4 mortos · ~480 mil sem luz", "lon": -86.5, "lat": 30.4, "ini": em("f4", "Isaias"), "fim": ini("f5"), "h": 120},
+    {"nome": "Furacêo Simon · México", "sub": "aulas suspensas em 22 municípios", "lon": -105.3, "lat": 19.6, "ini": em("f4", "Simon"), "fim": ini("f5"), "h": 90},
     {"nome": "Califórnia", "sub": "41,7 °C · recorde do dia (03/10)", "lon": -117.9, "lat": 33.75, "ini": em("f4", "Califórnia"), "fim": ini("f5"), "h": 160},
-    {"nome": "Europa", "sub": "verão e setembro secos", "lon": 2.0, "lat": 46.0, "ini": em("f4", "Europa"), "fim": ini("f5"), "h": 120},
+    {"nome": "Europa", "sub": "verêo e setembro secos", "lon": 2.0, "lat": 46.0, "ini": em("f4", "Europa"), "fim": ini("f5"), "h": 120},
     {"nome": "Pará", "sub": "3.333 focos em 10 dias", "lon": -52.0, "lat": -4.5, "ini": em("f6", "Pará"), "fim": ini("f7"), "h": 140},
     {"nome": "Amazonas", "sub": "setembro: 3.726 focos (2025: 942)", "lon": -64.0, "lat": -4.5, "ini": em("f6", "Amazonas"), "fim": ini("f7"), "h": 140},
     {"nome": "Manaus", "sub": "200 µg/m³ · aulas suspensas", "lon": -60.02, "lat": -3.1, "ini": em("f8", "Manaus"), "fim": ini("f9"), "h": 160},
@@ -136,7 +136,7 @@ paineis = [
      "l": "de ser o mais forte desde 1950 · tira a chuva do norte do Brasil", "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "EXTREMOS NO MUNDO · OUTUBRO",
      "itens": [it("f4", "Isaias", "🌀 EUA: Isaias, ≥ 4 mortos"), it("f4", "Simon", "🌀 México: Simon, aulas suspensas"),
-               it("f4", "Califórnia", "🌡️ Califórnia: 41,7 °C, recorde"), it("f4", "Europa", "🏜️ Europa: fim de verão seco")], "borda": "rgba(255,140,26,.7)"},
+               it("f4", "Califórnia", "🌡️ Califórnia: 41,7 °C, recorde"), it("f4", "Europa", "🏜️ Europa: fim de verêo seco")], "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "AMAZÔNIA · FOCOS DE 01 A 10/10 · INPE",
      "contador": {"de": 0, "ate": 5970, "dec": 0, "ini": em("f5", "5.970"), "dur": 1.6, "cor": "#ff5a14", "unid": "FOCOS"},
      "l": "2,4× o mesmo período de 2025 · pior dia do ano: 09/10, com 1.282", "borda": "rgba(255,90,20,.8)"},
@@ -145,14 +145,14 @@ paineis = [
                it("f6", "Amazonas", "🔥 Amazonas, setembro: 3.726"), it("f6", "passado", "📉 setembro de 2025: 942")], "borda": "rgba(255,90,20,.8)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "NO ANO · 01/01 A 10/10 · INPE",
      "itens": [it("f7", "ano", "🏁 2024 (pior desde 2007): 109.926"), it("f7", "1/3", "🔥 2026: 35.550 (1/3)"),
-               it("f7", "direção", "📈 +54% sobre 2025"), it("f7", "pico", "⚠️ o pico da seca ainda vem")], "borda": "rgba(255,210,63,.7)"},
+               it("f7", "direçêo", "📈 +54% sobre 2025"), it("f7", "pico", "⚠️ o pico da seca ainda vem")], "borda": "rgba(255,210,63,.7)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "MANAUS · FUMAÇA FINA (PM2,5)",
      "contador": {"de": 0, "ate": 200, "dec": 0, "ini": em("f8", "200"), "dur": 1.4, "cor": "#ff2a1f", "unid": "µg/m³"},
      "l": "quinta, 22h · acima de 160 = péssimo · sexta: aulas suspensas", "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "RIO NEGRO · PORTO DE MANAUS",
      "contador": {"de": 28.5, "ate": 18.0, "dec": 1, "ini": em("f9", "Hoje"), "dur": 1.6, "cor": "#5ec8ff", "unid": "METROS"},
      "l": "julho: ~28,5 m (cheia) → hoje: abaixo de 18 m · setembro: −5,21 m", "borda": "rgba(94,200,255,.7)"},
-    {"ini": ini("f10"), "fim": ini("f11"), "k": "ATÉ 31/10 · PROJEÇÃO DO SGB",
+    {"ini": ini("f10"), "fim": ini("f11"), "k": "ATÉ 31/10 · PROJEÇêO DO SGB",
      "itens": [it("f10", "projeta", "📉 entre 12,31 e 16,50 m"), it("f10", "recorde", "🏁 recorde: pouco acima de 12 m (2024)"),
                it("f10", "pior", "⚠️ pior cenário encosta no recorde")], "borda": "rgba(94,200,255,.7)"},
     {"ini": em("f11", "janeiro"), "fim": ini("f12"), "k": "ENCHENTE E SECA NO MESMO ANO",
@@ -162,7 +162,7 @@ paineis = [
      "itens": [it("f12", "viaja", "💨 fumaça viaja milhares de km"), it("f12", "frete", "🚢 rio baixo: frete mais caro"),
                it("f12", "voadores", "☁️ rios voadores: chuva do Centro-Sul")], "borda": "rgba(255,210,63,.7)"},
     {"ini": ini("f13"), "fim": ini("f14"), "k": "O QUE VOCÊ FAZ",
-     "itens": [it("f13", "queima", "🚫🔥 não queima lixo nem mato"), it("f13", "PFF2", "😷 janela fechada + PFF2"),
+     "itens": [it("f13", "queima", "🚫🔥 nêo queima lixo nem mato"), it("f13", "PFF2", "😷 janela fechada + PFF2"),
                it("f13", "asma", "👵 criança, idoso, asma"), it("f13", "193", "📞 viu fogo? 193")], "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f14"), "fim": em("f14", "Manda") - .05, "k": "COMENTA AQUI 👇",
      "itens": [it("f14", "fumaça", "💨 a fumaça chegou aí?"), it("f14", "calor", "🌡️ e o calor?"), it("f14", "cidade", "🗺️ sua cidade")],
@@ -176,12 +176,12 @@ club = {"ini": em("f14", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "<b>INPE</b> Programa Queimadas: focos do satélite de referência (AQUA), bioma Amazônia · pontos = VIIRS, 01 a 11/10 · imagem: <b>NASA</b> VIIRS NOAA-20, 10/10/2026"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "<b>Copernicus</b> C3S, boletim de 12/10/2026 (setembro) e de 10/09/2026 (agosto) · mapa: NASA Blue Marble"},
-    {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>NOAA</b>/CPC, discussão do ENSO de 08/10/2026: 83% de chance de evento histórico em out–dez"},
+    {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>NOAA</b>/CPC, discussêo do ENSO de 08/10/2026: 83% de chance de evento histórico em out–dez"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Isaias: CNN, 10/10 · Simon: KSAT/AP, 09/10 · Califórnia: CGTN, 05/10 (Santa Ana, 03/10) · Europa: <b>Copernicus</b> C3S"},
-    {"ini": ini("f5"), "fim": ini("f8"), "html": "<b>INPE</b> BDQueimadas, satélite de referência AQUA_M-T, bioma Amazônia, contagem de 01/01 a 10/10 de 2023 a 2026 · foco de calor não é igual a incêndio"},
+    {"ini": ini("f5"), "fim": ini("f8"), "html": "<b>INPE</b> BDQueimadas, satélite de referência AQUA_M-T, bioma Amazônia, contagem de 01/01 a 10/10 de 2023 a 2026 · foco de calor nêo é igual a incêndio"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>Defesa Civil de Manaus</b> (sensores PurpleAir) via Agência Brasil, 09/10/2026 · pior ar do país em 07/10: IQAir, via Band"},
     {"ini": ini("f9"), "fim": ini("f11"), "html": "Porto de Manaus e <b>SGB</b> (boletim 40, 07/10; alerta de vazante, set/2026: 12,31 a 16,50 m em 31/10) · recorde: <b>SGB</b>, mínima de 2024 entre 12,11 e 12,26 m (10 a 12/10/2024)"},
-    {"ini": ini("f11"), "fim": ini("f12"), "html": "Rio Acre: <b>SGB</b>, 14,55 m em 18/01/2026 (cota de inundação 14,00 m) · Manaus: cota de inundação 27,50 m, ~28,5 m em 01/07/2026"},
+    {"ini": ini("f11"), "fim": ini("f12"), "html": "Rio Acre: <b>SGB</b>, 14,55 m em 18/01/2026 (cota de inundaçêo 14,00 m) · Manaus: cota de inundaçêo 27,50 m, ~28,5 m em 01/07/2026"},
     {"ini": ini("f12"), "fim": ini("f13"), "html": "Taxa de seca: ANTAQ, referência de 17,7 m no Porto de Manaus · rios voadores: <b>INPE</b>"},
     {"ini": ini("f13"), "fim": DUR, "html": "Bombeiros 193 · Defesa Civil 199 · máscara PFF2 em dia de fumaça (Ministério da Saúde)"},
 ]
@@ -211,4 +211,4 @@ C = {"layout": "largo", "padding_dir": 640, "coluna": not AVATAR, "duracao": DUR
      "camera": camera, "sat": SAT, "imagens": imagens, "pontos": pontos, "rios": rios, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(fogo)} pontos de fogo")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(fogo)} pontos de fogo")

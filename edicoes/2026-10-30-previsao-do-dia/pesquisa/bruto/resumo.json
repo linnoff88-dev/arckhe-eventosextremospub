@@ -7,8 +7,8 @@
  "falhas": [
   {
    "fonte": "inmet_estacoes",
-   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\")",
-   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\n"
+   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\")",
+   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\n"
   },
   {
    "fonte": "noaa_metar",
@@ -361,7 +361,7 @@
    {
     "cidade": "Águas De Lindóia",
     "uf": "SP",
-    "estacao": "Jardim São Francisco",
+    "estacao": "Jardim Sêo Francisco",
     "acc24": 57.0,
     "acc1": "-",
     "acc3": "-",
@@ -438,7 +438,7 @@
    {
     "cidade": "Niterói",
     "uf": "RJ",
-    "estacao": "Praia João Caetano",
+    "estacao": "Praia Joêo Caetano",
     "acc24": 54.47,
     "acc1": 0.6,
     "acc3": 1.6,
@@ -504,7 +504,7 @@
    {
     "cidade": "Teresópolis",
     "uf": "RJ",
-    "estacao": "São Pedro ",
+    "estacao": "Sêo Pedro ",
     "acc24": 52.53,
     "acc1": 3.54,
     "acc3": 15.51,
@@ -784,7 +784,7 @@
     1476
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     1312
    ],
    [
@@ -864,7 +864,7 @@
   ],
   "por_estado_ref": [
    [
-    "Maranhão",
+    "Maranhêo",
     278
    ],
    [
@@ -1475,7 +1475,7 @@
     "urmin": 72
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-10-30",
     "tmax": 31.3,
@@ -1485,7 +1485,7 @@
     "urmin": 58
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-10-31",
     "tmax": 33.2,
@@ -1495,7 +1495,7 @@
     "urmin": 48
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-01",
     "tmax": 33.3,
@@ -1505,7 +1505,7 @@
     "urmin": 49
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-02",
     "tmax": 33.4,
@@ -1515,7 +1515,7 @@
     "urmin": 45
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-03",
     "tmax": 33.6,
@@ -1525,7 +1525,7 @@
     "urmin": 46
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-04",
     "tmax": 33.2,
@@ -1535,7 +1535,7 @@
     "urmin": 49
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-05",
     "tmax": 33.2,
@@ -1755,7 +1755,7 @@
     "urmin": 62
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-10-30",
     "tmax": 30.2,
@@ -1765,7 +1765,7 @@
     "urmin": 56
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-10-31",
     "tmax": 30.0,
@@ -1775,7 +1775,7 @@
     "urmin": 61
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-01",
     "tmax": 30.4,
@@ -1785,7 +1785,7 @@
     "urmin": 59
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-02",
     "tmax": 29.6,
@@ -1795,7 +1795,7 @@
     "urmin": 63
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-03",
     "tmax": 30.1,
@@ -1805,7 +1805,7 @@
     "urmin": 62
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-04",
     "tmax": 29.9,
@@ -1815,7 +1815,7 @@
     "urmin": 64
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-05",
     "tmax": 29.9,
@@ -2315,7 +2315,7 @@
     "urmin": 73
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-10-30",
     "tmax": 25.0,
@@ -2325,7 +2325,7 @@
     "urmin": 61
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-10-31",
     "tmax": 24.6,
@@ -2335,7 +2335,7 @@
     "urmin": 65
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-01",
     "tmax": 24.9,
@@ -2345,7 +2345,7 @@
     "urmin": 71
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-02",
     "tmax": 27.6,
@@ -2355,7 +2355,7 @@
     "urmin": 61
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-03",
     "tmax": 29.5,
@@ -2365,7 +2365,7 @@
     "urmin": 49
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-04",
     "tmax": 28.0,
@@ -2375,7 +2375,7 @@
     "urmin": 65
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-05",
     "tmax": 27.4,
@@ -3091,7 +3091,7 @@
      63.1
     ],
     [
-     "São Paulo",
+     "Sêo Paulo",
      55.3
     ],
     [
@@ -3115,7 +3115,7 @@
      29.0
     ]
    ],
-   "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"
+   "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; nêo é lâmina média do país"
   }
  }
 }

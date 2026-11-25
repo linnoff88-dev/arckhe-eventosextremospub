@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Amanhã, setecentas e noventa e quatro cidades de Minas Gerais em alerta de tempestade. É a previsão desta quinta, doze de novembro.",
+  "fala": "Amanhê, setecentas e noventa e quatro cidades de Minas Gerais em alerta de tempestade. É a previsêo desta quinta, doze de novembro.",
   "ini": 0.0,
   "fim": 9.691,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 0.0,
     "f": 0.56
    },
@@ -66,7 +66,7 @@
     "f": 6.26
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 6.26,
     "f": 6.72
    },
@@ -99,7 +99,7 @@
  },
  {
   "id": "f2",
-  "fala": "Hoje não tem ciclone: uma baixa pressão fraca deixa o Sul quente e abafado, acima dos trinta graus.",
+  "fala": "Hoje nêo tem ciclone: uma baixa pressêo fraca deixa o Sul quente e abafado, acima dos trinta graus.",
   "ini": 9.691,
   "fim": 16.902,
   "palavras": [
@@ -109,7 +109,7 @@
     "f": 9.951
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 9.951,
     "f": 10.171
    },
@@ -134,7 +134,7 @@
     "f": 11.951
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 11.951,
     "f": 12.391
    },
@@ -305,7 +305,7 @@
  },
  {
   "id": "f4",
-  "fala": "No país, duas mil setecentas e quarenta e seis cidades em alerta de tempestade hoje, seiscentas e quarenta e cinco em São Paulo, com risco de granizo.",
+  "fala": "No país, duas mil setecentas e quarenta e seis cidades em alerta de tempestade hoje, seiscentas e quarenta e cinco em Sêo Paulo, com risco de granizo.",
   "ini": 25.336,
   "fim": 36.611,
   "palavras": [
@@ -370,7 +370,7 @@
     "f": 33.876
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 33.876,
     "f": 34.056
    },
@@ -403,7 +403,7 @@
  },
  {
   "id": "f5",
-  "fala": "Em São Paulo e Minas, pancadas à tarde e à noite. Em Mato Grosso, Goiás e no sudeste da Bahia, já pela manhã.",
+  "fala": "Em Sêo Paulo e Minas, pancadas à tarde e à noite. Em Mato Grosso, Goiás e no sudeste da Bahia, já pela manhê.",
   "ini": 36.611,
   "fim": 44.112,
   "palavras": [
@@ -413,7 +413,7 @@
     "f": 36.771
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 36.771,
     "f": 36.931
    },
@@ -518,7 +518,7 @@
     "f": 43.171
    },
    {
-    "w": "manhã.",
+    "w": "manhê.",
     "t": 43.171,
     "f": 43.571
    }
@@ -526,12 +526,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, o alerta atinge duas mil trezentas e quarenta e três cidades. Setecentas e noventa e quatro só em Minas.",
+  "fala": "Amanhê, o alerta atinge duas mil trezentas e quarenta e três cidades. Setecentas e noventa e quatro só em Minas.",
   "ini": 44.112,
   "fim": 51.678,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 44.112,
     "f": 44.592
    },
@@ -662,7 +662,7 @@
  },
  {
   "id": "f8",
-  "fala": "No fim de semana, o sol predomina no Sul, em São Paulo e Mato Grosso do Sul, com calorão acima dos trinta graus.",
+  "fala": "No fim de semana, o sol predomina no Sul, em Sêo Paulo e Mato Grosso do Sul, com calorêo acima dos trinta graus.",
   "ini": 57.084,
   "fim": 64.737,
   "palavras": [
@@ -717,7 +717,7 @@
     "f": 60.064
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 60.064,
     "f": 60.244
    },
@@ -757,7 +757,7 @@
     "f": 62.424
    },
    {
-    "w": "calorão",
+    "w": "calorêo",
     "t": 62.424,
     "f": 62.944
    },
@@ -785,12 +785,12 @@
  },
  {
   "id": "f9",
-  "fala": "Atenção para domingo, dia quinze: é o dia de maior risco de temporal. À tarde e à noite, pancadas voltam ao Sul.",
+  "fala": "Atençêo para domingo, dia quinze: é o dia de maior risco de temporal. À tarde e à noite, pancadas voltam ao Sul.",
   "ini": 64.737,
   "fim": 72.339,
   "palavras": [
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 64.737,
     "f": 65.257
    },

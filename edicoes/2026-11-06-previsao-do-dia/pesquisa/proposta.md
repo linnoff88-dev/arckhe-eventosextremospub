@@ -1,11 +1,11 @@
-# Pauta · Previsão do Dia 06/11/2026
+# Pauta · Previsêo do Dia 06/11/2026
 
 Gancho: **325 cidades do Sul em grande perigo de tempestade neste sábado** (INMET, nível máximo).
-Ângulo novo em relação às últimas: 05/11 = total de cidades em alerta (2.595, Brasil); 04/11 = aviso vermelho + rajadas;
+Ângulo novo em relaçêo às últimas: 05/11 = total de cidades em alerta (2.595, Brasil); 04/11 = aviso vermelho + rajadas;
 hoje = o nível GRANDE PERIGO no sábado, no corredor de tornados (oeste do Sul), com rios no limite.
 
 1. f1 gancho + data (capa Codex, mapa com PR/SC/RS em vermelho)
-2. f2 o porquê: baixa pressão → frente fria; granizo e vendaval (foto de impacto, ilustração)
+2. f2 o porquê: baixa pressêo → frente fria; granizo e vendaval (foto de impacto, ilustraçêo)
 3. f3 o que o grande perigo significa: vento > 100 km/h, > 100 mm/dia (contador)
 4. f4 hoje: sol e 30 °C, mais quente no oeste do Sul (IR GOES por baixo)
 5. f5 hoje: chuva começa no PR e SP e desce para o sudoeste do PR e oeste de SC

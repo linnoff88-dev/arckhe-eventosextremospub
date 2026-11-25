@@ -528,7 +528,7 @@
  },
  {
   "id": "f5",
-  "fala": "Em São Paulo foi o contrário: temporal. Rajada de oitenta e três quilômetros por hora em São José dos Campos, e quase noventa milímetros de chuva em Nazaré Paulista.",
+  "fala": "Em Sêo Paulo foi o contrário: temporal. Rajada de oitenta e três quilômetros por hora em Sêo José dos Campos, e quase noventa milímetros de chuva em Nazaré Paulista.",
   "ini": 39.569,
   "fim": 51.553,
   "palavras": [
@@ -538,7 +538,7 @@
     "f": 39.729
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 39.729,
     "f": 39.929
    },
@@ -603,7 +603,7 @@
     "f": 45.669
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 45.669,
     "f": 45.889
    },
@@ -671,7 +671,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Sul, os rios Uruguai e Jacuí passaram da cota de inundação, e Santa Catarina já soma mais de quinhentos desalojados na semana.",
+  "fala": "No Sul, os rios Uruguai e Jacuí passaram da cota de inundaçêo, e Santa Catarina já soma mais de quinhentos desalojados na semana.",
   "ini": 51.553,
   "fim": 62.071,
   "palavras": [
@@ -731,7 +731,7 @@
     "f": 55.473
    },
    {
-    "w": "inundação.",
+    "w": "inundaçêo.",
     "t": 55.473,
     "f": 56.153
    },
@@ -947,7 +947,7 @@
  },
  {
   "id": "f8",
-  "fala": "No Nordeste, Teresina pode chegar a trinta e nove graus. E em Belém, o Círio de amanhã vai ser debaixo de muito calor.",
+  "fala": "No Nordeste, Teresina pode chegar a trinta e nove graus. E em Belém, o Círio de amanhê vai ser debaixo de muito calor.",
   "ini": 73.717,
   "fim": 81.906,
   "palavras": [
@@ -1022,7 +1022,7 @@
     "f": 79.357
    },
    {
-    "w": "amanhã",
+    "w": "amanhê",
     "t": 79.357,
     "f": 79.777
    },

@@ -634,12 +634,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã o laranja vai pra seiscentas e oitenta e sete cidades, do Paraná ao Rio. E mil e doze seguem em alerta de ar seco.",
+  "fala": "Amanhê o laranja vai pra seiscentas e oitenta e sete cidades, do Paraná ao Rio. E mil e doze seguem em alerta de ar seco.",
   "ini": 55.403,
   "fim": 65.86,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 55.403,
     "f": 55.943
    },
@@ -742,7 +742,7 @@
  },
  {
   "id": "f8",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 65.86,
   "fim": 69.655,
   "palavras": [
@@ -757,7 +757,7 @@
     "f": 66.08
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 66.08,
     "f": 66.6
    },

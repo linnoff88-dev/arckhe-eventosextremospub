@@ -99,7 +99,7 @@
  },
  {
   "id": "f2",
-  "fala": "Teve geada, e São Joaquim marcou um vírgula oito grau. Florianópolis amanheceu com dez graus.",
+  "fala": "Teve geada, e Sêo Joaquim marcou um vírgula oito grau. Florianópolis amanheceu com dez graus.",
   "ini": 5.73,
   "fim": 10.87,
   "palavras": [
@@ -119,7 +119,7 @@
     "f": 6.94
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 6.94,
     "f": 7.14
    },
@@ -295,7 +295,7 @@
  },
  {
   "id": "f4",
-  "fala": "Máximas de inverno: dezoito graus em São Paulo, vinte e dois no Rio e vinte e três em Belo Horizonte.",
+  "fala": "Máximas de inverno: dezoito graus em Sêo Paulo, vinte e dois no Rio e vinte e três em Belo Horizonte.",
   "ini": 15.59,
   "fim": 20.63,
   "palavras": [
@@ -330,7 +330,7 @@
     "f": 17.8
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 17.8,
     "f": 17.9
    },
@@ -471,7 +471,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Nordeste, o sertão de Pernambuco e o norte da Bahia podem chegar a quarenta graus.",
+  "fala": "No Nordeste, o sertêo de Pernambuco e o norte da Bahia podem chegar a quarenta graus.",
   "ini": 26.71,
   "fim": 31.15,
   "palavras": [
@@ -491,7 +491,7 @@
     "f": 27.76
    },
    {
-    "w": "sertão",
+    "w": "sertêo",
     "t": 27.76,
     "f": 28.04
    },
@@ -559,12 +559,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã, a serra catarinense deve ficar abaixo de zero, com geada no sul do Paraná e na campanha gaúcha.",
+  "fala": "Amanhê, a serra catarinense deve ficar abaixo de zero, com geada no sul do Paraná e na campanha gaúcha.",
   "ini": 31.15,
   "fim": 36.37,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 31.32,
     "f": 31.76
    },
@@ -888,7 +888,7 @@
  },
  {
   "id": "f10",
-  "fala": "No centro, a previsão soma até cento e trinta e seis milímetros até segunda. E entre dez e vinte de novembro, a chuva deve ficar acima da média.",
+  "fala": "No centro, a previsêo soma até cento e trinta e seis milímetros até segunda. E entre dez e vinte de novembro, a chuva deve ficar acima da média.",
   "ini": 48.41,
   "fim": 56.59,
   "palavras": [
@@ -908,7 +908,7 @@
     "f": 49.38
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 49.38,
     "f": 49.74
    },

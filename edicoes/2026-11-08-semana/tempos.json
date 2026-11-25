@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Cem milímetros de chuva em Belo Horizonte nesta semana. Cinquenta e oito só na segunda. Atenção, é o alerta da semana, domingo, oito de novembro.",
+  "fala": "Cem milímetros de chuva em Belo Horizonte nesta semana. Cinquenta e oito só na segunda. Atençêo, é o alerta da semana, domingo, oito de novembro.",
   "ini": 0.0,
   "fim": 10.133,
   "palavras": [
@@ -71,7 +71,7 @@
     "f": 4.58
    },
    {
-    "w": "Atenção,",
+    "w": "Atençêo,",
     "t": 5.04,
     "f": 5.6
    },
@@ -433,7 +433,7 @@
  },
  {
   "id": "f5",
-  "fala": "Frio fora de época: na segunda, a serra gaúcha pode ter seis graus de mínima. Em São Paulo, a máxima fica em quinze graus.",
+  "fala": "Frio fora de época: na segunda, a serra gaúcha pode ter seis graus de mínima. Em Sêo Paulo, a máxima fica em quinze graus.",
   "ini": 39.442,
   "fim": 48.482,
   "palavras": [
@@ -518,7 +518,7 @@
     "f": 44.762
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 44.762,
     "f": 44.982
    },
@@ -742,7 +742,7 @@
  },
  {
   "id": "f8",
-  "fala": "E nos próximos quinze dias? A tendência é a chuva disparar no Centro-Oeste e voltar a São Paulo e ao Paraná.",
+  "fala": "E nos próximos quinze dias? A tendência é a chuva disparar no Centro-Oeste e voltar a Sêo Paulo e ao Paraná.",
   "ini": 63.115,
   "fim": 70.324,
   "palavras": [
@@ -832,7 +832,7 @@
     "f": 68.455
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 68.455,
     "f": 68.595
    },
@@ -973,7 +973,7 @@
  },
  {
   "id": "f10",
-  "fala": "E o calor não dá trégua no Piauí: a tendência é de quarenta e dois graus.",
+  "fala": "E o calor nêo dá trégua no Piauí: a tendência é de quarenta e dois graus.",
   "ini": 80.028,
   "fim": 85.555,
   "palavras": [
@@ -993,7 +993,7 @@
     "f": 80.468
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 80.468,
     "f": 80.768
    },
@@ -1051,7 +1051,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
   "ini": 85.555,
   "fim": 90.233,
   "palavras": [
@@ -1066,7 +1066,7 @@
     "f": 85.795
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 85.795,
     "f": 86.195
    },

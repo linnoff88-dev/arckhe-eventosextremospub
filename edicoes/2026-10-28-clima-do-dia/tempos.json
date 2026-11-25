@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Quarta-feira, vinte e oito de outubro. Amanhã, São Paulo não passa de vinte e um graus, e o Pará pode chegar a quarenta graus.",
+  "fala": "Quarta-feira, vinte e oito de outubro. Amanhê, Sêo Paulo nêo passa de vinte e um graus, e o Pará pode chegar a quarenta graus.",
   "ini": 0.0,
   "fim": 8.205,
   "palavras": [
@@ -31,12 +31,12 @@
     "f": 2.14
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 2.42,
     "f": 2.98
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 2.98,
     "f": 3.2
    },
@@ -46,7 +46,7 @@
     "f": 3.56
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 3.56,
     "f": 3.76
    },
@@ -217,7 +217,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, as pancadas ficam no Mato Grosso, em Goiás, no Tocantins, no Maranhão e na Bahia. No Sul, a chuva é isolada.",
+  "fala": "Hoje, as pancadas ficam no Mato Grosso, em Goiás, no Tocantins, no Maranhêo e na Bahia. No Sul, a chuva é isolada.",
   "ini": 14.695,
   "fim": 23.371,
   "palavras": [
@@ -282,7 +282,7 @@
     "f": 19.455
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 19.455,
     "f": 20.015
    },
@@ -335,7 +335,7 @@
  },
  {
   "id": "f4",
-  "fala": "Na quinta, a chuva aumenta. Pode chover forte no Triângulo Mineiro, no sul de Minas, em São Paulo e na cidade do Rio.",
+  "fala": "Na quinta, a chuva aumenta. Pode chover forte no Triângulo Mineiro, no sul de Minas, em Sêo Paulo e na cidade do Rio.",
   "ini": 23.371,
   "fim": 31.28,
   "palavras": [
@@ -420,7 +420,7 @@
     "f": 29.191
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 29.191,
     "f": 29.371
    },
@@ -458,7 +458,7 @@
  },
  {
   "id": "f5",
-  "fala": "O INMET tem alerta de chuvas intensas para amanhã em dois mil trezentos e trinta e oito municípios. No Sul, pode ter granizo.",
+  "fala": "O INMET tem alerta de chuvas intensas para amanhê em dois mil trezentos e trinta e oito municípios. No Sul, pode ter granizo.",
   "ini": 31.28,
   "fim": 40.123,
   "palavras": [
@@ -503,7 +503,7 @@
     "f": 33.58
    },
    {
-    "w": "amanhã",
+    "w": "amanhê",
     "t": 33.58,
     "f": 34.08
    },

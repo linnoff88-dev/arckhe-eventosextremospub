@@ -1,4 +1,4 @@
-"""Regressões: indisponibilidade da fonte não pode virar ausência de boletim."""
+"""Regressões: indisponibilidade da fonte nêo pode virar ausência de boletim."""
 import importlib.util
 import io
 import json
@@ -46,7 +46,7 @@ class FontesTest(unittest.TestCase):
     def test_previsao_sem_metadados_nao_e_video_ausente(self):
         with tempfile.TemporaryDirectory() as d:
             listing = subprocess.CompletedProcess([], 0, json.dumps({"entries": [
-                {"id": "publico", "title": "Previsão"}
+                {"id": "publico", "title": "Previsêo"}
             ]}), "")
             failed = subprocess.CompletedProcess([], 1, "", "Sign in to confirm")
             with patch.object(fontes.subprocess, "run", side_effect=[listing, failed]), patch.object(
@@ -57,12 +57,12 @@ class FontesTest(unittest.TestCase):
     def test_previsao_parcial_preserva_falha_do_video_mais_novo(self):
         with tempfile.TemporaryDirectory() as d:
             listing = subprocess.CompletedProcess([], 0, json.dumps({"entries": [
-                {"id": "novo", "title": "Previsão nova"},
-                {"id": "velho", "title": "Previsão antiga"},
+                {"id": "novo", "title": "Previsêo nova"},
+                {"id": "velho", "title": "Previsêo antiga"},
             ]}), "")
             failed = subprocess.CompletedProcess([], 1, "", "HTTP 429")
             old = subprocess.CompletedProcess([], 0, json.dumps({
-                "upload_date": "20261113", "title": "Previsão antiga", "availability": "public"
+                "upload_date": "20261113", "title": "Previsêo antiga", "availability": "public"
             }), "")
             with patch.object(fontes.subprocess, "run", side_effect=[listing, failed, old]), patch.object(
                 fontes.sys, "argv", ["fontes", "previsao", d]

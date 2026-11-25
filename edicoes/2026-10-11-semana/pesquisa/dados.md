@@ -8,10 +8,10 @@ Semana = 12/10 (seg, feriado) a 18/10 (dom). Tendência = 19 a 26/10 (incerteza 
 Chuva acumulada, grade 1,5°:
 - 165,8 mm — ponto -28,5 / -49,5 (sul de SC). Dia a dia: 7,5 · 11,7 · 4,5 · **52,1 (qui 15)** · **65,9 (sex 16)** · 11,9 · 12,2
 - 141,8 mm — ponto -24,0 / -52,5 (centro-oeste do PR). **80,0 (ter 13)** · **44,6 (qua 14)** · 11,5 ...
-- 136,3 mm — ponto -30,0 / -51,0 (região de Porto Alegre, RS). 57,4 (seg 12) · ... · 42,5 (sex 16)
+- 136,3 mm — ponto -30,0 / -51,0 (regiêo de Porto Alegre, RS). 57,4 (seg 12) · ... · 42,5 (sex 16)
 - 109,7 mm — ponto -21,0 / -48,0 (norte de SP)
 
-Capitais (chuva na semana): Porto Alegre 90,5 mm (20,8 seg, 44,1 sex) · Campo Grande 83,5 mm (25,1 qui, 32,4 sex) · Florianópolis 69,2 mm · BH 56,7 · Cuiabá 54,5 · São Paulo 51,9 · Curitiba 47,6.
+Capitais (chuva na semana): Porto Alegre 90,5 mm (20,8 seg, 44,1 sex) · Campo Grande 83,5 mm (25,1 qui, 32,4 sex) · Florianópolis 69,2 mm · BH 56,7 · Cuiabá 54,5 · Sêo Paulo 51,9 · Curitiba 47,6.
 
 Calor (máxima):
 - grade: 41,3 °C no ponto -6,0 / -42,0 (PI) na terça 13; chuva 0 nos 7 dias nesse ponto. Também 40,9 e 40,5 °C no PI, 40,4 MG, 40,3 BA.

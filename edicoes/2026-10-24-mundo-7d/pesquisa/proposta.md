@@ -8,9 +8,9 @@ Ordem:
 3. f4: Reino Unido/Boelo, sábado: rajadas de 120 km/h já medidas na Escócia, alerta laranja até domingo (BBC). Novo, em andamento.
 4. f5: França/Austen, sexta: quase 300 mil casas sem luz (Reuters). Curta.
 5. f6: sul da França/Adam, desde terça: pelo menos 4 vítimas (BBC). Curta.
-6. f7: Tailândia: 1,1 milhão de pessoas atingidas (DDPM 23/10). Em andamento.
-7. f8: E agora? Champi vira para a costa da China e depois o sul do Japão (CWA, Reuters).
+6. f7: Tailândia: 1,1 milhêo de pessoas atingidas (DDPM 23/10). Em andamento.
+7. f8: E agora? Champi vira para a costa da China e depois o sul do Japêo (CWA, Reuters).
 8. f9: E agora? Vance com 150 km/h perto do México; até 250 mm de chuva em Colima, Michoacán e Jalisco até quinta (NOAA/NHC aviso 14).
 9. f10: pergunta; f11: CTA ARCKHÉ AI.
 
-Fora: Vanuatu (alerta verde, sem danos), ciclone Arnab e Nilgiris (só fontes fora da lista), Irã e Argentina (fora da lista), calor do verão europeu (balanço da estação), Brasil (nada entre os mais graves).
+Fora: Vanuatu (alerta verde, sem danos), ciclone Arnab e Nilgiris (só fontes fora da lista), Irê e Argentina (fora da lista), calor do verêo europeu (balanço da estaçêo), Brasil (nada entre os mais graves).

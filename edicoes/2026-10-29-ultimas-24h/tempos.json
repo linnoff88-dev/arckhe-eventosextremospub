@@ -280,7 +280,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Maranhão, Parnarama teve cinquenta milímetros em três horas. Goiânia passou de cinquenta e três milímetros.",
+  "fala": "No Maranhêo, Parnarama teve cinquenta milímetros em três horas. Goiânia passou de cinquenta e três milímetros.",
   "ini": 27.825,
   "fim": 35.335,
   "palavras": [
@@ -290,7 +290,7 @@
     "f": 27.965
    },
    {
-    "w": "Maranhão,",
+    "w": "Maranhêo,",
     "t": 27.965,
     "f": 28.525
    },
@@ -968,7 +968,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 93.681,
   "fim": 97.248,
   "palavras": [
@@ -983,7 +983,7 @@
     "f": 93.921
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 93.921,
     "f": 94.341
    },

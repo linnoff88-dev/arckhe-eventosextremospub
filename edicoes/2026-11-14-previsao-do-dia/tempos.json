@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Até quarenta e cinco graus em Mato Grosso do Sul neste fim de semana. É a previsão deste sábado, catorze de novembro.",
+  "fala": "Até quarenta e cinco graus em Mato Grosso do Sul neste fim de semana. É a previsêo deste sábado, catorze de novembro.",
   "ini": 0.0,
   "fim": 7.589,
   "palavras": [
@@ -76,7 +76,7 @@
     "f": 4.48
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 4.48,
     "f": 4.92
    },
@@ -212,7 +212,7 @@
  },
  {
   "id": "f3",
-  "fala": "No oeste de São Paulo, a máxima pode atingir quarenta e dois graus.",
+  "fala": "No oeste de Sêo Paulo, a máxima pode atingir quarenta e dois graus.",
   "ini": 12.898,
   "fim": 17.239,
   "palavras": [
@@ -232,7 +232,7 @@
     "f": 13.638
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 13.638,
     "f": 13.738
    },
@@ -383,7 +383,7 @@
  },
  {
   "id": "f5",
-  "fala": "Calor com umidade alta arma temporais de verão, mesmo na primavera.",
+  "fala": "Calor com umidade alta arma temporais de verêo, mesmo na primavera.",
   "ini": 25.544,
   "fim": 30.495,
   "palavras": [
@@ -423,7 +423,7 @@
     "f": 28.164
    },
    {
-    "w": "verão,",
+    "w": "verêo,",
     "t": 28.164,
     "f": 28.544
    },
@@ -446,7 +446,7 @@
  },
  {
   "id": "f6",
-  "fala": "Hoje à noite, trezentas e quarenta e duas cidades do Sul e de Mato Grosso do Sul estão em alerta de tempestade, com risco de granizo.",
+  "fala": "Hoje à noite, trezentas e quarenta e duas cidades do Sul e de Mato Grosso do Sul estêo em alerta de tempestade, com risco de granizo.",
   "ini": 30.495,
   "fim": 41.046,
   "palavras": [
@@ -516,7 +516,7 @@
     "f": 35.975
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 35.975,
     "f": 36.535
    },
@@ -564,12 +564,12 @@
  },
  {
   "id": "f7",
-  "fala": "Atenção para domingo: uma baixa pressão reforça os temporais. São duas mil seiscentas e trinta e três cidades em alerta, seiscentas e quarenta e cinco em São Paulo.",
+  "fala": "Atençêo para domingo: uma baixa pressêo reforça os temporais. Sêo duas mil seiscentas e trinta e três cidades em alerta, seiscentas e quarenta e cinco em Sêo Paulo.",
   "ini": 41.046,
   "fim": 51.468,
   "palavras": [
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 41.046,
     "f": 41.506
    },
@@ -594,7 +594,7 @@
     "f": 43.106
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 43.106,
     "f": 43.446
    },
@@ -614,7 +614,7 @@
     "f": 44.506
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 44.606,
     "f": 45.046
    },
@@ -654,7 +654,7 @@
     "f": 50.246
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 50.246,
     "f": 50.526
    },
@@ -745,7 +745,7 @@
  },
  {
   "id": "f9",
-  "fala": "Segunda, terça e quarta, o mini verão continua: calor forte e temporais todo dia, mal distribuídos. Na segunda, duas mil oitocentas e dezenove cidades em alerta.",
+  "fala": "Segunda, terça e quarta, o mini verêo continua: calor forte e temporais todo dia, mal distribuídos. Na segunda, duas mil oitocentas e dezenove cidades em alerta.",
   "ini": 56.581,
   "fim": 70.027,
   "palavras": [
@@ -780,7 +780,7 @@
     "f": 58.901
    },
    {
-    "w": "verão",
+    "w": "verêo",
     "t": 58.901,
     "f": 59.381
    },

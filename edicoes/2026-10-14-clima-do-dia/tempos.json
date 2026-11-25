@@ -197,7 +197,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, áreas de chuva com trovoada saem do Mato Grosso do Sul e avançam para o oeste de São Paulo e o norte do Paraná.",
+  "fala": "Hoje, áreas de chuva com trovoada saem do Mato Grosso do Sul e avançam para o oeste de Sêo Paulo e o norte do Paraná.",
   "ini": 21.521,
   "fim": 28.858,
   "palavras": [
@@ -287,7 +287,7 @@
     "f": 26.701
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 26.701,
     "f": 26.821
    },
@@ -418,7 +418,7 @@
  },
  {
   "id": "f5",
-  "fala": "O alerta laranja de tempestade cobre as seiscentas e quarenta e cinco cidades de São Paulo. No Brasil, são mil seiscentas e sessenta e duas.",
+  "fala": "O alerta laranja de tempestade cobre as seiscentas e quarenta e cinco cidades de Sêo Paulo. No Brasil, sêo mil seiscentas e sessenta e duas.",
   "ini": 34.751,
   "fim": 43.539,
   "palavras": [
@@ -473,7 +473,7 @@
     "f": 38.811
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 38.811,
     "f": 38.931
    },
@@ -493,7 +493,7 @@
     "f": 40.191
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 40.251,
     "f": 41.171
    },
@@ -511,12 +511,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, a previsão é de chuva forte na Grande São Paulo, na Baixada Santista e no Vale do Ribeira, com risco de granizo e vento.",
+  "fala": "Amanhê, a previsêo é de chuva forte na Grande Sêo Paulo, na Baixada Santista e no Vale do Ribeira, com risco de granizo e vento.",
   "ini": 43.539,
   "fim": 53.363,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 43.539,
     "f": 44.099
    },
@@ -526,7 +526,7 @@
     "f": 44.499
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 44.499,
     "f": 45.139
    },
@@ -561,7 +561,7 @@
     "f": 46.459
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 46.459,
     "f": 46.679
    },
@@ -855,7 +855,7 @@
  },
  {
   "id": "f9",
-  "fala": "Na segunda, pode ficar negativo no alto da serra. E o ar frio chega a São Paulo, a Goiânia e a Brasília.",
+  "fala": "Na segunda, pode ficar negativo no alto da serra. E o ar frio chega a Sêo Paulo, a Goiânia e a Brasília.",
   "ini": 69.803,
   "fim": 76.949,
   "palavras": [
@@ -935,7 +935,7 @@
     "f": 74.623
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 74.623,
     "f": 74.763
    },

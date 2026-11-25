@@ -23,6 +23,6 @@ D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$E/video-avatar.
 log "video-avatar.mp4 pronto (${D}s, ${I} LUFS)"
 V="$E/video-avatar-bot.mp4"; ffmpeg -v error -y -i "$E/video-avatar.mp4" -vf scale=1280:720 -c:v libx264 -crf 26 -maxrate 2M -bufsize 4M -c:a copy -movflags +faststart "$V"   # 720p para o bot (limite 49 MB)
 rm -f "$V.envio-v3.json"
-node "$BOT" "$V" "Queimadas na Amazônia · 16:9 REFEITO em 3D com o avatar anterior · ${D}s · com avatar · NÃO publicado, para aprovação" >> "$E/avatar.log" 2>&1 \
+node "$BOT" "$V" "Queimadas na Amazônia · 16:9 REFEITO em 3D com o avatar anterior · ${D}s · com avatar · NêO publicado, para aprovaçêo" >> "$E/avatar.log" 2>&1 \
   && log "bot v3 msg $(python3 -c "import json;print(json.load(open('$V.envio-v3.json'))['message_id'])")" || log "FALHOU bot v3"
 log "fim"

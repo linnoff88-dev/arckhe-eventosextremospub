@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Monta cena.js da "Previsão do dia" de 08/11/2026 a partir de tempos.json (palavras da narração),
-da previsão do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
-e da previsão Open-Meteo das capitais (pesquisa/bruto).
+"""Monta cena.js da "Previsêo do dia" de 08/11/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
+e da previsêo Open-Meteo das capitais (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "633 CIDADES EM PERIGO DE TEMPESTADE · 421 SÓ EM MINAS HOJE"),
-aviso de perigo (laranja) do INMET de hoje (633: MG 421) pintado, alta pressão no Sul × pancadas no SE/CO, foto do granizo
-(ilustração) no critério do aviso, aviso de tempestade de hoje (1.894), Belo Horizonte 58 mm na segunda, colunas 3D da chuva
+aviso de perigo (laranja) do INMET de hoje (633: MG 421) pintado, alta pressêo no Sul × pancadas no SE/CO, foto do granizo
+(ilustraçêo) no critério do aviso, aviso de tempestade de hoje (1.894), Belo Horizonte 58 mm na segunda, colunas 3D da chuva
 prevista em 7 dias nas capitais do SE/CO, máxima de BH 27 → 19 °C, aviso de segunda (1.176), Sul firma (Serra Gaúcha, Vale do
 Itajaí), gráfico dos 7 dias.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
@@ -18,7 +18,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "08/11/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -68,7 +68,7 @@ LAR, AMA, VERM, AZUL, FRIO = [255, 140, 26], [250, 204, 21], [255, 42, 31], [60,
 # ---------------------------------------------------------------- câmera
 BR = {"lon": -50.0, "lat": -16.0, "zoom": 3.9}
 MG = {"lon": -45.6, "lat": -18.6, "zoom": 5.4}        # f1: 633 cidades em perigo, 421 em Minas
-SULSE = {"lon": -49.0, "lat": -22.5, "zoom": 4.3}     # f2: alta pressão no Sul × pancadas no SE/CO
+SULSE = {"lon": -49.0, "lat": -22.5, "zoom": 4.3}     # f2: alta pressêo no Sul × pancadas no SE/CO
 CRIT = {"lon": -45.0, "lat": -19.2, "zoom": 5.8}      # f3: critério do aviso laranja
 SE = {"lon": -47.5, "lat": -19.0, "zoom": 4.8}        # f4: MG, GO, SP, ES na faixa laranja; 1.894
 BHC = {"lon": -43.94, "lat": -19.92, "zoom": 7.6}     # f5/f7: Belo Horizonte
@@ -99,7 +99,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) (f1–f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 130]
 assert len(BONS) >= 36, BONS
@@ -119,7 +119,7 @@ SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint
               "ini": CAPA - .3, "fim": IRF, "dur": IRF - CAPA, "alfa": .9, "rotulo": "GOES-19 · últimas 24 h"}}
 IR_DE, IR_ATE = brt(TS[BONS[0]]), brt(TS[BONS[-1]])
 
-# ---------------------------------------------------------------- previsão Open-Meteo nas capitais (7 dias)
+# ---------------------------------------------------------------- previsêo Open-Meteo nas capitais (7 dias)
 OMC = json.loads((B / "openmeteo_capitais_3d.json").read_text())
 CAPS = {"Belo Horizonte": (-19.93, -43.97), "Brasília": (-15.78, -47.89), "Goiânia": (-16.7, -49.26), "Vitória": (-20.35, -40.34),
         "Palmas": (-10.16, -48.32), "Cuiabá": (-15.64, -56.1), "Rio de Janeiro": (-22.95, -43.22)}
@@ -164,7 +164,7 @@ rios = []
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa, granizo
 assert GFIM - GRAN > 1.0, (GRAN, GFIM)
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .02},
-         {"src": "capa-dia/granizo.png", "ini": GRAN, "fim": GFIM, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": GRAN, "fim": GFIM, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -206,15 +206,15 @@ estados = [
 
 pinos = [
     {"nome": "Minas Gerais, hoje", "sub": "421 cidades em perigo de tempestade (INMET)", "lon": -44.5, "lat": -18.3, "ini": em("f1", "Minas"), "fim": ini("f2"), "h": 200},
-    {"nome": "Sul", "sub": "alta pressão empurra a chuva (previsão)", "lon": -52.0, "lat": -28.5, "ini": em("f2", "alta"), "fim": ini("f3"), "h": 120},
-    {"nome": "Sudeste e Centro-Oeste", "sub": "pancadas fortes (previsão)", "lon": -46.5, "lat": -19.0, "ini": em("f2", "Sudeste"), "fim": ini("f3"), "h": 220},
+    {"nome": "Sul", "sub": "alta pressêo empurra a chuva (previsêo)", "lon": -52.0, "lat": -28.5, "ini": em("f2", "alta"), "fim": ini("f3"), "h": 120},
+    {"nome": "Sudeste e Centro-Oeste", "sub": "pancadas fortes (previsêo)", "lon": -46.5, "lat": -19.0, "ini": em("f2", "Sudeste"), "fim": ini("f3"), "h": 220},
     {"nome": "Goiás", "sub": "83 cidades em perigo (INMET)", "lon": -49.6, "lat": -16.0, "ini": em("f4", "Goiás"), "fim": ini("f5"), "h": 120},
-    {"nome": "São Paulo", "sub": "71 cidades em perigo (INMET)", "lon": -48.5, "lat": -21.8, "ini": em("f4", "Paulo"), "fim": ini("f5"), "h": 60},
+    {"nome": "Sêo Paulo", "sub": "71 cidades em perigo (INMET)", "lon": -48.5, "lat": -21.8, "ini": em("f4", "Paulo"), "fim": ini("f5"), "h": 60},
     {"nome": "Espírito Santo", "sub": "38 cidades em perigo (INMET)", "lon": -40.7, "lat": -19.6, "ini": em("f4", "Espírito"), "fim": ini("f5"), "h": 240},
-    {"nome": "Belo Horizonte", "sub": f"{round(BH_SEG)} mm na segunda (previsão)", "lon": -43.94, "lat": -19.92, "ini": em("f5", "Belo"), "fim": ini("f6"), "h": 180},
-    {"nome": "Belo Horizonte", "sub": f"máxima {BH_TX[0]} °C hoje → {BH_TX[1]} °C segunda (previsão)", "lon": -43.94, "lat": -19.92, "ini": em("f7", "Belo"), "fim": ini("f8"), "h": 180},
+    {"nome": "Belo Horizonte", "sub": f"{round(BH_SEG)} mm na segunda (previsêo)", "lon": -43.94, "lat": -19.92, "ini": em("f5", "Belo"), "fim": ini("f6"), "h": 180},
+    {"nome": "Belo Horizonte", "sub": f"máxima {BH_TX[0]} °C hoje → {BH_TX[1]} °C segunda (previsêo)", "lon": -43.94, "lat": -19.92, "ini": em("f7", "Belo"), "fim": ini("f8"), "h": 180},
     {"nome": "Bahia, segunda", "sub": "267 cidades em aviso de tempestade (INMET)", "lon": -41.5, "lat": -13.0, "ini": em("f8", "Bahia"), "fim": ini("f9"), "h": 160},
-    {"nome": "Serra Gaúcha", "sub": "garoa hoje (previsão)", "lon": -51.2, "lat": -29.15, "ini": em("f9", "Serra"), "fim": ini("f10"), "h": 25},
+    {"nome": "Serra Gaúcha", "sub": "garoa hoje (previsêo)", "lon": -51.2, "lat": -29.15, "ini": em("f9", "Serra"), "fim": ini("f10"), "h": 25},
     {"nome": "Vale do Itajaí", "sub": "fique de olho nos rios", "lon": -49.64, "lat": -27.21, "ini": em("f9", "Vale"), "fim": ini("f10"), "h": 200},
 ]
 
@@ -231,12 +231,12 @@ def conta(ate, fid, palavra, cor, unid, dec=0, de=0, k=1, desde=None):
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,   # a data grande e o fato da capa ficam toda a f1
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISÃO DO DIA</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISêO DO DIA</div>'
                  '<div class="t1" style="font-size:76px;color:#FACC15">633 CIDADES</div>'
                  '<div class="t4" style="font-size:44px;line-height:1.35">em perigo de tempestade hoje · 421 em Minas · INMET</div>'}]
 paineis = [
-    {"ini": ini("f2"), "fim": ini("f3"), "k": "HOJE, 8/11 · PREVISÃO",
-     "itens": [{"t": em("f2", "alta"), "txt": "🌀 Alta pressão empurra a chuva no Sul"}, {"t": em("f2", "pancadas"), "txt": "⛈️ Pancadas fortes no Sudeste e Centro-Oeste"}],
+    {"ini": ini("f2"), "fim": ini("f3"), "k": "HOJE, 8/11 · PREVISêO",
+     "itens": [{"t": em("f2", "alta"), "txt": "🌀 Alta pressêo empurra a chuva no Sul"}, {"t": em("f2", "pancadas"), "txt": "⛈️ Pancadas fortes no Sudeste e Centro-Oeste"}],
      "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f3"), "fim": GRAN - .1, "k": "PERIGO · CRITÉRIO DO INMET",
      "itens": [{"t": em("f3", "100"), "txt": "🌧️ Até 100 mm no dia"}],
@@ -250,13 +250,13 @@ paineis = [
     {"ini": ini("f6"), "fim": ini("f7"), "k": "CHUVA PREVISTA · 7 DIAS",
      "contador": conta(BH_7D, "f6", "115", "#5ec8ff", "MM EM BH"),
      "l": f"Brasília {SOMA7['Brasília']} · Goiânia {SOMA7['Goiânia']} · Vitória {SOMA7['Vitória']} mm (Open-Meteo)", "borda": "rgba(60,150,255,.85)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "BH · MÁXIMA NA SEGUNDA (PREVISÃO)",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "BH · MÁXIMA NA SEGUNDA (PREVISêO)",
      "contador": conta(BH_TX[1], "f7", "19", "#5ec8ff", "°C", de=BH_TX[0]),
      "l": f"{BH_TX[0]} °C hoje → {BH_TX[1]} °C na segunda (Open-Meteo)", "borda": "rgba(60,150,255,.85)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "SEGUNDA, 9/11 · AVISO DE TEMPESTADE",
      "contador": conta(1176, "f8", "1.176", "#ff8c1a", "CIDADES"),
      "l": "MG 514 · BA 267 · GO 241 · ES 78 (INMET)", "borda": "rgba(255,140,26,.85)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "SUL · HOJE (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "SUL · HOJE (PREVISêO)",
      "itens": [{"t": em("f9", "embora"), "txt": "🌤️ A chuva vai embora"}, {"t": em("f9", "garoa"), "txt": "🌫️ Garoa no centro-leste e na Serra Gaúcha"},
                {"t": em("f9", "Vale"), "txt": "🌊 Vale do Itajaí: olho nos rios"}],
      "borda": "rgba(94,200,255,.8)"},
@@ -282,7 +282,7 @@ GOES = f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 
 fontes = [
     {"ini": CAPA, "fim": ini("f2"), "html": f"<b>INMET</b>, tempestade perigo 08/11 (633 municípios) · {GOES}"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": f"<b>{MET}</b> · {GOES}"},
-    {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INMET</b>, critério do aviso de perigo · foto do granizo: ilustração"},
+    {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INMET</b>, critério do aviso de perigo · foto do granizo: ilustraçêo"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INMET</b>, avisos de tempestade para 08/11 (1.894 municípios)"},
     {"ini": ini("f5"), "fim": ini("f8"), "html": f"{OM}, 08/11 a 14/11"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>INMET</b>, aviso de tempestade para 09/11 (1.176 municípios)"},
@@ -317,9 +317,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
+     "marca": "ARCKHÉ · PREVISêO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
      "camera": camera, "sat": SAT, "imagens": [], "colunas": colunas, "rios": rios, "telas": telas, "estados": estados, "pinos": pinos,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"perigo {PER} · hoje {HOJE_UF} · segunda {SEG} · frio {FRIO_UF} · 7d {SOMA7}")

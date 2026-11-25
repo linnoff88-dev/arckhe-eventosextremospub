@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -119,8 +119,8 @@ pinos = [
     P("Pemberton", "alerta de retirada", *PEMBERTON, em("f4", "áreas"), ini("f5"), 220),
     P("Funchal · Madeira", "355 mm em 12 horas", *FUNCHAL, em("f5", "Madeira"), em("f5", "quinta") + .6, 160),
     P("Nice · França", "homem arrastado pelo rio", *NICE, em("f5", "Nice"), ini("f6"), 160),
-    P("Gia Lai · Vietnã", "casas alagadas", *QUYNHON, em("f6", "Gia"), ini("f7"), 200),
-    P("Dak Lak · Vietnã", "famílias retiradas", *TUYHOA, em("f6", "Dak"), ini("f7"), 90),
+    P("Gia Lai · Vietnê", "casas alagadas", *QUYNHON, em("f6", "Gia"), ini("f7"), 200),
+    P("Dak Lak · Vietnê", "famílias retiradas", *TUYHOA, em("f6", "Dak"), ini("f7"), 90),
     P("Pidie Jaya · Aceh", "8.608 casas alagadas", *PIDIE, em("f7", "Aceh"), ini("f8"), 140),
     P("Odisha · Índia", "alerta amarelo", *ODISHA, em("f8", "Odisha"), em("f8", "Canadá") + .6, 140),
     P("Ilha de Vancouver", "mais de 100 mm no sábado", *VANC_I, em("f8", "Canadá") + .8, ini("f9"), 160),
@@ -162,10 +162,10 @@ paineis = [
     {"ini": em("f5", "homem") - .3, "fim": ini("f6"), "k": "FRANÇA · NICE · QUINTA (12/11)",
      "itens": [it("f5", "homem", "🌊 homem arrastado pelo rio Paillon"),
                it("f5", "França", "⚠️ Itália: alerta vermelho de chuva")], "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f6", "2.734") - 1.0, "fim": em("f6", "1.887") - 1.0, "k": "VIETNÃ · GIA LAI E DAK LAK · ATÉ QUINTA (12/11)",
+    {"ini": em("f6", "2.734") - 1.0, "fim": em("f6", "1.887") - 1.0, "k": "VIETNê · GIA LAI E DAK LAK · ATÉ QUINTA (12/11)",
      "contador": cont("f6", "2.734", 2734, 0, "#3c96ff", "CASAS ALAGADAS"),
      "l": "235 hectares de lavouras atingidos", "borda": "rgba(60,150,255,.8)"},
-    {"ini": em("f6", "1.887") - 1.0, "fim": ini("f7"), "k": "VIETNÃ · ÁREAS DE RISCO",
+    {"ini": em("f6", "1.887") - 1.0, "fim": ini("f7"), "k": "VIETNê · ÁREAS DE RISCO",
      "contador": cont("f6", "1.887", 1887, 0, "#ff8c1a", "FAMÍLIAS RETIRADAS"),
      "l": "Risco de enchente e deslizamento", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f7", "Aceh") - .2, "fim": em("f7", "32") - 1.0, "k": "INDONÉSIA · ACEH · DOMINGO (8/11)",
@@ -174,27 +174,27 @@ paineis = [
     {"ini": em("f7", "32") - 1.0, "fim": ini("f8"), "k": "INDONÉSIA · AGÊNCIA DE DESASTRES (BNPB)",
      "contador": cont("f7", "32", 32000, 0, "#ff8c1a", "PESSOAS ATINGIDAS · MAIS DE"),
      "l": "Pidie Jaya, Aceh", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f8", "agora") - .2, "fim": em("f8", "100") - 1.0, "k": "E AGORA? · PREVISÃO",
+    {"ini": em("f8", "agora") - .2, "fim": em("f8", "100") - 1.0, "k": "E AGORA? · PREVISêO",
      "itens": [it("f8", "ciclone", "🌀 ciclone pode se formar até segunda (16/11)"),
                it("f8", "Odisha", "⚠️ Odisha, Índia: alerta amarelo")], "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f8", "100") - 1.0, "fim": ini("f9"), "k": "E AGORA? · CANADÁ · SÁBADO (14/11)",
      "contador": cont("f8", "100", 100, 0, "#5ec8ff", "MM PREVISTOS · MAIS DE"),
-     "l": "Centro e sul da ilha de Vancouver · previsão", "borda": "rgba(94,200,255,.8)"},
+     "l": "Centro e sul da ilha de Vancouver · previsêo", "borda": "rgba(94,200,255,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f9", "regiêo", "🗺️ Sua regiêo?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "The Canadian Press · Bernama · AFP · capa: ilustração · mapa: <b>NASA</b>"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "The Canadian Press · Bernama · AFP · capa: ilustraçêo · mapa: <b>NASA</b>"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Bernama via Malay Mail, 13/11/2026"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "AFP via France 24, 12/11 · Al Jazeera, 11/11/2026"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "The Canadian Press via Globe and Mail, 13/11 · imagem: <b>NASA</b> GIBS, MODIS, 12/11/2026"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "The Guardian (MetDesk), 13/11 · The Connexion, 12/11/2026"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": "Agência de Notícias do Vietnã (VNA), 13/11/2026"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": "Agência de Notícias do Vietnê (VNA), 13/11/2026"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Agência de desastres da Indonésia (BNPB) via Bernama/The Star, 11/11/2026"},
-    {"ini": ini("f8"), "fim": DUR, "html": "Meteorologia da Índia (IMD) via Times of India · The Guardian, 13/11/2026 · previsão"},
+    {"ini": ini("f8"), "fim": DUR, "html": "Meteorologia da Índia (IMD) via Times of India · The Guardian, 13/11/2026 · previsêo"},
 ]
 
 AM = "#FACC15"
@@ -223,4 +223,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

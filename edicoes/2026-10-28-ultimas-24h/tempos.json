@@ -310,7 +310,7 @@
  },
  {
   "id": "f4",
-  "fala": "Em Goiás, Formosa recebeu sessenta e nove milímetros em três horas. E São José dos Campos teve rajada de cinquenta e quatro quilômetros por hora.",
+  "fala": "Em Goiás, Formosa recebeu sessenta e nove milímetros em três horas. E Sêo José dos Campos teve rajada de cinquenta e quatro quilômetros por hora.",
   "ini": 28.316,
   "fim": 38.191,
   "palavras": [
@@ -365,7 +365,7 @@
     "f": 33.456
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 33.456,
     "f": 33.676
    },
@@ -564,7 +564,7 @@
  },
  {
   "id": "f7",
-  "fala": "E hoje? Alerta amarelo de tempestade em mil oitocentas e sessenta e uma cidades. Na quinta, são duas mil setecentas e setenta e sete cidades.",
+  "fala": "E hoje? Alerta amarelo de tempestade em mil oitocentas e sessenta e uma cidades. Na quinta, sêo duas mil setecentas e setenta e sete cidades.",
   "ini": 51.568,
   "fim": 62.027,
   "palavras": [
@@ -629,7 +629,7 @@
     "f": 57.688
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 57.728,
     "f": 59.028
    },
@@ -933,7 +933,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 87.952,
   "fim": 91.432,
   "palavras": [
@@ -948,7 +948,7 @@
     "f": 88.232
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 88.232,
     "f": 88.752
    },

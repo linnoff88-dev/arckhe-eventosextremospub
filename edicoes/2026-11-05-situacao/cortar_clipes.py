@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Corta os clipes reais (mudos) da Situação dos Eventos Extremos numa janela 1080xH:
+"""Corta os clipes reais (mudos) da Situaçêo dos Eventos Extremos numa janela 1080xH:
 o trecho inteiro no centro (sem cortar) sobre o mesmo trecho desfocado, e o rótulo do lugar/data no canto.
-uso: cortar_clipes.py [altura da janela, padrão 880 = layout canto com avatar]
+uso: cortar_clipes.py [altura da janela, padrêo 880 = layout canto com avatar]
 Saída: clipes/<nome>-<H>.mp4. A moldura do telejornal sai pelo crop; selo "BREAKING NEWS" pelo delogo."""
 import json, subprocess, sys
 from pathlib import Path

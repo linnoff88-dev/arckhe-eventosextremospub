@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Renderiza o mapa da edição e mistura narração + trilha.  uso: motor/montar.sh <pasta-da-edicao> [saida.mp4]
+# Renderiza o mapa da ediçêo e mistura narraçêo + trilha.  uso: motor/montar.sh <pasta-da-edicao> [saida.mp4]
 set -euo pipefail
 AQUI="$(cd "$(dirname "$0")" && pwd)"
 E="$(cd "$1" && pwd)"; SAIDA="${2:-$E/video.mp4}"

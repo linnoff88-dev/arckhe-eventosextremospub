@@ -7,8 +7,8 @@
  "falhas": [
   {
    "fonte": "inmet_estacoes",
-   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\")",
-   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\n"
+   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\")",
+   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\n"
   }
  ],
  "inmet_avisos": {
@@ -411,7 +411,7 @@
     "tipo": 1
    },
    {
-    "cidade": "São Miguel Do Iguaçu",
+    "cidade": "Sêo Miguel Do Iguaçu",
     "uf": "PR",
     "estacao": "Centro",
     "acc24": 84.79,
@@ -466,7 +466,7 @@
     "tipo": 1
    },
    {
-    "cidade": "Capitão Leônidas Marques",
+    "cidade": "Capitêo Leônidas Marques",
     "uf": "PR",
     "estacao": "Centro",
     "acc24": 72.33,
@@ -521,7 +521,7 @@
     "tipo": 1
    },
    {
-    "cidade": "Capitão Leônidas Marques",
+    "cidade": "Capitêo Leônidas Marques",
     "uf": "PR",
     "estacao": "Bom Jesus",
     "acc24": 64.63,
@@ -545,7 +545,7 @@
    {
     "cidade": "Foz Do Iguaçu",
     "uf": "PR",
-    "estacao": "São Miguel",
+    "estacao": "Sêo Miguel",
     "acc24": 62.0,
     "acc1": "-",
     "acc3": "-",
@@ -760,7 +760,7 @@
     2790
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     1684
    ],
    [
@@ -872,7 +872,7 @@
     19
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     15
    ],
    [
@@ -932,7 +932,7 @@
     557
    ],
    [
-    "São Félix Do Xingu/Pará",
+    "Sêo Félix Do Xingu/Pará",
     542
    ],
    [
@@ -1269,14 +1269,14 @@
    "SBCT Curitiba/Pena Intl, PR, BR",
    "SBCY Cuiabá/Rondon Arpt, MT, BR",
    "SBFI Foz do Iguacu Arpt, PR, BR",
-   "SBGL Rio de Janeiro/Galeão Intl, RJ, BR",
+   "SBGL Rio de Janeiro/Galeêo Intl, RJ, BR",
    "SBGR Sao Paulo Intl, PR, BR",
    "SBJR Jacarepagua Arpt, RJ, BR",
    "SBKP Campinas/Viracopos Arpt, SP, BR",
    "SBMA Marabá Arpt, PA, BR",
    "SBMT Campo de Marte Arpt, SP, BR",
    "SBRJ Rio de Janeiro/Dumont Arpt, RJ, BR",
-   "SBRP Ribeirão Preto/Lopes Arpt, SP, BR",
+   "SBRP Ribeirêo Preto/Lopes Arpt, SP, BR",
    "SBSC Santa Cruz/Gusmao Arpt, RJ, BR",
    "SBSJ Sao Jose dos Campos Arpt, SP, BR",
    "SBSP Sao Paulo/Congonhas, SP, BR",
@@ -1499,7 +1499,7 @@
     "urmin": 40
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-10-11",
     "tmax": 30.8,
@@ -1509,7 +1509,7 @@
     "urmin": 59
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-10-12",
     "tmax": 31.9,
@@ -1519,7 +1519,7 @@
     "urmin": 56
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-10-13",
     "tmax": 32.4,
@@ -1619,7 +1619,7 @@
     "urmin": 54
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-10-11",
     "tmax": 29.7,
@@ -1629,7 +1629,7 @@
     "urmin": 46
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-10-12",
     "tmax": 29.1,
@@ -1639,7 +1639,7 @@
     "urmin": 59
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-10-13",
     "tmax": 29.4,
@@ -1859,7 +1859,7 @@
     "urmin": 74
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-10-11",
     "tmax": 27.4,
@@ -1869,7 +1869,7 @@
     "urmin": 53
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-10-12",
     "tmax": 23.6,
@@ -1879,7 +1879,7 @@
     "urmin": 68
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-10-13",
     "tmax": 27.6,

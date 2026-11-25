@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 22/10/2026 a partir de tempos.json (palavras da narração),
-do timelapse do GOES-19 (NASA GIBS), dos focos do INPE, dos pluviômetros do CEMADEN, dos avisos do INMET e da previsão Open-Meteo (pesquisa/).
+"""Monta cena.js do "Brasil em 24 horas" de 22/10/2026 a partir de tempos.json (palavras da narraçêo),
+do timelapse do GOES-19 (NASA GIBS), dos focos do INPE, dos pluviômetros do CEMADEN, dos avisos do INMET e da previsêo Open-Meteo (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import csv, difflib, json, re, sys, unicodedata
@@ -47,14 +47,14 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
 fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 CAPA = 2.2  # quadro 0 = capa cheia do Codex (impacto) até aqui (Nei, 15/10/2026)
-telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustração"}] if (AQUI / "capa-dia/abertura.png").exists() else []
+telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustraçêo"}] if (AQUI / "capa-dia/abertura.png").exists() else []
 if not telas:
     CAPA = 0
 LAR, AMA, VERM, AZC, AZU = [255, 140, 26], [250, 204, 21], [255, 42, 31], [150, 210, 255], [60, 150, 255]
@@ -64,7 +64,7 @@ BR = {"lon": -53.0, "lat": -14.0, "zoom": 3.75}
 PRS = {"lon": -53.2, "lat": -25.9, "zoom": 6.4}      # sudoeste do PR: Manfrinópolis
 JAR = {"lon": -62.5, "lat": -10.9, "zoom": 6.6}      # Jaru (RO)
 HUM = {"lon": -63.0, "lat": -8.0, "zoom": 6.6}       # Humaitá (AM)
-MA = {"lon": -45.0, "lat": -5.6, "zoom": 5.4}        # Maranhão: focos
+MA = {"lon": -45.0, "lat": -5.6, "zoom": 5.4}        # Maranhêo: focos
 HOJ = {"lon": -52.0, "lat": -17.5, "zoom": 3.95}     # hoje: tempestade em 15 estados
 SEX = {"lon": -52.0, "lat": -26.5, "zoom": 5.0}      # sexta: alerta laranja no Sul
 PRN = {"lon": -51.5, "lat": -25.0, "zoom": 6.0}      # Paraná: até 300 mm (MetSul)
@@ -94,7 +94,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
 assert TS[0].startswith("2026-10-21T08") and TS[-1].startswith("2026-10-22T08"), (TS[0], TS[-1])
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -105,7 +105,7 @@ def brt(z):
     return f"{DIAS[d.weekday()]} {d:%Hh%M}"
 
 
-# fundo: Blue Marble do mundo (copiado de 2026-10-21-ultimas-24h) por baixo, senão a borda do geocolor aparece preta com a câmera inclinada
+# fundo: Blue Marble do mundo (copiado de 2026-10-21-ultimas-24h) por baixo, senêo a borda do geocolor aparece preta com a câmera inclinada
 SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint": [170, 170, 175]},
        "base": "sat/web/geocolor.jpg", "bbox": [-76, -35, -33, 7], "tint": [170, 170, 175],
        "ir": {"frames": [f"sat/web/ir{i:02d}.jpg" for i in BONS], "tempos": [brt(TS[i]) for i in BONS],
@@ -125,11 +125,11 @@ with open(B / "inpe_focos_diario_br_20261021.csv", encoding="utf-8") as f:
             uf = r["estado"].strip().upper()
             ref_uf[uf] = ref_uf.get(uf, 0) + 1
             ref_mun[r["municipio"].strip().upper()] = ref_mun.get(r["municipio"].strip().upper(), 0) + 1
-assert (ref, ref_uf["MARANHÃO"]) == (1237, 559), (ref, ref_uf["MARANHÃO"])
+assert (ref, ref_uf["MARANHêO"]) == (1237, 559), (ref, ref_uf["MARANHêO"])
 assert (ref_mun["LÁBREA"], ref_mun["BARRA DO CORDA"], ref_mun["COROATÁ"]) == (23, 22, 22)
 RKF = sorted(ref_uf.items(), key=lambda x: -x[1])[:5]
-assert [u for u, _ in RKF] == ["MARANHÃO", "BAHIA", "PARÁ", "PIAUÍ", "CEARÁ"], RKF
-SIGLA = {"MARANHÃO": "MA", "BAHIA": "BA", "PARÁ": "PA", "PIAUÍ": "PI", "CEARÁ": "CE"}
+assert [u for u, _ in RKF] == ["MARANHêO", "BAHIA", "PARÁ", "PIAUÍ", "CEARÁ"], RKF
+SIGLA = {"MARANHêO": "MA", "BAHIA": "BA", "PARÁ": "PA", "PIAUÍ": "PI", "CEARÁ": "CE"}
 fogo = sorted(grade.values(), key=lambda p: -p[1] + p[0] * .01)
 fogo = [{"p": p, "i": i} for i, p in enumerate(fogo)]
 pontos = [{"id": "fogo", "ini": ini("f4"), "fim": ini("f5") + .3, "dados": fogo, "dur": 3.0, "raio": 2.4, "cor": [255, 90, 20]}]
@@ -168,13 +168,13 @@ CM = json.loads((B / "resumo.json").read_text())["cemaden"]
 CRU = {(e["cidade"], e["nomeestacao"]): e for e in json.loads((B / "cemaden_getJson2_todas_ufs.json").read_text())}
 acc = lambda c, e: CRU[(c, e)]["acc24hr"]
 assert acc("MANFRINÓPOLIS", "G2-411435101A") == 38.4 and CRU[("MANFRINÓPOLIS", "G2-411435101A")]["acc1hr"] == 20.2
-assert acc("MANFRINÓPOLIS", "G2-411435102A") == 38 and acc("BARRACÃO", "G2-410260403A") == 33.2
+assert acc("MANFRINÓPOLIS", "G2-411435102A") == 38 and acc("BARRACêO", "G2-410260403A") == 33.2
 assert acc("JARU", "G2-110011402A") == 66.6 and acc("JARU", "G2-110011403A") == 32.8
-assert acc("HUMAITÁ", "São Domingos Sávio") == 57.22 and acc("HUMAITÁ", "São Pedro") == 45.19
+assert acc("HUMAITÁ", "Sêo Domingos Sávio") == 57.22 and acc("HUMAITÁ", "Sêo Pedro") == 45.19
 assert acc("SENA MADUREIRA", "G2-120050002A") == 52.8
 # sensores isolados (vizinhos secos), fora das somas
 DESC = {"SP": acc("MAUÁ", "Vila Magini"), "SC": acc("VIDEIRA", "Rio das Pedras"), "BA": acc("SALVADOR", "Doron"),
-        "AC": acc("MANOEL URBANO", "G2-120034401A"), "MG": acc("VISCONDE DO RIO BRANCO", "Rio Xopoto"), "RJ": acc("ANGRA DOS REIS", "Vila do Abraão")}
+        "AC": acc("MANOEL URBANO", "G2-120034401A"), "MG": acc("VISCONDE DO RIO BRANCO", "Rio Xopoto"), "RJ": acc("ANGRA DOS REIS", "Vila do Abraêo")}
 assert DESC == {"SP": 125.8, "SC": 105.4, "BA": 97.8, "AC": 88.2, "MG": 86, "RJ": 65.28}, DESC
 assert acc("VIDEIRA", "Aeroporto") == 0.4 and acc("SALVADOR", "Tancredo Neves") == 0.2 and acc("MANOEL URBANO", "G2-120034402A") == 1.8
 SOMA = CM["soma_por_uf"]
@@ -186,7 +186,7 @@ assert 6100 < BRASIL < 6130, BRASIL                            # "mais de 6.100"
 RK = sorted(SEMV.items(), key=lambda x: -x[1])[:5]
 assert [u for u, _ in RK] == ["PR", "SP", "AM", "AC", "MG"], RK
 
-# ---------------------------------------------------------------- previsão 7 dias (Open-Meteo, 27 capitais)
+# ---------------------------------------------------------------- previsêo 7 dias (Open-Meteo, 27 capitais)
 P7 = json.loads((B / "previsao7d.json").read_text())
 assert P7["dias"][0] == "2026-10-22" and len(P7["dias"]) == 7
 ROTD = [DIAS[datetime.strptime(d, "%Y-%m-%d").weekday()] for d in P7["dias"]]
@@ -208,7 +208,7 @@ pinos = [
     {"nome": "Manfrinópolis (PR)", "sub": "38,4 mm em 24 h", "lon": -53.31, "lat": -26.14, "ini": em("f2", "Manfrinópolis"), "fim": ini("f3"), "h": 150},
     {"nome": "Jaru (RO)", "sub": "66,6 mm em 24 h", "lon": -62.47, "lat": -10.44, "ini": em("f3", "Jaru"), "fim": HUM_T, "h": 110},
     {"nome": "Humaitá (AM)", "sub": "57,2 mm em 24 h", "lon": -63.03, "lat": -7.52, "ini": HUM_T, "fim": ini("f4"), "h": 110},
-    {"nome": "Barra do Corda (MA)", "sub": "22 focos", "lon": -45.24, "lat": -5.51, "ini": em("f4", "Maranhão"), "fim": ini("f5"), "h": 110},
+    {"nome": "Barra do Corda (MA)", "sub": "22 focos", "lon": -45.24, "lat": -5.51, "ini": em("f4", "Maranhêo"), "fim": ini("f5"), "h": 110},
     {"nome": "Curitiba (PR)", "sub": "122,7 mm previstos em 7 dias (Open-Meteo)", "lon": -49.27, "lat": -25.43, "ini": em("f6", "Paraná"), "fim": ini("f7"), "h": 150},
 ]
 
@@ -217,13 +217,13 @@ hero = [{"ini": CAPA - .2 if CAPA else 0, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O BRASIL EM</div>'
                  '<div class="t1">24 HORAS</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">🟠 alerta laranja em 678 cidades amanhã · 🌊 risco de enchente no PR</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">🟠 alerta laranja em 678 cidades amanhê · 🌊 risco de enchente no PR</div>'}]
 
 paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "PARANÁ · CHUVA EM 24 H · PLUVIÔMETROS",
      "contador": {"de": 0, "ate": 38.4, "dec": 1, "ini": em("f2", "38") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": "MM EM MANFRINÓPOLIS (PR)"},
      "itens": [{"t": em("f2", "20"), "txt": "20,2 mm na última hora"},
-               {"t": em("f2", "hora"), "txt": "Barracão (PR) 33,2 mm · Altamira do Paraná 32,8 mm"}],
+               {"t": em("f2", "hora"), "txt": "Barracêo (PR) 33,2 mm · Altamira do Paraná 32,8 mm"}],
      "l": "CEMADEN, leituras até 22/10 5h", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "NORTE · CHUVA EM 24 H · PLUVIÔMETROS",
      "contador": {"de": 0, "ate": 66.6, "dec": 1, "ini": em("f3", "66") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": "MM EM JARU (RO)"},
@@ -233,7 +233,7 @@ paineis = [
     {"ini": ini("f4"), "fim": ini("f5"), "k": "FOCOS DE FOGO · QUARTA, 21/10",
      "contador": {"de": 0, "ate": ref, "dec": 0, "ini": em("f4", "1.237") - 1.0, "dur": 1.0, "cor": "#ff5a14", "unid": "FOCOS NO BRASIL · SATÉLITE DE REFERÊNCIA"},
      "ranking": {"itens": [{"nome": SIGLA[u], "v": v} for u, v in RKF], "cor": "#ff5a14", "unid": "focos", "ini": em("f4", "559") - .2, "dur": 1.2},
-     "itens": [{"t": em("f4", "Maranhão"), "txt": "Lábrea (AM) 23 · Barra do Corda e Coroatá (MA) 22"}],
+     "itens": [{"t": em("f4", "Maranhêo"), "txt": "Lábrea (AM) 23 · Barra do Corda e Coroatá (MA) 22"}],
      "borda": "rgba(255,90,20,.7)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "HOJE · ALERTA AMARELO DE TEMPESTADE",
      "contador": {"de": 0, "ate": 2883, "dec": 0, "ini": em("f5", "2.883") - 1.0, "dur": 1.0, "cor": "#facc15", "unid": "CIDADES EM 15 ESTADOS"},
@@ -245,23 +245,23 @@ paineis = [
      "itens": [{"t": em("f6", "100"), "txt": "Vento de 60 a 100 km/h · 50 a 100 mm no dia · granizo"},
                {"t": em("f6", "100") + .6, "txt": "PR 342 · RS 189 · SC 132 · MS 14 · SP 1"}],
      "borda": "rgba(255,140,26,.8)"},
-    {"ini": METSUL_T, "fim": ini("f7"), "k": "PARANÁ · PREVISÃO DA METSUL",
+    {"ini": METSUL_T, "fim": ini("f7"), "k": "PARANÁ · PREVISêO DA METSUL",
      "contador": {"de": 0, "ate": 300, "dec": 0, "ini": em("f6", "300") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": "MM EM LOCAIS DO PARANÁ"},
      "itens": [{"t": em("f6", "300") + .3, "txt": "Oeste de SC e PR: 100 a 150 mm"},
                {"t": em("f6", "enchente"), "txt": "Alto risco de cheia de rios no PR, SC e SP"}],
-     "l": "é previsão, pode mudar", "borda": "rgba(60,150,255,.7)"},
+     "l": "é previsêo, pode mudar", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "CHUVA PREVISTA · 7 DIAS (MM SOMADOS NAS CAPITAIS)",
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 1, "ini": ini("f7") + .3, "dur": 1.6,
                  "linha": {"nome": "máx. °C (média)", "cor": "#ff2a1f", "v": tmax}},
-     "l": "previsão Open-Meteo · domingo 25/10: 191,4 mm somados (Sudeste 85,6) · Sudeste 258,4 mm na semana · Curitiba 122,7 mm · Cuiabá até 40,1 °C", "borda": "rgba(244,114,182,.7)"},
+     "l": "previsêo Open-Meteo · domingo 25/10: 191,4 mm somados (Sudeste 85,6) · Sudeste 258,4 mm na semana · Curitiba 122,7 mm · Cuiabá até 40,1 °C", "borda": "rgba(244,114,182,.7)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "VOLUMES SOMADOS · 24 H",
      "contador": {"de": 0, "ate": 1793, "dec": 0, "ini": em("f8", "1.790") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": "MM NO PR · 149 PLUVIÔMETROS"},
      "ranking": {"itens": [{"nome": u, "v": int(v)} for u, v in RK], "cor": "#5ec8ff", "unid": "mm", "ini": em("f8", "1.790") + .3, "dur": 1.2},
      "itens": [{"t": em("f8", "6.100"), "txt": "Brasil: 6.123,9 mm somados em 24 h (1.478 pluviômetros)"},
                {"t": em("f8", "790", 2), "txt": "7 dias nas capitais: 792,0 mm previstos"}],
-     "l": "soma dos pluviômetros, não chuva média", "borda": "rgba(60,150,255,.7)"},
+     "l": "soma dos pluviômetros, nêo chuva média", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f9", "região"), "txt": "🗺️ Sua região?"}, {"t": em("f9", "cidade"), "txt": "📍 Sua cidade?"}],
+     "itens": [{"t": em("f9", "regiêo"), "txt": "🗺️ Sua regiêo?"}, {"t": em("f9", "cidade"), "txt": "📍 Sua cidade?"}],
      "borda": "rgba(250,204,21,.8)"},
 ]
 
@@ -275,9 +275,9 @@ fontes = [
     {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INPE</b> Queimadas: focos de 21/10, satélite de referência AQUA (mapa: detecções VIIRS)"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "<b>INMET</b>: aviso amarelo de tempestade (2.883 municípios, 22/10) e de baixa umidade (684) · é aviso, pode mudar"},
     {"ini": ini("f6"), "fim": METSUL_T, "html": "<b>INMET</b>: aviso laranja de tempestade para 23/10 (678 municípios) · é aviso, pode mudar"},
-    {"ini": METSUL_T, "fim": ini("f7"), "html": "<b>MetSul Meteorologia</b>, 21/10: 200 a 300 mm em locais do Paraná, alto risco de enchente · Curitiba: previsão <b>Open-Meteo</b> · é previsão"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": "Previsão <b>Open-Meteo</b> (22 a 28/10) nas 27 capitais: chuva somada por região e máxima média · é previsão, pode mudar"},
-    {"ini": ini("f8"), "fim": DUR, "html": "<b>CEMADEN</b>: soma das leituras de 24 h (1.478 pluviômetros; sem 6 sensores isolados) · previsão <b>Open-Meteo</b>: 792,0 mm somados nas capitais em 7 dias"},
+    {"ini": METSUL_T, "fim": ini("f7"), "html": "<b>MetSul Meteorologia</b>, 21/10: 200 a 300 mm em locais do Paraná, alto risco de enchente · Curitiba: previsêo <b>Open-Meteo</b> · é previsêo"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": "Previsêo <b>Open-Meteo</b> (22 a 28/10) nas 27 capitais: chuva somada por regiêo e máxima média · é previsêo, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "<b>CEMADEN</b>: soma das leituras de 24 h (1.478 pluviômetros; sem 6 sensores isolados) · previsêo <b>Open-Meteo</b>: 792,0 mm somados nas capitais em 7 dias"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -308,5 +308,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · fogo {ref} ({len(fogo)} pontos) · "
-      f"hoje {len(HOJE)} UFs · sexta {SEXTA} · 7 dias {ROTD} · capa {'sim' if telas else 'não'}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · fogo {ref} ({len(fogo)} pontos) · "
+      f"hoje {len(HOJE)} UFs · sexta {SEXTA} · 7 dias {ROTD} · capa {'sim' if telas else 'nêo'}")

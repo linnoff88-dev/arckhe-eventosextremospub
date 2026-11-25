@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Monta cena.js do "Impacto Sul" de 10/11/2026 (terça), visual do auto/roteiro-sul.md (3c, Nei 07/11/2026):
-  - dia calmo (só sol e céu limpo nas imagens do dia: céu limpo não entra); o gancho vem do INMET:
+  - dia calmo (só sol e céu limpo nas imagens do dia: céu limpo nêo entra); o gancho vem do INMET:
     aviso de tempestade para quarta 11/11 em 224 cidades (RS 184, SC 40);
   - ONDE = MAPA: fronteira oeste gaúcha (satélite IR), RS e SC, litoral gaúcho e catarinense, Paraná/Sul, Florianópolis
     → mapa PARADO nele, pino com o nome, estado pintado, >= 3 s desde a palavra do lugar;
   - O QUÊ: mapa de calor e modelos de chuva do dia (micro clipes limpos, sem data/legenda do outro perfil) e
-    ilustrações do Codex (tempestade no pampa, vento no litoral, pancada de chuva) com selo "ilustração";
-  - DURAÇÃO: nenhuma cena < 2,5 s; mapa >= 3 s.
+    ilustrações do Codex (tempestade no pampa, vento no litoral, pancada de chuva) com selo "ilustraçêo";
+  - DURAÇêO: nenhuma cena < 2,5 s; mapa >= 3 s.
 Fontes: fonte do dia (Meteorologia · 10/11/2026), INMET (avisos 56366, 56365, 56370), GOES-19 IR (NASA GIBS),
 Open-Meteo (Florianópolis).
 Com avatar: gerar_cena.py --canto (avatar/tempos.json); depois GEO=geo-br.js LAYOUT=canto motor-sul/compor_avatar.sh <esta pasta>
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -99,7 +99,7 @@ def encher(a, b, itens):
         if sobra > .01 and i not in fotos:
             mais = min(sobra, cap(itens[i]) - durs[i]); durs[i] += mais; sobra -= mais
     if sobra > .01:
-        assert fotos, ("não cabe", itens, round(L, 2))
+        assert fotos, ("nêo cabe", itens, round(L, 2))
         for i in fotos:
             durs[i] += sobra / len(fotos)
     out, x0 = [], a
@@ -111,7 +111,7 @@ def encher(a, b, itens):
     return out
 
 
-ILU = "ilustração"
+ILU = "ilustraçêo"
 BASE, VENTO, PANCADA = ("foto", "capa-dia/base.png", ILU), ("foto", "capa-dia/vento.png", ILU), ("foto", "capa-dia/pancada.png", ILU)
 clamp = lambda x, lo, hi: max(lo, min(hi, x))
 
@@ -122,7 +122,7 @@ B0 = em("f3", "Rio") - .15                                         # mapa B: RS 
 assert B0 - IR0 >= MIN_MAPA, ("fronteira oeste curta", round(B0 - IR0, 2))
 B1 = max(B0 + MIN_MAPA, em("f3", "Catarina") + MIN_CENA)
 F2 = ini("f2") - .1                                                # o calor entra na pausa antes de "Hoje" (avatar fala mais rápido)
-V0 = clamp(em("f2", "atenção") - .1, F2 + MIN_CENA, IR0 - MIN_CENA)   # "o tempo vira": a tempestade chegando
+V0 = clamp(em("f2", "atençêo") - .1, F2 + MIN_CENA, IR0 - MIN_CENA)   # "o tempo vira": a tempestade chegando
 C0 = em("f5", "litoral") - .15                                     # mapa C: litoral gaúcho e catarinense (ventos costeiros)
 C1 = max(C0 + MIN_MAPA, em("f5", "catarinense") + MIN_CENA, em("f5", "83") + 1.2)   # o mapa segura até "83 cidades"
 D0 = em("f6", "Paraná") - .15                                      # mapa D: Paraná e depois o Sul inteiro (quinta, 856)
@@ -186,7 +186,7 @@ telas += encher(P0, E0, [PANCADA])                                              
 telas += encher(E1, J0, ["clip-03", BASE])                                             # "fique de olho no céu"
 telas += encher(J0, K0, ["clip-05", PANCADA])                                    # pergunta
 telas += encher(K0, DUR, ["clip-02"])                                                 # CTA (o vídeo acaba com o avatar)
-assert telas[0]["ini"] == 0   # vis() não faz fade-in quando ini <= 0 (quadro 0 cheio)
+assert telas[0]["ini"] == 0   # vis() nêo faz fade-in quando ini <= 0 (quadro 0 cheio)
 
 # ---------------------------------------------------------------- portões das 3 regras (3c)
 mapas = [("IR fronteira oeste", IR0, B0, em("f3", "fronteira")), ("B RS e SC", B0, B1, em("f3", "Rio")),
@@ -198,7 +198,7 @@ for nome, a, b, palavra in mapas:
     assert b - a >= MIN_MAPA - .01, ("mapa curto", nome, round(b - a, 2))
     assert a <= palavra + .25, ("mapa entra depois da palavra do lugar", nome, round(a - palavra, 2))
 # lugares ditos (f1 "cidades gaúchas"/"impacto no Sul" ficam na capa: é o gancho escrito; f4 "dois estados" retoma o
-# mapa B; f8 "região" e f9 "cidade do Sul" falam com o público, não são lugar do fato)
+# mapa B; f8 "regiêo" e f9 "cidade do Sul" falam com o público, nêo sêo lugar do fato)
 fim_mapa = lambda t: max(b for _, a, b, _ in mapas if a - .01 <= t + .25 and t < b)
 LUGARES = [("f3", "fronteira"), ("f3", "Rio"), ("f3", "Catarina"), ("f5", "litoral"), ("f5", "catarinense"),
            ("f6", "Paraná"), ("f6", "Sul"), ("f8", "Florianópolis")]
@@ -214,7 +214,7 @@ for a, b in zip(cortes, cortes[1:] + [FIM_VIDEO]):
     assert b - a >= MIN_CENA - .01, ("trecho curto (pisca)", round(a, 2), round(b, 2))
 ocup = sorted([(m["ini"], m["fim"]) for m in telas] + [(a, b) for _, a, b, _ in mapas])
 for (a, b), (c, d) in zip(ocup, ocup[1:]):
-    assert abs(b - c) < .02, ("buraco/sobreposição na linha do tempo", round(b, 2), round(c, 2))
+    assert abs(b - c) < .02, ("buraco/sobreposiçêo na linha do tempo", round(b, 2), round(c, 2))
 assert abs(ocup[-1][1] - DUR) < .02
 
 # ---------------------------------------------------------------- números dos brutos
@@ -250,14 +250,14 @@ estados = [
 ]
 pino = lambda nome, sub, lon, lat, a, b, h=120: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
-    pino("Fronteira oeste", "chuva na quarta de manhã (previsão)", -56.2, -29.9, IR0, B0),
+    pino("Fronteira oeste", "chuva na quarta de manhê (previsêo)", -56.2, -29.9, IR0, B0),
     pino("Rio Grande do Sul", f"{TQUA_UF['RS']} cidades · tempestade quarta", -53.4, -29.7, B0, B1, 80),
     pino("Santa Catarina", f"{TQUA_UF['SC']} cidades · tempestade quarta", -51.4, -27.0, em("f3", "Catarina") - .3, B1, 80),
     pino("Litoral gaúcho", f"{VCOS_UF['RS']} cidades · ventos costeiros", -50.15, -29.95, C0, C1, 90),
     pino("Litoral catarinense", f"{VCOS_UF['SC']} cidades · ventos costeiros", -48.7, -27.6, em("f5", "catarinense") - .3, C1, 90),
     pino("Paraná", f"{TQUI_UF['PR']} cidades · tempestade quinta", -51.6, -24.9, D0, D1, 70),
     pino("Sul", f"{len(TQUI)} cidades em aviso na quinta", -52.4, -28.9, em("f6", "Sul") - .3, D1, 70),
-    pino("Florianópolis", f"{round(FLN['precipitation_sum'][2])} mm na quinta (previsão)", -48.55, -27.6, E0, E1, 110),
+    pino("Florianópolis", f"{round(FLN['precipitation_sum'][2])} mm na quinta (previsêo)", -48.55, -27.6, E0, E1, 110),
 ]
 for p in pinos:   # pino que nasce até 0,3 s antes do mapa entra junto com o mapa
     for _, a, b, _ in mapas:
@@ -272,15 +272,15 @@ def conta(ate, fid, palavra, cor, unid, dec=0, lead=LEAD, de=0, k=1):
     return {"de": de, "ate": ate, "dec": dec, "ini": em(fid, palavra, k) - lead, "dur": lead, "cor": cor, "unid": unid}
 
 
-hero = []   # a manchete e a data estão escritas na capa (quadro 0)
+hero = []   # a manchete e a data estêo escritas na capa (quadro 0)
 paineis = [
     {"ini": CAPA, "fim": ini("f2"), "k": "⚠️ QUARTA 11/11 · RIO GRANDE DO SUL",
      "itens": [{"t": CAPA, "txt": f"⛈️ tempestade em {TQUA_UF['RS']} cidades"}], "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "HOJE · TERÇA 10/11 · SUL",
      "itens": [{"t": em("f2", "sol"), "txt": "☀️ sol nos três estados"}, {"t": em("f2", "esquentou"), "txt": "🌡️ tarde mais quente"},
-               {"t": em("f2", "atenção"), "txt": "⚠️ o tempo vira de novo"}], "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f3"), "fim": ini("f4"), "k": "⚠️ QUARTA 11/11 (PREVISÃO)",
-     "itens": [{"t": em("f3", "fronteira"), "txt": "🌧️ manhã: fronteira oeste (RS)"},
+               {"t": em("f2", "atençêo"), "txt": "⚠️ o tempo vira de novo"}], "borda": "rgba(255,140,26,.8)"},
+    {"ini": ini("f3"), "fim": ini("f4"), "k": "⚠️ QUARTA 11/11 (PREVISêO)",
+     "itens": [{"t": em("f3", "fronteira"), "txt": "🌧️ manhê: fronteira oeste (RS)"},
                {"t": em("f3", "tarde"), "txt": "🌧️ tarde: RS e SC"}], "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "INMET · TEMPESTADE · QUARTA 11/11",
      "contador": conta(len(TQUA), "f4", "224", "#FACC15", "CIDADES NO RS E EM SC"),
@@ -291,10 +291,10 @@ paineis = [
     {"ini": ini("f6"), "fim": ini("f7"), "k": "INMET · TEMPESTADE · QUINTA 12/11",
      "contador": conta(len(TQUI), "f6", "856", "#FACC15", "CIDADES DO SUL"),
      "l": f"PR {TQUI_UF['PR']} · SC {TQUI_UF['SC']} · RS {TQUI_UF['RS']}", "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "⚠️ PRÓXIMOS DIAS (PREVISÃO)",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "⚠️ PRÓXIMOS DIAS (PREVISêO)",
      "itens": [{"t": em("f7", "menores"), "txt": "🌦️ volumes menores"}, {"t": em("f7", "primavera"), "txt": "🌸 primavera + El Niño"},
                {"t": em("f7", "pancadas"), "txt": "⛈️ pancadas fortes isoladas"}], "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "FLORIANÓPOLIS (PREVISÃO)",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "FLORIANÓPOLIS (PREVISêO)",
      "contador": conta(round(FLN["precipitation_sum"][2]), "f8", "20", "#5ec8ff", "MM DE CHUVA NA QUINTA"),
      "l": "Open-Meteo · quinta 12/11", "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
@@ -312,12 +312,12 @@ cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "<b>INMET</b>, aviso de tempestade para 11/11 · ilustração"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "<b>INMET</b>, aviso de tempestade para 11/11 · ilustraçêo"},
     {"ini": ini("f2"), "fim": IR0, "html": f"<b>{MET}</b>"},
-    {"ini": IR0, "fim": ini("f4"), "html": f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>{MET}</b> · previsão"},
-    {"ini": ini("f4"), "fim": ini("f7"), "html": "<b>INMET</b>, avisos de tempestade (11 e 12/11) e de ventos costeiros · ilustração"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsão · ilustração"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>Open-Meteo</b>, previsão para Florianópolis"},
+    {"ini": IR0, "fim": ini("f4"), "html": f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>{MET}</b> · previsêo"},
+    {"ini": ini("f4"), "fim": ini("f7"), "html": "<b>INMET</b>, avisos de tempestade (11 e 12/11) e de ventos costeiros · ilustraçêo"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsêo · ilustraçêo"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>Open-Meteo</b>, previsêo para Florianópolis"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -351,8 +351,8 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
 real = sum(m["fim"] - m["ini"] for m in telas)
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · "
-      f"cena real/ilustração {real / DUR:.0%} · mapa {sum(b - a for _, a, b, _ in mapas) / DUR:.0%} · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · "
+      f"cena real/ilustraçêo {real / DUR:.0%} · mapa {sum(b - a for _, a, b, _ in mapas) / DUR:.0%} · "
       f"cortes {len(cortes)} · menor trecho {min(b - a for a, b in zip(cortes, cortes[1:] + [FIM_VIDEO])):.2f} s")
 for nome, a, b, _ in mapas:
     print(f"  mapa {nome}: {a:.2f}–{b:.2f} ({b - a:.2f} s)")

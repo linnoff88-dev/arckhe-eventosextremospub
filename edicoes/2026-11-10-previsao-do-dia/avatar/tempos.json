@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Duas mil quinhentas e setenta e quatro cidades em alerta de tempestade na quinta, seiscentas e quarenta e cinco em São Paulo. É a previsão desta terça, dez de novembro.",
+  "fala": "Duas mil quinhentas e setenta e quatro cidades em alerta de tempestade na quinta, seiscentas e quarenta e cinco em Sêo Paulo. É a previsêo desta terça, dez de novembro.",
   "ini": 0.0,
   "fim": 8.49,
   "palavras": [
@@ -61,7 +61,7 @@
     "f": 5.28
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 5.28,
     "f": 5.42
    },
@@ -81,7 +81,7 @@
     "f": 6.42
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 6.42,
     "f": 6.86
    },
@@ -114,7 +114,7 @@
  },
  {
   "id": "f2",
-  "fala": "Hoje, o ar seco garante sol e calor em quase todo o Sul. Só o litoral, de Florianópolis a São Paulo, tem nuvens e chuvisco.",
+  "fala": "Hoje, o ar seco garante sol e calor em quase todo o Sul. Só o litoral, de Florianópolis a Sêo Paulo, tem nuvens e chuvisco.",
   "ini": 8.49,
   "fim": 15.33,
   "palavras": [
@@ -209,7 +209,7 @@
     "f": 13.74
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 13.74,
     "f": 13.9
    },
@@ -350,12 +350,12 @@
  },
  {
   "id": "f4",
-  "fala": "Amanhã, uma baixa pressão traz pancadas de verão ao Sul. Duzentas e vinte e quatro cidades gaúchas e catarinenses ficam em alerta.",
+  "fala": "Amanhê, uma baixa pressêo traz pancadas de verêo ao Sul. Duzentas e vinte e quatro cidades gaúchas e catarinenses ficam em alerta.",
   "ini": 22.39,
   "fim": 29.29,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 22.68,
     "f": 23.16
    },
@@ -370,7 +370,7 @@
     "f": 23.8
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 23.8,
     "f": 24.16
    },
@@ -390,7 +390,7 @@
     "f": 24.86
    },
    {
-    "w": "verão",
+    "w": "verêo",
     "t": 24.86,
     "f": 25.16
    },
@@ -448,12 +448,12 @@
  },
  {
   "id": "f5",
-  "fala": "Atenção, Mato Grosso do Sul, Mato Grosso e Goiás: setenta e oito cidades estão no nível de perigo amanhã, com vento de até cem quilômetros por hora.",
+  "fala": "Atençêo, Mato Grosso do Sul, Mato Grosso e Goiás: setenta e oito cidades estêo no nível de perigo amanhê, com vento de até cem quilômetros por hora.",
   "ini": 29.29,
   "fim": 37.79,
   "palavras": [
    {
-    "w": "Atenção!",
+    "w": "Atençêo!",
     "t": 29.24,
     "f": 30.0
    },
@@ -508,7 +508,7 @@
     "f": 34.1
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 34.1,
     "f": 34.4
    },
@@ -533,7 +533,7 @@
     "f": 35.32
    },
    {
-    "w": "amanhã,",
+    "w": "amanhê,",
     "t": 35.32,
     "f": 35.72
    },
@@ -581,7 +581,7 @@
  },
  {
   "id": "f6",
-  "fala": "Na quinta, o alerta dispara. Em São Paulo, Minas e Rio, pancadas a qualquer hora, com granizo. Minas tem quatrocentas e noventa e quatro cidades.",
+  "fala": "Na quinta, o alerta dispara. Em Sêo Paulo, Minas e Rio, pancadas a qualquer hora, com granizo. Minas tem quatrocentas e noventa e quatro cidades.",
   "ini": 37.79,
   "fim": 46.09,
   "palavras": [
@@ -616,7 +616,7 @@
     "f": 40.14
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 40.14,
     "f": 40.28
    },
@@ -870,7 +870,7 @@
  },
  {
   "id": "f9",
-  "fala": "E atenção nos dias quinze e dezesseis: uma frente fria pode formar um ciclone extratropical no Sul.",
+  "fala": "E atençêo nos dias quinze e dezesseis: uma frente fria pode formar um ciclone extratropical no Sul.",
   "ini": 56.31,
   "fim": 62.13,
   "palavras": [
@@ -880,7 +880,7 @@
     "f": 56.66
    },
    {
-    "w": "atenção",
+    "w": "atençêo",
     "t": 56.66,
     "f": 56.92
    },

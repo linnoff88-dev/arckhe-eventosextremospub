@@ -99,7 +99,7 @@
  },
  {
   "id": "f2",
-  "fala": "Teve geada, e São Joaquim marcou um vírgula oito grau. Florianópolis amanheceu com dez graus.",
+  "fala": "Teve geada, e Sêo Joaquim marcou um vírgula oito grau. Florianópolis amanheceu com dez graus.",
   "ini": 7.905,
   "fim": 14.65,
   "palavras": [
@@ -119,7 +119,7 @@
     "f": 8.865
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 8.865,
     "f": 9.065
    },
@@ -295,7 +295,7 @@
  },
  {
   "id": "f4",
-  "fala": "Máximas de inverno: dezoito graus em São Paulo, vinte e dois no Rio e vinte e três em Belo Horizonte.",
+  "fala": "Máximas de inverno: dezoito graus em Sêo Paulo, vinte e dois no Rio e vinte e três em Belo Horizonte.",
   "ini": 21.092,
   "fim": 27.87,
   "palavras": [
@@ -330,7 +330,7 @@
     "f": 23.532
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 23.532,
     "f": 23.652
    },
@@ -471,7 +471,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Nordeste, o sertão de Pernambuco e o norte da Bahia podem chegar a quarenta graus.",
+  "fala": "No Nordeste, o sertêo de Pernambuco e o norte da Bahia podem chegar a quarenta graus.",
   "ini": 35.105,
   "fim": 40.894,
   "palavras": [
@@ -491,7 +491,7 @@
     "f": 36.445
    },
    {
-    "w": "sertão",
+    "w": "sertêo",
     "t": 36.445,
     "f": 36.925
    },
@@ -559,12 +559,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã, a serra catarinense deve ficar abaixo de zero, com geada no sul do Paraná e na campanha gaúcha.",
+  "fala": "Amanhê, a serra catarinense deve ficar abaixo de zero, com geada no sul do Paraná e na campanha gaúcha.",
   "ini": 40.894,
   "fim": 48.074,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 40.894,
     "f": 41.634
    },
@@ -888,7 +888,7 @@
  },
  {
   "id": "f10",
-  "fala": "No centro, a previsão soma até cento e trinta e seis milímetros até segunda. E entre dez e vinte de novembro, a chuva deve ficar acima da média.",
+  "fala": "No centro, a previsêo soma até cento e trinta e seis milímetros até segunda. E entre dez e vinte de novembro, a chuva deve ficar acima da média.",
   "ini": 65.003,
   "fim": 76.773,
   "palavras": [
@@ -908,7 +908,7 @@
     "f": 66.003
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 66.003,
     "f": 66.623
    },

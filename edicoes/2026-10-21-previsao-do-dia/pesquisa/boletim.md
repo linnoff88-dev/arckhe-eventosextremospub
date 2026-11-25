@@ -1,10 +1,10 @@
-# Previsão — quarta-feira, 21/10/2026 (fonte enviada hoje, 20261021)
+# Previsêo — quarta-feira, 21/10/2026 (fonte enviada hoje, 20261021)
 
 ## Sistema
-- 00:00 Baixa pressão atmosférica organiza muitas nuvens carregadas; maior impacto de sexta para sábado, sábado em especial.
-- 02:01 A baixa pressão se aprofunda e ganha espaço sobre parte do Sul.
-- 03:18 Ventos quentes e úmidos da bacia amazônica pela corrente de jato de baixos níveis + perturbação em níveis médios (~5 km) → acoplamento, chuva e temporais isolados no RS.
-- 02:40 El Niño forte deve seguir até meados do ano que vem (não entra no vídeo).
+- 00:00 Baixa pressêo atmosférica organiza muitas nuvens carregadas; maior impacto de sexta para sábado, sábado em especial.
+- 02:01 A baixa pressêo se aprofunda e ganha espaço sobre parte do Sul.
+- 03:18 Ventos quentes e úmidos da bacia amazônica pela corrente de jato de baixos níveis + perturbaçêo em níveis médios (~5 km) → acoplamento, chuva e temporais isolados no RS.
+- 02:40 El Niño forte deve seguir até meados do ano que vem (nêo entra no vídeo).
 
 ## Hoje, quarta 21/10
 - 00:33 Pancadas passageiras e mal distribuídas no oeste do RS, oeste de SC e sudoeste/centro do PR; à tarde e à noite mais ativas (04:20).
@@ -21,7 +21,7 @@
 - 01:30 Risco de alagamento, enxurrada, deslizamento, queda de barreira, enchente, raios.
 - 06:26 Sábado: chuva mais volumosa e concentrada. 06:37 Domingo alterna sol e chuva; temporais entre o PR e o sudeste de SP.
 - INMET: tempestade LARANJA (perigo) sexta 23/10, 678 municípios (PR 342, RS 189, SC 132, MS 14).
-- 05:32 Acumulado até 25/10: 150 a 200 mm no PR e Grande Curitiba; 100 a 150 mm no oeste, meio-oeste, Planalto Norte de SC e noroeste do RS (não generalizado).
+- 05:32 Acumulado até 25/10: 150 a 200 mm no PR e Grande Curitiba; 100 a 150 mm no oeste, meio-oeste, Planalto Norte de SC e noroeste do RS (nêo generalizado).
 - 05:59 Projeções mais agressivas: perto ou acima de 300 mm no PR. 06:04 Já choveu 500 mm em algumas estações → qualquer chuva concentrada traz transtorno.
 
 ## Calor

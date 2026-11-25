@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, sábado, vinte e quatro de outubro. Algumas áreas do Paraná ainda podem receber até cento e cinquenta milímetros de chuva hoje.",
+  "fala": "Previsêo do dia, sábado, vinte e quatro de outubro. Algumas áreas do Paraná ainda podem receber até cento e cinquenta milímetros de chuva hoje.",
   "ini": 0.0,
   "fim": 6.93,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.48
    },
@@ -109,7 +109,7 @@
  },
  {
   "id": "f2",
-  "fala": "O motivo: uma baixa pressão com um enorme aglomerado de tempestades, que traz chuva forte, granizo e vendaval.",
+  "fala": "O motivo: uma baixa pressêo com um enorme aglomerado de tempestades, que traz chuva forte, granizo e vendaval.",
   "ini": 6.93,
   "fim": 13.31,
   "palavras": [
@@ -134,7 +134,7 @@
     "f": 8.46
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 8.46,
     "f": 8.88
    },
@@ -207,7 +207,7 @@
  },
  {
   "id": "f3",
-  "fala": "Já caíram cento e sessenta milímetros em Honório Serpa e cento e trinta em Francisco Beltrão, no Paraná.",
+  "fala": "Já caíram cento e sessenta milímetros em Honório Serpa e cento e trinta em Francisco Beltrêo, no Paraná.",
   "ini": 13.31,
   "fim": 18.79,
   "palavras": [
@@ -267,7 +267,7 @@
     "f": 17.6
    },
    {
-    "w": "Beltrão,",
+    "w": "Beltrêo,",
     "t": 17.6,
     "f": 18.08
    },
@@ -285,7 +285,7 @@
  },
  {
   "id": "f4",
-  "fala": "Hoje, a previsão é de mais oitenta a cem milímetros no oeste do Sul, e até cento e cinquenta no Paraná.",
+  "fala": "Hoje, a previsêo é de mais oitenta a cem milímetros no oeste do Sul, e até cento e cinquenta no Paraná.",
   "ini": 18.79,
   "fim": 24.93,
   "palavras": [
@@ -300,7 +300,7 @@
     "f": 19.9
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 19.9,
     "f": 20.3
    },
@@ -486,7 +486,7 @@
  },
  {
   "id": "f6",
-  "fala": "Há risco de enchentes nos rios que cruzam as cidades do oeste, e o Vale do Rio Iguaçu fica em atenção.",
+  "fala": "Há risco de enchentes nos rios que cruzam as cidades do oeste, e o Vale do Rio Iguaçu fica em atençêo.",
   "ini": 30.93,
   "fim": 36.39,
   "palavras": [
@@ -591,7 +591,7 @@
     "f": 36.12
    },
    {
-    "w": "atenção.",
+    "w": "atençêo.",
     "t": 36.12,
     "f": 36.34
    }
@@ -667,12 +667,12 @@
  },
  {
   "id": "f8",
-  "fala": "Amanhã, domingo de eleição, deve chover cedo no leste do Paraná, em São Paulo e no Mato Grosso do Sul; no Rio e em Minas, à tarde.",
+  "fala": "Amanhê, domingo de eleiçêo, deve chover cedo no leste do Paraná, em Sêo Paulo e no Mato Grosso do Sul; no Rio e em Minas, à tarde.",
   "ini": 41.29,
   "fim": 48.53,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 41.62,
     "f": 42.14
    },
@@ -687,7 +687,7 @@
     "f": 42.56
    },
    {
-    "w": "eleição,",
+    "w": "eleiçêo,",
     "t": 42.56,
     "f": 42.82
    },
@@ -732,7 +732,7 @@
     "f": 45.1
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 45.1,
     "f": 45.22
    },
@@ -810,7 +810,7 @@
  },
  {
   "id": "f9",
-  "fala": "Para domingo, o alerta laranja já cobre mil duzentas e cinquenta cidades, a maioria em São Paulo e no Paraná.",
+  "fala": "Para domingo, o alerta laranja já cobre mil duzentas e cinquenta cidades, a maioria em Sêo Paulo e no Paraná.",
   "ini": 48.53,
   "fim": 54.51,
   "palavras": [
@@ -880,7 +880,7 @@
     "f": 53.32
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 53.32,
     "f": 53.46
    },
@@ -908,7 +908,7 @@
  },
  {
   "id": "f10",
-  "fala": "Na segunda e na terça, a previsão é de tempo seco no Sul. Na quarta e na quinta, podem voltar pancadas isoladas.",
+  "fala": "Na segunda e na terça, a previsêo é de tempo seco no Sul. Na quarta e na quinta, podem voltar pancadas isoladas.",
   "ini": 54.51,
   "fim": 61.39,
   "palavras": [
@@ -943,7 +943,7 @@
     "f": 56.06
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 56.06,
     "f": 56.48
    },

@@ -44,7 +44,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -96,13 +96,13 @@ pinos = [
     {"nome": "Roraima · 1998", "sub": "~40 mil km² queimados", "lon": -61.0, "lat": 2.5, "ini": em("f6", "Roraima"), "fim": ini("f7"), "h": 120},
     {"nome": "Rio Grande do Sul · 2024", "sub": "185 mortos na enchente", "lon": -51.2, "lat": -30.03, "ini": em("f7", "Grande"), "fim": ini("f8"), "h": 130},
     {"nome": "Manaus", "sub": "pior ar do país nesta semana", "lon": -60.02, "lat": -3.1, "ini": em("f8", "Manaus"), "fim": ini("f9"), "h": 160},
-    {"nome": "Rio Uruguai", "sub": "acima da cota de inundação", "lon": -56.55, "lat": -29.13, "ini": em("f9", "Uruguai"), "fim": ini("f10"), "h": 150},
+    {"nome": "Rio Uruguai", "sub": "acima da cota de inundaçêo", "lon": -56.55, "lat": -29.13, "ini": em("f9", "Uruguai"), "fim": ini("f10"), "h": 150},
 ]
 
 hero = [
     {"ini": 0, "fim": em("f1", "voltou") - .1,
      "html": f'<div style="font:400 96px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-             '<div class="dt" style="background:#ff2a1f;color:#fff">NÃO É BRINCADEIRA</div>'
+             '<div class="dt" style="background:#ff2a1f;color:#fff">NêO É BRINCADEIRA</div>'
              '<div class="t1">EL NIÑO</div><div class="t2">EXPLICADO</div>'
              '<div class="t4">o que é, de onde vem e o que muda na tua vida</div>'},
     {"ini": em("f1", "voltou"), "fim": ini("f2") - .05,
@@ -110,14 +110,14 @@ hero = [
     {"ini": ini("f14") + .1, "fim": ini("f15") - .05,
      "html": '<div class="dt" style="background:#ff2a1f;color:#fff">ATÉ QUANDO?</div>'
              '<div class="t1">PICO ATÉ</div><div class="t2">DEZEMBRO</div>'
-             '<div class="t4">e forte pelo menos até março de 2027: o verão inteiro</div>'},
+             '<div class="t4">e forte pelo menos até março de 2027: o verêo inteiro</div>'},
 ]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "DE ONDE VEM O NOME",
      "itens": [it("f2", "pescadores", "🎣 pescadores, há ~400 anos"), it("f2", "Natal", "🎄 mar quente perto do Natal"),
-               it("f2", "Jesus", "👶 El Niño = o Menino Jesus"), it("f2", "Pacífico", "🌊 não é pessoa: é o mar")], "borda": "rgba(255,210,63,.7)"},
+               it("f2", "Jesus", "👶 El Niño = o Menino Jesus"), it("f2", "Pacífico", "🌊 nêo é pessoa: é o mar")], "borda": "rgba(255,210,63,.7)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "COMO FUNCIONA",
      "itens": [it("f3", "banheira", "🛁 Pacífico = banheira gigante"), it("f3", "vento", "💨 vento empurra pra oeste"),
                it("f3", "Austrália", "🌏 água quente vai pra Austrália"), it("f3", "enfraquece", "⬅️ vento fraco: a água volta")], "borda": "rgba(94,200,255,.6)"},
@@ -131,9 +131,9 @@ paineis = [
      "itens": [it("f6", "1983", "🌊 1983: enchente em SC, 49 mortos"), it("f6", "1998", "🔥 1998: ~40 mil km² queimados em RR")], "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "O ÚLTIMO · 2023–2024",
      "itens": [it("f7", "Negro", "🏞️ Rio Negro no menor nível desde 1902"), it("f7", "185", "🌊 RS: 185 mortos na enchente"),
-               it("f7", "provável", "🎲 chuva 2 a 3× mais provável"), it("f7", "ajudou", "⚠️ não foi só ele, mas ajudou")], "borda": "rgba(255,140,26,.7)"},
+               it("f7", "provável", "🎲 chuva 2 a 3× mais provável"), it("f7", "ajudou", "⚠️ nêo foi só ele, mas ajudou")], "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "NORTE E NORDESTE",
-     "itens": [it("f8", "chuva", "☀️ chuva some"), it("f8", "barco", "🚤 rio baixa, barco não passa"),
+     "itens": [it("f8", "chuva", "☀️ chuva some"), it("f8", "barco", "🚤 rio baixa, barco nêo passa"),
                it("f8", "fogo", "🔥 fogo pega fácil"), it("f8", "fumaça", "😷 fumaça: Manaus nesta semana")], "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "SUL",
      "itens": [it("f9", "chove", "🌧️ chove demais"), it("f9", "alaga", "🏘️ rio sobe, cidade alaga"),
@@ -142,16 +142,16 @@ paineis = [
      "contador": {"de": 162, "ate": 148, "dec": 0, "ini": em("f10", "148"), "dur": 1.4, "cor": "#ffd23f", "unid": "MILHÕES DE TONELADAS"},
      "l": "era 162 · roça perde, comida encarece · café, milho, trigo e arroz também", "borda": "rgba(255,210,63,.7)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "NA SAÚDE",
-     "itens": [it("f11", "coração", "❤️ calor cansa o coração"), it("f11", "pulmão", "🫁 fumaça faz mal pro pulmão"),
+     "itens": [it("f11", "coraçêo", "❤️ calor cansa o coraçêo"), it("f11", "pulmêo", "🫁 fumaça faz mal pro pulmêo"),
                it("f11", "dengue", "🦟 dengue: recorde em 2024"), it("f11", "milhões", "📈 +6,5 milhões de casos")], "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f12"), "fim": ini("f13"), "k": "EL NIÑO ≠ AQUECIMENTO GLOBAL",
      "itens": [it("f12", "volta", "🔁 El Niño vai e volta"), it("f12", "inteiro", "🌡️ aquecimento: o planeta todo, sem voltar"),
                it("f12", "soma", "➕ um soma com o outro"), it("f12", "quente", "🔥 2024: ano mais quente já medido", 2)], "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f13"), "fim": ini("f14"), "k": "3 MENTIRAS QUE TU VAI OUVIR",
      "itens": [it("f13", "calor", "❌ \"é só calor\" → no Sul é chuva"), it("f13", "Nordeste", "❌ \"é só no Nordeste\" → o país todo"),
-               it("f13", "invenção", "❌ \"é invenção\" → boias e satélite")], "borda": "rgba(255,210,63,.8)"},
+               it("f13", "invençêo", "❌ \"é invençêo\" → boias e satélite")], "borda": "rgba(255,210,63,.8)"},
     {"ini": ini("f15"), "fim": ini("f16"), "k": "O QUE TU FAZ",
-     "itens": [it("f15", "Guarda", "💧 guarda água"), it("f15", "queima", "🚫🔥 não queima lixo nem mato"),
+     "itens": [it("f15", "Guarda", "💧 guarda água"), it("f15", "queima", "🚫🔥 nêo queima lixo nem mato"),
                it("f15", "CEP", "📱 CEP por mensagem → 40199"), it("f15", "idosos", "👵 cuida dos idosos no calor")], "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f16"), "fim": em("f16", "Manda") - .05, "k": "COMENTA AQUI 👇",
      "itens": [it("f16", "sentindo", "📍 Já tá sentindo?"), it("f16", "calor", "🌡️ Mais calor?"), it("f16", "seca", "🌵 Mais seca?"),
@@ -163,7 +163,7 @@ cta = {"ini": em("f16", "Manda"), "fim": DUR, "a": "MANDA PRA QUEM ACHA QUE É B
 club = {"ini": em("f16", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos gratuitos de tecnologia e IA"}
 
 fontes = [
-    {"ini": .5, "fim": ini("f2"), "html": "Mapa: anomalia da temperatura do mar em 07/10/2026, GHRSST MUR via <b>NASA</b> GIBS · <b>NOAA</b>/CPC, discussão de 08/10/2026"},
+    {"ini": .5, "fim": ini("f2"), "html": "Mapa: anomalia da temperatura do mar em 07/10/2026, GHRSST MUR via <b>NASA</b> GIBS · <b>NOAA</b>/CPC, discussêo de 08/10/2026"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "<b>NOAA</b> Ocean Service e Climate.gov: \"El Niño de Navidad\", notado por pescadores sul-americanos desde os anos 1600"},
     {"ini": ini("f3"), "fim": ini("f5"), "html": "<b>NOAA</b> Climate.gov: alísios enfraquecem, água quente volta para leste (célula de Walker); ocorre a cada 2 a 7 anos e dura de 9 a 12 meses"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "<b>NOAA</b>/CPC, 08/10/2026: 83% de chance de evento histórico · Niño 1+2 +5,3 °C na semana de 30/09"},
@@ -202,4 +202,4 @@ C = {"layout": "largo", "padding_dir": 640, "duracao": DUR,
      "camera": camera, "sat": SAT, "estados": estados, "pinos": pinos, "hero": hero, "paineis": paineis, "cta": cta,
      "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda")

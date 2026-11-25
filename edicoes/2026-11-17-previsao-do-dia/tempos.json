@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Trinta graus ou mais podem atingir o Sul hoje. É a previsão desta terça, dezessete de novembro.",
+  "fala": "Trinta graus ou mais podem atingir o Sul hoje. É a previsêo desta terça, dezessete de novembro.",
   "ini": 0.0,
   "fim": 6.73,
   "palavras": [
@@ -61,7 +61,7 @@
     "f": 3.58
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 3.58,
     "f": 4.12
    },
@@ -94,7 +94,7 @@
  },
  {
   "id": "f2",
-  "fala": "Uma baixa pressão entre Rio Grande do Sul, Paraguai e Argentina deve favorecer pancadas irregulares e temporais no Sul.",
+  "fala": "Uma baixa pressêo entre Rio Grande do Sul, Paraguai e Argentina deve favorecer pancadas irregulares e temporais no Sul.",
   "ini": 6.73,
   "fim": 14.806,
   "palavras": [
@@ -109,7 +109,7 @@
     "f": 7.27
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 7.27,
     "f": 7.71
    },
@@ -310,7 +310,7 @@
  },
  {
   "id": "f4",
-  "fala": "Em Santa Catarina, Chapecó e São Miguel do Oeste devem ter maior chance de chuva. Lages deve ter chance pequena hoje.",
+  "fala": "Em Santa Catarina, Chapecó e Sêo Miguel do Oeste devem ter maior chance de chuva. Lages deve ter chance pequena hoje.",
   "ini": 25.313,
   "fim": 33.239,
   "palavras": [
@@ -340,7 +340,7 @@
     "f": 27.693
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 27.693,
     "f": 27.893
    },
@@ -536,12 +536,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã e quinta, o oeste do Sul pode voltar a ter temporais. O calor deve manter o abafamento nesses dias.",
+  "fala": "Amanhê e quinta, o oeste do Sul pode voltar a ter temporais. O calor deve manter o abafamento nesses dias.",
   "ini": 42.491,
   "fim": 49.78,
   "palavras": [
    {
-    "w": "Amanhã",
+    "w": "Amanhê",
     "t": 42.491,
     "f": 42.911
    },
@@ -772,7 +772,7 @@
  },
  {
   "id": "f8",
-  "fala": "Até dia vinte e quatro, projeções indicam duzentos a trezentos milímetros ou mais nessas áreas. São acumulados previstos, sujeitos a revisão.",
+  "fala": "Até dia vinte e quatro, projeções indicam duzentos a trezentos milímetros ou mais nessas áreas. Sêo acumulados previstos, sujeitos a revisêo.",
   "ini": 62.457,
   "fim": 73.532,
   "palavras": [
@@ -842,7 +842,7 @@
     "f": 68.737
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 69.607,
     "f": 69.997
    },
@@ -867,7 +867,7 @@
     "f": 72.457
    },
    {
-    "w": "revisão.",
+    "w": "revisêo.",
     "t": 72.457,
     "f": 72.997
    }

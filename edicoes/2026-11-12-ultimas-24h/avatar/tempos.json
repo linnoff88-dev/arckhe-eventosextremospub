@@ -257,7 +257,7 @@
  },
  {
   "id": "f3",
-  "fala": "No fogo, mil e trinta e oito focos na quarta, contra trezentos e trinta e três na terça. Só o Maranhão teve quatrocentos e vinte e um focos.",
+  "fala": "No fogo, mil e trinta e oito focos na quarta, contra trezentos e trinta e três na terça. Só o Maranhêo teve quatrocentos e vinte e um focos.",
   "ini": 17.15,
   "fim": 24.77,
   "palavras": [
@@ -327,7 +327,7 @@
     "f": 22.54
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 22.54,
     "f": 22.86
    },
@@ -983,7 +983,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 67.03,
   "fim": 69.85,
   "palavras": [
@@ -998,7 +998,7 @@
     "f": 67.64
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 67.64,
     "f": 68.02
    },

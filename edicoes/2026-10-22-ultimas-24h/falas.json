@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "Quinta, vinte e dois de outubro. Alerta laranja de tempestade amanhã em seiscentas e setenta e oito cidades do Sul e risco de enchente no Paraná.",
-  "legenda": "Quinta, 22 de outubro. Alerta laranja de tempestade amanhã em 678 cidades do Sul e risco de enchente no Paraná."
+  "fala": "Quinta, vinte e dois de outubro. Alerta laranja de tempestade amanhê em seiscentas e setenta e oito cidades do Sul e risco de enchente no Paraná.",
+  "legenda": "Quinta, 22 de outubro. Alerta laranja de tempestade amanhê em 678 cidades do Sul e risco de enchente no Paraná."
  },
  {
   "id": "f2",
@@ -16,8 +16,8 @@
  },
  {
   "id": "f4",
-  "fala": "O satélite de referência do INPE contou mil duzentos e trinta e sete focos de fogo na quarta. Quinhentos e cinquenta e nove no Maranhão.",
-  "legenda": "O satélite de referência do INPE contou 1.237 focos de fogo na quarta. 559 no Maranhão."
+  "fala": "O satélite de referência do INPE contou mil duzentos e trinta e sete focos de fogo na quarta. Quinhentos e cinquenta e nove no Maranhêo.",
+  "legenda": "O satélite de referência do INPE contou 1.237 focos de fogo na quarta. 559 no Maranhêo."
  },
  {
   "id": "f5",
@@ -26,8 +26,8 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, o alerta sobe para laranja no Sul, com vento de até cem quilômetros por hora. A MetSul avisa: o Paraná pode ter até trezentos milímetros, com risco de enchente.",
-  "legenda": "Amanhã, o alerta sobe para laranja no Sul, com vento de até 100 km/h. A MetSul avisa: o Paraná pode ter até 300 milímetros, com risco de enchente."
+  "fala": "Amanhê, o alerta sobe para laranja no Sul, com vento de até cem quilômetros por hora. A MetSul avisa: o Paraná pode ter até trezentos milímetros, com risco de enchente.",
+  "legenda": "Amanhê, o alerta sobe para laranja no Sul, com vento de até 100 km/h. A MetSul avisa: o Paraná pode ter até 300 milímetros, com risco de enchente."
  },
  {
   "id": "f7",
@@ -41,8 +41,8 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui."
  },
  {
   "id": "f10",

@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, sexta-feira, dezesseis de outubro. Um ciclone pode soprar rajadas de até setenta quilômetros por hora no litoral gaúcho.",
+  "fala": "Previsêo do dia, sexta-feira, dezesseis de outubro. Um ciclone pode soprar rajadas de até setenta quilômetros por hora no litoral gaúcho.",
   "ini": 0.0,
   "fim": 6.61,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.5
    },
@@ -212,7 +212,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje à noite, pode ter temporais isolados de São Paulo ao Rio. Em Minas, trezentas e sessenta e quatro cidades em alerta laranja.",
+  "fala": "Hoje à noite, pode ter temporais isolados de Sêo Paulo ao Rio. Em Minas, trezentas e sessenta e quatro cidades em alerta laranja.",
   "ini": 12.09,
   "fim": 19.03,
   "palavras": [
@@ -257,7 +257,7 @@
     "f": 14.52
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 14.52,
     "f": 14.64
    },
@@ -614,7 +614,7 @@
  },
  {
   "id": "f7",
-  "fala": "No domingo, deve fazer sol no Sul, com pancadas em São Paulo, Mato Grosso do Sul, Goiás e na Bahia.",
+  "fala": "No domingo, deve fazer sol no Sul, com pancadas em Sêo Paulo, Mato Grosso do Sul, Goiás e na Bahia.",
   "ini": 38.01,
   "fim": 43.27,
   "palavras": [
@@ -669,7 +669,7 @@
     "f": 40.48
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 40.48,
     "f": 40.62
    },
@@ -973,12 +973,12 @@
  },
  {
   "id": "f10",
-  "fala": "Atenção: em quinze dias de outubro, partes do Paraná passaram de quatrocentos milímetros de chuva.",
+  "fala": "Atençêo: em quinze dias de outubro, partes do Paraná passaram de quatrocentos milímetros de chuva.",
   "ini": 56.19,
   "fim": 62.67,
   "palavras": [
    {
-    "w": "Atenção!",
+    "w": "Atençêo!",
     "t": 56.7,
     "f": 57.22
    },

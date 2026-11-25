@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Monta cena.js da "Previsão do dia" de 15/11/2026 a partir de tempos.json (palavras da narração),
-da previsão do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
-e da previsão Open-Meteo das capitais (pesquisa/bruto).
+"""Monta cena.js da "Previsêo do dia" de 15/11/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
+e da previsêo Open-Meteo das capitais (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa Codex de chuva pontual acima de 300 mm até 30/11; temporais SC/PR,
 calor nas três regiões, avisos INMET de 15–17/11, gráfico 15–21/11,
-baixa pressão, frente fria condicional e colunas das faixas projetadas até 30/11.
+baixa pressêo, frente fria condicional e colunas das faixas projetadas até 30/11.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import difflib, json, re, sys, unicodedata
@@ -16,7 +16,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "15/11/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -55,7 +55,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -63,7 +63,7 @@ fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 LAR, AMA, VERM, AZUL, FRIO = [255, 140, 26], [250, 204, 21], [255, 42, 31], [60, 150, 255], [150, 210, 255]
 
-# ---------------------------------------------------------------- câmera: uma composição por fala
+# ---------------------------------------------------------------- câmera: uma composiçêo por fala
 K = lambda t, r, pitch=0, bearing=0: {"t": t, **r, "pitch": pitch, "bearing": bearing}
 SUL = {"lon": -52.6, "lat": -27.0, "zoom": 5.95}
 BR = {"lon": -50, "lat": -16, "zoom": 5.2}
@@ -84,7 +84,7 @@ for fid,reg,pitch,bearing in [
 camera.sort(key=lambda k:k["t"])
 assert all(a["t"]<b["t"] for a,b in zip(camera,camera[1:]))
 
-# ---------------------------------------------------------------- satélite OBSERVADO, nunca projeção
+# ---------------------------------------------------------------- satélite OBSERVADO, nunca projeçêo
 from PIL import Image, ImageStat
 TS=json.loads((AQUI/"sat/web/ir_tempos.json").read_text())
 luz=lambda i:ImageStat.Stat(Image.open(AQUI/f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
@@ -101,8 +101,8 @@ SAT={"fundo":{"src":"sat/web/mundo.jpg","bbox":[-180,-60,180,75],"tint":[170,170
        "ini":ini("f2"),"fim":fim("f2"),"dur":fim("f2")-ini("f2"),"alfa":.9,"rotulo":"GOES-19 · observado 24 h"}}
 imagens=[]
 rios=[]
-telas=[{"src":"capa-dia/abertura.png","ini":0,"fim":CAPA,"fade":0,"zoom":.015,"selo":"ilustração"},
-       {"src":"capa-dia/granizo.png","ini":GRAN,"fim":GFIM,"fade":.12,"zoom":.025,"selo":"ilustração"}]
+telas=[{"src":"capa-dia/abertura.png","ini":0,"fim":CAPA,"fade":0,"zoom":.015,"selo":"ilustraçêo"},
+       {"src":"capa-dia/granizo.png","ini":GRAN,"fim":GFIM,"fade":.12,"zoom":.025,"selo":"ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos: abrangência parcial por UF
 UF={"11":"RO","12":"AC","13":"AM","14":"RR","15":"PA","16":"AP","17":"TO","21":"MA","22":"PI","23":"CE",
@@ -123,9 +123,9 @@ estados=[
  {"id":"segunda","ini":ini("f6"),"fim":ini("f7"),"ufs":SEG,"cor":LAR,"alfa":.35},
  {"id":"terca","ini":ini("f7"),"fim":ini("f8"),"ufs":TER,"cor":LAR,"alfa":.35}]
 
-# ---------------------------------------------------------------- projeção regional mensal, SEM valores inventados por cidade
+# ---------------------------------------------------------------- projeçêo regional mensal, SEM valores inventados por cidade
 # Três colunas com as referências 100 / 150 / 300 mm citadas pela fonte (04:38–04:49).
-# Coordenadas só organizam o diagrama no oeste do Sul; não são previsão pontual de município.
+# Coordenadas só organizam o diagrama no oeste do Sul; nêo sêo previsêo pontual de município.
 COLINI=ini("f10")+.15
 colunas=[{"id":"faixas30","ini":COLINI,"fim":ini("f11"),"raio":26000,"escala":750,
  "dados":[{"id":0,"p":[-54.4,-28.0],"v":100,"cor":AZUL},
@@ -146,15 +146,15 @@ pinos[0]["ini"] = CAPA + .3
 if CANTO:
  pinos[0].update(lon=-54.0, lat=-29.5, h=65)
 
-# ---------------------------------------------------------------- contadores sincronizados na palavra, duração fixa 1 s
+# ---------------------------------------------------------------- contadores sincronizados na palavra, duraçêo fixa 1 s
 
 def conta(ate,fid,palavra,unid,cor="#5ec8ff"):
  t=em(fid,palavra)
  return {"de":0,"ate":ate,"dec":0,"ini":t-1.0,"dur":1.0,"cor":cor,"unid":unid}
 hero=[{"ini":CAPA,"fim":ini("f2"),"html":
  f'<div style="font:400 116px/1 \'Archivo Black\';margin-bottom:12px">{DATA}</div>'
- '<div class="dt">PREVISÃO DO DIA</div><div class="t1" style="font-size:88px;color:#FACC15">PODE PASSAR DE 300 MM</div>'
- '<div class="t4">Pontos do oeste do Sul<br>até 30/11 · previsão pontual</div>'}]
+ '<div class="dt">PREVISêO DO DIA</div><div class="t1" style="font-size:88px;color:#FACC15">PODE PASSAR DE 300 MM</div>'
+ '<div class="t4">Pontos do oeste do Sul<br>até 30/11 · previsêo pontual</div>'}]
 P7=json.loads((B/"previsao7d.json").read_text())
 assert P7["dias"][0]=="2026-11-15" and P7["dias"][-1]=="2026-11-21"
 ROTD=[DIAS[datetime.strptime(d,"%Y-%m-%d").weekday()] for d in P7["dias"]]
@@ -162,27 +162,27 @@ series=[{"nome":nome,"cor":cor,"v":[d["por_regiao_mm"][r] for d in P7["por_dia"]
         for r,nome,cor in [("S","Sul","#5ec8ff"),("SE","Sudeste","#3c96ff"),("CO","Centro-Oeste","#FACC15")]]
 F10P=min(em("f10","picos"), em("f10","300")-1.0)
 paineis=[
- {"ini":ini("f2"),"fim":ini("f3"),"k":"O QUE ALIMENTA O RISCO · PREVISÃO",
-  "itens":[{"t":em("f2","Calor"),"txt":"Calor + umidade"},{"t":em("f2","pressão"),"txt":"Pressão em queda"}],"l":"Satélite abaixo: observação das últimas 24 h"},
+ {"ini":ini("f2"),"fim":ini("f3"),"k":"O QUE ALIMENTA O RISCO · PREVISêO",
+  "itens":[{"t":em("f2","Calor"),"txt":"Calor + umidade"},{"t":em("f2","pressêo"),"txt":"Pressêo em queda"}],"l":"Satélite abaixo: observaçêo das últimas 24 h"},
  {"ini":ini("f3"),"fim":GRAN,"k":"DOMINGO · RESTANTE DE 15/11",
-  "itens":[{"t":em("f3","oeste"),"txt":"Oeste de SC / sul do PR"},{"t":em("f3","pancadas"),"txt":"Pancadas ainda possíveis"}],"l":"Risco localizado · previsão meteorológica"},
- {"ini":ini("f4"),"fim":ini("f5"),"k":"SEGUNDA A SEXTA · PREVISÃO",
+  "itens":[{"t":em("f3","oeste"),"txt":"Oeste de SC / sul do PR"},{"t":em("f3","pancadas"),"txt":"Pancadas ainda possíveis"}],"l":"Risco localizado · previsêo meteorológica"},
+ {"ini":ini("f4"),"fim":ini("f5"),"k":"SEGUNDA A SEXTA · PREVISêO",
   "contador":conta(30,"f4","30","°C","#ff2a1f"),"l":"Temperaturas próximas ou acima de 30 °C · Sul, Sudeste e Centro-Oeste"},
- {"ini":ini("f5"),"fim":ini("f6"),"k":"SEGUNDA, 16/11 · PREVISÃO",
+ {"ini":ini("f5"),"fim":ini("f6"),"k":"SEGUNDA, 16/11 · PREVISêO",
   "itens":[{"t":em("f5","Sul"),"txt":"Sul: pancadas isoladas"},{"t":em("f5","Sudeste"),"txt":"SE / CO: risco de temporais"}]},
  {"ini":ini("f6"),"fim":ini("f7"),"k":"BRASIL · AVISO PARA 16/11",
   "contador":conta(2938,"f6","2.938","CIDADES","#ff8c1a"),"l":"INMET · aviso 56415 de tempestade; Cor nas UFs = abrangência parcial"},
  {"ini":ini("f7"),"fim":ini("f8"),"k":"17–18/11 · TEMPORAIS À TARDE / NOITE",
   "grafico":{"rotulos":ROTD,"series":series,"previsto_a_partir":0,"ini":ini("f7")+.2,"dur":1.3},
-  "l":"Gráfico: chuva 15–21/11 somada nas capitais de cada região (mm) · não é média regional"},
+  "l":"Gráfico: chuva 15–21/11 somada nas capitais de cada regiêo (mm) · nêo é média regional"},
  {"ini":ini("f8"),"fim":ini("f9"),"k":"18 PARA 19/11 · OESTE DO SUL",
-  "itens":[{"t":em("f8","baixa"),"txt":"Baixa pressão"},{"t":em("f8","Amazônia"),"txt":"Umidade da Amazônia"}],"l":"Tempestades podem ganhar força"},
- {"ini":ini("f9"),"fim":ini("f10"),"k":"20–22/11 · ATENÇÃO AO SUL",
-  "itens":[{"t":em("f9","frente"),"txt":"Frente fria possível"},{"t":em("f9","severo"),"txt":"Potencial de tempo severo"}],"l":"Previsão condicionada à confirmação do sistema"},
+  "itens":[{"t":em("f8","baixa"),"txt":"Baixa pressêo"},{"t":em("f8","Amazônia"),"txt":"Umidade da Amazônia"}],"l":"Tempestades podem ganhar força"},
+ {"ini":ini("f9"),"fim":ini("f10"),"k":"20–22/11 · ATENÇêO AO SUL",
+  "itens":[{"t":em("f9","frente"),"txt":"Frente fria possível"},{"t":em("f9","severo"),"txt":"Potencial de tempo severo"}],"l":"Previsêo condicionada à confirmaçêo do sistema"},
  {"ini":ini("f10"),"fim":F10P,"k":"ATÉ 30/11 · FAIXA REGIONAL",
-  "contador":conta(150,"f10","150","MM"),"l":"100 a 150 mm no oeste do Sul (previsão); Colunas = faixas; posições indicativas"},
+  "contador":conta(150,"f10","150","MM"),"l":"100 a 150 mm no oeste do Sul (previsêo); Colunas = faixas; posições indicativas"},
  {"ini":F10P,"fim":ini("f11"),"k":"ATÉ 30/11 · PICO PONTUAL",
-  "contador":conta(300,"f10","300","MM +","#ff8c1a"),"l":"Pode passar de 300 mm em pontos da região. Não é acumulado de um dia."},
+  "contador":conta(300,"f10","300","MM +","#ff8c1a"),"l":"Pode passar de 300 mm em pontos da regiêo. Nêo é acumulado de um dia."},
  {"ini":ini("f11"),"fim":ini("f12"),"k":"COMENTA AQUI",
   "itens":[{"t":em("f11","onde"),"txt":"DE ONDE VOCÊ É?"},{"t":em("f11","tempo"),"txt":"COMO ESTÁ AÍ?"}]}]
 for p in paineis:
@@ -196,9 +196,9 @@ for a,b in zip(paineis,paineis[1:]):
 cta={"ini":ini("f12"),"fim":DUR,"a":"APRENDA IA","b":"ARCKHÉ AI"}
 club={"ini":em("f12","ARCKHÉ"),"fim":DUR,"a":"ARCKHÉ AI","b":"aprenda de graça · inteligência artificial"}
 GOES=f"GOES-19 / NOAA via NASA GIBS · observado {IR_DE} a {IR_ATE}"
-fontes=[{"ini":0,"fim":ini("f2"),"html":MET+" · ilustração"},
+fontes=[{"ini":0,"fim":ini("f2"),"html":MET+" · ilustraçêo"},
  {"ini":ini("f2"),"fim":ini("f3"),"html":MET+" · "+GOES},
- {"ini":ini("f3"),"fim":ini("f4"),"html":MET+" · granizo: ilustração"},
+ {"ini":ini("f3"),"fim":ini("f4"),"html":MET+" · granizo: ilustraçêo"},
  {"ini":ini("f4"),"fim":ini("f6"),"html":MET},
  {"ini":ini("f6"),"fim":ini("f7"),"html":"INMET · aviso 56415 · 16/11 · 2.938 municípios"},
  {"ini":ini("f7"),"fim":ini("f8"),"html":MET+" · gráfico Open-Meteo 15–21/11 · INMET 56419 (17/11)"},
@@ -231,8 +231,8 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo":640 if CANTO else 820,
-     "padding_topo":0,"duracao":DUR,"marca":"ARCKHÉ · PREVISÃO DO DIA","selo":"15/11 · INMET",
+     "padding_topo":0,"duracao":DUR,"marca":"ARCKHÉ · PREVISêO DO DIA","selo":"15/11 · INMET",
      "camera":camera,"sat":SAT,"imagens":imagens,"colunas":colunas,"rios":rios,"telas":telas,"estados":estados,"pinos":pinos,
      "hero":hero,"paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
 (AQUI/"cena.js").write_text("window.CENA="+json.dumps(C,ensure_ascii=False)+";")
-print(f"cena.js ok · duração {DUR} · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · INMET 56415: {len(geo(56415))} cidades · layout {C['layout']}")
+print(f"cena.js ok · duraçêo {DUR} · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · INMET 56415: {len(geo(56415))} cidades · layout {C['layout']}")

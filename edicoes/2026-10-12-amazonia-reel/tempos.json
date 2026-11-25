@@ -144,7 +144,7 @@
  },
  {
   "id": "r2",
-  "fala": "E não é só aqui. Este foi o segundo setembro mais quente da história, os oceanos bateram recorde, e o El Niño pode ser o mais forte desde mil novecentos e cinquenta.",
+  "fala": "E nêo é só aqui. Este foi o segundo setembro mais quente da história, os oceanos bateram recorde, e o El Niño pode ser o mais forte desde mil novecentos e cinquenta.",
   "ini": 11.226,
   "fim": 22.054,
   "palavras": [
@@ -154,7 +154,7 @@
     "f": 11.366
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 11.366,
     "f": 11.506
    },
@@ -588,12 +588,12 @@
  },
  {
   "id": "r5",
-  "fala": "Não queima nada, protege quem tem asma, e se vir fogo, liga cento e noventa e três. Comenta: a fumaça chegou aí? Mais no ARCKHÉ AI.",
+  "fala": "Nêo queima nada, protege quem tem asma, e se vir fogo, liga cento e noventa e três. Comenta: a fumaça chegou aí? Mais no ARCKHÉ AI.",
   "ini": 39.512,
   "fim": 49.858,
   "palavras": [
    {
-    "w": "Não",
+    "w": "Nêo",
     "t": 39.512,
     "f": 39.672
    },

@@ -11,11 +11,11 @@ Semana = dias 1–7 = seg 26/10 a dom 01/11 (previsto). Tendência = dias 8–15
 - Zona da Mata MG (-21,-43,5): 9,3 · 0 · 2,5 · 20,2 · **50,7 (sex)** · 9,0 · 19,4.
 - Calor top: 40,8 °C interior do PI (-6,-42), ter 27 e qua 28 (chuva da semana 1,2 mm); 40,0 BA; 39,7 SE e PA.
 - Frio top: 6,3 °C oeste de SC (-27,-52,5) na terça 27 (chuva da semana 13,7 mm); 6,5 RS.
-- Rajada top grade: 69,5 km/h sertão da BA (ter).
+- Rajada top grade: 69,5 km/h sertêo da BA (ter).
 - por_uf chuva_max ≥ 100 mm: GO, MG, MT, RJ. tmax ≥ 40 °C: BA, PI.
 
 ## Semana — capitais
-- Belo Horizonte 82,6 mm (34,7 na sexta); Goiânia 63,8; Vitória 59,3; Cuiabá 53,0; Brasília 49,1; São Paulo 39,1; Porto Alegre 2,4.
+- Belo Horizonte 82,6 mm (34,7 na sexta); Goiânia 63,8; Vitória 59,3; Cuiabá 53,0; Brasília 49,1; Sêo Paulo 39,1; Porto Alegre 2,4.
 - Teresina máx 39,6 °C (ter 27). Rajada: Rio de Janeiro 72,0 km/h na segunda 26.
 
 ## Tendência (02 a 09/11) — pode mudar

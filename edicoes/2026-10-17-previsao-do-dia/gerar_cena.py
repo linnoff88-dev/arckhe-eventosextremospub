@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Monta cena.js da "Previsão do dia" de 17/10/2026 a partir de tempos.json (palavras da narração),
-da previsão do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), da anomalia do mar (GHRSST MUR, GIBS),
-dos avisos do INMET e da previsão Open-Meteo das capitais (pesquisa/bruto).
+"""Monta cena.js da "Previsêo do dia" de 17/10/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), da anomalia do mar (GHRSST MUR, GIBS),
+dos avisos do INMET e da previsêo Open-Meteo das capitais (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png), infravermelho do GOES-19 sobre o Sul e o Atlântico (ciclone),
 anomalia da temperatura do mar (água fria ao largo do RS), ventos costeiros, alerta laranja de MG e o total do Brasil,
-colunas 3D da chuva prevista hoje nas capitais, foto da geada (ilustração) e gráfico da chuva prevista no Sul em 7 dias.
+colunas 3D da chuva prevista hoje nas capitais, foto da geada (ilustraçêo) e gráfico da chuva prevista no Sul em 7 dias.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import difflib, json, re, sys, unicodedata
@@ -16,7 +16,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "17/10/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -55,7 +55,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -101,7 +101,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) sobre o Sul e o Atlântico (f1–f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -123,13 +123,13 @@ IR_DE, IR_ATE = brt(TS[BONS[0]]), brt(TS[BONS[-1]])
 ANOM = {"src": "sat/web/anomalia.png", "bbox": [-70, -45, -25, -15], "alfa": .85}
 imagens = [{**ANOM, "ini": MAR_T - .3, "fim": ini("f3") + .4, "fade": .8}]
 
-# ---------------------------------------------------------------- previsão Open-Meteo nas capitais (pesquisa/bruto/resumo.json)
+# ---------------------------------------------------------------- previsêo Open-Meteo nas capitais (pesquisa/bruto/resumo.json)
 OMC = json.loads((B / "resumo.json").read_text())["openmeteo_capitais"]["linhas"]
 chuva = lambda cap, dia: next(l["chuva"] for l in OMC if l["cap"] == cap and l["dia"] == dia)
 assert round(chuva("Rio de Janeiro", "2026-10-17")) == 26 and round(chuva("Vitória", "2026-10-17")) == 13
 
 # colunas 3D: chuva PREVISTA hoje nas capitais do Sudeste e vizinhas (altura = mm)
-CAPS = [("Rio de Janeiro", -43.20, -22.91), ("Vitória", -40.31, -20.32), ("São Paulo", -46.63, -23.55), ("Belo Horizonte", -43.94, -19.92),
+CAPS = [("Rio de Janeiro", -43.20, -22.91), ("Vitória", -40.31, -20.32), ("Sêo Paulo", -46.63, -23.55), ("Belo Horizonte", -43.94, -19.92),
         ("Curitiba", -49.27, -25.43), ("Goiânia", -49.25, -16.68), ("Brasília", -47.88, -15.79), ("Campo Grande", -54.65, -20.47),
         ("Salvador", -38.50, -12.97)]
 cor_mm = lambda mm: [150, 215, 255] if mm < 10 else [60, 150, 255] if mm < 25 else [120, 90, 255]
@@ -149,7 +149,7 @@ series = [{"nome": "Sul", "cor": "#5ec8ff", "v": SULV}]
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa e geada
 GEADA = em("f8", "geada")
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/geada.png", "ini": GEADA - .1, "fim": em("f8", "temperatura") - .2, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/geada.png", "ini": GEADA - .1, "fim": em("f8", "temperatura") - .2, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -200,12 +200,12 @@ LEAD = 1.0
 conta = lambda ate, fid, palavra, cor, unid, dec=0, lead=LEAD, de=0: {"de": de, "ate": ate, "dec": dec, "ini": em(fid, palavra) - lead, "dur": lead, "cor": cor, "unid": unid}
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,   # a data grande e o número da capa ficam toda a f1
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISÃO DO DIA</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISêO DO DIA</div>'
                  '<div class="t1" style="font-size:92px;color:#96d2ff">ABAIXO DE 0 °C</div>'
                  '<div class="t4" style="font-size:44px;line-height:1.35">geada prevista na segunda na Serra Catarinense</div>'}]
 D_BR = max(BRASIL - LEAD, em("f4", "245") + .3)   # o total do Brasil sobe de 245 a 370 até a palavra
 paineis = [
-    {"ini": ini("f2"), "fim": ini("f3"), "k": "POR QUE · PREVISÃO",
+    {"ini": ini("f2"), "fim": ini("f3"), "k": "POR QUE · PREVISêO",
      "itens": [{"t": em("f2", "ciclone"), "txt": "🌀 ciclone extratropical no Atlântico"},
                {"t": MAR_T, "txt": "🌊 mar agitado · água até 2 °C mais fria que o normal"},
                {"t": em("f2", "frio"), "txt": "❄️ ar frio no Sul"}],
@@ -225,18 +225,18 @@ paineis += [
     {"ini": ini("f5"), "fim": ini("f6"), "k": "CHUVA PREVISTA HOJE · CAPITAIS",
      "contador": conta(26, "f5", "26", "#5ec8ff", "MM"),
      "l": "Rio de Janeiro · Vitória 13 · coluna = mm previstos", "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "DOMINGO, 18/10 (PREVISÃO)",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "DOMINGO, 18/10 (PREVISêO)",
      "itens": [{"t": em("f6", "Sudeste"), "txt": "⛈️ pancadas no Sudeste"},
                {"t": em("f6", "Centro-Oeste"), "txt": "⛈️ no Centro-Oeste"},
                {"t": em("f6", "Norte"), "txt": "⛈️ e no Norte"}],
      "borda": "rgba(255,140,26,.7)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "FRIO · DOMINGO (PREVISÃO)",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "FRIO · DOMINGO (PREVISêO)",
      "contador": conta(5, "f7", "5", "#96d2ff", "°C AO AMANHECER", de=20),
      "l": "Serra Catarinense e Campos de Palmas · 8 a 10 °C nas demais áreas", "borda": "rgba(150,210,255,.8)"},
-    {"ini": em("f8", "temperatura") - .2, "fim": ini("f9"), "k": "SEGUNDA, 19/10 · GEADA (PREVISÃO)",
+    {"ini": em("f8", "temperatura") - .2, "fim": ini("f9"), "k": "SEGUNDA, 19/10 · GEADA (PREVISêO)",
      "contador": conta(0, "f8", "zero", "#96d2ff", "°C OU MENOS", de=5, lead=min(LEAD, ZERO - em("f8", "temperatura") + .15)),
      "l": "topo da Serra Catarinense · geada também em Palmas e no meio-oeste", "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "TERÇA, 20/10 (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "TERÇA, 20/10 (PREVISêO)",
      "itens": [{"t": em("f9", "frio"), "txt": "🌡️ o frio perde força"},
                {"t": em("f9", "chuva"), "txt": "🌧️ à noite, chuva no PR e no oeste de SC"}],
      "borda": "rgba(60,150,255,.7)"},
@@ -265,7 +265,7 @@ fontes = [
     {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INMET</b>, aviso laranja de tempestade para 17/10: MG 245, Brasil 370 municípios"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": f"{OM} para 17/10 · altura da coluna = milímetros previstos"},
     {"ini": ini("f6"), "fim": GEADA, "html": f"<b>{MET}</b>"},
-    {"ini": GEADA, "fim": ini("f9"), "html": f"<b>{MET}</b> · foto da geada: ilustração"},
+    {"ini": GEADA, "fim": ini("f9"), "html": f"<b>{MET}</b> · foto da geada: ilustraçêo"},
     {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b>"},
     {"ini": ini("f10"), "fim": ini("f11"), "html": f"<b>{MET}</b> · {OM}, 17 a 23/10"},
     {"ini": ini("f11"), "fim": DUR, "html": f"<b>{MET}</b>"},
@@ -294,9 +294,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA",
+     "marca": "ARCKHÉ · PREVISêO DO DIA", "selo": DATA[:5] + " · INMET · NOAA",
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"vento hoje {VENTO} · tempestade hoje {SAB} · 7 dias {ROTD} · Sul {SULV}")

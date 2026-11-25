@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# A semana no mundo: espera o serviço semana-avatar terminar, monta o 16:9 com avatar e manda ao bot v3. NÃO publica no YouTube.
+# A semana no mundo: espera o serviço semana-avatar terminar, monta o 16:9 com avatar e manda ao bot v3. NêO publica no YouTube.
 set -uo pipefail
 export PATH="$HOME/.npm-global/bin:$PATH"
 RAIZ="$HOME/projetos/eventosextremospub"; E="$RAIZ/edicoes/2026-10-13-semana-mundo"; ST="$E/AVATAR-STATUS.txt"

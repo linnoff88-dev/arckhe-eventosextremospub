@@ -1,13 +1,13 @@
 [
  {
   "id": "f1",
-  "fala": "Mais de trezentos milímetros podem atingir pontos do oeste do Sul até trinta de novembro. É a previsão deste domingo, quinze de novembro.",
-  "legenda": "Mais de 300 milímetros podem atingir pontos do oeste do Sul até 30 de novembro. É a previsão deste domingo, 15 de novembro."
+  "fala": "Mais de trezentos milímetros podem atingir pontos do oeste do Sul até trinta de novembro. É a previsêo deste domingo, quinze de novembro.",
+  "legenda": "Mais de 300 milímetros podem atingir pontos do oeste do Sul até 30 de novembro. É a previsêo deste domingo, 15 de novembro."
  },
  {
   "id": "f2",
-  "fala": "Calor, umidade e queda da pressão devem alimentar tempestades muito irregulares: uma cidade pode ser atingida e a vizinha escapar.",
-  "legenda": "Calor, umidade e queda da pressão devem alimentar tempestades muito irregulares: uma cidade pode ser atingida e a vizinha escapar."
+  "fala": "Calor, umidade e queda da pressêo devem alimentar tempestades muito irregulares: uma cidade pode ser atingida e a vizinha escapar.",
+  "legenda": "Calor, umidade e queda da pressêo devem alimentar tempestades muito irregulares: uma cidade pode ser atingida e a vizinha escapar."
  },
  {
   "id": "f3",
@@ -21,8 +21,8 @@
  },
  {
   "id": "f5",
-  "fala": "Amanhã, as pancadas devem ser isoladas no Sul. No Sudeste e Centro-Oeste, os temporais podem vir mais fortes.",
-  "legenda": "Amanhã, as pancadas devem ser isoladas no Sul. No Sudeste e Centro-Oeste, os temporais podem vir mais fortes."
+  "fala": "Amanhê, as pancadas devem ser isoladas no Sul. No Sudeste e Centro-Oeste, os temporais podem vir mais fortes.",
+  "legenda": "Amanhê, as pancadas devem ser isoladas no Sul. No Sudeste e Centro-Oeste, os temporais podem vir mais fortes."
  },
  {
   "id": "f6",
@@ -36,8 +36,8 @@
  },
  {
   "id": "f8",
-  "fala": "De quarta para quinta, uma baixa pressão pode puxar umidade da Amazônia e reforçar tempestades no oeste do Sul.",
-  "legenda": "De quarta para quinta, uma baixa pressão pode puxar umidade da Amazônia e reforçar tempestades no oeste do Sul."
+  "fala": "De quarta para quinta, uma baixa pressêo pode puxar umidade da Amazônia e reforçar tempestades no oeste do Sul.",
+  "legenda": "De quarta para quinta, uma baixa pressêo pode puxar umidade da Amazônia e reforçar tempestades no oeste do Sul."
  },
  {
   "id": "f9",
@@ -46,8 +46,8 @@
  },
  {
   "id": "f10",
-  "fala": "Até dia trinta, a projeção indica cem a cento e cinquenta milímetros no oeste do Sul, com picos acima de trezentos milímetros.",
-  "legenda": "Até dia 30, a projeção indica 100 a 150 milímetros no oeste do Sul, com picos acima de 300 milímetros."
+  "fala": "Até dia trinta, a projeçêo indica cem a cento e cinquenta milímetros no oeste do Sul, com picos acima de trezentos milímetros.",
+  "legenda": "Até dia 30, a projeçêo indica 100 a 150 milímetros no oeste do Sul, com picos acima de 300 milímetros."
  },
  {
   "id": "f11",

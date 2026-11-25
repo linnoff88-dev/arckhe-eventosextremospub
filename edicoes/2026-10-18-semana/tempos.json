@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Domingo, dezoito de outubro. Previsão da semana: até cento e cinquenta e oito milímetros de chuva no Paraná. E quarenta e um graus no Piauí. A sua cidade está no caminho?",
+  "fala": "Domingo, dezoito de outubro. Previsêo da semana: até cento e cinquenta e oito milímetros de chuva no Paraná. E quarenta e um graus no Piauí. A sua cidade está no caminho?",
   "ini": 0.0,
   "fim": 11.799,
   "palavras": [
@@ -26,7 +26,7 @@
     "f": 1.92
    },
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 2.28,
     "f": 2.98
    },
@@ -722,7 +722,7 @@
  },
  {
   "id": "f8",
-  "fala": "O INMET tem alerta amarelo de chuvas intensas até terça de manhã. São mil trezentas e quarenta e cinco cidades, a maioria na Bahia.",
+  "fala": "O INMET tem alerta amarelo de chuvas intensas até terça de manhê. Sêo mil trezentas e quarenta e cinco cidades, a maioria na Bahia.",
   "ini": 61.36,
   "fim": 69.953,
   "palavras": [
@@ -782,12 +782,12 @@
     "f": 64.42
    },
    {
-    "w": "manhã.",
+    "w": "manhê.",
     "t": 64.42,
     "f": 64.78
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 64.84,
     "f": 65.34
    },
@@ -1006,7 +1006,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
   "ini": 84.559,
   "fim": 89.686,
   "palavras": [
@@ -1021,7 +1021,7 @@
     "f": 84.859
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 84.859,
     "f": 85.399
    },

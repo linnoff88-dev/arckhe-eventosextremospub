@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Oito de novembro de dois mil e vinte e seis. No Iraque, uma enxurrada deixou duas vítimas. No Japão, um terremoto feriu mais de vinte pessoas. E em Gaza, setenta mil barracas alagadas.",
+  "fala": "Oito de novembro de dois mil e vinte e seis. No Iraque, uma enxurrada deixou duas vítimas. No Japêo, um terremoto feriu mais de vinte pessoas. E em Gaza, setenta mil barracas alagadas.",
   "ini": 0.0,
   "fim": 10.11,
   "palavras": [
@@ -71,7 +71,7 @@
     "f": 5.1
    },
    {
-    "w": "Japão,",
+    "w": "Japêo,",
     "t": 5.1,
     "f": 5.48
    },
@@ -626,7 +626,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Irã, os temporais desde sexta deixaram quatro vítimas e onze feridos, e cento e noventa vilarejos ficaram isolados.",
+  "fala": "No Irê, os temporais desde sexta deixaram quatro vítimas e onze feridos, e cento e noventa vilarejos ficaram isolados.",
   "ini": 42.37,
   "fim": 48.87,
   "palavras": [
@@ -636,7 +636,7 @@
     "f": 42.94
    },
    {
-    "w": "Irã,",
+    "w": "Irê,",
     "t": 42.94,
     "f": 43.2
    },
@@ -719,7 +719,7 @@
  },
  {
   "id": "f7",
-  "fala": "No Japão, na madrugada de domingo, um terremoto de magnitude cinco vírgula sete em Shizuoka feriu mais de vinte pessoas.",
+  "fala": "No Japêo, na madrugada de domingo, um terremoto de magnitude cinco vírgula sete em Shizuoka feriu mais de vinte pessoas.",
   "ini": 48.87,
   "fim": 55.05,
   "palavras": [
@@ -729,7 +729,7 @@
     "f": 49.32
    },
    {
-    "w": "Japão,",
+    "w": "Japêo,",
     "t": 49.32,
     "f": 49.72
    },
@@ -900,7 +900,7 @@
  },
  {
   "id": "f9",
-  "fala": "E agora? No centro do Vietnã, a previsão é de chuva torrencial de hoje à noite até quarta: mais de setecentos milímetros em alguns pontos.",
+  "fala": "E agora? No centro do Vietnê, a previsêo é de chuva torrencial de hoje à noite até quarta: mais de setecentos milímetros em alguns pontos.",
   "ini": 60.41,
   "fim": 68.17,
   "palavras": [
@@ -930,7 +930,7 @@
     "f": 62.02
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 62.02,
     "f": 62.36
    },
@@ -940,7 +940,7 @@
     "f": 62.76
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 62.76,
     "f": 63.16
    },
@@ -1033,7 +1033,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 68.17,
   "fim": 71.27,
   "palavras": [
@@ -1048,7 +1048,7 @@
     "f": 68.68
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 68.68,
     "f": 69.1
    },

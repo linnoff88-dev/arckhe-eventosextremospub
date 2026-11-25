@@ -373,7 +373,7 @@
  },
  {
   "id": "f5",
-  "fala": "O ar polar derrubou a temperatura: dez graus em Curitiba nesta madrugada. No sertão, trinta e nove graus em Petrolina e Paulo Afonso.",
+  "fala": "O ar polar derrubou a temperatura: dez graus em Curitiba nesta madrugada. No sertêo, trinta e nove graus em Petrolina e Paulo Afonso.",
   "ini": 34.512,
   "fim": 44.348,
   "palavras": [
@@ -443,7 +443,7 @@
     "f": 39.332
    },
    {
-    "w": "sertão,",
+    "w": "sertêo,",
     "t": 39.332,
     "f": 39.812
    },
@@ -486,7 +486,7 @@
  },
  {
   "id": "f6",
-  "fala": "No fogo, seiscentos e cinquenta e dois focos no domingo, duzentos e sessenta e oito no Maranhão.",
+  "fala": "No fogo, seiscentos e cinquenta e dois focos no domingo, duzentos e sessenta e oito no Maranhêo.",
   "ini": 44.348,
   "fim": 50.389,
   "palavras": [
@@ -531,7 +531,7 @@
     "f": 49.368
    },
    {
-    "w": "Maranhão.",
+    "w": "Maranhêo.",
     "t": 49.368,
     "f": 49.828
    }
@@ -898,7 +898,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 83.998,
   "fim": 87.575,
   "palavras": [
@@ -913,7 +913,7 @@
     "f": 84.238
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 84.238,
     "f": 84.758
    },

@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Vinte e dois de outubro de dois mil e vinte e seis. Terremoto de magnitude sete no Tibete, o tufão Champi fecha Taiwan e a França soma quatro vítimas da tempestade Adam.",
+  "fala": "Vinte e dois de outubro de dois mil e vinte e seis. Terremoto de magnitude sete no Tibete, o tufêo Champi fecha Taiwan e a França soma quatro vítimas da tempestade Adam.",
   "ini": 0.0,
   "fim": 8.93,
   "palavras": [
@@ -66,7 +66,7 @@
     "f": 5.32
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 5.32,
     "f": 5.68
    },
@@ -247,7 +247,7 @@
  },
  {
   "id": "f3",
-  "fala": "No Pacífico, o tufão Champi perdeu força, mas ainda tem cento e setenta e três quilômetros por hora; Taiwan fecha escolas e escritórios nesta sexta.",
+  "fala": "No Pacífico, o tufêo Champi perdeu força, mas ainda tem cento e setenta e três quilômetros por hora; Taiwan fecha escolas e escritórios nesta sexta.",
   "ini": 17.25,
   "fim": 25.57,
   "palavras": [
@@ -267,7 +267,7 @@
     "f": 18.7
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 18.7,
     "f": 19.0
    },
@@ -847,7 +847,7 @@
  },
  {
   "id": "f8",
-  "fala": "Na França, a tempestade Austen traz alerta laranja de vento nesta sexta; e o Vance pode virar um grande furacão no fim de semana, perto do México.",
+  "fala": "Na França, a tempestade Austen traz alerta laranja de vento nesta sexta; e o Vance pode virar um grande furacêo no fim de semana, perto do México.",
   "ini": 55.95,
   "fim": 64.81,
   "palavras": [
@@ -947,7 +947,7 @@
     "f": 61.74
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 61.74,
     "f": 62.2
    },
@@ -990,7 +990,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 64.81,
   "fim": 67.55,
   "palavras": [
@@ -1005,7 +1005,7 @@
     "f": 65.5
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 65.5,
     "f": 65.88
    },

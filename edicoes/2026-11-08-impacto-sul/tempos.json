@@ -134,7 +134,7 @@
  },
  {
   "id": "f2",
-  "fala": "Em Rio do Sul, no Vale do Itajaí, a água invadiu ruas, comércios e casas. Moradores já estão sendo retirados.",
+  "fala": "Em Rio do Sul, no Vale do Itajaí, a água invadiu ruas, comércios e casas. Moradores já estêo sendo retirados.",
   "ini": 7.873,
   "fim": 15.515,
   "palavras": [
@@ -224,7 +224,7 @@
     "f": 13.853
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 13.853,
     "f": 14.033
    },
@@ -327,7 +327,7 @@
     "f": 22.675
    },
    {
-    "w": "Abidão",
+    "w": "Abidêo",
     "t": 22.675,
     "f": 23.215
    },
@@ -453,7 +453,7 @@
  },
  {
   "id": "f5",
-  "fala": "Em Santo Augusto, no noroeste gaúcho, um tornado atingiu parte da cidade. Um morador filmou o funil no começo da manhã de sábado.",
+  "fala": "Em Santo Augusto, no noroeste gaúcho, um tornado atingiu parte da cidade. Um morador filmou o funil no começo da manhê de sábado.",
   "ini": 33.107,
   "fim": 44.98,
   "palavras": [
@@ -558,7 +558,7 @@
     "f": 43.547
    },
    {
-    "w": "manhã",
+    "w": "manhê",
     "t": 43.547,
     "f": 43.847
    },
@@ -689,12 +689,12 @@
  },
  {
   "id": "f7",
-  "fala": "Atenção: a previsão é de menos chuva na semana, mas Santa Catarina e o Paraná ainda têm instabilidade, e os problemas se agravam em Rio do Sul.",
+  "fala": "Atençêo: a previsêo é de menos chuva na semana, mas Santa Catarina e o Paraná ainda têm instabilidade, e os problemas se agravam em Rio do Sul.",
   "ini": 54.06,
   "fim": 65.003,
   "palavras": [
    {
-    "w": "Atenção,",
+    "w": "Atençêo,",
     "t": 54.06,
     "f": 54.68
    },
@@ -704,7 +704,7 @@
     "f": 55.06
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 55.06,
     "f": 55.66
    },

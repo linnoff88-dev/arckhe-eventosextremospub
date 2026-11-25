@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, segunda-feira, vinte e seis de outubro. Depois de até duzentos e quarenta e oito milímetros de chuva no Paraná, o Sul deve ter dois a três dias de tempo seco.",
+  "fala": "Previsêo do dia, segunda-feira, vinte e seis de outubro. Depois de até duzentos e quarenta e oito milímetros de chuva no Paraná, o Sul deve ter dois a três dias de tempo seco.",
   "ini": 0.0,
   "fim": 11.507,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.48
    },
@@ -149,7 +149,7 @@
  },
  {
   "id": "f2",
-  "fala": "A chuvarada veio de uma baixa pressão com uma frente fria, e trouxe enchentes, enxurradas e deslizamentos no Sul e em São Paulo.",
+  "fala": "A chuvarada veio de uma baixa pressêo com uma frente fria, e trouxe enchentes, enxurradas e deslizamentos no Sul e em Sêo Paulo.",
   "ini": 11.507,
   "fim": 20.891,
   "palavras": [
@@ -184,7 +184,7 @@
     "f": 13.667
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 13.667,
     "f": 14.207
    },
@@ -259,7 +259,7 @@
     "f": 19.787
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 19.787,
     "f": 19.987
    },
@@ -403,7 +403,7 @@
  },
  {
   "id": "f5",
-  "fala": "Hoje, a previsão é de tempo firme no Sul, com chuva fraca e isolada no litoral, na Serra Gaúcha e no oeste catarinense.",
+  "fala": "Hoje, a previsêo é de tempo firme no Sul, com chuva fraca e isolada no litoral, na Serra Gaúcha e no oeste catarinense.",
   "ini": 37.314,
   "fim": 45.714,
   "palavras": [
@@ -418,7 +418,7 @@
     "f": 37.914
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 37.914,
     "f": 38.514
    },
@@ -933,7 +933,7 @@
  },
  {
   "id": "f10",
-  "fala": "No fim de semana, pancadas irregulares à tarde. E duas frentes frias pedem atenção: de três para quatro e no dia oito de novembro.",
+  "fala": "No fim de semana, pancadas irregulares à tarde. E duas frentes frias pedem atençêo: de três para quatro e no dia oito de novembro.",
   "ini": 79.062,
   "fim": 90.352,
   "palavras": [
@@ -1003,7 +1003,7 @@
     "f": 83.842
    },
    {
-    "w": "atenção.",
+    "w": "atençêo.",
     "t": 83.842,
     "f": 84.182
    },

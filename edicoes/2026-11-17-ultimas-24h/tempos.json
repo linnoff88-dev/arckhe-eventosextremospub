@@ -487,7 +487,7 @@
  },
  {
   "id": "f8",
-  "fala": "E hoje? Quinhentas e sessenta e nove cidades em laranja para tempestade. Amanhã, o aviso laranja inclui seiscentas e cinquenta e oito cidades do Sul.",
+  "fala": "E hoje? Quinhentas e sessenta e nove cidades em laranja para tempestade. Amanhê, o aviso laranja inclui seiscentas e cinquenta e oito cidades do Sul.",
   "ini": 49.874,
   "fim": 60.948,
   "palavras": [
@@ -537,7 +537,7 @@
     "f": 54.154
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 54.274,
     "f": 55.054
    },
@@ -718,7 +718,7 @@
  },
  {
   "id": "f10",
-  "fala": "Volumes somados: mais de vinte e oito mil milímetros nos pluviômetros. Nas capitais, estão previstos setecentos e trinta e quatro vírgula seis milímetros em sete dias.",
+  "fala": "Volumes somados: mais de vinte e oito mil milímetros nos pluviômetros. Nas capitais, estêo previstos setecentos e trinta e quatro vírgula seis milímetros em sete dias.",
   "ini": 72.291,
   "fim": 84.539,
   "palavras": [
@@ -778,7 +778,7 @@
     "f": 77.811
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 77.811,
     "f": 78.551
    },
@@ -821,7 +821,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 84.539,
   "fim": 88.452,
   "palavras": [
@@ -836,7 +836,7 @@
     "f": 84.779
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 84.779,
     "f": 85.319
    },

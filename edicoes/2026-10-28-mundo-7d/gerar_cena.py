@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -109,7 +109,7 @@ KEPEZ = (30.70, 36.93)     # Kepez, Antália
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
     P("Ciclone Arnab · Índia", "tocou a costa nesta quarta", *KAKINADA, em("f1", "Arnab"), ini("f2"), 210),
-    P("Supertufão In-fa · Pacífico", "241 km/h · NOAA", *OLHO_IF, em("f1", "supertufão"), ini("f2"), 70),
+    P("Supertufêo In-fa · Pacífico", "241 km/h · NOAA", *OLHO_IF, em("f1", "supertufêo"), ini("f2"), 70),
     P("Andhra Pradesh", "pelo menos 3 vítimas · quarta", *KAKINADA, em("f2", "Andhra"), ini("f3"), 110),
     P("Visakhapatnam", "árvores e postes caídos", *VIZAG, em("f2", "costa"), ini("f3"), 290),
     P("Andhra Pradesh e Odisha", "180 mil retirados na véspera", 84.9, 19.3, em("f3", "180"), ini("f4"), 150),
@@ -120,8 +120,8 @@ pinos = [
     P("Epicentro · magnitude 7,0", "quinta (22/10) · 22h33 locais", *EPI, em("f7", "Tibete"), ini("f8"), 190),
     P("Nagqu", "16 vítimas · 339 casas desabaram", 92.05, 31.48, em("f7", "16"), ini("f8"), 110),
     P("Bangkok · Tailândia", "20 províncias e Bangkok atingidas", 100.5, 13.75, em("f8", "Tailândia"), ini("f9"), 240),
-    P("Olho do In-fa", "supertufão · VIIRS 28/10", *OLHO_IF, em("f9", "In-fa"), ini("f10"), 150),
-    P("Pagan · Marianas do Norte", "alerta de tufão · sexta", *PAGAN, em("f9", "Marianas"), ini("f10"), 200),
+    P("Olho do In-fa", "supertufêo · VIIRS 28/10", *OLHO_IF, em("f9", "In-fa"), ini("f10"), 150),
+    P("Pagan · Marianas do Norte", "alerta de tufêo · sexta", *PAGAN, em("f9", "Marianas"), ini("f10"), 200),
     P("Nepal", "neve e avalanches · quinta a sábado", 84.1, 28.4, em("f10", "Nepal"), ini("f11"), 150),
 ]
 
@@ -129,14 +129,14 @@ hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
                  '<div class="t1">ARNAB</div><div class="t2" style="font-size:100px">NA COSTA</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">🌀 Índia: ciclone deixa vítimas · 🌪️ Pacífico: supertufão In-fa a 241 km/h</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">🌀 Índia: ciclone deixa vítimas · 🌪️ Pacífico: supertufêo In-fa a 241 km/h</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 cont = lambda fid, pal, ate, dec, cor, unid, k=1: {"de": 0, "ate": ate, "dec": dec, "ini": em(fid, pal, k) - 1.0, "dur": 1.0, "cor": cor, "unid": unid}
 paineis = [
     {"ini": em("f2", "3") - 1.0, "fim": ini("f3"), "k": "CICLONE ARNAB · ANDHRA PRADESH, ÍNDIA · QUARTA",
      "contador": cont("f2", "3", 3, 0, "#ff2a1f", "VÍTIMAS, PELO MENOS"),
-     "l": "Ventos de até 135 km/h · tocou a costa de manhã · árvores e postes caídos (NDRF via Al Jazeera)", "borda": "rgba(255,42,31,.8)"},
+     "l": "Ventos de até 135 km/h · tocou a costa de manhê · árvores e postes caídos (NDRF via Al Jazeera)", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f3", "180") - 1.0, "fim": ini("f4"), "k": "CICLONE ARNAB · ANDHRA PRADESH E ODISHA",
      "contador": cont("f3", "180", 180, 0, "#ff8c1a", "MIL PESSOAS RETIRADAS"),
      "l": "180 casas destruídas · 12 milhões no caminho do ciclone (Al Jazeera, 28/10)", "borda": "rgba(255,140,26,.8)"},
@@ -146,38 +146,38 @@ paineis = [
     {"ini": em("f5", "4") - 1.0, "fim": ini("f6"), "k": "TORNADO · ANTÁLIA, TURQUIA · SEGUNDA À NOITE",
      "contador": cont("f5", "4", 4, 0, "#ff2a1f", "VÍTIMAS NUMA OBRA"),
      "l": "Kepez · 1 ferido · contêineres lançados ao ar e um guindaste derrubado", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f6", "616") - 1.0, "fim": ini("f7"), "k": "TUFÃO CHAMPI · TAIWAN · 22 A 24/10",
+    {"ini": em("f6", "616") - 1.0, "fim": ini("f7"), "k": "TUFêO CHAMPI · TAIWAN · 22 A 24/10",
      "contador": cont("f6", "616", 616, 0, "#ff8c1a", "FERIDOS"),
-     "l": "1 vítima · o tufão mais forte do ano · mais de 340 mil casas sem luz (CEOC)", "borda": "rgba(255,140,26,.8)"},
+     "l": "1 vítima · o tufêo mais forte do ano · mais de 340 mil casas sem luz (CEOC)", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f7", "76") - 1.0, "fim": ini("f8"), "k": "TERREMOTO · TIBETE · QUINTA (22/10)",
      "contador": cont("f7", "76", 76, 0, "#ff2a1f", "FERIDOS"),
      "l": "16 vítimas · 339 casas desabaram perto de Nagqu · magnitude 7,0 (USGS)", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f8", "978") - 1.0, "fim": ini("f9"), "k": "TAILÂNDIA · ENCHENTE DESDE SETEMBRO",
      "contador": cont("f8", "978", 978, 0, "#5ec8ff", "MIL PESSOAS ATINGIDAS"),
      "l": "978.112 pessoas · 20 províncias e Bangkok · águas baixando (DDPM, 27/10)", "borda": "rgba(94,200,255,.7)"},
-    {"ini": em("f9", "240") - 1.0, "fim": ini("f10"), "k": "E AGORA? · SUPERTUFÃO IN-FA · NOAA",
+    {"ini": em("f9", "240") - 1.0, "fim": ini("f10"), "k": "E AGORA? · SUPERTUFêO IN-FA · NOAA",
      "contador": cont("f9", "240", 241, 0, "#ff8c1a", "KM/H DE VENTO SUSTENTADO"),
-     "l": "Alerta de tufão em Alamagan, Pagan e Agrihan · perto das Marianas do Norte na sexta · previsão", "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f10"), "fim": ini("f11"), "k": "E AGORA? · NEPAL · PREVISÃO",
+     "l": "Alerta de tufêo em Alamagan, Pagan e Agrihan · perto das Marianas do Norte na sexta · previsêo", "borda": "rgba(255,140,26,.8)"},
+    {"ini": ini("f10"), "fim": ini("f11"), "k": "E AGORA? · NEPAL · PREVISêO",
      "itens": [it("f10", "Nepal", "🏔️ neve e avalanches, quinta a sábado"),
                it("f10", "avalanches", "⚠️ evitar áreas altas"),
                it("f10", "licenças", "🚫 licenças de trilha suspensas por 3 dias")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f11", "região", "🗺️ Sua região?"), it("f11", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f11", "regiêo", "🗺️ Sua regiêo?"), it("f11", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Índia: NDRF via Al Jazeera, 28/10 · In-fa: <b>NOAA</b>/NWS Guam, 28/10 · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Índia: NDRF via Al Jazeera, 28/10 · In-fa: <b>NOAA</b>/NWS Guam, 28/10 · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
     {"ini": ini("f2"), "fim": ini("f4"), "html": "NDRF e governo de Andhra Pradesh via Al Jazeera (com Reuters e AFP), 28/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 28/10"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "BBC, 27/10/2026 · ENA · imagem: <b>NASA</b> GIBS, VIIRS SNPP, 25/10"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Autoridades turcas via Al Jazeera, 27/10/2026 · governo de Antália via Euronews"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "CEOC via Taipei Times, 24/10 · MetDesk via The Guardian, 26/10 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 24/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Reuters e BBC, 23/10/2026 · AP via The Guardian · <b>USGS</b> (magnitude 7,0)"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "DDPM via Nation Thailand, 27/10/2026 · imagem: VIIRS NOAA-20"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": "<b>NOAA</b>/NWS Tiyan, Guam, aviso 21A, 28/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 28/10 · previsão, pode mudar"},
-    {"ini": ini("f10"), "fim": DUR, "html": "Nepal: autoridades via Al Jazeera e Reuters, 28/10 · previsão, pode mudar"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": "<b>NOAA</b>/NWS Tiyan, Guam, aviso 21A, 28/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 28/10 · previsêo, pode mudar"},
+    {"ini": ini("f10"), "fim": DUR, "html": "Nepal: autoridades via Al Jazeera e Reuters, 28/10 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -205,4 +205,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

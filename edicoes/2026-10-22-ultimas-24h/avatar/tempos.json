@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Quinta, vinte e dois de outubro. Alerta laranja de tempestade amanhã em seiscentas e setenta e oito cidades do Sul e risco de enchente no Paraná.",
+  "fala": "Quinta, vinte e dois de outubro. Alerta laranja de tempestade amanhê em seiscentas e setenta e oito cidades do Sul e risco de enchente no Paraná.",
   "ini": 0.0,
   "fim": 7.47,
   "palavras": [
@@ -46,7 +46,7 @@
     "f": 3.28
    },
    {
-    "w": "amanhã",
+    "w": "amanhê",
     "t": 3.28,
     "f": 3.78
    },
@@ -285,7 +285,7 @@
  },
  {
   "id": "f4",
-  "fala": "O satélite de referência do INPE contou mil duzentos e trinta e sete focos de fogo na quarta. Quinhentos e cinquenta e nove no Maranhão.",
+  "fala": "O satélite de referência do INPE contou mil duzentos e trinta e sete focos de fogo na quarta. Quinhentos e cinquenta e nove no Maranhêo.",
   "ini": 21.81,
   "fim": 28.65,
   "palavras": [
@@ -370,7 +370,7 @@
     "f": 28.24
    },
    {
-    "w": "Maranhão.",
+    "w": "Maranhêo.",
     "t": 28.24,
     "f": 28.6
    }
@@ -461,12 +461,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, o alerta sobe para laranja no Sul, com vento de até cem quilômetros por hora. A MetSul avisa: o Paraná pode ter até trezentos milímetros, com risco de enchente.",
+  "fala": "Amanhê, o alerta sobe para laranja no Sul, com vento de até cem quilômetros por hora. A MetSul avisa: o Paraná pode ter até trezentos milímetros, com risco de enchente.",
   "ini": 34.47,
   "fim": 43.49,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 34.62,
     "f": 35.18
    },
@@ -940,7 +940,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 65.85,
   "fim": 68.75,
   "palavras": [
@@ -955,7 +955,7 @@
     "f": 66.56
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 66.56,
     "f": 66.94
    },

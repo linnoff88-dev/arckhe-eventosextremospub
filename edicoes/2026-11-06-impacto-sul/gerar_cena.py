@@ -5,9 +5,9 @@ com o visual novo (auto/roteiro-sul.md, 3c, Nei 07/11/2026):
     norte gaúcho/oeste catarinense/Paraná do sábado, cidades do Sul, centro e leste de SC, Curitiba, todo o Sul)
     → mapa PARADO nele, pino com o nome, estado pintado, >= 3 s desde a palavra do lugar
     (a câmera viaja escondida atrás da cena anterior e chega antes);
-  - DURAÇÃO: nenhuma cena < 2,5 s; mapa >= 3 s;
-  - SÓ IMAGEM QUE AGREGA: granizo, lavoura destruída, radar forte, previsão com chuva forte; o céu limpo (clip-10) saiu,
-    clip-11 (= clip-03) e clip-01 (granizo quase invisível na neblina) não entram; vendaval (ilustração) saiu: a rajada de
+  - DURAÇêO: nenhuma cena < 2,5 s; mapa >= 3 s;
+  - SÓ IMAGEM QUE AGREGA: granizo, lavoura destruída, radar forte, previsêo com chuva forte; o céu limpo (clip-10) saiu,
+    clip-11 (= clip-03) e clip-01 (granizo quase invisível na neblina) nêo entram; vendaval (ilustraçêo) saiu: a rajada de
     Curitiba é dita com o mapa parado em Curitiba.
 Fontes: fonte do dia (granizo em Alpestre/RS, oeste de SC e PR), GOES-19 IR (NASA GIBS), avisos do INMET, Open-Meteo.
 Com avatar: gerar_cena.py --canto (avatar/tempos.json); depois GEO=geo-br.js LAYOUT=canto motor-sul/compor_avatar.sh <esta pasta>
@@ -58,7 +58,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -78,12 +78,12 @@ B0 = em("f3", "oeste")                        # mapa B: extremo oeste catarinens
 B1 = em("f4", "frio") - .3                    # → satélite IR (a causa): câmera vai do Sul à Amazônia
 S1 = em("f5", "abafado")                      # → clipe: radar com núcleos fortes ("novas tempestades")
 C0 = em("f6", "Norte")                        # mapa C: norte gaúcho, oeste catarinense, Paraná → INMET (1.079 cidades do Sul)
-R1 = C0 - MIN_CENA                            #   (antes dele: previsão de chuva forte do sábado, "deve chover forte")
-C1 = em("f8", "milímetros") - .4              # → clipe: previsão de chuva ("altos volumes")
+R1 = C0 - MIN_CENA                            #   (antes dele: previsêo de chuva forte do sábado, "deve chover forte")
+C1 = em("f8", "milímetros") - .4              # → clipe: previsêo de chuva ("altos volumes")
 D0 = em("f9", "centro")                       # mapa D: centro e leste de SC + Curitiba (rajadas de 72 km/h)
-D1 = em("f10", "Curitiba") + MIN_MAPA         # → ilustração do frio ("temperatura despenca")
+D1 = em("f10", "Curitiba") + MIN_MAPA         # → ilustraçêo do frio ("temperatura despenca")
 F0 = max(em("f10", "Sul"), D1 + MIN_CENA)     # mapa F: todo o Sul (frio no domingo) e a pergunta "de que cidade do Sul"
-F1 = ini("f12")                               # → clipe: granizo no chão (CTA)
+F1 = ini("f12")                               # → clipe: granizo no chêo (CTA)
 
 # ---------------------------------------------------------------- câmera: só aparece nos trechos de mapa/satélite
 K = lambda t, r, pitch=0, bearing=0: {"t": round(t, 3), **r, "pitch": pitch, "bearing": bearing}
@@ -134,18 +134,18 @@ telas = [
     {"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .25, "zoom": .05},   # granizo + gancho + data
     clipe("clip-04", CAPA, A0),                        # "lavouras ... impacto no Sul": lavoura de tabaco destruída
     # mapa A (Alpestre, norte gaúcho)
-    clipe("clip-05", A1, B0),                          # "o gelo cobriu o chão" / "caiu granizo": gelo acumulado
+    clipe("clip-05", A1, B0),                          # "o gelo cobriu o chêo" / "caiu granizo": gelo acumulado
     # mapa B (oeste catarinense, Paraná) → satélite IR (a causa, Amazônia)
     clipe("clip-06", S1, R1),                          # "novas tempestades": radar com núcleo roxo/vermelho
-    clipe("clip-07", R1, C0),                          # "sábado de manhã, deve chover forte": previsão com chuva forte
+    clipe("clip-07", R1, C0),                          # "sábado de manhê, deve chover forte": previsêo com chuva forte
     # mapa C (norte gaúcho, oeste catarinense, Paraná → INMET nos 3 estados → norte gaúcho 84 mm)
-    clipe("clip-09", C1, D0),                          # "altos volumes": previsão de chuva sobre o RS
+    clipe("clip-09", C1, D0),                          # "altos volumes": previsêo de chuva sobre o RS
     # mapa D (centro e leste de SC, Curitiba)
-    {"src": "capa-dia/frio.png", "ini": D1, "fim": F0, "fade": .25, "zoom": .06, "selo": "ilustração"},   # temperatura despenca
+    {"src": "capa-dia/frio.png", "ini": D1, "fim": F0, "fade": .25, "zoom": .06, "selo": "ilustraçêo"},   # temperatura despenca
     # mapa F (todo o Sul: frio no domingo, "de que cidade do Sul")
-    clipe("clip-02", F1, DUR),                         # CTA: chão de terra coberto de granizo (o vídeo acaba com o avatar)
+    clipe("clip-02", F1, DUR),                         # CTA: chêo de terra coberto de granizo (o vídeo acaba com o avatar)
 ]
-assert telas[0]["ini"] == 0   # vis() não faz fade-in quando ini <= 0 (quadro 0 cheio); o .25 é só a saída
+assert telas[0]["ini"] == 0   # vis() nêo faz fade-in quando ini <= 0 (quadro 0 cheio); o .25 é só a saída
 
 # ---------------------------------------------------------------- portões das 3 regras (3c)
 mapas = [("A Alpestre", A0, A1, em("f2", "Alpestre")), ("B oeste SC/PR", B0, B1, em("f3", "oeste")),
@@ -170,7 +170,7 @@ for a, b in zip(cortes, cortes[1:] + [FIM_VIDEO]):
     assert b - a >= MIN_CENA - .01, ("trecho curto (pisca)", round(a, 2), round(b, 2))
 ocup = sorted([(m["ini"], m["fim"]) for m in telas] + [(a, b) for _, a, b, _ in mapas])
 for (a, b), (c, d) in zip(ocup, ocup[1:]):
-    assert abs(b - c) < .02, ("buraco/sobreposição na linha do tempo", round(b, 2), round(c, 2))
+    assert abs(b - c) < .02, ("buraco/sobreposiçêo na linha do tempo", round(b, 2), round(c, 2))
 assert abs(ocup[-1][1] - DUR) < .02
 
 # ---------------------------------------------------------------- avisos do INMET do Sul (sábado 07/11 e domingo 08/11)
@@ -189,7 +189,7 @@ assert aviso[56281]["descricao"] == "Declínio de Temperatura" and aviso[56281][
 FRIO8 = len(geo(56281))
 assert FRIO8 == 1191, FRIO8
 
-# ---------------------------------------------------------------- previsão Open-Meteo (sábado 07/11)
+# ---------------------------------------------------------------- previsêo Open-Meteo (sábado 07/11)
 G15 = json.loads((AQUI / "om/prev15_grade.json").read_text())
 PS = [p for p in G15["pts"] if p["uf"] in SULC.values()]
 assert PS[0]["dias"][0] == "2026-11-07", PS[0]["dias"][0]
@@ -240,23 +240,23 @@ def conta(ate, fid, palavra, cor, unid, dec=0, lead=LEAD, de=0, k=1):
     return {"de": de, "ate": ate, "dec": dec, "ini": em(fid, palavra, k) - lead, "dur": lead, "cor": cor, "unid": unid}
 
 
-hero = []   # a manchete e a data estão escritas na capa (quadro 0)
+hero = []   # a manchete e a data estêo escritas na capa (quadro 0)
 paineis = [
     {"ini": CAPA, "fim": ini("f2"), "k": "SEXTA 06/11 · SUL",
      "itens": [{"t": CAPA, "txt": "🧊 granizo no RS, em SC e no PR"}], "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "ALPESTRE (RS) · TARDE DE HOJE",
-     "itens": [{"t": em("f2", "gelo"), "txt": "🧊 gelo acumulado"}, {"t": em("f2", "chão"), "txt": "🌾 cobriu o chão das propriedades"}],
+     "itens": [{"t": em("f2", "gelo"), "txt": "🧊 gelo acumulado"}, {"t": em("f2", "chêo"), "txt": "🌾 cobriu o chêo das propriedades"}],
      "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "GRANIZO · SC E PR",
      "itens": [{"t": em("f3", "oeste"), "txt": "📍 extremo oeste de SC"}, {"t": em("f3", "Paraná"), "txt": "📍 áreas do Paraná"},
                {"t": em("f3", "tabaco"), "txt": "🌾 tabaco destruído"}], "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "A CAUSA",
-     "itens": [{"t": em("f4", "frio"), "txt": "❄️ ar frio da manhã"}, {"t": em("f4", "umidade"), "txt": "💧 umidade da Amazônia"},
+     "itens": [{"t": em("f4", "frio"), "txt": "❄️ ar frio da manhê"}, {"t": em("f4", "umidade"), "txt": "💧 umidade da Amazônia"},
                {"t": em("f4", "Niño"), "txt": "🌡️ El Niño reforça"}], "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "⚠️ ESTA NOITE · 06/11",
      "itens": [{"t": em("f5", "abafado"), "txt": "🥵 ar abafado"}, {"t": em("f5", "tempestades"), "txt": "⛈️ novas tempestades"}],
      "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "SÁBADO 07/11 · MANHÃ (PREVISÃO)",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "SÁBADO 07/11 · MANHê (PREVISêO)",
      "itens": [{"t": em("f6", "chover"), "txt": "🌧️ chuva forte"}, {"t": em("f6", "Norte"), "txt": "📍 norte gaúcho"},
                {"t": em("f6", "Oeste"), "txt": "📍 oeste catarinense"}, {"t": em("f6", "Paraná"), "txt": "📍 Paraná"}],
      "borda": "rgba(60,150,255,.8)"},
@@ -265,13 +265,13 @@ paineis = [
      "l": f"PR {T_UF['PR']} · RS {T_UF['RS']} · SC {T_UF['SC']}", "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "NORTE GAÚCHO · SÁBADO 07/11",
      "contador": conta(84, "f8", "84", "#5ec8ff", "MM PREVISTOS"),
-     "l": "previsão · Open-Meteo", "borda": "rgba(60,150,255,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "SÁBADO PARA DOMINGO (PREVISÃO)",
+     "l": "previsêo · Open-Meteo", "borda": "rgba(60,150,255,.8)"},
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "SÁBADO PARA DOMINGO (PREVISêO)",
      "itens": [{"t": em("f9", "volumes"), "txt": "🌊 altos volumes de chuva"}, {"t": em("f9", "centro"), "txt": "📍 centro e leste de SC"}],
      "borda": "rgba(60,150,255,.8)"},
-    {"ini": ini("f10"), "fim": D1, "k": "PERTO DE CURITIBA (PREVISÃO)",
+    {"ini": ini("f10"), "fim": D1, "k": "PERTO DE CURITIBA (PREVISêO)",
      "contador": conta(72, "f10", "72", "#96d2ff", "KM/H EM RAJADAS"),
-     "l": "previsão · Open-Meteo", "borda": "rgba(150,210,255,.8)"},
+     "l": "previsêo · Open-Meteo", "borda": "rgba(150,210,255,.8)"},
     {"ini": D1, "fim": ini("f11"), "k": "DOMINGO 08/11",
      "itens": [{"t": em("f10", "despenca"), "txt": "🥶 temperatura despenca"}, {"t": em("f10", "todo"), "txt": "📍 em todo o Sul"}],
      "l": f"INMET: declínio de temperatura em {FRIO8:,} cidades do Sul".replace(",", "."), "borda": "rgba(150,210,255,.8)"},
@@ -292,12 +292,12 @@ club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprend
 fontes = [
     {"ini": CAPA, "fim": B1, "html": f"<b>{MET}</b>"},
     {"ini": B1, "fim": ini("f6"), "html": f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE}"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · previsão"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · previsêo"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>INMET</b>, avisos de tempestade de 07/11"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>Open-Meteo</b>, chuva prevista para 07/11"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsão"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsêo"},
     {"ini": ini("f10"), "fim": D1, "html": "<b>Open-Meteo</b>, rajada prevista"},
-    {"ini": D1, "fim": ini("f11"), "html": "<b>INMET</b>, declínio de temperatura de 08/11 · frio: ilustração"},
+    {"ini": D1, "fim": ini("f11"), "html": "<b>INMET</b>, declínio de temperatura de 08/11 · frio: ilustraçêo"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -331,8 +331,8 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
 real = sum(m["fim"] - m["ini"] for m in telas)
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · "
-      f"cena real/ilustração {real / DUR:.0%} · mapa {sum(b - a for _, a, b, _ in mapas) / DUR:.0%} · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · "
+      f"cena real/ilustraçêo {real / DUR:.0%} · mapa {sum(b - a for _, a, b, _ in mapas) / DUR:.0%} · "
       f"cortes {len(cortes)} · menor trecho {min(b - a for a, b in zip(cortes, cortes[1:] + [FIM_VIDEO])):.2f} s")
 for nome, a, b, _ in mapas:
     print(f"  mapa {nome}: {a:.2f}–{b:.2f} ({b - a:.2f} s)")

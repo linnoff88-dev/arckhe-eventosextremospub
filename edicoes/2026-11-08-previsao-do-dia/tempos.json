@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Seiscentas e trinta e três cidades em perigo de tempestade hoje, quatrocentas e vinte e uma só em Minas Gerais. É a previsão deste domingo, oito de novembro.",
+  "fala": "Seiscentas e trinta e três cidades em perigo de tempestade hoje, quatrocentas e vinte e uma só em Minas Gerais. É a previsêo deste domingo, oito de novembro.",
   "ini": 0.0,
   "fim": 10.755,
   "palavras": [
@@ -76,7 +76,7 @@
     "f": 7.86
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 7.86,
     "f": 8.38
    },
@@ -109,7 +109,7 @@
  },
  {
   "id": "f2",
-  "fala": "No Sul, uma alta pressão empurra a chuva. Mas as pancadas seguem fortes no Sudeste e no Centro-Oeste.",
+  "fala": "No Sul, uma alta pressêo empurra a chuva. Mas as pancadas seguem fortes no Sudeste e no Centro-Oeste.",
   "ini": 10.755,
   "fim": 17.779,
   "palavras": [
@@ -134,7 +134,7 @@
     "f": 11.915
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 11.915,
     "f": 12.535
    },
@@ -310,7 +310,7 @@
  },
  {
   "id": "f4",
-  "fala": "Minas, Goiás, São Paulo e Espírito Santo estão na faixa laranja. O aviso de tempestade de hoje pega mil oitocentas e noventa e quatro cidades.",
+  "fala": "Minas, Goiás, Sêo Paulo e Espírito Santo estêo na faixa laranja. O aviso de tempestade de hoje pega mil oitocentas e noventa e quatro cidades.",
   "ini": 24.879,
   "fim": 34.976,
   "palavras": [
@@ -325,7 +325,7 @@
     "f": 25.999
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 26.099,
     "f": 26.459
    },
@@ -350,7 +350,7 @@
     "f": 28.019
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 28.019,
     "f": 28.559
    },
@@ -423,7 +423,7 @@
  },
  {
   "id": "f5",
-  "fala": "Se você está em Belo Horizonte, atenção: a previsão é de cinquenta e oito milímetros só na segunda-feira.",
+  "fala": "Se você está em Belo Horizonte, atençêo: a previsêo é de cinquenta e oito milímetros só na segunda-feira.",
   "ini": 34.976,
   "fim": 42.15,
   "palavras": [
@@ -458,7 +458,7 @@
     "f": 36.716
    },
    {
-    "w": "atenção,",
+    "w": "atençêo,",
     "t": 36.776,
     "f": 37.296
    },
@@ -468,7 +468,7 @@
     "f": 38.196
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 38.196,
     "f": 38.796
    },
@@ -707,12 +707,12 @@
  },
  {
   "id": "f8",
-  "fala": "Amanhã, o aviso de tempestade continua para mil cento e setenta e seis cidades, de Minas até a Bahia.",
+  "fala": "Amanhê, o aviso de tempestade continua para mil cento e setenta e seis cidades, de Minas até a Bahia.",
   "ini": 56.314,
   "fim": 62.954,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 56.314,
     "f": 56.814
    },

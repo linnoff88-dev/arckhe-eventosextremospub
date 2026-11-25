@@ -212,7 +212,7 @@
  },
  {
   "id": "f3",
-  "fala": "Uma linha forte de instabilidade vai do Paraguai até São Paulo, com trovoada, granizo e vento.",
+  "fala": "Uma linha forte de instabilidade vai do Paraguai até Sêo Paulo, com trovoada, granizo e vento.",
   "ini": 17.048,
   "fim": 23.619,
   "palavras": [
@@ -262,7 +262,7 @@
     "f": 20.248
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 20.248,
     "f": 20.528
    },
@@ -398,7 +398,7 @@
  },
  {
   "id": "f5",
-  "fala": "No Norte e no Nordeste quase não chove, só pancadas no Amazonas, em Rondônia e no litoral nordestino.",
+  "fala": "No Norte e no Nordeste quase nêo chove, só pancadas no Amazonas, em Rondônia e no litoral nordestino.",
   "ini": 31.062,
   "fim": 38.907,
   "palavras": [
@@ -433,7 +433,7 @@
     "f": 33.122
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 33.122,
     "f": 33.362
    },
@@ -732,12 +732,12 @@
  },
  {
   "id": "f8",
-  "fala": "Atenção nos vales do Iguaçu, do Itajaí, do Rio do Peixe e do Uruguai: há risco de alagamento, granizo e vento.",
+  "fala": "Atençêo nos vales do Iguaçu, do Itajaí, do Rio do Peixe e do Uruguai: há risco de alagamento, granizo e vento.",
   "ini": 55.834,
   "fim": 63.509,
   "palavras": [
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 55.834,
     "f": 56.414
    },
@@ -845,7 +845,7 @@
  },
  {
   "id": "f9",
-  "fala": "No domingo, dia de eleição, a chuva diminui no Sul, mas pode chover forte em São Paulo, incluindo a capital.",
+  "fala": "No domingo, dia de eleiçêo, a chuva diminui no Sul, mas pode chover forte em Sêo Paulo, incluindo a capital.",
   "ini": 63.509,
   "fim": 70.633,
   "palavras": [
@@ -870,7 +870,7 @@
     "f": 64.909
    },
    {
-    "w": "eleição,",
+    "w": "eleiçêo,",
     "t": 64.909,
     "f": 65.409
    },
@@ -925,7 +925,7 @@
     "f": 68.629
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 68.629,
     "f": 68.769
    },
@@ -953,7 +953,7 @@
  },
  {
   "id": "f10",
-  "fala": "Na segunda entra uma massa de ar frio: São Joaquim pode ter quatro graus, e na terça pode gear na serra.",
+  "fala": "Na segunda entra uma massa de ar frio: Sêo Joaquim pode ter quatro graus, e na terça pode gear na serra.",
   "ini": 70.633,
   "fim": 79.094,
   "palavras": [
@@ -998,7 +998,7 @@
     "f": 72.973
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 73.453,
     "f": 73.753
    },

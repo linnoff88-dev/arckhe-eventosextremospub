@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "Oito de novembro de dois mil e vinte e seis. No Iraque, uma enxurrada deixou duas vítimas. No Japão, um terremoto feriu mais de vinte pessoas. E em Gaza, setenta mil barracas alagadas.",
-  "legenda": "8 de novembro de 2026. No Iraque, uma enxurrada deixou 2 vítimas. No Japão, um terremoto feriu mais de 20 pessoas. E em Gaza, 70 mil barracas alagadas."
+  "fala": "Oito de novembro de dois mil e vinte e seis. No Iraque, uma enxurrada deixou duas vítimas. No Japêo, um terremoto feriu mais de vinte pessoas. E em Gaza, setenta mil barracas alagadas.",
+  "legenda": "8 de novembro de 2026. No Iraque, uma enxurrada deixou 2 vítimas. No Japêo, um terremoto feriu mais de 20 pessoas. E em Gaza, 70 mil barracas alagadas."
  },
  {
   "id": "f2",
@@ -26,13 +26,13 @@
  },
  {
   "id": "f6",
-  "fala": "No Irã, os temporais desde sexta deixaram quatro vítimas e onze feridos, e cento e noventa vilarejos ficaram isolados.",
-  "legenda": "No Irã, os temporais desde sexta deixaram 4 vítimas e 11 feridos, e 190 vilarejos ficaram isolados."
+  "fala": "No Irê, os temporais desde sexta deixaram quatro vítimas e onze feridos, e cento e noventa vilarejos ficaram isolados.",
+  "legenda": "No Irê, os temporais desde sexta deixaram 4 vítimas e 11 feridos, e 190 vilarejos ficaram isolados."
  },
  {
   "id": "f7",
-  "fala": "No Japão, na madrugada de domingo, um terremoto de magnitude cinco vírgula sete em Shizuoka feriu mais de vinte pessoas.",
-  "legenda": "No Japão, na madrugada de domingo, um terremoto de magnitude 5,7 em Shizuoka feriu mais de 20 pessoas."
+  "fala": "No Japêo, na madrugada de domingo, um terremoto de magnitude cinco vírgula sete em Shizuoka feriu mais de vinte pessoas.",
+  "legenda": "No Japêo, na madrugada de domingo, um terremoto de magnitude 5,7 em Shizuoka feriu mais de 20 pessoas."
  },
  {
   "id": "f8",
@@ -41,13 +41,13 @@
  },
  {
   "id": "f9",
-  "fala": "E agora? No centro do Vietnã, a previsão é de chuva torrencial de hoje à noite até quarta: mais de setecentos milímetros em alguns pontos.",
-  "legenda": "E agora? No centro do Vietnã, a previsão é de chuva torrencial de hoje à noite até quarta: mais de 700 milímetros em alguns pontos."
+  "fala": "E agora? No centro do Vietnê, a previsêo é de chuva torrencial de hoje à noite até quarta: mais de setecentos milímetros em alguns pontos.",
+  "legenda": "E agora? No centro do Vietnê, a previsêo é de chuva torrencial de hoje à noite até quarta: mais de 700 milímetros em alguns pontos."
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui."
  },
  {
   "id": "f11",

@@ -21,8 +21,8 @@ Outros: 251 pessoas fora de casa em Alegrete (91 desabrigadas + 160 desalojadas)
 ## 2. JA OCORRIDO
 
 ### Rio Grande do Sul, quinta 08/10 (linha de instabilidade)
-- Rajadas (MetSul 08/10 20:52): Macambara 109, Lavras do Sul 107, Dilermando de Aguiar 105, Sertao Santana 103, Pedras Altas 101, Bage 100, Quarai 97, Tupanciretã 95, Livramento 90, Encruzilhada do Sul 90, Campos Borges 89, Itaqui 84, Santa Maria do Herval 84, Sao Gabriel 83, Barra do Ribeiro 82, Mormaco 80 km/h.
-- Chuva ate o fim da tarde (MetSul): Sao Borja 113, Jaguari 96, Jari 94, Sao Luiz Gonzaga 92, Macambara/Santiago/Sao Joao do Polesine 91, Venancio Aires 89, Ijui e Sinimbu 88, Cruz Alta 83, Restinga Seca 81, Tupanciretã 80 mm. Ate a manha (MetSul 11:21): Sao Borja 103, Alegrete 83, Uruguaiana 75, Itaqui 73 mm.
+- Rajadas (MetSul 08/10 20:52): Macambara 109, Lavras do Sul 107, Dilermando de Aguiar 105, Sertao Santana 103, Pedras Altas 101, Bage 100, Quarai 97, Tupanciretê 95, Livramento 90, Encruzilhada do Sul 90, Campos Borges 89, Itaqui 84, Santa Maria do Herval 84, Sao Gabriel 83, Barra do Ribeiro 82, Mormaco 80 km/h.
+- Chuva ate o fim da tarde (MetSul): Sao Borja 113, Jaguari 96, Jari 94, Sao Luiz Gonzaga 92, Macambara/Santiago/Sao Joao do Polesine 91, Venancio Aires 89, Ijui e Sinimbu 88, Cruz Alta 83, Restinga Seca 81, Tupanciretê 80 mm. Ate a manha (MetSul 11:21): Sao Borja 103, Alegrete 83, Uruguaiana 75, Itaqui 73 mm.
 - Energia: 56 mil clientes sem luz (G1, 9h54).
 - Pessoas: ~300 fora de casa por cheias (Alegrete 250, Uruguaiana 90 afetadas); rios Uruguai e Ibirapuita acima da cota de inundacao segundo o G1.
 - Danos: estragos por vendaval em Livramento (foto Defesa Civil); parte de antiga escola desabou em Butia, sem feridos (G1, 08/10 14h49). Raio incendiou uma casa no interior (manchete G1, nao lida).

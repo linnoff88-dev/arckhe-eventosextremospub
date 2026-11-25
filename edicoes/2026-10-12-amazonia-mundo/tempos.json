@@ -710,7 +710,7 @@
  },
  {
   "id": "f4",
-  "fala": "E os extremos já aparecem. Nos Estados Unidos, o furacão Isaias matou pelo menos quatro pessoas e deixou quase meio milhão de casas sem luz. No México, o furacão Simon fez suspender aulas em vinte e dois municípios. Na Califórnia, o calor bateu recorde em outubro, quase quarenta e dois graus. E a Europa termina o verão seca.",
+  "fala": "E os extremos já aparecem. Nos Estados Unidos, o furacêo Isaias matou pelo menos quatro pessoas e deixou quase meio milhêo de casas sem luz. No México, o furacêo Simon fez suspender aulas em vinte e dois municípios. Na Califórnia, o calor bateu recorde em outubro, quase quarenta e dois graus. E a Europa termina o verêo seca.",
   "ini": 53.732,
   "fim": 78.446,
   "palavras": [
@@ -760,7 +760,7 @@
     "f": 58.332
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 58.332,
     "f": 58.832
    },
@@ -815,7 +815,7 @@
     "f": 62.492
    },
    {
-    "w": "milhão",
+    "w": "milhêo",
     "t": 62.492,
     "f": 62.872
    },
@@ -855,7 +855,7 @@
     "f": 65.752
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 65.752,
     "f": 66.292
    },
@@ -975,7 +975,7 @@
     "f": 77.072
    },
    {
-    "w": "verão",
+    "w": "verêo",
     "t": 77.072,
     "f": 77.472
    },
@@ -1454,7 +1454,7 @@
  },
  {
   "id": "f7",
-  "fala": "Mas calma. No ano todo, o fogo ainda é um terço do de dois mil e vinte e quatro. O problema é a direção: setembro e outubro estão subindo rápido, e o pico da seca ainda não chegou.",
+  "fala": "Mas calma. No ano todo, o fogo ainda é um terço do de dois mil e vinte e quatro. O problema é a direçêo: setembro e outubro estêo subindo rápido, e o pico da seca ainda nêo chegou.",
   "ini": 116.683,
   "fim": 129.69,
   "palavras": [
@@ -1549,7 +1549,7 @@
     "f": 122.903
    },
    {
-    "w": "direção.",
+    "w": "direçêo.",
     "t": 122.903,
     "f": 123.363
    },
@@ -1569,7 +1569,7 @@
     "f": 125.803
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 125.803,
     "f": 126.003
    },
@@ -1614,7 +1614,7 @@
     "f": 128.623
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 128.623,
     "f": 128.863
    },
@@ -2306,7 +2306,7 @@
  },
  {
   "id": "f11",
-  "fala": "Repara: o mesmo ano teve enchente e seca. Em janeiro, o Rio Acre passou da cota de inundação em Rio Branco. Em julho, Manaus estava na cota de enchente. Agora é fogo e rio baixando. É o clima indo de um extremo ao outro, no mesmo ano.",
+  "fala": "Repara: o mesmo ano teve enchente e seca. Em janeiro, o Rio Acre passou da cota de inundaçêo em Rio Branco. Em julho, Manaus estava na cota de enchente. Agora é fogo e rio baixando. É o clima indo de um extremo ao outro, no mesmo ano.",
   "ini": 181.425,
   "fim": 198.054,
   "palavras": [
@@ -2396,7 +2396,7 @@
     "f": 187.125
    },
    {
-    "w": "inundação",
+    "w": "inundaçêo",
     "t": 187.125,
     "f": 187.665
    },
@@ -2549,7 +2549,7 @@
  },
  {
   "id": "f12",
-  "fala": "E o que isso tem a ver com você, mesmo longe da Amazônia? A fumaça viaja milhares de quilômetros. Rio baixo encarece o frete, e as empresas de navegação já falam em taxa de seca. E é a floresta que manda umidade, os rios voadores, para a chuva do Centro-Sul.",
+  "fala": "E o que isso tem a ver com você, mesmo longe da Amazônia? A fumaça viaja milhares de quilômetros. Rio baixo encarece o frete, e as empresas de navegaçêo já falam em taxa de seca. E é a floresta que manda umidade, os rios voadores, para a chuva do Centro-Sul.",
   "ini": 198.054,
   "fim": 216.161,
   "palavras": [
@@ -2694,7 +2694,7 @@
     "f": 207.374
    },
    {
-    "w": "navegação",
+    "w": "navegaçêo",
     "t": 207.374,
     "f": 207.974
    },
@@ -2812,7 +2812,7 @@
  },
  {
   "id": "f13",
-  "fala": "O que você faz? Não queima lixo nem mato. Em dia de fumaça, fecha a janela e usa máscara boa, a PFF2. Cuida de criança, de idoso e de quem tem asma. E se vir fogo, liga cento e noventa e três.",
+  "fala": "O que você faz? Nêo queima lixo nem mato. Em dia de fumaça, fecha a janela e usa máscara boa, a PFF2. Cuida de criança, de idoso e de quem tem asma. E se vir fogo, liga cento e noventa e três.",
   "ini": 216.161,
   "fim": 231.624,
   "palavras": [
@@ -2837,7 +2837,7 @@
     "f": 216.821
    },
    {
-    "w": "Não",
+    "w": "Nêo",
     "t": 217.021,
     "f": 217.401
    },

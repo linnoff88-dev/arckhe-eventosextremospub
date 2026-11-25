@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Atenção, norte do Espírito Santo: a chuva pode somar até duzentos e dezesseis milímetros até a próxima sexta. É o alerta da semana, sexta, treze de novembro.",
+  "fala": "Atençêo, norte do Espírito Santo: a chuva pode somar até duzentos e dezesseis milímetros até a próxima sexta. É o alerta da semana, sexta, treze de novembro.",
   "ini": 0.0,
   "fim": 8.05,
   "palavras": [
    {
-    "w": "Atenção!",
+    "w": "Atençêo!",
     "t": 0.0,
     "f": 0.56
    },
@@ -262,7 +262,7 @@
  },
  {
   "id": "f3",
-  "fala": "E no domingo o INMET já tem alerta de tempestade para quatro mil duzentas e noventa e nove cidades, em vinte e quatro estados. Belo Horizonte, São Paulo, Rio e Brasília estão na lista.",
+  "fala": "E no domingo o INMET já tem alerta de tempestade para quatro mil duzentas e noventa e nove cidades, em vinte e quatro estados. Belo Horizonte, Sêo Paulo, Rio e Brasília estêo na lista.",
   "ini": 13.67,
   "fim": 23.91,
   "palavras": [
@@ -362,7 +362,7 @@
     "f": 21.18
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 21.34,
     "f": 21.74
    },
@@ -387,7 +387,7 @@
     "f": 23.02
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 23.02,
     "f": 23.54
    },
@@ -744,7 +744,7 @@
  },
  {
   "id": "f7",
-  "fala": "Se prepare: não atravesse rua alagada, tire o carro de área baixa, fique longe de árvores e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
+  "fala": "Se prepare: nêo atravesse rua alagada, tire o carro de área baixa, fique longe de árvores e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
   "ini": 45.79,
   "fim": 54.83,
   "palavras": [
@@ -759,7 +759,7 @@
     "f": 46.54
    },
    {
-    "w": "Não",
+    "w": "Nêo",
     "t": 46.78,
     "f": 47.12
    },
@@ -872,7 +872,7 @@
  },
  {
   "id": "f8",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
   "ini": 54.83,
   "fim": 57.97,
   "palavras": [
@@ -887,7 +887,7 @@
     "f": 55.5
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 55.5,
     "f": 55.8
    },

@@ -350,7 +350,7 @@
  },
  {
   "id": "f4",
-  "fala": "No fogo, o satélite de referência viu mais que o dobro de quarta. O Maranhão lidera, com duzentos e setenta e oito focos.",
+  "fala": "No fogo, o satélite de referência viu mais que o dobro de quarta. O Maranhêo lidera, com duzentos e setenta e oito focos.",
   "ini": 22.95,
   "fim": 29.77,
   "palavras": [
@@ -425,7 +425,7 @@
     "f": 26.82
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 26.82,
     "f": 27.28
    },
@@ -852,7 +852,7 @@
  },
  {
   "id": "f8",
-  "fala": "Volumes somados: os pluviômetros juntaram mais de vinte e um mil milímetros, mais de sete mil em São Paulo. Em sete dias, as capitais devem somar mais de quinhentos e vinte milímetros.",
+  "fala": "Volumes somados: os pluviômetros juntaram mais de vinte e um mil milímetros, mais de sete mil em Sêo Paulo. Em sete dias, as capitais devem somar mais de quinhentos e vinte milímetros.",
   "ini": 56.99,
   "fim": 67.77,
   "palavras": [
@@ -932,7 +932,7 @@
     "f": 62.78
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 62.78,
     "f": 62.88
    },
@@ -1000,7 +1000,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 67.77,
   "fim": 70.51,
   "palavras": [
@@ -1015,7 +1015,7 @@
     "f": 68.34
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 68.34,
     "f": 68.7
    },

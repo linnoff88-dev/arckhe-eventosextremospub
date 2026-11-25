@@ -12,4 +12,4 @@ Ordem:
 6b. Filipinas — Mayon em alerta 3, quase 4 mil fora de casa.
 E agora: a tempestade leva chuva forte ao nordeste dos EUA (até 152 mm em pontos); Equador segue em alerta de chuva na costa; a baixa das Bermudas perdeu força (10%).
 
-Fora: Grécia (tempo), Galápagos (já foi ontem), Odisha (sem matéria aberta), Flores e Nepal (fora da janela), Japão M6,1 (sem danos).
+Fora: Grécia (tempo), Galápagos (já foi ontem), Odisha (sem matéria aberta), Flores e Nepal (fora da janela), Japêo M6,1 (sem danos).

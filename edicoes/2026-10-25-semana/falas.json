@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "Domingo, vinte e cinco de outubro. Previsão da semana: a chuva volta forte. Até cento e vinte e cinco milímetros em Mato Grosso. E quarenta graus no Piauí. A chuva vai chegar na sua cidade?",
-  "legenda": "Domingo, 25 de outubro. Previsão da semana: a chuva volta forte. Até 125 milímetros em Mato Grosso. E 40 graus no Piauí. A chuva vai chegar na sua cidade?"
+  "fala": "Domingo, vinte e cinco de outubro. Previsêo da semana: a chuva volta forte. Até cento e vinte e cinco milímetros em Mato Grosso. E quarenta graus no Piauí. A chuva vai chegar na sua cidade?",
+  "legenda": "Domingo, 25 de outubro. Previsêo da semana: a chuva volta forte. Até 125 milímetros em Mato Grosso. E 40 graus no Piauí. A chuva vai chegar na sua cidade?"
  },
  {
   "id": "f2",
@@ -36,23 +36,23 @@
  },
  {
   "id": "f8",
-  "fala": "O INMET tem alerta laranja de tempestade nesta segunda. São oitocentas e noventa cidades, a maioria em São Paulo.",
-  "legenda": "O INMET tem alerta laranja de tempestade nesta segunda. São 890 cidades, a maioria em São Paulo."
+  "fala": "O INMET tem alerta laranja de tempestade nesta segunda. Sêo oitocentas e noventa cidades, a maioria em Sêo Paulo.",
+  "legenda": "O INMET tem alerta laranja de tempestade nesta segunda. Sêo 890 cidades, a maioria em Sêo Paulo."
  },
  {
   "id": "f9",
-  "fala": "E nos próximos quinze dias? A tendência é a chuva voltar ao Sul e crescer em São Paulo e Mato Grosso do Sul.",
-  "legenda": "E nos próximos 15 dias? A tendência é a chuva voltar ao Sul e crescer em São Paulo e Mato Grosso do Sul."
+  "fala": "E nos próximos quinze dias? A tendência é a chuva voltar ao Sul e crescer em Sêo Paulo e Mato Grosso do Sul.",
+  "legenda": "E nos próximos 15 dias? A tendência é a chuva voltar ao Sul e crescer em Sêo Paulo e Mato Grosso do Sul."
  },
  {
   "id": "f10",
-  "fala": "No norte de São Paulo, pode passar de cento e setenta milímetros. Curitiba, setenta e cinco milímetros. Mas é tendência: pode mudar.",
-  "legenda": "No norte de São Paulo, pode passar de 170 milímetros. Curitiba, 75 milímetros. Mas é tendência: pode mudar."
+  "fala": "No norte de Sêo Paulo, pode passar de cento e setenta milímetros. Curitiba, setenta e cinco milímetros. Mas é tendência: pode mudar.",
+  "legenda": "No norte de Sêo Paulo, pode passar de 170 milímetros. Curitiba, 75 milímetros. Mas é tendência: pode mudar."
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui como está o tempo aí."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí."
  },
  {
   "id": "f12",

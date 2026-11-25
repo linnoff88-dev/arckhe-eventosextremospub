@@ -114,7 +114,7 @@
  },
  {
   "id": "f2",
-  "fala": "Em São Joaquim fez três vírgula nove graus. Uma massa de ar frio deixa o Sul com céu limpo.",
+  "fala": "Em Sêo Joaquim fez três vírgula nove graus. Uma massa de ar frio deixa o Sul com céu limpo.",
   "ini": 9.438,
   "fim": 16.319,
   "palavras": [
@@ -124,7 +124,7 @@
     "f": 9.598
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 9.598,
     "f": 9.798
    },
@@ -325,7 +325,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Sudeste, a chuva mais forte fica no Espírito Santo e no leste de Minas, e São Paulo segue seco.",
+  "fala": "No Sudeste, a chuva mais forte fica no Espírito Santo e no leste de Minas, e Sêo Paulo segue seco.",
   "ini": 23.802,
   "fim": 30.587,
   "palavras": [
@@ -410,7 +410,7 @@
     "f": 28.602
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 28.602,
     "f": 28.802
    },
@@ -614,12 +614,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã, terça, a chuva deve voltar à Bahia, de Feira de Santana a Juazeiro, e ao norte de Minas.",
+  "fala": "Amanhê, terça, a chuva deve voltar à Bahia, de Feira de Santana a Juazeiro, e ao norte de Minas.",
   "ini": 43.654,
   "fim": 50.828,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 43.654,
     "f": 44.214
    },
@@ -717,7 +717,7 @@
  },
  {
   "id": "f8",
-  "fala": "E o frio aperta: pode ficar abaixo de zero no alto da serra, com geada em São Joaquim, ruim para as frutas.",
+  "fala": "E o frio aperta: pode ficar abaixo de zero no alto da serra, com geada em Sêo Joaquim, ruim para as frutas.",
   "ini": 50.828,
   "fim": 58.154,
   "palavras": [
@@ -797,7 +797,7 @@
     "f": 55.388
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 55.388,
     "f": 55.548
    },
@@ -830,7 +830,7 @@
  },
  {
   "id": "f9",
-  "fala": "Na quinta, a previsão é de chuva forte em Minas, no Rio e no sul do Espírito Santo, e a chuva volta ao Sul.",
+  "fala": "Na quinta, a previsêo é de chuva forte em Minas, no Rio e no sul do Espírito Santo, e a chuva volta ao Sul.",
   "ini": 58.154,
   "fim": 65.663,
   "palavras": [
@@ -850,7 +850,7 @@
     "f": 59.234
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 59.234,
     "f": 59.834
    },

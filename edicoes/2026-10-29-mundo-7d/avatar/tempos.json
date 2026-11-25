@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Vinte e nove de outubro de dois mil e vinte e seis. Na Síria, enxurradas deixaram cinco vítimas, quatro delas crianças. E um supertufão de categoria quatro chega às Ilhas Marianas.",
+  "fala": "Vinte e nove de outubro de dois mil e vinte e seis. Na Síria, enxurradas deixaram cinco vítimas, quatro delas crianças. E um supertufêo de categoria quatro chega às Ilhas Marianas.",
   "ini": 0.0,
   "fim": 9.65,
   "palavras": [
@@ -91,7 +91,7 @@
     "f": 7.02
    },
    {
-    "w": "supertufão",
+    "w": "supertufêo",
     "t": 7.02,
     "f": 7.58
    },
@@ -586,7 +586,7 @@
  },
  {
   "id": "f6",
-  "fala": "Em Taiwan, o Champi, o tufão mais forte do ano, deixou uma vítima e seiscentos e dezesseis feridos até sábado.",
+  "fala": "Em Taiwan, o Champi, o tufêo mais forte do ano, deixou uma vítima e seiscentos e dezesseis feridos até sábado.",
   "ini": 37.35,
   "fim": 43.81,
   "palavras": [
@@ -616,7 +616,7 @@
     "f": 39.5
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 39.5,
     "f": 39.72
    },
@@ -782,7 +782,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? O supertufão In fa, com mais de duzentos e quarenta quilômetros por hora, está sob aviso de tufão e deve passar perto de Agrihan na sexta.",
+  "fala": "E agora? O supertufêo In fa, com mais de duzentos e quarenta quilômetros por hora, está sob aviso de tufêo e deve passar perto de Agrihan na sexta.",
   "ini": 51.05,
   "fim": 59.33,
   "palavras": [
@@ -807,7 +807,7 @@
     "f": 52.3
    },
    {
-    "w": "-tufão",
+    "w": "-tufêo",
     "t": 52.3,
     "f": 52.66
    },
@@ -872,7 +872,7 @@
     "f": 56.54
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 56.54,
     "f": 56.86
    },
@@ -1023,7 +1023,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 66.01,
   "fim": 68.59,
   "palavras": [
@@ -1038,7 +1038,7 @@
     "f": 66.4
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 66.4,
     "f": 66.76
    },

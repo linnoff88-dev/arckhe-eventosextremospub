@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Amazônia e o mundo (12/10/2026): avatar do Nei pelo ESTÚDIO HeyGen (liberado sempre, Nei 12/10) para o 16:9 e o reel,
-# monta cada um com o avatar, mede o volume e manda ao bot v3 (só o arquivo). NÃO publica no YouTube.
+# monta cada um com o avatar, mede o volume e manda ao bot v3 (só o arquivo). NêO publica no YouTube.
 # Roda sozinho (horas, por causa da fila do HeyGen): systemd-run --user --unit=amazonia-avatar bash <este arquivo>
 # Estado em edicoes/2026-10-12-amazonia-mundo/AVATAR-STATUS.txt (uma linha por etapa).
 set -uo pipefail
@@ -9,7 +9,7 @@ M="$RAIZ/edicoes/2026-10-12-amazonia-mundo"; R="$RAIZ/edicoes/2026-10-12-amazoni
 ST="$M/AVATAR-STATUS.txt"; BOT="$HOME/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs"
 log(){ echo "$(date '+%F %T') $*" >> "$ST"; }
 
-um(){  # <edição> <título> <flag gerar_cena> <LAYOUT> <legenda do bot> <bot720>
+um(){  # <ediçêo> <título> <flag gerar_cena> <LAYOUT> <legenda do bot> <bot720>
   local E="$1" TIT="$2" FLAG="$3" LAY="$4" CAP="$5" B720="$6" nome; nome=$(basename "$E")
   mkdir -p "$E/avatar"; cp -n "$RAIZ/edicoes/2026-10-12-ultimas-24h/avatar/retempo.py" "$E/avatar/"
   log "$nome: avatar no estúdio (fila pode levar horas)"

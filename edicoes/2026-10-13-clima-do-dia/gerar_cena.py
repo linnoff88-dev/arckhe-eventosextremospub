@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 13/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 13/10/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS),
 dos avisos do INMET e dos focos do INPE (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual refeito em 13/10 (Nei): capa do Codex no quadro 0 (capa-dia/abertura.png), voo ao Pacífico com a anomalia do mar
 (GHRSST MUR 12/10, sat/web/anomalia.png sobre sat/web/mundo.jpg), colunas 3D da chuva prevista (coleta_colunas.py → Open-Meteo),
-foto de granizo (capa-dia/granizo.png, ilustração) e o total de focos do Brasil depois do Pará.
+foto de granizo (capa-dia/granizo.png, ilustraçêo) e o total de focos do Brasil depois do Pará.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import csv, difflib, json, re, sys, unicodedata
@@ -54,7 +54,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -98,7 +98,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) na abertura
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -138,8 +138,8 @@ colunas = [{"id": "f1", "ini": SUL1, "fim": ini("f2") + .5, "dados": col, "raio"
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa e granizo
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/granizo.png", "ini": em("f4", "granizo") - .1, "fim": ini("f5") + .3, "fade": .25, "selo": "ilustração"},
-         {"src": "capa-dia/granizo.png", "ini": em("f7", "granizo") - .1, "fim": ini("f8") + .1, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": em("f4", "granizo") - .1, "fim": ini("f5") + .3, "fade": .25, "selo": "ilustraçêo"},
+         {"src": "capa-dia/granizo.png", "ini": em("f7", "granizo") - .1, "fim": ini("f8") + .1, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- focos de 12/10 (INPE: pontos VIIRS em grade de 0,08°; conta pelo AQUA)
 grade, ref, ref_pa = {}, 0, 0
@@ -186,12 +186,12 @@ pinos = [
     {"nome": "PACÍFICO EQUATORIAL", "sub": "até +2,8 °C acima do normal", "lon": -128.0, "lat": 0.0, "ini": em("f2", "2,8") - .2, "fim": em("f2", "Perto") + .3, "h": 150},
     {"nome": "PERTO DO PERU +4,7 °C", "sub": "acima do normal (Niño 1+2)", "lon": -84.0, "lat": -4.0, "ini": em("f2", "Perto"), "fim": em("f2", "Atlântico") + .2, "h": 170},
     {"nome": "ÁGUA FRIA NO ATLÂNTICO", "sub": "puxa o frio pro centro-sul", "lon": -51.0, "lat": -38.5, "ini": em("f2", "Atlântico") + .5, "fim": ini("f3"), "h": 150},
-    {"nome": "Vale do Iguaçu", "sub": "União da Vitória (PR)", "lon": -51.09, "lat": -26.23, "ini": em("f3", "Iguaçu"), "fim": ini("f4"), "h": 160},
+    {"nome": "Vale do Iguaçu", "sub": "Uniêo da Vitória (PR)", "lon": -51.09, "lat": -26.23, "ini": em("f3", "Iguaçu"), "fim": ini("f4"), "h": 160},
     {"nome": "Vale do Rio Negro", "sub": "Rio Negro (PR) · Mafra (SC)", "lon": -49.8, "lat": -26.1, "ini": em("f3", "Negro"), "fim": ini("f4"), "h": 230},
-    {"nome": f"{TOPO['mm']:.0f} mm".replace(".", ","), "sub": f"o ponto mais chuvoso até {FIM_PREV} (previsão)", "lon": TOPO["lon"], "lat": TOPO["lat"],
+    {"nome": f"{TOPO['mm']:.0f} mm".replace(".", ","), "sub": f"o ponto mais chuvoso até {FIM_PREV} (previsêo)", "lon": TOPO["lon"], "lat": TOPO["lat"],
      "ini": em("f5", "gaúcho"), "fim": ini("f6"), "h": 260},
     {"nome": "Irecê (BA)", "sub": "chuva até 31/10", "lon": -41.86, "lat": -11.3, "ini": em("f6", "Irecê"), "fim": ini("f7"), "h": 170},
-    {"nome": "São Paulo", "sub": "30 dias bem acima do normal", "lon": -46.63, "lat": -23.55, "ini": em("f6", "Paulo"), "fim": ini("f7"), "h": 170},
+    {"nome": "Sêo Paulo", "sub": "30 dias bem acima do normal", "lon": -46.63, "lat": -23.55, "ini": em("f6", "Paulo"), "fim": ini("f7"), "h": 170},
     {"nome": "Pará", "sub": "1.064 focos em 12/10", "lon": -52.2, "lat": -3.8, "ini": em("f8", "Pará"), "fim": em("f8", "focos") + .5, "h": 160},
     {"nome": "EL NIÑO 2,2", "sub": "até pelo menos o inverno de 2027", "lon": -120.0, "lat": 0.0, "ini": ini("f9") + 3.0, "fim": ini("f10"), "h": 150},
 ]
@@ -209,7 +209,7 @@ FOCOS_A = em("f8", "focos") + .5   # o Pará vira o total do Brasil
 paineis = [
     {"ini": SUL1, "fim": ini("f2"), "k": "SUL · PR · SC · NORTE DO RS",
      "contador": conta(15, "f1", "15", "#5ec8ff", "DIAS"),
-     "l": "chuva de um mês em menos de 15 dias (previsão)", "borda": "rgba(60,150,255,.7)"},
+     "l": "chuva de um mês em menos de 15 dias (previsêo)", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "PACÍFICO · MAR ACIMA DO NORMAL",
      "contador": conta(2.8, "f2", "2,8", "#ff2a1f", "°C", dec=1),
      "l": "vermelho = mar mais quente que o normal · perto do Peru: +4,7 °C", "borda": "rgba(255,42,31,.7)"},
@@ -220,13 +220,13 @@ paineis = [
     {"ini": ini("f4"), "fim": ini("f5"), "k": "HOJE · ALERTA LARANJA DE TEMPESTADE",
      "contador": conta(499, "f4", "499", "#ff8c1a", "CIDADES"),
      "l": "PR 341 · SP 123 · MS 34 · SC 1 — vento de 60 a 100 km/h e granizo", "borda": "rgba(255,140,26,.7)"},
-    {"ini": ini("f5"), "fim": ini("f6"), "k": f"PREVISÃO · CHUVA SOMADA ATÉ {FIM_PREV}",
+    {"ini": ini("f5"), "fim": ini("f6"), "k": f"PREVISêO · CHUVA SOMADA ATÉ {FIM_PREV}",
      "contador": {"de": 0, "ate": round(TOPO["mm"]), "dec": 0, "ini": em("f5", "Paraná") - .2, "dur": em("f5", "gaúcho") - em("f5", "Paraná") + .2, "cor": "#5ec8ff", "unid": "MM"},
      "l": "no ponto mais chuvoso · cada coluna = chuva prevista · PR, SC e norte do RS: chuva de um mês", "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "CHUVA NO CENTRO-SUL (PREVISÃO)",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "CHUVA NO CENTRO-SUL (PREVISêO)",
      "itens": [{"t": em("f6", "Centro-Oeste"), "txt": "🌧️ Centro-Oeste e Sudeste"},
                {"t": em("f6", "Matopiba"), "txt": "🌱 Matopiba, até Irecê (BA)"},
-               {"t": em("f6", "Paulo"), "txt": "📈 São Paulo: 30 dias bem acima do normal"}],
+               {"t": em("f6", "Paulo"), "txt": "📈 Sêo Paulo: 30 dias bem acima do normal"}],
      "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "PRIMAVERA FRIA NO CENTRO-SUL",
      "itens": [{"t": em("f7", "frio"), "txt": "❄️ até 18/10: entra ar frio"},
@@ -262,10 +262,10 @@ fontes = [
     {"ini": SUL1, "fim": ini("f2"), "html": f"Colunas: chuva prevista de 13 a {FIM_PREV} (<b>Open-Meteo</b>) · chuva de um mês em menos de 15 dias: <b>{MET}</b>"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": f"{ANOM_F} · índices do El Niño: <b>{MET}</b>"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": f"<b>{MET}</b>"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INMET</b>, aviso laranja de tempestade para 13/10 (499 municípios): 30 a 60 mm/h, vento de 60 a 100 km/h e granizo · foto: ilustração"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INMET</b>, aviso laranja de tempestade para 13/10 (499 municípios): 30 a 60 mm/h, vento de 60 a 100 km/h e granizo · foto: ilustraçêo"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": f"Colunas: chuva prevista de 13 a {FIM_PREV}, grade de 0,5° (<b>Open-Meteo</b>) · chuva de um mês até 31/10: <b>{MET}</b>"},
-    {"ini": ini("f6"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsão de chuva e temperatura até o fim de outubro · foto do granizo: ilustração"},
-    {"ini": ini("f8"), "fim": ini("f9") + 1.2, "html": f"Focos: <b>INPE</b> Programa Queimadas, 12/10 (satélite de referência AQUA) · foco não é igual a incêndio · seca: <b>{MET}</b>"},
+    {"ini": ini("f6"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsêo de chuva e temperatura até o fim de outubro · foto do granizo: ilustraçêo"},
+    {"ini": ini("f8"), "fim": ini("f9") + 1.2, "html": f"Focos: <b>INPE</b> Programa Queimadas, 12/10 (satélite de referência AQUA) · foco nêo é igual a incêndio · seca: <b>{MET}</b>"},
     {"ini": ini("f9") + 1.2, "fim": ini("f10"), "html": f"{ANOM_F} · <b>{MET}</b>"},
     {"ini": ini("f10"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
@@ -297,5 +297,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · {len(fogo)} pontos de fogo · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · {len(fogo)} pontos de fogo · "
       f"tempestade hoje {HOJE}")

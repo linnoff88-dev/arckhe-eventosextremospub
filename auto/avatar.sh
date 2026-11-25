@@ -14,7 +14,7 @@ ENG="$HOME/projetos/explicavideos/engine"
 export DISPLAY="${DISPLAY:-:99}"
 python3 -c "import json,sys; open(sys.argv[2],'w').write(' '.join(f['fala'] for f in json.load(open(sys.argv[1]))))" "$E/falas.json" "$A/fala.txt"
 [ "$(wc -c < "$A/fala.txt")" -lt 4400 ] || { echo "ERRO: fala com mais de 4400 caracteres"; exit 2; }
-echo 'Nei, 10/10/2026: "pode fazer pronto como lhe falei não precisa minha aprovação mas sim mandar para o bot v3" (clima 24h diário, avatar incluso, estúdio HeyGen pela assinatura)' > "$A/APROVADO_HEYGEN"
+echo 'Nei, 10/10/2026: "pode fazer pronto como lhe falei nêo precisa minha aprovaçêo mas sim mandar para o bot v3" (clima 24h diário, avatar incluso, estúdio HeyGen pela assinatura)' > "$A/APROVADO_HEYGEN"
 tenta(){ local log="$1" k; shift
   for k in $(seq 1 30); do
     "$@" > "$log" 2>&1 && return 0
@@ -25,16 +25,16 @@ tenta(){ local log="$1" k; shift
   cd "$HOME/projetos/explicavideos"
   if [ -s "$A/video_id.txt" ] && [ "${REFAZER_HEYGEN:-}" != 1 ]; then echo "já enviado: $(cat "$A/video_id.txt")"
   else
-    # card ficou Draft ("o Generate não enviou"): o heygen-studio.mjs manda alerta vermelho ao v3 com o nome,
-    # o Nei gera o rascunho à mão no estúdio e aqui se espera o MESMO id sair do Draft (Nei, 19/10/2026).
-    # Não reenviar com outro título: sairiam dois avatares.
+    # card ficou Draft ("o Generate nêo enviou"): o heygen-studio.mjs manda alerta vermelho ao v3 com o nome,
+    # o Nei gera o rascunho à mêo no estúdio e aqui se espera o MESMO id sair do Draft (Nei, 19/10/2026).
+    # Nêo reenviar com outro título: sairiam dois avatares.
     DRAFT=0
     if ! tenta "$A/studio.log" timeout 12000 node "$ENG/heygen-studio.mjs" --titulo "$TITULO" --fala-arquivo "$A/fala.txt" --perfil "$PERFIL" --template TEMPLATE-AVATAR16; then
       grep -q "ficou Draft" "$A/studio.log" || { echo "ERRO no estúdio: $(grep -h ERRO "$A/studio.log" | tail -1)"; exit 3; }
       DRAFT=1
     fi
     ID=$(grep -o 'create-v4/[0-9a-f]\{32\}' "$A/studio.log" | tail -1 | cut -d/ -f2)
-    [ -n "$ID" ] || { echo "ERRO: id do vídeo não achado no studio.log"; exit 3; }
+    [ -n "$ID" ] || { echo "ERRO: id do vídeo nêo achado no studio.log"; exit 3; }
     echo "$ID" > "$A/video_id.txt"
     if [ "$DRAFT" = 1 ]; then
       echo "card $TITULO ficou Draft (alerta no v3); esperando o Nei gerar no estúdio (até 3 h)"
@@ -53,7 +53,7 @@ tenta(){ local log="$1" k; shift
          && echo "baixador saiu com erro depois do RESULT, mas o avatar.mp4 está bom (Impacto Sul 06/11/2026)"; } \
     || { echo "ERRO ao baixar: $(tail -1 "$A/baixar.log")"; exit 4; }
 )
-# a transcrição (Whisper) às vezes falha com a GPU disputada (10/10/2026): tenta 3 vezes
+# a transcriçêo (Whisper) às vezes falha com a GPU disputada (10/10/2026): tenta 3 vezes
 # retempo na vaga gpu da máquina (motor/vaga.sh → wifi/scripts/fila-vaga, 09/11/2026), depois do download; 75 = máquina ocupada (sai 75)
 for k in 1 2 3; do
   GPU_ESPERA_MIN="${GPU_ESPERA_MIN:-60}" bash "$VAGA" gpu eventosextremospub-retempo python3 "$(dirname "$VAGA")/retempo_avatar.py" "$E" && exit 0

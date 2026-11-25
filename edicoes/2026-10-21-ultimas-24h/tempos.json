@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Quarta, vinte e um de outubro. Geada no Sul, alerta de tempestade em mais de duas mil e oitocentas cidades amanhã e até trezentos milímetros de chuva previstos no Paraná.",
+  "fala": "Quarta, vinte e um de outubro. Geada no Sul, alerta de tempestade em mais de duas mil e oitocentas cidades amanhê e até trezentos milímetros de chuva previstos no Paraná.",
   "ini": 0.0,
   "fim": 12.826,
   "palavras": [
@@ -86,7 +86,7 @@
     "f": 8.0
    },
    {
-    "w": "Amanhã",
+    "w": "Amanhê",
     "t": 8.06,
     "f": 8.72
    },
@@ -139,7 +139,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na terça, teve geada nas cidades mais altas. São Joaquim, em Santa Catarina, marcou zero vírgula três grau. Soledade, no Rio Grande do Sul, dois graus.",
+  "fala": "Na terça, teve geada nas cidades mais altas. Sêo Joaquim, em Santa Catarina, marcou zero vírgula três grau. Soledade, no Rio Grande do Sul, dois graus.",
   "ini": 12.826,
   "fim": 23.947,
   "palavras": [
@@ -184,7 +184,7 @@
     "f": 15.606
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 15.666,
     "f": 16.106
    },
@@ -473,7 +473,7 @@
  },
  {
   "id": "f5",
-  "fala": "E hoje? Alerta amarelo de tempestade com granizo em seiscentas e vinte e três cidades do Sul, de Mato Grosso do Sul e de São Paulo.",
+  "fala": "E hoje? Alerta amarelo de tempestade com granizo em seiscentas e vinte e três cidades do Sul, de Mato Grosso do Sul e de Sêo Paulo.",
   "ini": 44.525,
   "fim": 53.942,
   "palavras": [
@@ -578,7 +578,7 @@
     "f": 52.845
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 52.845,
     "f": 53.045
    },
@@ -591,12 +591,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, o alerta chega a duas mil oitocentas e cinquenta e três cidades. E a MetSul avisa: o Paraná pode ter até trezentos milímetros nos próximos dias, com risco de enchente.",
+  "fala": "Amanhê, o alerta chega a duas mil oitocentas e cinquenta e três cidades. E a MetSul avisa: o Paraná pode ter até trezentos milímetros nos próximos dias, com risco de enchente.",
   "ini": 53.942,
   "fim": 65.955,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 53.942,
     "f": 54.482
    },
@@ -1045,7 +1045,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 96.554,
   "fim": 100.398,
   "palavras": [
@@ -1060,7 +1060,7 @@
     "f": 96.814
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 96.814,
     "f": 97.374
    },

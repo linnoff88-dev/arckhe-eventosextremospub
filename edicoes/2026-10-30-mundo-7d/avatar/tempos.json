@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Trinta de outubro de dois mil e vinte e seis. Na Síria, as enxurradas já deixaram sete vítimas, cinco delas crianças. Nas Filipinas, o vulcão Mayon entrou em erupção.",
+  "fala": "Trinta de outubro de dois mil e vinte e seis. Na Síria, as enxurradas já deixaram sete vítimas, cinco delas crianças. Nas Filipinas, o vulcêo Mayon entrou em erupçêo.",
   "ini": 0.0,
   "fim": 8.61,
   "palavras": [
@@ -101,7 +101,7 @@
     "f": 6.98
    },
    {
-    "w": "vulcão",
+    "w": "vulcêo",
     "t": 6.98,
     "f": 7.32
    },
@@ -121,7 +121,7 @@
     "f": 8.14
    },
    {
-    "w": "erupção.",
+    "w": "erupçêo.",
     "t": 8.14,
     "f": 8.56
    }
@@ -129,7 +129,7 @@
  },
  {
   "id": "f2",
-  "fala": "Desde quarta, a chuva atinge Raca, Hassaca e Alepo, no leste e no norte do país; quatro estão desaparecidos e sessenta foram resgatados.",
+  "fala": "Desde quarta, a chuva atinge Raca, Hassaca e Alepo, no leste e no norte do país; quatro estêo desaparecidos e sessenta foram resgatados.",
   "ini": 8.61,
   "fim": 16.81,
   "palavras": [
@@ -219,7 +219,7 @@
     "f": 14.38
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 14.38,
     "f": 14.54
    },
@@ -390,7 +390,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Pacífico, o supertufão In fa passou pelo norte das Marianas com mais de duzentos e quarenta quilômetros por hora.",
+  "fala": "No Pacífico, o supertufêo In fa passou pelo norte das Marianas com mais de duzentos e quarenta quilômetros por hora.",
   "ini": 24.27,
   "fim": 29.99,
   "palavras": [
@@ -410,7 +410,7 @@
     "f": 25.4
    },
    {
-    "w": "supertufão",
+    "w": "supertufêo",
     "t": 25.4,
     "f": 25.92
    },
@@ -1053,7 +1053,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 67.45,
   "fim": 69.81,
   "palavras": [
@@ -1068,7 +1068,7 @@
     "f": 67.8
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 67.8,
     "f": 68.14
    },

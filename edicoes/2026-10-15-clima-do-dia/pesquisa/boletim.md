@@ -3,7 +3,7 @@
 Na tela: "Meteorologia · 15/10/2026". Tempos (mm:ss) do transcript.srt.
 
 ## Sistema
-- 00:42 Baixa pressão / ciclone se forma em frente ao litoral → entrada de ar mais frio (00:47).
+- 00:42 Baixa pressêo / ciclone se forma em frente ao litoral → entrada de ar mais frio (00:47).
 - 04:10 A frente fria avança na sexta; no sábado (05:04) avança mais e organiza a chuva no ES e RJ.
 - 02:05 Vento de sudoeste e sul o fim de semana todo; 02:45 "vento frio" deixa temperatura baixa em todo o centro-sul.
 - 09:00 Queda bem forte da temperatura nos próximos 5 dias; duas massas frias: esta e outra de 24–25/10 (09:14).
@@ -16,7 +16,7 @@ Na tela: "Meteorologia · 15/10/2026". Tempos (mm:ss) do transcript.srt.
 
 ## Sexta (16/10)
 - 04:12 Frente traz chuva mais forte para SP, centro-sul de MG, Triângulo, MS, GO, MT, litoral de SP, RJ e ES.
-- 01:22 Grande SP: rajadas de 50 a 60 km/h (Francisco Morato, Carapicuíba, S. Bernardo); 01:43 interior de SC 40–60 km/h (Curitibanos, Caçador, Lages); litoral, Florianópolis: rajadas; atrapalha navegação.
+- 01:22 Grande SP: rajadas de 50 a 60 km/h (Francisco Morato, Carapicuíba, S. Bernardo); 01:43 interior de SC 40–60 km/h (Curitibanos, Caçador, Lages); litoral, Florianópolis: rajadas; atrapalha navegaçêo.
 - 09:29 Começa a esfriar no Sul, sul do MS, SP e sul de MG.
 
 ## Sábado (17/10)
@@ -29,8 +29,8 @@ Na tela: "Meteorologia · 15/10/2026". Tempos (mm:ss) do transcript.srt.
 
 ## Segunda (19/10) e depois
 - 10:22 Abaixo de 0 na Serra Catarinense: 2 ou 3 negativos; perto de 0 entre Guarapuava e Palmas, topo do RS.
-- 12:23 Preocupação com a fruticultura no topo do RS e na Serra Catarinense: maçã na fase mais crítica, geada com potencial de danos na segunda e terça (12:31).
-- 10:53 Frio continua quarta a sábado; 11:01 véspera da eleição (24/10) nova massa fria no Sul; 11:04 no dia da eleição pode ter geada na Serra Catarinense e na Campanha; 11:10 dia 26 mais um frio forte.
+- 12:23 Preocupaçêo com a fruticultura no topo do RS e na Serra Catarinense: maçê na fase mais crítica, geada com potencial de danos na segunda e terça (12:31).
+- 10:53 Frio continua quarta a sábado; 11:01 véspera da eleiçêo (24/10) nova massa fria no Sul; 11:04 no dia da eleiçêo pode ter geada na Serra Catarinense e na Campanha; 11:10 dia 26 mais um frio forte.
 - 07:51 Próximos 15 dias: chuva aumenta no Brasil; volta a chover no Sul do dia 21–22 em diante.
 
 ## Dados da coleta (fonte própria)

@@ -46,7 +46,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -60,7 +60,7 @@ MIN_CENA, MIN_MAPA = 2.5, 3.0
 
 
 
-# Avisos desta edição: contagens únicas por UF, não somar áreas sobrepostas.
+# Avisos desta ediçêo: contagens únicas por UF, nêo somar áreas sobrepostas.
 from collections import Counter
 from scipy.optimize import linear_sum_assignment
 AV=json.loads((B/'inmet_avisos_ativos.json').read_text())
@@ -123,32 +123,32 @@ def painel(fid,k,linhas,contador=None):
     else:z['itens']=[{'t':a+i*.25,'txt':txt} for i,txt in enumerate(linhas)]
     return z
 paineis=[
-painel('f1','INMET · ESTA NOITE · PREVISÃO',['aviso de vento até terça, 23h59'],(70,'70','CIDADES / RS')),
-painel('f2','HOJE · AVALIAÇÃO DOS ESTRAGOS',['SC e PR','Tempestades de domingo']),
+painel('f1','INMET · ESTA NOITE · PREVISêO',['aviso de vento até terça, 23h59'],(70,'70','CIDADES / RS')),
+painel('f2','HOJE · AVALIAÇêO DOS ESTRAGOS',['SC e PR','Tempestades de domingo']),
 painel('f3','REGISTROS · SANTA CATARINA / PR',['Granizo e lavoura danificada','Enxurrada e vias atingidas']),
-painel('f4','SEMANA · PREVISÃO',['Novas tempestades','Chuva, vento e granizo']),
+painel('f4','SEMANA · PREVISêO',['Novas tempestades','Chuva, vento e granizo']),
 painel('f5','INMET · RS · HOJE E TERÇA',['Vento previsto','70 cidades no aviso'],(60,'60','km/h · ATÉ')),
-painel('f6','INMET · SC · PREVISÃO',['Vento até terça','Tempestade em outras áreas amanhã'],(24,'24','CIDADES')),
+painel('f6','INMET · SC · PREVISêO',['Vento até terça','Tempestade em outras áreas amanhê'],(24,'24','CIDADES')),
 painel('f7','INMET · PR · TERÇA',['aviso de tempestade'],(158,'158','CIDADES')),
-painel('f8','INMET · QUARTA · PREVISÃO',['369 RS + 171 SC + 118 PR','aviso laranja de tempestade'],(658,'658','CIDADES')),
-painel('f9','ATENÇÃO NA ESTRADA',['Confira bloqueios','Evite água e fios caídos']),
+painel('f8','INMET · QUARTA · PREVISêO',['369 RS + 171 SC + 118 PR','aviso laranja de tempestade'],(658,'658','CIDADES')),
+painel('f9','ATENÇêO NA ESTRADA',['Confira bloqueios','Evite água e fios caídos']),
 painel('f10','COMENTA AQUI',['DE ONDE VOCÊ É?','COMO ESTÁ AÍ?'])]
-# Cada número de previsão só chega quando a palavra correspondente é dita.
+# Cada número de previsêo só chega quando a palavra correspondente é dita.
 for fid,valor,unid,rotulo in [('f7',50,'mm/dia · ATÉ','INMET · PR · CHUVA PREVISTA'),('f8',100,'km/h · ATÉ','INMET · QUARTA · VENTO PREVISTO')]:
     troca=em(fid,str(valor))-1
     atual=next(p for p in paineis if p['fid']==fid)
     atual['fim']=troca
-    z=painel(fid,rotulo,['previsão; não é medição observada'],(valor,str(valor),unid))
+    z=painel(fid,rotulo,['previsêo; nêo é mediçêo observada'],(valor,str(valor),unid))
     z['ini']=troca
     paineis.append(z)
 paineis[0]['ini']=CAPA
 paineis.sort(key=lambda p:p['ini'])
 for a,b in zip(paineis,paineis[1:]):a['fim']=min(a['fim'],b['ini'])
-fontes=[{'ini':0,'fim':ini('f2'),'html':'<b>INMET · 16/11/2026</b> · aviso 56425 · previsão'},
+fontes=[{'ini':0,'fim':ini('f2'),'html':'<b>INMET · 16/11/2026</b> · aviso 56425 · previsêo'},
 {'ini':ini('f2'),'fim':ini('f4'),'html':f'<b>{MET}</b> · estragos de domingo avaliados hoje'},
-{'ini':ini('f4'),'fim':ini('f5'),'html':f'<b>{MET}</b> · previsão da semana'},
-{'ini':ini('f5'),'fim':ini('f8'),'html':'<b>INMET · 16/11/2026</b> · avisos 56425 / 56428 · previsão'},
-{'ini':ini('f8'),'fim':ini('f9'),'html':'<b>INMET · 16/11/2026</b> · aviso 56433 · previsão'},
+{'ini':ini('f4'),'fim':ini('f5'),'html':f'<b>{MET}</b> · previsêo da semana'},
+{'ini':ini('f5'),'fim':ini('f8'),'html':'<b>INMET · 16/11/2026</b> · avisos 56425 / 56428 · previsêo'},
+{'ini':ini('f8'),'fim':ini('f9'),'html':'<b>INMET · 16/11/2026</b> · aviso 56433 · previsêo'},
 {'ini':ini('f9'),'fim':DUR,'html':f'<b>{MET}</b> · imagens dos estragos anteriores'}]
 cta={'ini':ini('f11'),'fim':DUR,'a':'APRENDA IA','b':'ARCKHÉ AI'}
 club={'ini':em('f11','ARCKHÉ'),'fim':DUR,'a':'ARCKHÉ AI','b':'aprenda de graça · inteligência artificial'}

@@ -114,7 +114,7 @@
  },
  {
   "id": "f2",
-  "fala": "E o granizo já caiu neste sábado. Em Rio do Sul, em Santa Catarina, as pedras de gelo cobriram o chão em pontos isolados.",
+  "fala": "E o granizo já caiu neste sábado. Em Rio do Sul, em Santa Catarina, as pedras de gelo cobriram o chêo em pontos isolados.",
   "ini": 6.41,
   "fim": 12.61,
   "palavras": [
@@ -219,7 +219,7 @@
     "f": 11.42
    },
    {
-    "w": "chão",
+    "w": "chêo",
     "t": 11.42,
     "f": 11.66
    },
@@ -531,12 +531,12 @@
  },
  {
   "id": "f6",
-  "fala": "Atenção para esta noite: o INMET tem aviso de tempestade para trezentas e trinta cidades do Sul, com vento de até sessenta quilômetros por hora.",
+  "fala": "Atençêo para esta noite: o INMET tem aviso de tempestade para trezentas e trinta cidades do Sul, com vento de até sessenta quilômetros por hora.",
   "ini": 28.73,
   "fim": 36.37,
   "palavras": [
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 28.68,
     "f": 29.6
    },
@@ -732,7 +732,7 @@
  },
  {
   "id": "f8",
-  "fala": "E a previsão é de chuva quase todos os dias, do fim da manhã para a tarde, com o El Niño atuando sobre o Sul. Se você está no oeste do Paraná ou de Santa Catarina, fique atento à tarde.",
+  "fala": "E a previsêo é de chuva quase todos os dias, do fim da manhê para a tarde, com o El Niño atuando sobre o Sul. Se você está no oeste do Paraná ou de Santa Catarina, fique atento à tarde.",
   "ini": 42.37,
   "fim": 53.37,
   "palavras": [
@@ -747,7 +747,7 @@
     "f": 42.92
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 42.92,
     "f": 43.26
    },
@@ -802,7 +802,7 @@
     "f": 45.36
    },
    {
-    "w": "manhã",
+    "w": "manhê",
     "t": 45.36,
     "f": 45.62
    },

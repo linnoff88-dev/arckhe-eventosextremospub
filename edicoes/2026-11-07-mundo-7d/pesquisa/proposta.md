@@ -9,7 +9,7 @@ Ordem (mais grave → menos grave):
 4. EUA/Geórgia e Tennessee — até 279 mm numa noite, chuva de mil anos, 1 vítima, mais de 100 resgates.
 5. Malásia — 4.068 pessoas em abrigos em Selangor e Perak.
 6. França/Córsega — enxurrada arrastou carro: 2 vítimas.
-E agora: centro do Vietnã, chuva torrencial de domingo (8/11) a quarta (11/11), mais de 700 mm em pontos (previsão).
+E agora: centro do Vietnê, chuva torrencial de domingo (8/11) a quarta (11/11), mais de 700 mm em pontos (previsêo).
 
 Fora: Canárias (2/11, já foi em dois vídeos), Mayon (sem número novo), Flórida, Arizona (1 vítima), Odisha (28/10, fora da janela), Colômbia e China (manchetes antigas republicadas).
 226–227 palavras.

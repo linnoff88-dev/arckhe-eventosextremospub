@@ -227,7 +227,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, Minas tem trezentas e sessenta e quatro cidades em alerta laranja de tempestade. No Brasil, são quinhentas e sessenta e três.",
+  "fala": "Hoje, Minas tem trezentas e sessenta e quatro cidades em alerta laranja de tempestade. No Brasil, sêo quinhentas e sessenta e três.",
   "ini": 12.41,
   "fim": 19.49,
   "palavras": [
@@ -292,7 +292,7 @@
     "f": 17.94
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 18.0,
     "f": 18.38
    },
@@ -305,7 +305,7 @@
  },
  {
   "id": "f4",
-  "fala": "Chove em Belo Horizonte, São Paulo, Campinas, no Rio, no Espírito Santo e no sul da Bahia.",
+  "fala": "Chove em Belo Horizonte, Sêo Paulo, Campinas, no Rio, no Espírito Santo e no sul da Bahia.",
   "ini": 19.49,
   "fim": 24.41,
   "palavras": [
@@ -330,7 +330,7 @@
     "f": 21.32
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 21.36,
     "f": 21.5
    },
@@ -398,7 +398,7 @@
  },
  {
   "id": "f5",
-  "fala": "Até domingo, a previsão é de cinquenta milímetros no Rio, e não dá para descartar um temporal forte.",
+  "fala": "Até domingo, a previsêo é de cinquenta milímetros no Rio, e nêo dá para descartar um temporal forte.",
   "ini": 24.41,
   "fim": 29.09,
   "palavras": [
@@ -418,7 +418,7 @@
     "f": 25.38
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 25.38,
     "f": 25.74
    },
@@ -458,7 +458,7 @@
     "f": 27.34
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 27.34,
     "f": 27.5
    },
@@ -785,7 +785,7 @@
  },
  {
   "id": "f9",
-  "fala": "Na segunda, o sul de Mato Grosso do Sul, São Paulo e o sul de Minas podem ficar abaixo de dez graus.",
+  "fala": "Na segunda, o sul de Mato Grosso do Sul, Sêo Paulo e o sul de Minas podem ficar abaixo de dez graus.",
   "ini": 44.29,
   "fim": 49.21,
   "palavras": [
@@ -835,7 +835,7 @@
     "f": 46.3
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 46.48,
     "f": 46.66
    },
@@ -1006,7 +1006,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+  "fala": "De que regiêo você está assistindo? E como está o tempo aí agora? Comenta aqui.",
   "ini": 54.43,
   "fim": 58.33,
   "palavras": [
@@ -1021,7 +1021,7 @@
     "f": 54.96
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 54.96,
     "f": 55.28
    },

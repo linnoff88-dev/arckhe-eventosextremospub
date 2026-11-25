@@ -3,7 +3,7 @@
 ## O que aconteceu (fonte do dia)
 - **Rio do Sul (SC), Vale do Itajaí**: altíssimos volumes de chuva nos últimos dias; a cidade começa a ter alagamentos; estruturas comerciais e residências atingidas; moradores já sendo deslocados; "os problemas se agravam em Rio do Sul". (v2, 11:51, 0:20–0:50)
 - **Vale do Itajaí**: enchentes e cheias de rios começam a preocupar. (v1, 09:24, ~0:37–0:45)
-- **Santo Augusto (RS)**: tornado filmado por morador no fim da madrugada / início da manhã de sábado 07/11, atingiu partes da cidade. (v1, 0:05–0:20)
+- **Santo Augusto (RS)**: tornado filmado por morador no fim da madrugada / início da manhê de sábado 07/11, atingiu partes da cidade. (v1, 0:05–0:20)
 - **Palmeira das Missões (RS)**: estrutura de uma cooperativa completamente danificada pelos fortes ventos, sábado. (v1, 0:22–0:36)
 - Semana: altos volumes e tempestades nos três estados do Sul. (v1)
 

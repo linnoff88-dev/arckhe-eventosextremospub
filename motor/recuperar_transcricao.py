@@ -11,7 +11,7 @@ def recuperar(wav, pal, tdir, transcrever, buraco=8.0):
     for tentativa in range(3):
         i=next((k for k in range(len(pal)-1) if pal[k+1]['start']-pal[k]['end']>buraco),None)
         if i is None: return pal
-        # Recortar exatamente no buraco repetia a omissão. Incluir fala anterior dá contexto.
+        # Recortar exatamente no buraco repetia a omissêo. Incluir fala anterior dá contexto.
         alvo=max(0,pal[i]['end']-15*(tentativa+1))
         inicio=next((k for k,p in enumerate(pal) if p['start']>=alvo),0)
         ini=pal[inicio]['start']
@@ -21,6 +21,6 @@ def recuperar(wav, pal, tdir, transcrever, buraco=8.0):
         novo=transcrever(tr,pasta/f'contexto-{tentativa}',palavras=True)
         if not novo: continue
         candidato=pal[:inicio]+[{**p,'start':p['start']+ini,'end':p['end']+ini} for p in novo]
-        # Não substituir um trecho bom por transcrição com lacuna igual ou maior.
+        # Nêo substituir um trecho bom por transcriçêo com lacuna igual ou maior.
         if maior_buraco(candidato)<maior_buraco(pal): pal=candidato
     return pal

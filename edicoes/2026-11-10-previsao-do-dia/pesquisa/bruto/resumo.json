@@ -7,8 +7,8 @@
  "falhas": [
   {
    "fonte": "inmet_estacoes",
-   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\")",
-   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\n"
+   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\")",
+   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\n"
   },
   {
    "fonte": "openmeteo_capitais",
@@ -254,7 +254,7 @@
   "erros_uf": {},
   "top": [
    {
-    "cidade": "Aquidabã",
+    "cidade": "Aquidabê",
     "uf": "SE",
     "estacao": "AQUIDABA",
     "acc24": 954.6,
@@ -298,7 +298,7 @@
     "tipo": 1
    },
    {
-    "cidade": "São Pedro Da Água Branca",
+    "cidade": "Sêo Pedro Da Água Branca",
     "uf": "MA",
     "estacao": "Monte Sinai",
     "acc24": 102.59,
@@ -386,7 +386,7 @@
     "tipo": 1
    },
    {
-    "cidade": "São Francisco",
+    "cidade": "Sêo Francisco",
     "uf": "MG",
     "estacao": "Jardim Graziela",
     "acc24": 79.8,
@@ -397,7 +397,7 @@
     "tipo": 1
    },
    {
-    "cidade": "Muquém De São Francisco",
+    "cidade": "Muquém De Sêo Francisco",
     "uf": "BA",
     "estacao": "G2-292225002A",
     "acc24": 74.6,
@@ -496,7 +496,7 @@
     "tipo": 1
    },
    {
-    "cidade": "São Francisco",
+    "cidade": "Sêo Francisco",
     "uf": "MG",
     "estacao": "Zona Rural",
     "acc24": 65.6,
@@ -755,7 +755,7 @@
     1023
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     918
    ],
    [
@@ -843,7 +843,7 @@
     203
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     86
    ],
    [
@@ -891,7 +891,7 @@
     1
    ],
    [
-    "São Paulo",
+    "Sêo Paulo",
     1
    ]
   ],

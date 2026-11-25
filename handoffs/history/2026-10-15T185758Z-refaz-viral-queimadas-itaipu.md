@@ -5,5 +5,5 @@
 - Saídas: ~/projetos/output/explica-{queimadas,itaipu}-viral; cadeia ~/projetos/output/explica-eventos-viral/pipe_viral.sh <id> <trilha> (SO_BUILD=1 só valida); lacunas.py ajuda a achar deixas; numeros_extenso.py.
 - Build --strict 0 avisos e hyperframes check ok nos dois. 1º render: QA viral REPROVOU por área lisa (fundos escuros/fumaça); fundos trocados; 2º render rodando (bg), saída em <out>/pipe.out e entrega/<id>-16x9.mp4.
 
-## Próxima ação
-Ler pipe.out (APROVADO/REPROVADO). Se reprovar, agrupar quadros_vazios por tempo, mapear à cena (starts no build-v2-pt-b01.json) e trocar src. Aprovado: olhar sheet-viral-*.jpg, medir LUFS/duração, enviar ao bot v3 (refazvideo/ferramentas/enviar_bot_v3.mjs, ≤49 MB → 720p). YouTube só com ok do Nei (atuais dHYmVqPTw44 e QLoX7W8uEiY intocados).
+## Próxima açêo
+Ler pipe.out (APROVADO/REPROVADO). Se reprovar, agrupar quadros_vazios por tempo, mapear à cena (starts no build-v2-pt-b01.json) e trocar src. Aprovado: olhar sheet-viral-*.jpg, medir LUFS/duraçêo, enviar ao bot v3 (refazvideo/ferramentas/enviar_bot_v3.mjs, ≤49 MB → 720p). YouTube só com ok do Nei (atuais dHYmVqPTw44 e QLoX7W8uEiY intocados).

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Clima no Brasil nas últimas 24 h (medido) + previsão 48 h nas capitais. Só APIs gratuitas liberadas.
-uso: coleta/ultimas24h.py <pasta-bruto> [--fim 2026-10-10T06:00]   (fim em UTC; padrão = agora)
+"""Clima no Brasil nas últimas 24 h (medido) + previsêo 48 h nas capitais. Só APIs gratuitas liberadas.
+uso: coleta/ultimas24h.py <pasta-bruto> [--fim 2026-10-10T06:00]   (fim em UTC; padrêo = agora)
 Grava JSON/CSV brutos e resumo.json na pasta. Cada fonte é independente: se falhar, vai para falhas[]."""
 import argparse, csv, io, json, math, time, traceback, urllib.error, urllib.request
 from collections import Counter, defaultdict
@@ -13,11 +13,11 @@ IBGE = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", 
         "41": "PR", "42": "SC", "43": "RS", "50": "MS", "51": "MT", "52": "GO", "53": "DF"}
 CAP = {"Porto Velho": ("RO", -8.76, -63.90), "Rio Branco": ("AC", -9.97, -67.81), "Manaus": ("AM", -3.12, -60.02),
        "Boa Vista": ("RR", 2.82, -60.67), "Belém": ("PA", -1.46, -48.49), "Macapá": ("AP", 0.03, -51.07),
-       "Palmas": ("TO", -10.18, -48.33), "São Luís": ("MA", -2.53, -44.30), "Teresina": ("PI", -5.09, -42.80),
-       "Fortaleza": ("CE", -3.72, -38.54), "Natal": ("RN", -5.79, -35.21), "João Pessoa": ("PB", -7.12, -34.86),
+       "Palmas": ("TO", -10.18, -48.33), "Sêo Luís": ("MA", -2.53, -44.30), "Teresina": ("PI", -5.09, -42.80),
+       "Fortaleza": ("CE", -3.72, -38.54), "Natal": ("RN", -5.79, -35.21), "Joêo Pessoa": ("PB", -7.12, -34.86),
        "Recife": ("PE", -8.05, -34.88), "Maceió": ("AL", -9.67, -35.74), "Aracaju": ("SE", -10.91, -37.07),
        "Salvador": ("BA", -12.97, -38.50), "Belo Horizonte": ("MG", -19.92, -43.94), "Vitória": ("ES", -20.32, -40.34),
-       "Rio de Janeiro": ("RJ", -22.91, -43.17), "São Paulo": ("SP", -23.55, -46.63), "Curitiba": ("PR", -25.43, -49.27),
+       "Rio de Janeiro": ("RJ", -22.91, -43.17), "Sêo Paulo": ("SP", -23.55, -46.63), "Curitiba": ("PR", -25.43, -49.27),
        "Florianópolis": ("SC", -27.60, -48.55), "Porto Alegre": ("RS", -30.03, -51.23), "Campo Grande": ("MS", -20.47, -54.62),
        "Cuiabá": ("MT", -15.60, -56.10), "Goiânia": ("GO", -16.68, -49.25), "Brasília": ("DF", -15.79, -47.88)}
 
@@ -83,7 +83,7 @@ def _():
     (dst / "inmet_estacoes_tentativas.json").write_text(json.dumps(tent, indent=0))
     if not ok:
         raise RuntimeError(f"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados "
-                           f"(status {Counter(str(t[1]) for t in tent).most_common()}); sem token não sai dado de estação")
+                           f"(status {Counter(str(t[1]) for t in tent).most_common()}); sem token nêo sai dado de estaçêo")
     return {"ok": len(ok)}
 
 
@@ -105,7 +105,7 @@ def _():
             v = float(x["acc24hr"])
         except (TypeError, ValueError, KeyError):
             continue
-        if fim - t < timedelta(hours=6):  # só estação que mandou dado recente
+        if fim - t < timedelta(hours=6):  # só estaçêo que mandou dado recente
             vivos.append({"cidade": x["cidade"].title(), "uf": x["uf"], "estacao": x["nomeestacao"], "acc24": v,
                           "acc1": x.get("acc1hr"), "acc3": x.get("acc3hr"), "acc6": x.get("acc6hr"), "ultimo": x["datahoraUltimovalor"], "tipo": x.get("tipoestacao")})
     vivos.sort(key=lambda r: -r["acc24"])
@@ -117,7 +117,7 @@ def _():
         soma_uf[r["uf"]] += r["acc24"]; n_uf[r["uf"]] += 1
     return {"estacoes_total": len(todos), "estacoes_recentes": len(vivos), "erros_uf": erros, "top": vivos[:25],
             "max_por_uf": dict(sorted(por_uf.items(), key=lambda k: -k[1])),
-            # volume somado: soma dos acc24 das estações vivas (mm·estação, NÃO é lâmina de área) e média por estação — rotular assim
+            # volume somado: soma dos acc24 das estações vivas (mm·estaçêo, NêO é lâmina de área) e média por estaçêo — rotular assim
             "soma_mm_estacoes": round(sum(r["acc24"] for r in vivos), 1),
             "soma_por_uf": {u: {"soma_mm": round(soma_uf[u], 1), "estacoes": n_uf[u], "media_mm": round(soma_uf[u] / n_uf[u], 1)}
                             for u in sorted(soma_uf, key=lambda k: -soma_uf[k])},
@@ -196,7 +196,7 @@ def _():
     url = ("https://api.open-meteo.com/v1/forecast?latitude=" + ",".join(str(CAP[n][1]) for n in nomes) +
            "&longitude=" + ",".join(str(CAP[n][2]) for n in nomes) + "&timezone=America%2FSao_Paulo"
            "&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max,relative_humidity_2m_min"
-           f"&start_date={d0}&end_date={d0 + timedelta(days=6)}")  # 7 dias: hoje + 6 (gráfico de previsão do diário)
+           f"&start_date={d0}&end_date={d0 + timedelta(days=6)}")  # 7 dias: hoje + 6 (gráfico de previsêo do diário)
     for t in range(5):
         try:
             st, b = get(url, 120); break
@@ -219,7 +219,7 @@ def _():
             for k, cond in (("tmax", lambda v: v >= 38), ("chuva", lambda v: v >= 50), ("raj", lambda v: v >= 70), ("urmin", lambda v: v <= 20)):
                 if row[k] is not None and cond(row[k]):
                     ext.append([k, n, CAP[n][0], dia, row[k]])
-    # previsão 7 dias + volumes somados (soma da chuva prevista nas 27 capitais, por dia, por região e acumulada)
+    # previsêo 7 dias + volumes somados (soma da chuva prevista nas 27 capitais, por dia, por regiêo e acumulada)
     REG = {"N": "RO AC AM RR PA AP TO", "NE": "MA PI CE RN PB PE AL SE BA", "CO": "MT MS GO DF", "SE": "MG ES RJ SP", "S": "PR SC RS"}
     regiao = {u: r for r, us in REG.items() for u in us.split()}
     dias = sorted({r["dia"] for r in res})
@@ -238,7 +238,7 @@ def _():
              "soma_7d_mm": round(sum(d["soma_chuva_mm"] for d in por_dia), 1),
              "soma_7d_por_regiao_mm": {k: round(sum(d["por_regiao_mm"][k] for d in por_dia), 1) for k in REG},
              "acumulado_7d_top": sorted(([c, round(v, 1)] for c, v in acum.items()), key=lambda x: -x[1])[:8],
-             "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"}
+             "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; nêo é lâmina média do país"}
     (dst / "previsao7d.json").write_text(json.dumps(prev7, ensure_ascii=False, indent=1))
     return {"modelo": "Open-Meteo best_match", "linhas": res, "extremos": ext, "previsao7d": prev7}
 

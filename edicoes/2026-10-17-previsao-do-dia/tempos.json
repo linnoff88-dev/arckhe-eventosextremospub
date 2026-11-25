@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, sábado, dezessete de outubro. A segunda pode amanhecer com geada e temperatura abaixo de zero no alto da Serra Catarinense.",
+  "fala": "Previsêo do dia, sábado, dezessete de outubro. A segunda pode amanhecer com geada e temperatura abaixo de zero no alto da Serra Catarinense.",
   "ini": 0.0,
   "fim": 10.745,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.52
    },
@@ -227,7 +227,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, o sol predomina no Sul, com pancadas passageiras no centro-leste gaúcho. No litoral, cento e quinze cidades estão em alerta de ventos costeiros.",
+  "fala": "Hoje, o sol predomina no Sul, com pancadas passageiras no centro-leste gaúcho. No litoral, cento e quinze cidades estêo em alerta de ventos costeiros.",
   "ini": 18.244,
   "fim": 29.588,
   "palavras": [
@@ -317,7 +317,7 @@
     "f": 27.124
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 27.124,
     "f": 27.424
    },
@@ -448,7 +448,7 @@
  },
  {
   "id": "f5",
-  "fala": "No Rio de Janeiro, a previsão é de vinte e seis milímetros de chuva hoje.",
+  "fala": "No Rio de Janeiro, a previsêo é de vinte e seis milímetros de chuva hoje.",
   "ini": 40.755,
   "fim": 45.551,
   "palavras": [
@@ -478,7 +478,7 @@
     "f": 42.235
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 42.235,
     "f": 42.915
    },
@@ -913,7 +913,7 @@
  },
  {
   "id": "f10",
-  "fala": "Quarta e quinta, uma nova baixa pressão pode trazer temporais aos dois estados. Na sexta, as capitais do Sul somam cinquenta e três milímetros previstos.",
+  "fala": "Quarta e quinta, uma nova baixa pressêo pode trazer temporais aos dois estados. Na sexta, as capitais do Sul somam cinquenta e três milímetros previstos.",
   "ini": 72.111,
   "fim": 84.976,
   "palavras": [
@@ -948,7 +948,7 @@
     "f": 74.131
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 74.131,
     "f": 74.571
    },

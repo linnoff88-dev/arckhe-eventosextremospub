@@ -674,7 +674,7 @@
  },
  {
   "id": "f7",
-  "fala": "Na Tailândia, a enchente desde setembro ainda atinge mais de um milhão e cem mil pessoas.",
+  "fala": "Na Tailândia, a enchente desde setembro ainda atinge mais de um milhêo e cem mil pessoas.",
   "ini": 41.89,
   "fim": 45.89,
   "palavras": [
@@ -734,7 +734,7 @@
     "f": 44.88
    },
    {
-    "w": "milhão",
+    "w": "milhêo",
     "t": 44.88,
     "f": 45.14
    },
@@ -762,7 +762,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? O Champi, mais fraco, deve virar para a costa da China e depois para o sul do Japão.",
+  "fala": "E agora? O Champi, mais fraco, deve virar para a costa da China e depois para o sul do Japêo.",
   "ini": 45.89,
   "fim": 51.09,
   "palavras": [
@@ -862,7 +862,7 @@
     "f": 50.76
    },
    {
-    "w": "Japão.",
+    "w": "Japêo.",
     "t": 50.76,
     "f": 51.04
    }
@@ -870,7 +870,7 @@
  },
  {
   "id": "f9",
-  "fala": "No México, o furacão Vance, com cento e cinquenta quilômetros por hora, pode levar até duzentos e cinquenta milímetros de chuva a Colima e Jalisco até quinta.",
+  "fala": "No México, o furacêo Vance, com cento e cinquenta quilômetros por hora, pode levar até duzentos e cinquenta milímetros de chuva a Colima e Jalisco até quinta.",
   "ini": 51.09,
   "fim": 60.31,
   "palavras": [
@@ -890,7 +890,7 @@
     "f": 52.22
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 52.22,
     "f": 52.62
    },
@@ -993,7 +993,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 60.31,
   "fim": 63.29,
   "palavras": [
@@ -1008,7 +1008,7 @@
     "f": 61.0
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 61.0,
     "f": 61.38
    },

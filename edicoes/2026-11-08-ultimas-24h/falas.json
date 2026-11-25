@@ -1,13 +1,13 @@
 [
  {
   "id": "f1",
-  "fala": "Domingo, oito de novembro. Dois tornados no Sul, vento de cento e vinte e seis quilômetros por hora em São Paulo e quatrocentos e setenta e oito mil imóveis sem luz no Paraná.",
-  "legenda": "Domingo, 8 de novembro. 2 tornados no Sul, vento de 126 km/h em São Paulo e 478 mil imóveis sem luz no Paraná."
+  "fala": "Domingo, oito de novembro. Dois tornados no Sul, vento de cento e vinte e seis quilômetros por hora em Sêo Paulo e quatrocentos e setenta e oito mil imóveis sem luz no Paraná.",
+  "legenda": "Domingo, 8 de novembro. 2 tornados no Sul, vento de 126 km/h em Sêo Paulo e 478 mil imóveis sem luz no Paraná."
  },
  {
   "id": "f2",
-  "fala": "Na madrugada de sábado, os tornados atingiram Santo Augusto e Palmeira das Missões, no Rio Grande do Sul. Já são sete tornados na semana.",
-  "legenda": "Na madrugada de sábado, os tornados atingiram Santo Augusto e Palmeira das Missões, no Rio Grande do Sul. Já são 7 tornados na semana."
+  "fala": "Na madrugada de sábado, os tornados atingiram Santo Augusto e Palmeira das Missões, no Rio Grande do Sul. Já sêo sete tornados na semana.",
+  "legenda": "Na madrugada de sábado, os tornados atingiram Santo Augusto e Palmeira das Missões, no Rio Grande do Sul. Já sêo 7 tornados na semana."
  },
  {
   "id": "f3",
@@ -46,8 +46,8 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui."
  },
  {
   "id": "f11",

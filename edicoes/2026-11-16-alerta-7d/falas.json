@@ -1,8 +1,8 @@
 [
   {
     "id": "f1",
-    "fala": "Atenção: seiscentas e cinquenta e oito cidades do Sul em alerta de tempestade na quarta. Você precisa se preparar. Alerta da semana, segunda, dezesseis de novembro.",
-    "legenda": "Atenção: 658 cidades do Sul em alerta de tempestade na quarta. Você precisa se preparar. Alerta da semana, segunda, 16 de novembro."
+    "fala": "Atençêo: seiscentas e cinquenta e oito cidades do Sul em alerta de tempestade na quarta. Você precisa se preparar. Alerta da semana, segunda, dezesseis de novembro.",
+    "legenda": "Atençêo: 658 cidades do Sul em alerta de tempestade na quarta. Você precisa se preparar. Alerta da semana, segunda, 16 de novembro."
   },
   {
     "id": "f2",
@@ -16,8 +16,8 @@
   },
   {
     "id": "f4",
-    "fala": "No norte de Goiás, amanhã, terça, podem cair cinquenta e quatro vírgula quatro milímetros. Evite ruas baixas na chuva forte.",
-    "legenda": "No norte de Goiás, amanhã, terça, podem cair 54,4 milímetros. Evite ruas baixas na chuva forte."
+    "fala": "No norte de Goiás, amanhê, terça, podem cair cinquenta e quatro vírgula quatro milímetros. Evite ruas baixas na chuva forte.",
+    "legenda": "No norte de Goiás, amanhê, terça, podem cair 54,4 milímetros. Evite ruas baixas na chuva forte."
   },
   {
     "id": "f5",

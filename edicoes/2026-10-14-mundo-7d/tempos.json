@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Catorze de outubro de dois mil e vinte e seis. Enchente no México, setenta e um na Tailândia e um novo furacão forte a caminho.",
+  "fala": "Catorze de outubro de dois mil e vinte e seis. Enchente no México, setenta e um na Tailândia e um novo furacêo forte a caminho.",
   "ini": 0.0,
   "fim": 10.053,
   "palavras": [
@@ -81,7 +81,7 @@
     "f": 8.28
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 8.28,
     "f": 8.86
    },
@@ -360,7 +360,7 @@
  },
  {
   "id": "f4",
-  "fala": "O furacão Isaias entrou na Flórida na sexta, com rajadas de cento e oitenta e oito quilômetros por hora. Cerca de novecentos mil clientes sem luz.",
+  "fala": "O furacêo Isaias entrou na Flórida na sexta, com rajadas de cento e oitenta e oito quilômetros por hora. Cerca de novecentos mil clientes sem luz.",
   "ini": 31.478,
   "fim": 39.954,
   "palavras": [
@@ -370,7 +370,7 @@
     "f": 31.598
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 31.598,
     "f": 32.098
    },
@@ -478,7 +478,7 @@
  },
  {
   "id": "f5",
-  "fala": "O furacão Simon chegou à categoria quatro, colado à costa de Jalisco. Nesta quarta, ainda é furacão, no mar.",
+  "fala": "O furacêo Simon chegou à categoria quatro, colado à costa de Jalisco. Nesta quarta, ainda é furacêo, no mar.",
   "ini": 39.954,
   "fim": 49.223,
   "palavras": [
@@ -488,7 +488,7 @@
     "f": 40.074
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 40.074,
     "f": 40.554
    },
@@ -563,7 +563,7 @@
     "f": 47.284
    },
    {
-    "w": "furacão,",
+    "w": "furacêo,",
     "t": 47.284,
     "f": 47.944
    },
@@ -807,7 +807,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? A tempestade Trudy deve virar furacão de grande porte na sexta e pode chegar ao sudoeste do México no sábado, prevê o centro de furacões americano.",
+  "fala": "E agora? A tempestade Trudy deve virar furacêo de grande porte na sexta e pode chegar ao sudoeste do México no sábado, prevê o centro de furacões americano.",
   "ini": 68.438,
   "fim": 79.951,
   "palavras": [
@@ -847,7 +847,7 @@
     "f": 71.238
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 71.238,
     "f": 71.758
    },
@@ -955,7 +955,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 79.951,
   "fim": 83.768,
   "palavras": [
@@ -970,7 +970,7 @@
     "f": 80.191
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 80.191,
     "f": 80.611
    },

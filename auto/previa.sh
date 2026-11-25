@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Prévia com FOTO do avatar (Nei, 13/10/2026: "manda o vídeo feito com uma imagem do avatar enquanto ele está sendo feito").
-# Monta o layout canto com um quadro parado de um avatar anterior + a narração local (voz do Nei, Chatterbox),
-# numa subpasta previa/ (não toca em avatar/, senão o avatar.sh acharia o avatar.mp4 e pularia o download).
+# Monta o layout canto com um quadro parado de um avatar anterior + a narraçêo local (voz do Nei, Chatterbox),
+# numa subpasta previa/ (nêo toca em avatar/, senêo o avatar.sh acharia o avatar.mp4 e pularia o download).
 # uso: auto/previa.sh <pasta-da-edicao>   -> <ed>/video-previa.mp4
 set -euo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"

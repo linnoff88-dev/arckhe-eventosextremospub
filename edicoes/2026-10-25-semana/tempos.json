@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Domingo, vinte e cinco de outubro. Previsão da semana: a chuva volta forte. Até cento e vinte e cinco milímetros em Mato Grosso. E quarenta graus no Piauí. A chuva vai chegar na sua cidade?",
+  "fala": "Domingo, vinte e cinco de outubro. Previsêo da semana: a chuva volta forte. Até cento e vinte e cinco milímetros em Mato Grosso. E quarenta graus no Piauí. A chuva vai chegar na sua cidade?",
   "ini": 0.0,
   "fim": 12.125,
   "palavras": [
@@ -26,7 +26,7 @@
     "f": 2.34
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 2.36,
     "f": 3.28
    },
@@ -752,7 +752,7 @@
  },
  {
   "id": "f8",
-  "fala": "O INMET tem alerta laranja de tempestade nesta segunda. São oitocentas e noventa cidades, a maioria em São Paulo.",
+  "fala": "O INMET tem alerta laranja de tempestade nesta segunda. Sêo oitocentas e noventa cidades, a maioria em Sêo Paulo.",
   "ini": 59.397,
   "fim": 67.526,
   "palavras": [
@@ -802,7 +802,7 @@
     "f": 62.657
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 63.187,
     "f": 63.537
    },
@@ -832,7 +832,7 @@
     "f": 66.477
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 66.477,
     "f": 66.637
    },
@@ -845,7 +845,7 @@
  },
  {
   "id": "f9",
-  "fala": "E nos próximos quinze dias? A tendência é a chuva voltar ao Sul e crescer em São Paulo e Mato Grosso do Sul.",
+  "fala": "E nos próximos quinze dias? A tendência é a chuva voltar ao Sul e crescer em Sêo Paulo e Mato Grosso do Sul.",
   "ini": 67.526,
   "fim": 74.652,
   "palavras": [
@@ -930,7 +930,7 @@
     "f": 72.526
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 72.526,
     "f": 72.686
    },
@@ -968,7 +968,7 @@
  },
  {
   "id": "f10",
-  "fala": "No norte de São Paulo, pode passar de cento e setenta milímetros. Curitiba, setenta e cinco milímetros. Mas é tendência: pode mudar.",
+  "fala": "No norte de Sêo Paulo, pode passar de cento e setenta milímetros. Curitiba, setenta e cinco milímetros. Mas é tendência: pode mudar.",
   "ini": 74.652,
   "fim": 84.997,
   "palavras": [
@@ -988,7 +988,7 @@
     "f": 75.332
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 75.332,
     "f": 75.432
    },
@@ -1066,7 +1066,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
   "ini": 84.997,
   "fim": 89.477,
   "palavras": [
@@ -1081,7 +1081,7 @@
     "f": 85.237
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 85.237,
     "f": 85.717
    },

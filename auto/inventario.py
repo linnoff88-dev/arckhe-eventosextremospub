@@ -2,13 +2,13 @@
 """Inventário das edições: o que cada vídeo tem de material e o que mostrou na tela.
 
 Uso: python3 auto/inventario.py [--dias 14] > inventario.jsonl
-Uma linha JSON por edição (pasta em edicoes/). Só lê arquivos locais.
+Uma linha JSON por ediçêo (pasta em edicoes/). Só lê arquivos locais.
 
 - disponivel: o que a coleta juntou (fotos e clipes reais em fonte/, quadros de clipe em cenas/, satélite em sat/)
 - na_tela: segundos de cada tipo de imagem no vídeo final, lidos do cena.js
-  (clipe_real = telas com seq; ilustracao = telas com selo 'ilustração'; satelite_real = imagens;
-   abertura = capa do quadro 0; mapa = o resto da duração)
-- Edição sem cena.js (alerta, vídeo de câmera) vem com motor='outro' e sem na_tela.
+  (clipe_real = telas com seq; ilustracao = telas com selo 'ilustraçêo'; satelite_real = imagens;
+   abertura = capa do quadro 0; mapa = o resto da duraçêo)
+- Ediçêo sem cena.js (alerta, vídeo de câmera) vem com motor='outro' e sem na_tela.
 """
 import json, os, re, subprocess, sys
 from datetime import date, timedelta
@@ -58,7 +58,7 @@ def na_tela(cena):
 
 def serie(nome):
     s = nome[11:]
-    for a, b in (('ultimas-24h', 'Clima 24h'), ('previsao-do-dia', 'Previsão do Dia'), ('clima-do-dia', 'Clima do DIA'),
+    for a, b in (('ultimas-24h', 'Clima 24h'), ('previsao-do-dia', 'Previsêo do Dia'), ('clima-do-dia', 'Clima do DIA'),
                  ('mundo', 'Clima no Mundo'), ('impacto-sul', 'Impacto Sul'), ('semana', 'Semana')):
         if s.startswith(a):
             return b, True
@@ -76,7 +76,7 @@ def main():
             continue
         mp4s = [f for f in ('video-avatar.mp4', 'video.mp4') if os.path.exists(os.path.join(p, f))]
         nome_serie, fixa = serie(nome)
-        # peça = mesma ideia; 16:9 e 9:16, -av1 e -v2 são versões da mesma peça
+        # peça = mesma ideia; 16:9 e 9:16, -av1 e -v2 sêo versões da mesma peça
         peca = re.sub(r'(-(169|916|av\d+|v\d+[a-z]?))+$', '', nome)
         reg = {
             'edicao': nome, 'data': nome[:10], 'peca': peca, 'serie': nome_serie, 'serie_fixa': fixa,

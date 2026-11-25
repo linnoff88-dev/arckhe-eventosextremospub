@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 10/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Brasil em 24 horas" de 10/10/2026 a partir de tempos.json (palavras da narraçêo),
 do timelapse do GOES-19 (NASA GIBS), dos focos do INPE e dos avisos do INMET (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -79,7 +79,7 @@ camera = [
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) na abertura
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -130,11 +130,11 @@ pinos = [
     {"nome": "Manaus", "sub": "pior ar do Brasil", "lon": -60.02, "lat": -3.1, "ini": em("f2", "Manaus"), "fim": ini("f3"), "h": 170},
     {"nome": "Pará", "sub": "1.115 focos em 1 dia", "lon": -52.2, "lat": -3.8, "ini": em("f3", "Pará"), "fim": ini("f4"), "h": 160},
     {"nome": "Brasília", "sub": "umidade 15%", "lon": -47.93, "lat": -15.78, "ini": em("f4", "Brasília"), "fim": ini("f5"), "h": 170},
-    {"nome": "São José dos Campos", "sub": "rajada de 83 km/h", "lon": -45.89, "lat": -23.18, "ini": em("f5", "José"), "fim": ini("f6"), "h": 200},
+    {"nome": "Sêo José dos Campos", "sub": "rajada de 83 km/h", "lon": -45.89, "lat": -23.18, "ini": em("f5", "José"), "fim": ini("f6"), "h": 200},
     {"nome": "Nazaré Paulista", "sub": "86,8 mm em 24 h", "lon": -46.4, "lat": -23.18, "ini": em("f5", "Nazaré"), "fim": ini("f6"), "h": 110},
-    {"nome": "Rio Uruguai", "sub": "acima da cota de inundação", "lon": -56.55, "lat": -29.13, "ini": em("f6", "Uruguai"), "fim": ini("f7"), "h": 170},
+    {"nome": "Rio Uruguai", "sub": "acima da cota de inundaçêo", "lon": -56.55, "lat": -29.13, "ini": em("f6", "Uruguai"), "fim": ini("f7"), "h": 170},
     {"nome": "Rio Jacuí", "sub": "acima da cota", "lon": -52.89, "lat": -30.03, "ini": em("f6", "Jacuí"), "fim": ini("f7"), "h": 120},
-    {"nome": "Teresina", "sub": "até 39 °C (previsão)", "lon": -42.8, "lat": -5.09, "ini": em("f8", "Teresina"), "fim": ini("f9"), "h": 170},
+    {"nome": "Teresina", "sub": "até 39 °C (previsêo)", "lon": -42.8, "lat": -5.09, "ini": em("f8", "Teresina"), "fim": ini("f9"), "h": 170},
     {"nome": "Belém", "sub": "Círio no calor", "lon": -48.5, "lat": -1.45, "ini": em("f8", "Belém"), "fim": ini("f9"), "h": 130},
 ]
 
@@ -155,7 +155,7 @@ paineis = [
     {"ini": ini("f4"), "fim": ini("f5"), "k": "BRASÍLIA · UMIDADE DO AR",
      "contador": {"de": 60, "ate": 15, "dec": 0, "ini": em("f4", "umidade"), "dur": 1.4, "cor": "#ff8c1a", "unid": "%"},
      "l": "💧 bebe água · ☀️ foge do sol do meio-dia", "borda": "rgba(255,140,26,.7)"},
-    {"ini": ini("f5"), "fim": ini("f6"), "k": "SÃO PAULO · TEMPORAL",
+    {"ini": ini("f5"), "fim": ini("f6"), "k": "SêO PAULO · TEMPORAL",
      "itens": [{"t": em("f5", "Rajada"), "txt": "💨 rajada de 83 km/h"}, {"t": em("f5", "chuva"), "txt": "🌧️ 86,8 mm em 24 h"}],
      "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "SUL",
@@ -173,18 +173,18 @@ paineis = [
      "borda": "rgba(255,210,63,.8)"},
 ]
 
-cta = {"ini": ini("f10"), "fim": DUR, "a": "TODO DIA: O CLIMA DAS ÚLTIMAS 24 HORAS", "b": "Segue o canal pra não ser pego de surpresa."}
+cta = {"ini": ini("f10"), "fim": DUR, "a": "TODO DIA: O CLIMA DAS ÚLTIMAS 24 HORAS", "b": "Segue o canal pra nêo ser pego de surpresa."}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos gratuitos de tecnologia e IA"}
 
 fontes = [
-    {"ini": .5, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 09/10 06h a 10/10 06h · rajada: METAR do aeroporto de São José dos Campos (<b>NOAA</b>)"},
+    {"ini": .5, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 09/10 06h a 10/10 06h · rajada: METAR do aeroporto de Sêo José dos Campos (<b>NOAA</b>)"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Manaus, 09/10: qualidade do ar <b>IQAir</b>; escolas municipais fechadas e alerta da <b>Defesa Civil</b> (g1 Amazonas)"},
-    {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INPE</b> Programa Queimadas, 09/10 · contagem pelo satélite de referência (AQUA) · pontos = VIIRS · foco não é igual a incêndio"},
+    {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INPE</b> Programa Queimadas, 09/10 · contagem pelo satélite de referência (AQUA) · pontos = VIIRS · foco nêo é igual a incêndio"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Umidade de Brasília calculada do METAR do aeroporto (<b>NOAA</b>), 09/10 · estados em laranja: aviso de baixa umidade do <b>INMET</b>"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Rajada: METAR (<b>NOAA</b>), 09/10 15h07 · chuva: pluviômetro do <b>CEMADEN</b> em Nazaré Paulista, 24 h até 10/10 03h"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>Defesa Civil RS</b>, boletins de 09/10 (cotas dos rios) · <b>Defesa Civil SC</b>, balanço de 04 a 09/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>INMET</b>, aviso laranja de tempestade para 10/10 (439 municípios) · chuva até quarta: <b>Meteored</b>"},
-    {"ini": ini("f8"), "fim": DUR, "html": "Teresina: previsão <b>Open-Meteo</b> para 10/10 · Belém: g1 Pará com dados do <b>INMET</b>"},
+    {"ini": ini("f8"), "fim": DUR, "html": "Teresina: previsêo <b>Open-Meteo</b> para 10/10 · Belém: g1 Pará com dados do <b>INMET</b>"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -212,4 +212,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · {len(fogo)} pontos de fogo · seco {SECO} · tempestade {TEMP}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · {len(fogo)} pontos de fogo · seco {SECO} · tempestade {TEMP}")

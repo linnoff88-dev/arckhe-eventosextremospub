@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Cinco de novembro de dois mil e vinte e seis. No Equador, trinta rios transbordaram e as vítimas do El Niño já são doze. Na Índia, o ciclone Murasu fez mais vítimas, também no mar. E a Flórida ainda conta os estragos.",
+  "fala": "Cinco de novembro de dois mil e vinte e seis. No Equador, trinta rios transbordaram e as vítimas do El Niño já sêo doze. Na Índia, o ciclone Murasu fez mais vítimas, também no mar. E a Flórida ainda conta os estragos.",
   "ini": 0.0,
   "fim": 15.546,
   "palavras": [
@@ -91,7 +91,7 @@
     "f": 7.24
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 7.24,
     "f": 7.44
    },
@@ -749,7 +749,7 @@
  },
  {
   "id": "f7",
-  "fala": "Nas Filipinas, o vulcão Mayon segue em alerta três, com dezessete tremores em um dia, e quase quatro mil pessoas fora de casa.",
+  "fala": "Nas Filipinas, o vulcêo Mayon segue em alerta três, com dezessete tremores em um dia, e quase quatro mil pessoas fora de casa.",
   "ini": 61.102,
   "fim": 71.377,
   "palavras": [
@@ -769,7 +769,7 @@
     "f": 62.642
    },
    {
-    "w": "vulcão",
+    "w": "vulcêo",
     "t": 62.642,
     "f": 63.102
    },
@@ -930,7 +930,7 @@
  },
  {
   "id": "f9",
-  "fala": "E agora? No Equador, outros trinta e cinco rios estão subindo. E uma baixa ao sul das Bermudas pode virar tempestade nos próximos dias.",
+  "fala": "E agora? No Equador, outros trinta e cinco rios estêo subindo. E uma baixa ao sul das Bermudas pode virar tempestade nos próximos dias.",
   "ini": 76.156,
   "fim": 87.746,
   "palavras": [
@@ -970,7 +970,7 @@
     "f": 80.116
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 80.116,
     "f": 80.656
    },
@@ -1048,7 +1048,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 87.746,
   "fim": 92.588,
   "palavras": [
@@ -1058,7 +1058,7 @@
     "f": 87.846
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 87.846,
     "f": 88.346
    },

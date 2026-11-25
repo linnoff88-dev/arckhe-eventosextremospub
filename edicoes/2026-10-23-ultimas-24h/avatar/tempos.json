@@ -466,12 +466,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, o laranja sobe para oitocentas e trinta e cinco cidades e chega a São Paulo. O INMET prevê um ciclone entre o Rio Grande do Sul e o Uruguai, com frente fria.",
+  "fala": "Amanhê, o laranja sobe para oitocentas e trinta e cinco cidades e chega a Sêo Paulo. O INMET prevê um ciclone entre o Rio Grande do Sul e o Uruguai, com frente fria.",
   "ini": 34.51,
   "fim": 43.43,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 34.6,
     "f": 35.12
    },
@@ -521,7 +521,7 @@
     "f": 38.54
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 38.54,
     "f": 38.66
    },
@@ -910,7 +910,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 63.59,
   "fim": 66.61,
   "palavras": [
@@ -925,7 +925,7 @@
     "f": 64.3
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 64.3,
     "f": 64.7
    },

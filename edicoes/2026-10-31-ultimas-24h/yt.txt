@@ -5,5 +5,5 @@ Minas: na Zona da Mata, Abre Campo e Caputira tiveram 67,4 mm; Cataguases 52,7, 
 Fogo: o satélite de referência do INPE contou 919 focos na sexta (30/10); o Pará tem 674, sete em cada dez.
 Calor e ar seco: Teresina chegou a 38 °C; alerta de baixa umidade do INMET em 665 cidades do Nordeste.
 Hoje (31/10): alerta amarelo de chuvas intensas em 1.886 cidades. Segunda (2/11): alerta laranja de tempestade em 366 cidades, 337 no Paraná, com 50 a 100 mm no dia, vento de 60 a 100 km/h e granizo (INMET).
-Próximos 7 dias (previsão Open-Meteo, 27 capitais): quarta (4/11) deve ser o dia mais chuvoso, puxado pelo Sul; o Sudeste deve acumular mais (157,7 mm); Teresina deve chegar a 40 °C; 563,5 mm somados nas capitais. Volumes: os pluviômetros do CEMADEN juntaram mais de 12.800 mm em 24 h, mais de 6.700 em Minas (soma, não chuva média).
+Próximos 7 dias (previsêo Open-Meteo, 27 capitais): quarta (4/11) deve ser o dia mais chuvoso, puxado pelo Sul; o Sudeste deve acumular mais (157,7 mm); Teresina deve chegar a 40 °C; 563,5 mm somados nas capitais. Volumes: os pluviômetros do CEMADEN juntaram mais de 12.800 mm em 24 h, mais de 6.700 em Minas (soma, nêo chuva média).
 Fontes: CEMADEN, INMET, INPE, NOAA (METAR e GOES-19 via NASA GIBS), Open-Meteo.

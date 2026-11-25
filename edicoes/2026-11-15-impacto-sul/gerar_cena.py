@@ -46,7 +46,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -60,8 +60,8 @@ MIN_CENA, MIN_MAPA = 2.5, 3.0
 
 
 
-# A duração usa o áudio real disponível; com --canto lê os tempos do avatar.
-# Não elimina cenas fortes para encaixar: exige capacidade e distribui todas de novo.
+# A duraçêo usa o áudio real disponível; com --canto lê os tempos do avatar.
+# Nêo elimina cenas fortes para encaixar: exige capacidade e distribui todas de novo.
 from collections import Counter
 AV=json.loads((B/'inmet_avisos_ativos.json').read_text())
 aviso={a['id']:a for g in ('hoje','futuro') for a in AV.get(g,[])}
@@ -74,7 +74,7 @@ assert aviso[56412]['fim']=='2026-11-15 23:59'
 assert '40-60 km/h' in aviso[56412]['riscos'][0]
 assert aviso[56420]['inicio'].startswith('2026-11-16')
 # Há filmagem suficiente: o único mapa, parado, localiza RS/SC/PR e os avisos.
-# Não se usa infravermelho só para preencher o tempo.
+# Nêo se usa infravermelho só para preencher o tempo.
 MAP0=ini('f8'); MAP1=MAP0+3.0
 assert MAP1 < ini('f9')
 END=FIM_VIDEO if AVATAR else DUR
@@ -89,11 +89,11 @@ for a,b in [(CAPA,MAP0),(MAP1,END)]:
     for k in range(num):slots.append((a+k*(b-a)/num,a+(k+1)*(b-a)/num))
 # Alvos semânticos. Cenas adicionais de impacto entram na pergunta e no CTA.
 preferidos={1:ini('f1')+3,2:ini('f2')+1,3:ini('f2')+4,4:ini('f10')+2,
-5:ini('f11')+3,6:ini('f1')+7,7:em('f3','granizo'),8:em('f3','chão')+2,
+5:ini('f11')+3,6:ini('f1')+7,7:em('f3','granizo'),8:em('f3','chêo')+2,
 9:ini('f10')+5,10:ini('f7')+1,11:em('f4','fios'),12:em('f3','Lages'),
 13:ini('f4')+1,14:ini('f4')+4,15:ini('f5'),16:ini('f5')+3,17:ini('f5')+6,
 18:ini('f6')+1,19:ini('f9')+2}
-assert len(slots)>=19, f'{len(slots)} janelas: não cabem todas as 19 cenas fortes com mínimo de 2,5 s'
+assert len(slots)>=19, f'{len(slots)} janelas: nêo cabem todas as 19 cenas fortes com mínimo de 2,5 s'
 cost=[[abs((a+b)/2-preferidos[k]) for a,b in slots] for k in range(1,20)]
 rows,cols=linear_sum_assignment(cost)
 selected={int(col):int(row)+1 for row,col in zip(rows,cols)}
@@ -118,37 +118,37 @@ SUL={'lon':-51.7,'lat':-27.5,'zoom':5.45,'pitch':0,'bearing':0}
 camera=[{'t':0,**SUL},{'t':DUR,**SUL}]
 SAT={'fundo':{'src':'sat/web/mundo.jpg','bbox':[-180,-60,180,75]},'base':'sat/web/geocolor.jpg','bbox':[-76,-35,-33,7],'tint':[170,170,175]}
 estados=[{'id':uf,'ini':MAP0,'fim':MAP1,'ufs':[uf],'cor':cor,'alfa':.3} for uf,cor in [('PR',VERM),('SC',LAR),('RS',AMA)]]
-pinos=[{'nome':nm,'sub':sub,'lon':lon,'lat':lat,'ini':MAP0,'fim':MAP1,'h':55} for nm,sub,lon,lat in [('Paraná','300 cidades · esta noite',-51.6,-24.7),('Santa Catarina','10 cidades · vento amanhã',-50.2,-27.3),('Rio Grande do Sul','22 cidades · vento amanhã',-53.1,-30.0)]]
+pinos=[{'nome':nm,'sub':sub,'lon':lon,'lat':lat,'ini':MAP0,'fim':MAP1,'h':55} for nm,sub,lon,lat in [('Paraná','300 cidades · esta noite',-51.6,-24.7),('Santa Catarina','10 cidades · vento amanhê',-50.2,-27.3),('Rio Grande do Sul','22 cidades · vento amanhê',-53.1,-30.0)]]
 def painel(fid,k,linhas,contador=None):
     a,b=ini(fid),fim(fid)
     z={'ini':a,'fim':b,'k':k,'borda':'rgba(255,42,31,.8)'}
     if contador:
         valor,palavra,unid=contador
-        # Um segundo de animação; chega ao valor na palavra do número.
+        # Um segundo de animaçêo; chega ao valor na palavra do número.
         z.update(contador={'de':0,'ate':valor,'ini':em(fid,palavra)-1,'dur':1,'cor':'#FACC15','unid':unid},l=' · '.join(linhas))
     else:z['itens']=[{'t':a+i*.25,'txt':txt} for i,txt in enumerate(linhas)]
     return z
 paineis=[
-painel('f1','INMET · ESTA NOITE · PREVISÃO',['aviso de tempestade até 23h59'],(300,'300','CIDADES / PR')),
+painel('f1','INMET · ESTA NOITE · PREVISêO',['aviso de tempestade até 23h59'],(300,'300','CIDADES / PR')),
 painel('f2','MALLET · PR · HOJE',['Vendaval e telhados danificados','Árvores e postes caídos']),
 painel('f3','SANTA CATARINA · HOJE',['Santo Amaro da Imperatriz','Lages · chuva e granizo']),
-painel('f4','JARAGUÁ DO SUL · SC · HOJE',['Estrutura de evento danificada','Feridos · atenção aos fios']),
+painel('f4','JARAGUÁ DO SUL · SC · HOJE',['Estrutura de evento danificada','Feridos · atençêo aos fios']),
 painel('f5','IMAGENS DE SÁBADO · 14/11',['Norte do RS e Paraná','Árvores caídas ontem']),
-painel('f6','PRÓXIMOS DIAS · PREVISÃO',['Calor + umidade','Pancadas à tarde e à noite']),
+painel('f6','PRÓXIMOS DIAS · PREVISêO',['Calor + umidade','Pancadas à tarde e à noite']),
 painel('f7','INMET · SC · ESTA NOITE',['153 cidades em aviso'],(60,'60','km/h · ATÉ')),
 painel('f8','INMET · SEGUNDA · VENTO COSTEIRO',['RS: 22 cidades','SC: 10 cidades']),
-painel('f9','RISCO DE TEMPESTADE · PREVISÃO',['Terça e quarta','Sexta: novo aumento do risco']),
+painel('f9','RISCO DE TEMPESTADE · PREVISêO',['Terça e quarta','Sexta: novo aumento do risco']),
 painel('f10','COMENTA AQUI',['DE ONDE VOCÊ É?','COMO ESTÁ AÍ?'])]
 # No quadro 0 a manchete completa está gravada dentro da imagem; o painel só entra depois.
 paineis[0]['ini']=CAPA
-# Não confundir aviso (cobertura prevista) com dano observado nem imagens de sábado com domingo.
-fontes=[{'ini':0,'fim':ini('f2'),'html':'<b>INMET · 15/11/2026</b> · aviso 56412 · previsão; imagem: estragos de hoje'},
+# Nêo confundir aviso (cobertura prevista) com dano observado nem imagens de sábado com domingo.
+fontes=[{'ini':0,'fim':ini('f2'),'html':'<b>INMET · 15/11/2026</b> · aviso 56412 · previsêo; imagem: estragos de hoje'},
 {'ini':ini('f2'),'fim':ini('f5'),'html':f'<b>{MET}</b> · registros de hoje'},
 {'ini':ini('f5'),'fim':ini('f6'),'html':f'<b>{MET}</b> · imagens de sábado, 14/11'},
-{'ini':ini('f6'),'fim':ini('f7'),'html':f'<b>{MET}</b> · previsão'},
-{'ini':ini('f7'),'fim':ini('f9'),'html':'<b>INMET · 15/11/2026</b> · avisos 56412 e 56420 · previsão'},
-{'ini':ini('f9'),'fim':ini('f10'),'html':f'<b>{MET}</b> · previsão'}]
-# Etiqueta do próprio projeto permanece em cada reaparição de cena histórica.
+{'ini':ini('f6'),'fim':ini('f7'),'html':f'<b>{MET}</b> · previsêo'},
+{'ini':ini('f7'),'fim':ini('f9'),'html':'<b>INMET · 15/11/2026</b> · avisos 56412 e 56420 · previsêo'},
+{'ini':ini('f9'),'fim':ini('f10'),'html':f'<b>{MET}</b> · previsêo'}]
+# Etiqueta do próprio projeto permanece em cada reapariçêo de cena histórica.
 for a,b in historicos:
     novo=[]
     for f in fontes:

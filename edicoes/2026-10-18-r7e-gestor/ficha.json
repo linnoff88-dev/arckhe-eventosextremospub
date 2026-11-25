@@ -1,6 +1,6 @@
 {
  "marca": "ARCKHÉ · O NOVO GESTOR",
- "selo": "GESTÃO ARCKHÉ",
+ "selo": "GESTêO ARCKHÉ",
  "telas": [
   {
    "src": "capa/abertura-desce.png",
@@ -40,13 +40,13 @@
     "f1",
     "chefiar"
    ],
-   "k": "FUNCIONÁRIO QUE NÃO É GENTE",
+   "k": "FUNCIONÁRIO QUE NêO É GENTE",
    "borda": "red",
    "itens": [
     [
      "f1",
      "funcionário",
-     "🤖 funcionário que não é gente"
+     "🤖 funcionário que nêo é gente"
     ],
     [
      "f1",
@@ -61,8 +61,8 @@
    "itens": [
     [
      "f2",
-     "transformação",
-     "🔄 a transformação"
+     "transformaçêo",
+     "🔄 a transformaçêo"
     ],
     [
      "f2",
@@ -142,7 +142,7 @@
   },
   {
    "de": "f6",
-   "k": "A CONSTITUIÇÃO DO AGENTE",
+   "k": "A CONSTITUIÇêO DO AGENTE",
    "borda": "vd",
    "itens": [
     [
@@ -177,9 +177,9 @@
    "ARCKHÉ AI"
   ],
   "a": "ARCKHÉ AI",
-  "b": "guia grátis + Constituição dos Agentes"
+  "b": "guia grátis + Constituiçêo dos Agentes"
  },
- "fonte": "<b>guia Diga o que importa</b> (grátis) · curso Constituição dos Agentes · ARCKHÉ AI · imagens: ilustração",
+ "fonte": "<b>guia Diga o que importa</b> (grátis) · curso Constituiçêo dos Agentes · ARCKHÉ AI · imagens: ilustraçêo",
  "cores": {
   "funcionario": "#FACC15",
   "gente": "#ff2a1f",

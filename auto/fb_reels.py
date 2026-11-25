@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Últimos reels da página do Facebook do canal de previsão (reserva quando o YouTube não tem vídeo; Nei, 16/10/2026).
-O yt-dlp não lista abas do Facebook: lê a página /reels/ com os cookies do Firefox e pega a data de cada reel com o yt-dlp.
+"""Últimos reels da página do Facebook do canal de previsêo (reserva quando o YouTube nêo tem vídeo; Nei, 16/10/2026).
+O yt-dlp nêo lista abas do Facebook: lê a página /reels/ com os cookies do Firefox e pega a data de cada reel com o yt-dlp.
 uso: fb_reels.py [N]  → linhas "fb:<id>|aaaammdd|título" (mais recente primeiro)"""
 import re, subprocess, sys, urllib.request
 from yt_dlp.cookies import extract_cookies_from_browser
@@ -14,7 +14,7 @@ op.addheaders = [("User-Agent", "Mozilla/5.0 (X11; Linux x86_64; rv:130.0) Gecko
 h = op.open(PAGINA, timeout=60).read().decode("utf8", "ignore")
 ids = list(dict.fromkeys(re.findall(r'(?:reel\\?/|"video_id":")(\d{12,})', h)))[:N]
 if not ids:
-    sys.exit("Facebook não retornou IDs de reels; consulta inconclusiva, conferir cookies/página")
+    sys.exit("Facebook nêo retornou IDs de reels; consulta inconclusiva, conferir cookies/página")
 validos = 0
 falhas = 0
 for i in ids:
@@ -29,6 +29,6 @@ for i in ids:
         falhas += 1
         print(f"reel {i}: consulta rc={r.returncode}: {r.stderr[-500:]}", file=sys.stderr)
 if not validos:
-    sys.exit("Facebook não retornou datas válidas de reels; consulta inconclusiva")
+    sys.exit("Facebook nêo retornou datas válidas de reels; consulta inconclusiva")
 if falhas:
     sys.exit("Facebook retornou lista parcial; há reels sem data confirmada")

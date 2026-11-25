@@ -1,6 +1,6 @@
 # Boletim de meteorologia · quarta-feira, 28/10/2026
 
-Fonte: fonte/transcript.txt (tempos aproximados pelo transcript.srt / telas). A transcrição não cita data; fala de "hoje", "quinta-feira", "sexta", "sábado", "domingo" e "até o dia 7" → é o boletim de hoje (quarta 28/10).
+Fonte: fonte/transcript.txt (tempos aproximados pelo transcript.srt / telas). A transcriçêo nêo cita data; fala de "hoje", "quinta-feira", "sexta", "sábado", "domingo" e "até o dia 7" → é o boletim de hoje (quarta 28/10).
 
 ## Sistema que manda no tempo
 - Frente fria passando na altura do litoral norte do Espírito Santo e sul da Bahia; muita nebulosidade no centro-sul (≈ 01:10, satélite).
@@ -21,9 +21,9 @@ Fonte: fonte/transcript.txt (tempos aproximados pelo transcript.srt / telas). A 
 - Nordeste quase todo seco; Norte com pancadas no AM, AC, RO, centro-sul do PA.
 
 ## Sábado e domingo
-- Sábado: aumenta a chuva no ES (Vitória, região serrana); oeste do Sul sem chuva (≈ 05:50).
+- Sábado: aumenta a chuva no ES (Vitória, regiêo serrana); oeste do Sul sem chuva (≈ 05:50).
 - Domingo: no Sul aumenta um pouco a chance de chuva; Nordeste mais seco; o Amapá é o estado que mais sofre com pouca chuva (≈ 06:20).
-- Feriado (Finados): tempo bom no Sul pela manhã, pancadas à tarde e noite.
+- Feriado (Finados): tempo bom no Sul pela manhê, pancadas à tarde e noite.
 
 ## Acumulados
 - Até domingo: boa chuva em MG, RJ, SP, GO, MT, MS, norte do PR, SC, norte do RS, litoral da BA (≈ 06:30).
@@ -33,5 +33,5 @@ Fonte: fonte/transcript.txt (tempos aproximados pelo transcript.srt / telas). A 
 
 ## Temperatura
 - Próximos 10 dias em torno ou abaixo do normal; até domingo todo o centro-sul abaixo da média (≈ 08:00).
-- Mínimas: amanhã e quinta 10 a 15 °C nas áreas frias do Sul, abaixo de 10 na Campanha e serra de SC. Sábado frio: pode chegar a 5, 4 °C no topo da serra; frio no amanhecer de sábado em MS, SP, sul de Minas. Segunda esquenta, cai de novo na quarta; geada possível no Sul na sexta da semana que vem (≈ 08:40).
-- Máximas: hoje altas no PA e Nordeste. Quinta: até 40 °C no norte do AM e no PA; 35 a 38 °C no PI, CE, PB, PE; maior parte do país 28 a 33 °C; centro-sul 24 a 28 °C, muitas áreas sem chegar a 25 °C. São Paulo 20–21 °C na quinta, Rio 26, BH 28, Vitória 27 (≈ 09:30).
+- Mínimas: amanhê e quinta 10 a 15 °C nas áreas frias do Sul, abaixo de 10 na Campanha e serra de SC. Sábado frio: pode chegar a 5, 4 °C no topo da serra; frio no amanhecer de sábado em MS, SP, sul de Minas. Segunda esquenta, cai de novo na quarta; geada possível no Sul na sexta da semana que vem (≈ 08:40).
+- Máximas: hoje altas no PA e Nordeste. Quinta: até 40 °C no norte do AM e no PA; 35 a 38 °C no PI, CE, PB, PE; maior parte do país 28 a 33 °C; centro-sul 24 a 28 °C, muitas áreas sem chegar a 25 °C. Sêo Paulo 20–21 °C na quinta, Rio 26, BH 28, Vitória 27 (≈ 09:30).

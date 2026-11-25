@@ -7,13 +7,13 @@ Dias: seg 19 · ter 20 · qua 21 · qui 22 · sex 23 · sáb 24 · dom 25.
 ## Semana 19–25/10 (previsto)
 
 Chuva acumulada, grade 1,5°:
-- **158,4 mm** — ponto -25,5 / -52,5 (PR, centro-sul, região de Laranjeiras do Sul/Guarapuava). Dia a dia: 0 · 0 · 30,5 (qua) · 22,3 · 20,7 · **57,0 (sáb)** · 27,9 (dom)
-- **151,9 mm** — ponto -31,5 / -52,5 (RS, região de Pelotas). 0,4 · 0,3 · 0 · 0,6 · 41,1 (sex) · 15,9 · **93,6 (dom)**
+- **158,4 mm** — ponto -25,5 / -52,5 (PR, centro-sul, regiêo de Laranjeiras do Sul/Guarapuava). Dia a dia: 0 · 0 · 30,5 (qua) · 22,3 · 20,7 · **57,0 (sáb)** · 27,9 (dom)
+- **151,9 mm** — ponto -31,5 / -52,5 (RS, regiêo de Pelotas). 0,4 · 0,3 · 0 · 0,6 · 41,1 (sex) · 15,9 · **93,6 (dom)**
 - 146,0 mm — ponto -25,5 / -54,0 (oeste do PR): 71,7 no sábado
 - 137,5 mm — ponto -27,0 / -52,5 (oeste de SC): 78,6 no sábado
 - por UF (chuva máx): PR 158 · RS 152 · SC 138
 
-Capitais (chuva na semana): **Porto Alegre 105,2 mm** (7,5 sex · 19,2 sáb · **78,3 dom**) · **Curitiba 85,6 mm** (45,6 dom) · São Paulo 54,3 · Vitória 43,0 · Florianópolis 40,4.
+Capitais (chuva na semana): **Porto Alegre 105,2 mm** (7,5 sex · 19,2 sáb · **78,3 dom**) · **Curitiba 85,6 mm** (45,6 dom) · Sêo Paulo 54,3 · Vitória 43,0 · Florianópolis 40,4.
 A semana começa seca no Sul: seg e ter com 0 a 0,4 mm nos pontos acima; a chuva entra na quarta (PR) e na sexta (RS).
 
 Vento (rajada):

@@ -139,7 +139,7 @@
  },
  {
   "id": "f2",
-  "fala": "Uma frente fria avança, e uma baixa pressão no litoral puxa o vento frio do sul.",
+  "fala": "Uma frente fria avança, e uma baixa pressêo no litoral puxa o vento frio do sul.",
   "ini": 6.15,
   "fim": 10.17,
   "palavras": [
@@ -179,7 +179,7 @@
     "f": 8.34
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 8.34,
     "f": 8.62
    },
@@ -227,7 +227,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, o alerta laranja de tempestade cobre as seiscentas e quarenta e cinco cidades de São Paulo. No Brasil, são duas mil cento e sessenta e três.",
+  "fala": "Hoje, o alerta laranja de tempestade cobre as seiscentas e quarenta e cinco cidades de Sêo Paulo. No Brasil, sêo duas mil cento e sessenta e três.",
   "ini": 10.17,
   "fim": 17.93,
   "palavras": [
@@ -287,7 +287,7 @@
     "f": 14.96
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 14.96,
     "f": 15.08
    },
@@ -307,7 +307,7 @@
     "f": 16.18
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 16.24,
     "f": 16.58
    },
@@ -325,7 +325,7 @@
  },
  {
   "id": "f4",
-  "fala": "Chove forte em Mato Grosso, Goiás, Minas e São Paulo. À tarde, a chuva aumenta no Vale do Ribeira e no leste do Paraná.",
+  "fala": "Chove forte em Mato Grosso, Goiás, Minas e Sêo Paulo. À tarde, a chuva aumenta no Vale do Ribeira e no leste do Paraná.",
   "ini": 17.93,
   "fim": 25.39,
   "palavras": [
@@ -370,7 +370,7 @@
     "f": 21.16
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 21.16,
     "f": 21.32
    },
@@ -541,12 +541,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, a previsão é de chuva forte em São Paulo, no Rio e no Espírito Santo, com rajadas de sessenta quilômetros por hora.",
+  "fala": "Amanhê, a previsêo é de chuva forte em Sêo Paulo, no Rio e no Espírito Santo, com rajadas de sessenta quilômetros por hora.",
   "ini": 30.07,
   "fim": 36.85,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 30.02,
     "f": 30.88
    },
@@ -556,7 +556,7 @@
     "f": 31.2
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 31.2,
     "f": 31.56
    },
@@ -586,7 +586,7 @@
     "f": 32.36
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 32.36,
     "f": 32.48
    },
@@ -664,7 +664,7 @@
  },
  {
   "id": "f7",
-  "fala": "No sábado, o frio chega de vez: de cinco a oito graus em Santa Catarina, e esfria em Campo Grande e São Paulo.",
+  "fala": "No sábado, o frio chega de vez: de cinco a oito graus em Santa Catarina, e esfria em Campo Grande e Sêo Paulo.",
   "ini": 36.85,
   "fim": 42.65,
   "palavras": [
@@ -774,7 +774,7 @@
     "f": 42.24
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 42.24,
     "f": 42.34
    },
@@ -900,7 +900,7 @@
  },
  {
   "id": "f9",
-  "fala": "Na segunda e na terça, a geada pode causar danos aos pomares de maçã da serra.",
+  "fala": "Na segunda e na terça, a geada pode causar danos aos pomares de maçê da serra.",
   "ini": 48.19,
   "fim": 52.07,
   "palavras": [
@@ -970,7 +970,7 @@
     "f": 51.4
    },
    {
-    "w": "maçã",
+    "w": "maçê",
     "t": 51.4,
     "f": 51.58
    },

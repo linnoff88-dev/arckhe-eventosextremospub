@@ -1,13 +1,13 @@
 [
  {
   "id": "f1",
-  "fala": "Amanhã, setecentas e noventa e quatro cidades de Minas Gerais em alerta de tempestade. É a previsão desta quinta, doze de novembro.",
-  "legenda": "Amanhã, 794 cidades de Minas Gerais em alerta de tempestade. É a previsão desta quinta, 12 de novembro."
+  "fala": "Amanhê, setecentas e noventa e quatro cidades de Minas Gerais em alerta de tempestade. É a previsêo desta quinta, doze de novembro.",
+  "legenda": "Amanhê, 794 cidades de Minas Gerais em alerta de tempestade. É a previsêo desta quinta, 12 de novembro."
  },
  {
   "id": "f2",
-  "fala": "Hoje não tem ciclone: uma baixa pressão fraca deixa o Sul quente e abafado, acima dos trinta graus.",
-  "legenda": "Hoje não tem ciclone: uma baixa pressão fraca deixa o Sul quente e abafado, acima dos 30 graus."
+  "fala": "Hoje nêo tem ciclone: uma baixa pressêo fraca deixa o Sul quente e abafado, acima dos trinta graus.",
+  "legenda": "Hoje nêo tem ciclone: uma baixa pressêo fraca deixa o Sul quente e abafado, acima dos 30 graus."
  },
  {
   "id": "f3",
@@ -16,18 +16,18 @@
  },
  {
   "id": "f4",
-  "fala": "No país, duas mil setecentas e quarenta e seis cidades em alerta de tempestade hoje, seiscentas e quarenta e cinco em São Paulo, com risco de granizo.",
-  "legenda": "No país, 2.746 cidades em alerta de tempestade hoje, 645 em São Paulo, com risco de granizo."
+  "fala": "No país, duas mil setecentas e quarenta e seis cidades em alerta de tempestade hoje, seiscentas e quarenta e cinco em Sêo Paulo, com risco de granizo.",
+  "legenda": "No país, 2.746 cidades em alerta de tempestade hoje, 645 em Sêo Paulo, com risco de granizo."
  },
  {
   "id": "f5",
-  "fala": "Em São Paulo e Minas, pancadas à tarde e à noite. Em Mato Grosso, Goiás e no sudeste da Bahia, já pela manhã.",
-  "legenda": "Em São Paulo e Minas, pancadas à tarde e à noite. Em Mato Grosso, Goiás e no sudeste da Bahia, já pela manhã."
+  "fala": "Em Sêo Paulo e Minas, pancadas à tarde e à noite. Em Mato Grosso, Goiás e no sudeste da Bahia, já pela manhê.",
+  "legenda": "Em Sêo Paulo e Minas, pancadas à tarde e à noite. Em Mato Grosso, Goiás e no sudeste da Bahia, já pela manhê."
  },
  {
   "id": "f6",
-  "fala": "Amanhã, o alerta atinge duas mil trezentas e quarenta e três cidades. Setecentas e noventa e quatro só em Minas.",
-  "legenda": "Amanhã, o alerta atinge 2.343 cidades. 794 só em Minas."
+  "fala": "Amanhê, o alerta atinge duas mil trezentas e quarenta e três cidades. Setecentas e noventa e quatro só em Minas.",
+  "legenda": "Amanhê, o alerta atinge 2.343 cidades. 794 só em Minas."
  },
  {
   "id": "f7",
@@ -36,13 +36,13 @@
  },
  {
   "id": "f8",
-  "fala": "No fim de semana, o sol predomina no Sul, em São Paulo e Mato Grosso do Sul, com calorão acima dos trinta graus.",
-  "legenda": "No fim de semana, o sol predomina no Sul, em São Paulo e Mato Grosso do Sul, com calorão acima dos 30 graus."
+  "fala": "No fim de semana, o sol predomina no Sul, em Sêo Paulo e Mato Grosso do Sul, com calorêo acima dos trinta graus.",
+  "legenda": "No fim de semana, o sol predomina no Sul, em Sêo Paulo e Mato Grosso do Sul, com calorêo acima dos 30 graus."
  },
  {
   "id": "f9",
-  "fala": "Atenção para domingo, dia quinze: é o dia de maior risco de temporal. À tarde e à noite, pancadas voltam ao Sul.",
-  "legenda": "Atenção para domingo, dia 15: é o dia de maior risco de temporal. À tarde e à noite, pancadas voltam ao Sul."
+  "fala": "Atençêo para domingo, dia quinze: é o dia de maior risco de temporal. À tarde e à noite, pancadas voltam ao Sul.",
+  "legenda": "Atençêo para domingo, dia 15: é o dia de maior risco de temporal. À tarde e à noite, pancadas voltam ao Sul."
  },
  {
   "id": "f10",

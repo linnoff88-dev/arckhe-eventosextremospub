@@ -242,7 +242,7 @@
  },
  {
   "id": "f3",
-  "fala": "Na Tailândia, boletim de segunda aponta cento e sessenta e duas mil e oitocentas pessoas ainda atingidas. As oitenta e oito vítimas são desde setembro.",
+  "fala": "Na Tailândia, boletim de segunda aponta cento e sessenta e duas mil e oitocentas pessoas ainda atingidas. As oitenta e oito vítimas sêo desde setembro.",
   "ini": 26.523,
   "fim": 37.501,
   "palavras": [
@@ -327,7 +327,7 @@
     "f": 35.583
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 35.583,
     "f": 35.803
    },
@@ -458,7 +458,7 @@
  },
  {
   "id": "f5",
-  "fala": "Na Madeira, Portugal, foram quinhentos e dois vírgula sete milímetros em um dia, na quarta. Superou os quatrocentos e noventa e sete vírgula cinco milímetros de dois mil e vinte e três, na mesma estação.",
+  "fala": "Na Madeira, Portugal, foram quinhentos e dois vírgula sete milímetros em um dia, na quarta. Superou os quatrocentos e noventa e sete vírgula cinco milímetros de dois mil e vinte e três, na mesma estaçêo.",
   "ini": 49.666,
   "fim": 62.563,
   "palavras": [
@@ -568,7 +568,7 @@
     "f": 61.486
    },
    {
-    "w": "estação.",
+    "w": "estaçêo.",
     "t": 61.486,
     "f": 61.986
    }
@@ -689,12 +689,12 @@
  },
  {
   "id": "f7",
-  "fala": "São balanços acumulados, não apenas desta semana.",
+  "fala": "Sêo balanços acumulados, nêo apenas desta semana.",
   "ini": 77.748,
   "fim": 81.545,
   "palavras": [
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 77.748,
     "f": 78.028
    },
@@ -709,7 +709,7 @@
     "f": 79.348
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 79.348,
     "f": 79.888
    },
@@ -732,7 +732,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? A meteorologia indiana prevê uma tempestade ciclônica no golfo de Bengala na segunda. É previsão.",
+  "fala": "E agora? A meteorologia indiana prevê uma tempestade ciclônica no golfo de Bengala na segunda. É previsêo.",
   "ini": 81.545,
   "fim": 89.659,
   "palavras": [
@@ -817,7 +817,7 @@
     "f": 87.625
    },
    {
-    "w": "previsão.",
+    "w": "previsêo.",
     "t": 87.625,
     "f": 88.125
    }
@@ -825,7 +825,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 89.659,
   "fim": 93.01,
   "palavras": [
@@ -840,7 +840,7 @@
     "f": 89.879
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 89.879,
     "f": 90.339
    },

@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Vinte e dois de outubro de dois mil e vinte e seis. Terremoto de magnitude sete no Tibete, o tufão Champi fecha Taiwan e a França soma quatro vítimas da tempestade Adam.",
+  "fala": "Vinte e dois de outubro de dois mil e vinte e seis. Terremoto de magnitude sete no Tibete, o tufêo Champi fecha Taiwan e a França soma quatro vítimas da tempestade Adam.",
   "ini": 0.0,
   "fim": 12.451,
   "palavras": [
@@ -66,7 +66,7 @@
     "f": 6.44
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 6.44,
     "f": 6.88
    },
@@ -126,7 +126,7 @@
     "f": 11.5
    },
    {
-    "w": "Adão.",
+    "w": "Adêo.",
     "t": 11.5,
     "f": 11.96
    }
@@ -262,7 +262,7 @@
  },
  {
   "id": "f3",
-  "fala": "No Pacífico, o tufão Champi perdeu força, mas ainda tem cento e setenta e três quilômetros por hora; Taiwan fecha escolas e escritórios nesta sexta.",
+  "fala": "No Pacífico, o tufêo Champi perdeu força, mas ainda tem cento e setenta e três quilômetros por hora; Taiwan fecha escolas e escritórios nesta sexta.",
   "ini": 24.971,
   "fim": 36.336,
   "palavras": [
@@ -282,7 +282,7 @@
     "f": 26.211
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 26.211,
     "f": 26.671
    },
@@ -862,7 +862,7 @@
  },
  {
   "id": "f8",
-  "fala": "Na França, a tempestade Austen traz alerta laranja de vento nesta sexta; e o Vance pode virar um grande furacão no fim de semana, perto do México.",
+  "fala": "Na França, a tempestade Austen traz alerta laranja de vento nesta sexta; e o Vance pode virar um grande furacêo no fim de semana, perto do México.",
   "ini": 76.476,
   "fim": 89.701,
   "palavras": [
@@ -962,7 +962,7 @@
     "f": 85.576
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 85.576,
     "f": 86.256
    },
@@ -1005,7 +1005,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 89.701,
   "fim": 93.563,
   "palavras": [
@@ -1020,7 +1020,7 @@
     "f": 90.041
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 90.041,
     "f": 90.581
    },

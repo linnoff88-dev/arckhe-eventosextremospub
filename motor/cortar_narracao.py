@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Versão mapa (sem avatar): corta trechos de narracao.wav e desloca tempos.json (tira as palavras cortadas), sem gerar voz nova.
+"""Versêo mapa (sem avatar): corta trechos de narracao.wav e desloca tempos.json (tira as palavras cortadas), sem gerar voz nova.
 Originais em narracao-original.wav e tempos-original.json (sempre corta a partir deles). Fade de 25 ms nas bordas.
-uso: motor/cortar_narracao.py <pasta-da-edicao> INI-FIM [INI-FIM ...]   (segundos da narração original)
+uso: motor/cortar_narracao.py <pasta-da-edicao> INI-FIM [INI-FIM ...]   (segundos da narraçêo original)
 Depois: gerar_cena.py e motor/montar.sh. (Nei, 15/10/2026: tirar a palavra morte cortando, sem refazer)"""
 import json, shutil, subprocess, sys
 from pathlib import Path
@@ -23,7 +23,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", E / "narracao-original.wav"
                 "-c:a", "pcm_s16le", E / "narracao.wav"], check=True)
 
 
-def novo(x):  # tempo original → tempo na narração cortada
+def novo(x):  # tempo original → tempo na narraçêo cortada
     return round(x - sum(min(b, x) - a for a, b in cortes if x > a), 3)
 
 
@@ -33,4 +33,4 @@ for t in T:
                      if not any(a <= (p["t"] + p["f"]) / 2 <= b for a, b in cortes)]
     t["ini"], t["fim"] = novo(t["ini"]), novo(t["fim"])
 (E / "tempos.json").write_text(json.dumps(T, ensure_ascii=False, indent=1))
-print(f"narração cortada: {dur:.2f} s → {novo(dur):.2f} s · {len(cortes)} corte(s)")
+print(f"narraçêo cortada: {dur:.2f} s → {novo(dur):.2f} s · {len(cortes)} corte(s)")

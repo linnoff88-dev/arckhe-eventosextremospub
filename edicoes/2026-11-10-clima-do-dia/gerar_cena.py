@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 10/11/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 10/11/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md: El Niño mais forte que o de 2015 e a chuva até o Natal),
 da anomalia da temperatura do mar (GHRSST MUR via NASA GIBS, 09/11), do timelapse do GOES-19 (NASA GIBS), dos avisos
 do INMET de hoje e da chuva prevista de 11 a 20/11 na grade do Brasil (Open-Meteo, om/prev15_grade.json, gravado por
@@ -10,7 +10,7 @@ Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "EL NIÑO / MAIS FORTE
 anomalia real do mar (pino Niño 3.4 +2,9 °C, Pacífico central 2015 × 2026), Brasil com mais chuva no centro-sul e menos no
 norte, INMET chuvas intensas hoje (685 cidades) com o IR do GOES-19, colunas 3D da chuva prevista até 20/11 no centro-sul
 (163 mm em MT), Sul acima da média até o Natal (câmera inclinada), Pará só 4 mm em 10 dias, veranico em MT/TO/Matopiba,
-geada isolada no Sul (0 a 4 °C) e lavoura com geada e solo encharcado (foto do Codex, ilustração).
+geada isolada no Sul (0 a 4 °C) e lavoura com geada e solo encharcado (foto do Codex, ilustraçêo).
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import difflib, json, re, sys, unicodedata
@@ -58,7 +58,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -100,7 +100,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) nas chuvas intensas de hoje (f4)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 130]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -144,7 +144,7 @@ assert VPA == 4, VPA   # a fala f7 diz "só 4 milímetros em 10 dias"
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa e lavoura com geada
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/lavoura.png", "ini": LAV - .1, "fim": ini("f11") + .2, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/lavoura.png", "ini": LAV - .1, "fim": ini("f11") + .2, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET (hoje 10/11)
 AV = json.loads((B / "inmet_avisos_ativos.json").read_text())
@@ -187,7 +187,7 @@ pinos = [
      "ini": em("f5", "163"), "fim": ini("f6"), "h": 240},
     {"nome": f"{VPA} mm até 20/11", "sub": "Pará · soma prevista · Open-Meteo", "lon": SECO_PA["p"][0], "lat": SECO_PA["p"][1],
      "ini": em("f7", "4"), "fim": ini("f8"), "h": 200},
-    {"nome": "Matopiba", "sub": "risco de veranico (previsão)", "lon": -46.0, "lat": -9.5, "ini": em("f8", "Matopiba"), "fim": ini("f9"), "h": 160},
+    {"nome": "Matopiba", "sub": "risco de veranico (previsêo)", "lon": -46.0, "lat": -9.5, "ini": em("f8", "Matopiba"), "fim": ini("f9"), "h": 160},
     {"nome": "Serra catarinense", "sub": "geada isolada ontem e hoje", "lon": -49.93, "lat": -28.29, "ini": em("f9", "geada"), "fim": ini("f10"), "h": 200},
 ]
 
@@ -223,7 +223,7 @@ paineis = [
     {"ini": ini("f5"), "fim": ini("f6"), "k": "CHUVA PREVISTA · 11 A 20/11",
      "contador": conta(VTOPO, "f5", "163", "#5ec8ff", "MM EM MATO GROSSO"),
      "l": "colunas: soma prevista · Open-Meteo", "borda": "rgba(60,150,255,.8)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "SUL · ATÉ 24/12 (PREVISÃO)",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "SUL · ATÉ 24/12 (PREVISêO)",
      "itens": [{"t": em("f6", "acima"), "txt": "🌧️ chuva acima da média"},
                {"t": em("f6", "Natal"), "txt": "🎄 até a véspera de Natal"},
                {"t": em("f6", "Paraná"), "txt": "📍 do RS ao PR"}],
@@ -236,15 +236,15 @@ paineis = [
      "itens": [{"t": em("f8", "Mato"), "txt": "🟠 Mato Grosso e Tocantins"},
                {"t": em("f8", "Matopiba"), "txt": "🟠 Matopiba"},
                {"t": em("f8", "corte"), "txt": "☀️ corte na chuva"}],
-     "l": "previsão", "borda": "rgba(255,140,26,.8)"},
+     "l": "previsêo", "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "SUL · FRIO FORA DE ÉPOCA",
      "itens": [{"t": em("f9", "geada"), "txt": "❄️ geada isolada ontem e hoje"},
                {"t": em("f9", "graus"), "txt": "🥶 de 0 a 4 °C"}],
      "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f10"), "fim": ini("f11"), "k": "LAVOURAS DE VERÃO",
+    {"ini": ini("f10"), "fim": ini("f11"), "k": "LAVOURAS DE VERêO",
      "itens": [{"t": em("f10", "sol"), "txt": "☁️ frio e falta de sol"},
                {"t": em("f10", "encharcado"), "txt": "💧 solo encharcado"},
-               {"t": em("f10", "soja"), "txt": "🌱 soja, milho e feijão"}],
+               {"t": em("f10", "soja"), "txt": "🌱 soja, milho e feijêo"}],
      "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
      "itens": [{"t": em("f11", "onde"), "txt": "📍 DE ONDE VOCÊ É?"}, {"t": em("f11", "tempo"), "txt": "🌦️ COMO ESTÁ AÍ?"}],
@@ -255,7 +255,7 @@ for a, b in zip(paineis, paineis[1:]):
 for a in paineis:
     if a.get("contador"):
         c = a["contador"]
-        if c["ini"] < a["ini"]:   # contador não pode começar antes do painel
+        if c["ini"] < a["ini"]:   # contador nêo pode começar antes do painel
             c["dur"] -= a["ini"] - c["ini"]; c["ini"] = a["ini"]
         assert c["dur"] > .2 and c["ini"] + c["dur"] <= a["fim"], ("contador fora do painel", a["k"])
 
@@ -266,8 +266,8 @@ fontes = [
     {"ini": CAPA, "fim": ini("f4"), "html": f"<b>{MET}</b> · anomalia da temperatura do mar em 09/11: GHRSST MUR via <b>NASA</b> GIBS"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>INMET</b>, aviso de chuvas intensas de 10/11 · satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE}"},
     {"ini": ini("f5"), "fim": ini("f8"), "html": f"<b>{MET}</b> · <b>Open-Meteo</b>, chuva prevista somada de 11 a 20/11"},
-    {"ini": ini("f8"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsão"},
-    {"ini": ini("f10"), "fim": ini("f11"), "html": f"<b>{MET}</b> · foto da lavoura: ilustração"},
+    {"ini": ini("f8"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsêo"},
+    {"ini": ini("f10"), "fim": ini("f11"), "html": f"<b>{MET}</b> · foto da lavoura: ilustraçêo"},
     {"ini": ini("f11"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
 
@@ -301,5 +301,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"anomalia do mar {ANOM_DIA} · INMET chuvas intensas {len(INT)} · colunas {len(col)} (topo {VTOPO} mm em {TOPO['uf']} {TOPO['p']}) · PA {VPA} mm")

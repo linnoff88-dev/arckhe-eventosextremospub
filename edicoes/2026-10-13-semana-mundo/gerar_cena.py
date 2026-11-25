@@ -46,7 +46,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -78,7 +78,7 @@ camera = [
 
 SAT = {"base": M + "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint": [200, 200, 200]}
 ANOM = {"src": M + "sat/web/anomalia.png", "bbox": [-180, -60, 180, 75], "alfa": .85}
-# imagens do dia de cada evento (VIIRS NOAA-20, cor real), as mesmas da edição de 12/10
+# imagens do dia de cada evento (VIIRS NOAA-20, cor real), as mesmas da ediçêo de 12/10
 I = lambda src, bbox, a, z: {"src": M + "sat/web/" + src, "bbox": bbox, "ini": a, "fim": z, "fade": .8}
 imagens = [I("tailandia.jpg", [94, 5, 109, 22], ini("f2") - .3, ini("f3") + .6),
            I("isaias.jpg", [-98, 20, -78, 36], ini("f3") - .3, ini("f4") + .6),
@@ -91,15 +91,15 @@ fogo = [{"p": p, "i": i} for i, p in enumerate(json.loads((AQUI / "../2026-10-12
 pontos = [{"id": "fogo", "ini": em("f7", "Amazônia"), "fim": ini("f8") + .3, "dados": fogo, "dur": 2.0, "raio": 2.2, "cor": [255, 90, 20]}]
 
 P = lambda nome, sub, lon, lat, a, b, h=130: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
-VISAO = [("1 · Tailândia", "+3 milhões atingidos", 100.5, 13.75), ("2 · Furacão Isaias", "4 mortos · 900 mil sem luz", -86.5, 30.4),
+VISAO = [("1 · Tailândia", "+3 milhões atingidos", 100.5, 13.75), ("2 · Furacêo Isaias", "4 mortos · 900 mil sem luz", -86.5, 30.4),
          ("3 · Panamá", "terremoto 7,7", -80.5, 7.4), ("4 · Senegal", "142 mm em 24 h", -17.3, 14.7),
-         ("5 · Furacão Simon", "categoria 4", -105.7, 20.4), ("6 · Amazônia", "~6 mil focos", -60.0, -5.0)]
+         ("5 · Furacêo Simon", "categoria 4", -105.7, 20.4), ("6 · Amazônia", "~6 mil focos", -60.0, -5.0)]
 pinos = [P(a, b, c, d, em("f1", "Tudo") + .25 * i, ini("f2"), 90 + 15 * (i % 3)) for i, (a, b, c, d) in enumerate(VISAO)] + [
     P("Bangkok · Tailândia", "44 a 60 mortos · +3 milhões atingidos", 100.5, 13.75, em("f2", "Tailândia"), ini("f3"), 150),
     P("Destin · Flórida · 09/10", "rajadas de 188 km/h · 4 mortos", -86.5, 30.4, em("f3", "Destin"), ini("f4"), 150),
     P("Herrera · Panamá · 09/10", "magnitude 7,7 · alerta de tsunami", -80.5, 7.4, em("f4", "Panamá"), ini("f5"), 150),
     P("Dacar · Senegal · 04–05/10", "142 mm em 24 h", -17.3, 14.7, em("f5", "Dacar"), ini("f6"), 150),
-    P("Furacão Simon · Jalisco", "categoria 4 · 220 km/h", -105.7, 20.4, em("f6", "Simon"), ini("f7"), 150),
+    P("Furacêo Simon · Jalisco", "categoria 4 · 220 km/h", -105.7, 20.4, em("f6", "Simon"), ini("f7"), 150),
     P("Manaus", "ar mais poluído entre as capitais", -60.02, -3.1, em("f7", "Manaus"), ini("f8"), 150),
 ]
 
@@ -107,7 +107,7 @@ hero = [
     {"ini": 0, "fim": em("f1", "Tudo") - .1,
      "html": f'<div style="font:400 96px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
              '<div class="dt" style="background:#ff2a1f;color:#fff">A SEMANA NO MUNDO</div>'
-             '<div class="t1">TERREMOTO 7,7</div><div class="t2">+ FURACÃO + ENCHENTE</div>'
+             '<div class="t1">TERREMOTO 7,7</div><div class="t2">+ FURACêO + ENCHENTE</div>'
              '<div class="t4">Panamá · Flórida · Tailândia · 06 a 13/10</div>'},
     {"ini": em("f1", "Tudo"), "fim": ini("f2") - .05,
      "html": '<div class="dt" style="background:#ff2a1f;color:#fff">06 A 13/10</div><div class="t1">O MAIS GRAVE</div><div class="t2">DA SEMANA</div>'},
@@ -120,7 +120,7 @@ paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "1º · TAILÂNDIA · DESDE 16/09",
      "contador": {"de": 0, "ate": 3.1, "dec": 1, "ini": ini("f2") + .8, "dur": 2.0, "cor": "#5ec8ff", "unid": "MILHÕES"},
      "l": "de pessoas atingidas · 44 mortos (governo) a 60 (AFP) · 21 províncias e Bangkok", "borda": "rgba(94,200,255,.7)"},
-    {"ini": ini("f3"), "fim": ini("f4"), "k": "2º · FURACÃO ISAIAS · 09/10",
+    {"ini": ini("f3"), "fim": ini("f4"), "k": "2º · FURACêO ISAIAS · 09/10",
      "itens": [it("f3", "Destin", "🌀 entrou na Flórida (Destin)"), it("f3", "188", "💨 rajadas de 188 km/h"),
                it("f3", "mortos", "⚠️ 4 mortos (FL e AL)"), it("f3", "900", "💡 ~900 mil clientes sem luz")], "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "3º · TERREMOTO NO PANAMÁ · 09/10",
@@ -129,7 +129,7 @@ paineis = [
     {"ini": ini("f5"), "fim": ini("f6"), "k": "4º · SENEGAL · 04–05/10",
      "contador": {"de": 0, "ate": 142, "dec": 0, "ini": em("f5", "142"), "dur": 1.4, "cor": "#5ec8ff", "unid": "MM EM 24 H"},
      "l": "em Rufisque, perto de Dacar · houve mortes · volta às aulas adiada", "borda": "rgba(94,200,255,.7)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "5º · FURACÃO SIMON · 10 A 12/10",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "5º · FURACêO SIMON · 10 A 12/10",
      "itens": [it("f6", "4", "🌀 categoria 4, 220 km/h"), it("f6", "Jalisco", "📍 colado à costa de Jalisco"),
                it("f6", "Vallarta", "✈️ aeroporto fechado, aulas suspensas"), it("f6", "menores", "✅ danos menores, sem mortes confirmadas")], "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "6º · AMAZÔNIA · 01 A 10/10",
@@ -140,7 +140,7 @@ paineis = [
                it("f8", "83%", "🌊 El Niño: 83% de chance de ser histórico")], "borda": "rgba(255,42,31,.7)"},
     {"ini": em("f9", "7%") - .1, "fim": ini("f10"), "k": "A FÍSICA É SIMPLES",
      "itens": [it("f9", "7%", "💧 +1 °C = ar segura ~7% mais água"), it("f9", "forte", "🌧️ chuva mais forte"),
-               it("f9", "furacão", "🌀 mar quente alimenta furacão"), it("f9", "alerta", "📣 alerta antes = proteção")], "borda": "rgba(94,200,255,.7)"},
+               it("f9", "furacêo", "🌀 mar quente alimenta furacêo"), it("f9", "alerta", "📣 alerta antes = proteçêo")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "O QUE VOCÊ FAZ",
      "itens": [it("f10", "CEP", "📱 CEP por mensagem → 40199"), it("f10", "painel", "📊 painel de chuva em tempo real"),
                it("f10", "ARCKHÉ AI", "🆓 projetos gratuitos no ARCKHÉ AI")], "borda": "rgba(255,210,63,.8)"},
@@ -149,19 +149,19 @@ paineis = [
 ]
 
 cta = {"ini": em("f11", "manda"), "fim": DUR, "a": "MANDA PRA QUEM ACHA QUE FOI UMA SEMANA NORMAL",
-       "b": "Terremoto, furacão, enchente e fogo: tudo com fonte."}
+       "b": "Terremoto, furacêo, enchente e fogo: tudo com fonte."}
 club = {"ini": em("f11", "manda") + .4, "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos e projetos gratuitos"}
 
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "Panamá: AP e Al Jazeera, 09–11/10 · Isaias: NBC, CBS e Weather.com, 10–12/10 · Tailândia: DDPM e AFP, 07–08/10 · mapa: <b>NASA</b> Blue Marble"},
-    {"ini": ini("f2"), "fim": ini("f3"), "html": "Departamento de Prevenção de Desastres da Tailândia (DDPM) via Malay Mail, 08/10 · AFP, 07/10/2026 · imagem: VIIRS NOAA-20"},
+    {"ini": ini("f2"), "fim": ini("f3"), "html": "Departamento de Prevençêo de Desastres da Tailândia (DDPM) via Malay Mail, 08/10 · AFP, 07/10/2026 · imagem: VIIRS NOAA-20"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Isaias: Weather.com (12/10), CBS e NBC News, 10–12/10/2026 · imagem: VIIRS NOAA-20, 10/10"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Terremoto: AP via Boston Globe (11/10) e Al Jazeera (09/10/2026) · USGS revisou para M7,6; AP e Reuters usam 7,7"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Senegal: Reuters e Africanews, 05 e 07/10/2026 · imagem: VIIRS NOAA-20"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": "Simon: AP via PBS (11/10) e CNN (12/10/2026) · pouso não confirmado · imagem: VIIRS NOAA-20, 11/10"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": "Simon: AP via PBS (11/10) e CNN (12/10/2026) · pouso nêo confirmado · imagem: VIIRS NOAA-20, 11/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Amazônia: <b>INPE</b>, satélite de referência, 01 a 10/10/2026 (contagem própria dos dados abertos) · Manaus: Agência Brasil, 08/10"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>Copernicus</b> C3S, boletim de 12/10/2026 · <b>NOAA</b>/CPC, 08/10/2026 · anomalia do mar: GHRSST MUR via <b>NASA</b> GIBS, 10/10"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": "Ar mais quente segura ~7% mais vapor por °C (relação de Clausius-Clapeyron, <b>IPCC</b> AR6)"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": "Ar mais quente segura ~7% mais vapor por °C (relaçêo de Clausius-Clapeyron, <b>IPCC</b> AR6)"},
     {"ini": ini("f10"), "fim": DUR, "html": "<b>Defesa Civil</b>: alertas por mensagem de texto, envie o CEP para 40199 · emergência 199 · Bombeiros 193"},
 ]
 
@@ -190,4 +190,4 @@ C = {"layout": "largo", "padding_dir": 640, "coluna": not AVATAR, "duracao": DUR
      "camera": camera, "sat": SAT, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos")

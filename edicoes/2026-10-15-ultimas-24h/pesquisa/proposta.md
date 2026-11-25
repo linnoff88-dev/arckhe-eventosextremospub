@@ -1,8 +1,8 @@
 # Proposta — "Brasil em 24 horas" (15/10/2026, quinta)
 
-Base: `noticias.md` e `dados.md`. Fato mais grave: temporal na capital paulista em 14/10 com uma morte (deslizamento na Brasilândia, Agência SP). Resto em medição (CEMADEN, METAR/NOAA, INPE), avisos do INMET e previsão Open-Meteo.
+Base: `noticias.md` e `dados.md`. Fato mais grave: temporal na capital paulista em 14/10 com uma morte (deslizamento na Brasilândia, Agência SP). Resto em mediçêo (CEMADEN, METAR/NOAA, INPE), avisos do INMET e previsêo Open-Meteo.
 
-Gancho: "Uma morte no temporal de São Paulo, rajada de 88 km/h em Congonhas e 104 milímetros em Goiás."
+Gancho: "Uma morte no temporal de Sêo Paulo, rajada de 88 km/h em Congonhas e 104 milímetros em Goiás."
 
 | cena | fato | número | fonte | tipo |
 |---|---|---|---|---|
@@ -12,11 +12,11 @@ Gancho: "Uma morte no temporal de São Paulo, rajada de 88 km/h em Congonhas e 1
 | f4 GO/MG | chuva e vento | Novo Gama 104 mm; Uberlândia 70 km/h | CEMADEN; METAR SBUL | medido |
 | f5 Norte | fogo | 2.177 focos no Brasil, 1.125 no Pará | INPE (AQUA), 14/10 | medido |
 | f6 calor | calor e ar seco | Teresina e Barra do Garças 39 °C; Juazeiro do Norte 16% | METAR | medido |
-| f7 hoje | tempestade laranja + Grande SP | 2.163 cidades, vento até 100 km/h e granizo; até 80 mm na Grande SP | INMET 56071; Defesa Civil SP | aviso/previsão |
-| f8 7 dias | previsão | hoje o mais chuvoso (134 mm somados); Sudeste acumula mais (199); Teresina > 39 °C | Open-Meteo | previsão |
-| f9 volumes | somados | SP 2.111 mm em 370 pluviômetros; Brasil mais de 7.800; 7 dias: 614 mm nas capitais | CEMADEN, Open-Meteo | medido + previsão |
-| f10 | "De que região e de que cidade você é?" | — | — | — |
+| f7 hoje | tempestade laranja + Grande SP | 2.163 cidades, vento até 100 km/h e granizo; até 80 mm na Grande SP | INMET 56071; Defesa Civil SP | aviso/previsêo |
+| f8 7 dias | previsêo | hoje o mais chuvoso (134 mm somados); Sudeste acumula mais (199); Teresina > 39 °C | Open-Meteo | previsêo |
+| f9 volumes | somados | SP 2.111 mm em 370 pluviômetros; Brasil mais de 7.800; 7 dias: 614 mm nas capitais | CEMADEN, Open-Meteo | medido + previsêo |
+| f10 | "De que regiêo e de que cidade você é?" | — | — | — |
 | f11 | ARCKHÉ AI | — | — | — |
 
-Ordem: impacto (SP) → Centro-Oeste/MG → fogo no Norte → calor → alertas de hoje → previsão → volumes.
-Ressalvas: Visconde do Rio Branco (127,6 mm) descartado (sensor isolado, terceiro dia); rajadas sem arredondar para cima (88,9 → 88; 70,4 → 70); focos contados pelo AQUA (pontos = VIIRS); a soma dos pluviômetros não é chuva média; o amarelo de tempestade (3.600) e o laranja (2.163) não se somam; ar seco de hoje é amarelo (501), não laranja. Nada de termo de alívio ao falar da morte.
+Ordem: impacto (SP) → Centro-Oeste/MG → fogo no Norte → calor → alertas de hoje → previsêo → volumes.
+Ressalvas: Visconde do Rio Branco (127,6 mm) descartado (sensor isolado, terceiro dia); rajadas sem arredondar para cima (88,9 → 88; 70,4 → 70); focos contados pelo AQUA (pontos = VIIRS); a soma dos pluviômetros nêo é chuva média; o amarelo de tempestade (3.600) e o laranja (2.163) nêo se somam; ar seco de hoje é amarelo (501), nêo laranja. Nada de termo de alívio ao falar da morte.

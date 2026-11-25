@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Clima do DIA: espera o boletim de meteorologia do dia sair no canal-fonte, baixa e transcreve (inemavox) em <ED>/fonte/.
 # O canal é só a fonte da verdade: nunca é citado no vídeo (Nei, 13/10/2026).
-# uso: auto/boletim.sh <pasta da edição> <AAAA-MM-DD>   → 0 = fonte/transcript.txt pronto; 3 = não saiu boletim até o limite
-# LIMITE=HH:MM (padrão 17:00) = até quando procurar, de 10 em 10 min.
+# uso: auto/boletim.sh <pasta da ediçêo> <AAAA-MM-DD>   → 0 = fonte/transcript.txt pronto; 3 = nêo saiu boletim até o limite
+# LIMITE=HH:MM (padrêo 17:00) = até quando procurar, de 10 em 10 min.
 set -uo pipefail
 AUTO="$(cd "$(dirname "$0")" && pwd)"
 ED="$1"; DIA="$2"; F="$ED/fonte"; mkdir -p "$F"
@@ -21,7 +21,7 @@ while :; do
     [ "$RC_YT" = 0 ] || { echo "consulta do boletim inconclusiva; ver fonte/diagnostico/youtube-erros.log"; exit 4; }
     echo "nenhum boletim de $D1 até ${LIMITE:-17:00} (canal consultado com sucesso)"; exit 3;
   }
-  echo "$(date +%T) boletim de $D1 ainda não saiu"; sleep 600
+  echo "$(date +%T) boletim de $D1 ainda nêo saiu"; sleep 600
 done
 echo "boletim: $ID"; echo "$ID" > "$F/video_id.txt"
 trap '[ -s "$F/transcript.txt" ] && bash "$AUTO/telas_fonte.sh" "$F" > "$F/telas.log" 2>&1' EXIT  # telas da fonte para o roteirista (Nei, 16/10/2026)
@@ -41,8 +41,8 @@ echo "Groq: $(tail -1 "$F/groq.log")"
 for k in 1 2 3; do  # GPU disputada por outras narrações: tenta de novo
   # Whisper local na vaga gpu da máquina (motor/vaga.sh → wifi/scripts/fila-vaga, 09/11/2026); 75 = máquina ocupada → sai 75
   GPU_ESPERA_MIN="${GPU_ESPERA_MIN:-60}" bash "$AUTO/../motor/vaga.sh" gpu eventosextremospub-whisper timeout 5400 python3 transcrever_v1.py --in "$F/video.mp4" --outdir "$F" --whisper-model large-v3 --src pt > "$F/transcrever.log" 2>&1; rc=$?
-  [ "$rc" = 75 ] && { echo "máquina ocupada: a vaga gpu não abriu a tempo para o Whisper"; exit 75; }
+  [ "$rc" = 75 ] && { echo "máquina ocupada: a vaga gpu nêo abriu a tempo para o Whisper"; exit 75; }
   [ "$rc" = 0 ] && [ -s "$F/transcript.txt" ] && break; sleep 120
 done
-[ -s "$F/transcript.txt" ] || { echo "transcrição falhou: $(tail -1 "$F/transcrever.log")"; exit 1; }
+[ -s "$F/transcript.txt" ] || { echo "transcriçêo falhou: $(tail -1 "$F/transcrever.log")"; exit 1; }
 echo "transcrito: $(wc -w < "$F/transcript.txt") palavras"

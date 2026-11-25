@@ -104,12 +104,12 @@
  },
  {
   "id": "f2",
-  "fala": "Riachão do Jacuípe, na Bahia, acumulou cento e dezesseis vírgula oito milímetros em vinte e quatro horas.",
+  "fala": "Riachêo do Jacuípe, na Bahia, acumulou cento e dezesseis vírgula oito milímetros em vinte e quatro horas.",
   "ini": 5.47,
   "fim": 11.15,
   "palavras": [
    {
-    "w": "Riachão",
+    "w": "Riachêo",
     "t": 5.64,
     "f": 6.24
    },
@@ -562,7 +562,7 @@
  },
  {
   "id": "f8",
-  "fala": "E hoje? Mil quatrocentas e cinquenta e três cidades em laranja para tempestade. Amanhã, três mil oitocentas e trinta em amarelo.",
+  "fala": "E hoje? Mil quatrocentas e cinquenta e três cidades em laranja para tempestade. Amanhê, três mil oitocentas e trinta em amarelo.",
   "ini": 39.81,
   "fim": 47.55,
   "palavras": [
@@ -612,7 +612,7 @@
     "f": 44.52
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 44.8,
     "f": 45.32
    },
@@ -861,7 +861,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 66.95,
   "fim": 69.51,
   "palavras": [
@@ -876,7 +876,7 @@
     "f": 67.6
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 67.6,
     "f": 67.94
    },

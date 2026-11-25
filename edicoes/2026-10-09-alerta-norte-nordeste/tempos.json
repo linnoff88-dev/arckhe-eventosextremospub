@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Alerta no Norte e no Nordeste. Hoje, sexta, mil duzentas e dez cidades estão em alerta de ar seco do Inmet.",
+  "fala": "Alerta no Norte e no Nordeste. Hoje, sexta, mil duzentas e dez cidades estêo em alerta de ar seco do Inmet.",
   "ini": 0.0,
   "fim": 8.186,
   "palavras": [
@@ -61,7 +61,7 @@
     "f": 5.6
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 5.6,
     "f": 5.9
    },
@@ -217,7 +217,7 @@
  },
  {
   "id": "f3",
-  "fala": "E o calor não dá trégua. No Piauí e no oeste da Bahia, a previsão passa dos quarenta graus, e são sete dias seguidos sem chuva.",
+  "fala": "E o calor nêo dá trégua. No Piauí e no oeste da Bahia, a previsêo passa dos quarenta graus, e sêo sete dias seguidos sem chuva.",
   "ini": 18.639,
   "fim": 27.481,
   "palavras": [
@@ -237,7 +237,7 @@
     "f": 19.139
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 19.139,
     "f": 19.559
    },
@@ -292,7 +292,7 @@
     "f": 22.699
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 22.699,
     "f": 23.199
    },
@@ -322,7 +322,7 @@
     "f": 25.019
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 25.019,
     "f": 25.199
    },
@@ -508,7 +508,7 @@
  },
  {
   "id": "f5",
-  "fala": "E os rios estão secando. O Rio Negro baixou cinco metros e vinte e um só em setembro, e pode chegar perto do recorde de dois mil e vinte e quatro.",
+  "fala": "E os rios estêo secando. O Rio Negro baixou cinco metros e vinte e um só em setembro, e pode chegar perto do recorde de dois mil e vinte e quatro.",
   "ini": 40.707,
   "fim": 49.67,
   "palavras": [
@@ -528,7 +528,7 @@
     "f": 41.307
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 41.307,
     "f": 41.567
    },
@@ -749,7 +749,7 @@
  },
  {
   "id": "f7",
-  "fala": "E o pior pode não ter passado. O El Niño está muito forte, e o pico do calor e da seca deve vir até dezembro. A chuva pode atrasar.",
+  "fala": "E o pior pode nêo ter passado. O El Niño está muito forte, e o pico do calor e da seca deve vir até dezembro. A chuva pode atrasar.",
   "ini": 57.608,
   "fim": 67.141,
   "palavras": [
@@ -774,7 +774,7 @@
     "f": 58.328
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 58.328,
     "f": 58.568
    },
@@ -902,7 +902,7 @@
  },
  {
   "id": "f8",
-  "fala": "E aí, isso tá acontecendo na tua cidade? Calor, ar seco, fumaça? Comenta aqui de que cidade e de que região tu é.",
+  "fala": "E aí, isso tá acontecendo na tua cidade? Calor, ar seco, fumaça? Comenta aqui de que cidade e de que regiêo tu é.",
   "ini": 67.141,
   "fim": 75.147,
   "palavras": [
@@ -1007,7 +1007,7 @@
     "f": 73.921
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 73.921,
     "f": 74.241
    },
@@ -1025,7 +1025,7 @@
  },
  {
   "id": "f9",
-  "fala": "Bebe água, evita o sol do meio-dia e não queima nada. E prepara também o teu trabalho: no ARCKHÉ ponto club tem curso gratuito. Manda pra quem mora no Norte e no Nordeste.",
+  "fala": "Bebe água, evita o sol do meio-dia e nêo queima nada. E prepara também o teu trabalho: no ARCKHÉ ponto club tem curso gratuito. Manda pra quem mora no Norte e no Nordeste.",
   "ini": 75.147,
   "fim": 87.6,
   "palavras": [
@@ -1075,7 +1075,7 @@
     "f": 77.787
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 77.787,
     "f": 78.007
    },

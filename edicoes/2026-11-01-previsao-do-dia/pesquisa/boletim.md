@@ -1,17 +1,17 @@
-# Previsão do dia · domingo, 01/11/2026 (fonte: vídeo de 01/11/2026, manhã)
+# Previsêo do dia · domingo, 01/11/2026 (fonte: vídeo de 01/11/2026, manhê)
 
 ## Sistema
 - 00:00 Calor + alta umidade → mormaço e temporais a partir da tarde/noite de hoje.
 - 00:14 Potencial de tempo severo aumenta gradativamente nos próximos dias.
 - 00:45 Oeste do Sul é a área que mais sofre com os efeitos do El Niño.
-- 00:51 Sistema da quarta: baixa pressão que dá origem a uma frente fria → área extensa.
+- 00:51 Sistema da quarta: baixa pressêo que dá origem a uma frente fria → área extensa.
 
 ## Hoje, domingo 01/11
 - 01:08 Dia bem aquecido, nuvens aumentando.
 - 01:17 Tarde/noite: instabilidades no sul do MS, SP (centro-leste); já atuam em SP, MG, RJ.
 - 01:42 Tarde/noite reagrupam e se fortalecem entre PR, sul do MS e SC.
 - 01:54 RS com tempo mais seco (pancada bem isolada).
-- 01:58 Pancadas irregulares: "pancadão" com trovoada e granizo isolado numa cidade, nada na vizinha.
+- 01:58 Pancadas irregulares: "pancadêo" com trovoada e granizo isolado numa cidade, nada na vizinha.
 - 03:23 Máxima perto ou acima de 30 °C na maior parte do Sul, Sudeste e Centro-Oeste; calor mais forte no oeste de SP e no MS, 40 °C.
 
 ## Segunda (Finados, 02/11) e terça (03/11)
@@ -23,7 +23,7 @@
 ## Quarta (04/11) — maior potencial
 - 00:22 Simulações projetam vendavais, granizo, chuva forte.
 - 03:11 Quarta = potencial mais elevado de temporais.
-- 04:08 Temporais avançam sobre o RS em direção a SC: oeste, meio-oeste e algumas áreas do centro-leste de SC; tempo severo possível.
+- 04:08 Temporais avançam sobre o RS em direçêo a SC: oeste, meio-oeste e algumas áreas do centro-leste de SC; tempo severo possível.
 
 ## Tendência
 - 04:26 Dias 6 e 7/11: outra frente fria.

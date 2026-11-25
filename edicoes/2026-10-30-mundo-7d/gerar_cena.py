@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -111,15 +111,15 @@ PHUKET = (98.30, 7.82)     # Karon, Phuket
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
     P("Enxurradas · Síria", "7 vítimas · 5 crianças", *RAQQA, em("f1", "Síria"), ini("f2"), 200),
-    P("Vulcão Mayon · Filipinas", "erupção · alerta nível 3", *MAYON, em("f1", "Mayon"), ini("f2"), 120),
+    P("Vulcêo Mayon · Filipinas", "erupçêo · alerta nível 3", *MAYON, em("f1", "Mayon"), ini("f2"), 120),
     P("Raqqa", "375 famílias saíram de acampamentos", *RAQQA, em("f2", "Raqqa"), ini("f3"), 230),
     P("Hasakah", "chuva forte desde quarta", *HASAKAH, em("f2", "Hasakah"), ini("f3"), 330),
     P("Aleppo", "acampamentos alagados", *ALEPPO, em("f2", "Alepo"), ini("f3"), 120),
     P("Deir ez-Zor", "estradas e telefonia cortadas", *DEIR, em("f2", "leste"), ini("f3"), 110),
-    P("Vulcão Mayon · Albay", "cinzas a 3 km · sexta 11h53", *MAYON, em("f3", "Mayon"), ini("f4"), 180),
+    P("Vulcêo Mayon · Albay", "cinzas a 3 km · sexta 11h53", *MAYON, em("f3", "Mayon"), ini("f4"), 180),
     P("Zona de perigo · 6 km", "retirada dos moradores · Phivolcs", MAYON[0] + .06, MAYON[1] - .05, em("f3", "cratera"), ini("f4"), 330),
-    P("Olho do In-fa", "supertufão · VIIRS 29/10", *OLHO_IF, em("f4", "In-fa"), ini("f5"), 150),
-    P("Agrihan · Marianas do Norte", "aviso de tufão · já cancelado", *AGRIHAN, em("f4", "Marianas"), ini("f5"), 240),
+    P("Olho do In-fa", "supertufêo · VIIRS 29/10", *OLHO_IF, em("f4", "In-fa"), ini("f5"), 150),
+    P("Agrihan · Marianas do Norte", "aviso de tufêo · já cancelado", *AGRIHAN, em("f4", "Marianas"), ini("f5"), 240),
     P("Andhra Pradesh · Índia", "pelo menos 3 vítimas · quarta", *KAKINADA, em("f5", "Arnab"), ini("f6"), 150),
     P("Kandhamal · Odisha", "deslizamento · 3 vítimas · sexta", *KANDHAMAL, em("f5", "Odisha"), ini("f6"), 260),
     P("Kepez · Antália", "tornado numa obra · 4 vítimas", *KEPEZ, em("f6", "Antália"), ini("f7"), 190),
@@ -127,16 +127,16 @@ pinos = [
     P("Dumfries and Galloway · Escócia", "1 vítima · árvore caiu · domingo", *LOGAN, em("f7", "2"), ini("f8"), 110),
     P("Bangkok · Tailândia", "20 províncias e Bangkok atingidas", 100.5, 13.75, em("f8", "Tailândia"), ini("f9"), 200),
     P("Karon · Phuket", "aviso de retirada · deslizamento", *PHUKET, em("f8", "Phuket"), ini("f9"), 120),
-    P("Supertufão In-fa", "225 km/h · laço a oeste das Marianas", *CENTRO_IF, em("f9", "In-fa"), em("f9", "Grécia") - .3, 200),
-    P("Grécia central", "alerta de chuva forte · previsão", 22.4, 39.0, em("f9", "Grécia"), ini("f10"), 160),
-    P("Oeste da Turquia", "alerta de enchente · previsão", 28.8, 37.4, em("f9", "Turquia"), ini("f10"), 120),
+    P("Supertufêo In-fa", "225 km/h · laço a oeste das Marianas", *CENTRO_IF, em("f9", "In-fa"), em("f9", "Grécia") - .3, 200),
+    P("Grécia central", "alerta de chuva forte · previsêo", 22.4, 39.0, em("f9", "Grécia"), ini("f10"), 160),
+    P("Oeste da Turquia", "alerta de enchente · previsêo", 28.8, 37.4, em("f9", "Turquia"), ini("f10"), 120),
 ]
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
                  '<div class="t1">SÍRIA</div><div class="t2" style="font-size:100px">7 VÍTIMAS</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">🌊 Enxurradas: 5 crianças entre as vítimas · 🌋 Filipinas: vulcão Mayon em erupção</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">🌊 Enxurradas: 5 crianças entre as vítimas · 🌋 Filipinas: vulcêo Mayon em erupçêo</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 cont = lambda fid, pal, ate, dec, cor, unid, k=1: {"de": 0, "ate": ate, "dec": dec, "ini": em(fid, pal, k) - 1.0, "dur": 1.0, "cor": cor, "unid": unid}
@@ -144,15 +144,15 @@ paineis = [
     {"ini": em("f2", "60") - 1.0, "fim": ini("f3"), "k": "ENXURRADAS · SÍRIA · DESDE QUARTA",
      "contador": cont("f2", "60", 60, 0, "#3c96ff", "PESSOAS RESGATADAS DA ÁGUA"),
      "l": "7 vítimas, 5 delas crianças · 7 feridos · 4 desaparecidos · 375 famílias saíram de acampamentos em Raqqa", "borda": "rgba(60,150,255,.8)"},
-    {"ini": em("f3", "3") - 1.0, "fim": em("f3", "alerta") - .2, "k": "VULCÃO MAYON · FILIPINAS · SEXTA (30/10)",
+    {"ini": em("f3", "3") - 1.0, "fim": em("f3", "alerta") - .2, "k": "VULCêO MAYON · FILIPINAS · SEXTA (30/10)",
      "contador": cont("f3", "3", 3, 0, "#ff5a14", "KM DE ALTURA · COLUNA DE CINZAS"),
-     "l": "Erupção das 11h53 às 11h59, hora local · quase 6 minutos (Phivolcs)", "borda": "rgba(255,90,20,.8)"},
-    {"ini": em("f3", "alerta") - .2, "fim": ini("f4"), "k": "VULCÃO MAYON · ALERTA SUBIU DO NÍVEL 2",
+     "l": "Erupçêo das 11h53 às 11h59, hora local · quase 6 minutos (Phivolcs)", "borda": "rgba(255,90,20,.8)"},
+    {"ini": em("f3", "alerta") - .2, "fim": ini("f4"), "k": "VULCêO MAYON · ALERTA SUBIU DO NÍVEL 2",
      "contador": cont("f3", "3", 3, 0, "#ff2a1f", "NÍVEL DE ALERTA (ESCALA DE 0 A 5)", 2),
      "l": "Retirada de quem vive até 6 km da cratera · lava pode descer nos próximos dias", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f4", "240") - 1.0, "fim": ini("f5"), "k": "SUPERTUFÃO IN-FA · MARIANAS DO NORTE",
+    {"ini": em("f4", "240") - 1.0, "fim": ini("f5"), "k": "SUPERTUFêO IN-FA · MARIANAS DO NORTE",
      "contador": cont("f4", "240", 241, 0, "#ff8c1a", "KM/H DE VENTO SUSTENTADO · CATEGORIA 4"),
-     "l": "Aviso de tufão em Alamagan, Pagan e Agrihan · avisos já cancelados (NOAA)", "borda": "rgba(255,140,26,.8)"},
+     "l": "Aviso de tufêo em Alamagan, Pagan e Agrihan · avisos já cancelados (NOAA)", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f5", "3") - 1.0, "fim": em("f5", "180") - 1.0, "k": "CICLONE ARNAB · ANDHRA PRADESH, ÍNDIA · QUARTA",
      "contador": cont("f5", "3", 3, 0, "#ff2a1f", "VÍTIMAS, PELO MENOS"),
      "l": "Rajadas acima de 140 km/h · chuva acima de 200 mm (Al Jazeera, AP, MetDesk)", "borda": "rgba(255,42,31,.8)"},
@@ -164,35 +164,35 @@ paineis = [
      "l": "Entre elas um bebê de 9 meses · 2 resgatados · chuva do Arnab (governo de Odisha)", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f6", "4") - 1.0, "fim": ini("f7"), "k": "TORNADO · ANTÁLIA, TURQUIA · INÍCIO DA SEMANA",
      "contador": cont("f6", "4", 4, 0, "#ff2a1f", "VÍTIMAS NUMA OBRA"),
-     "l": "Kepez · 1 ferido · trabalhadores de uma construção", "borda": "rgba(255,42,31,.8)"},
+     "l": "Kepez · 1 ferido · trabalhadores de uma construçêo", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f7", "2") - 1.0, "fim": ini("f8"), "k": "TEMPESTADE BOELO · REINO UNIDO · DOMINGO (25/10)",
      "contador": cont("f7", "2", 2, 0, "#ff2a1f", "VÍTIMAS · QUEDA DE ÁRVORES"),
      "l": "Com a Austen, mais de 800 mil tiveram corte de luz (ENA via BBC)", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f8", "978") - 1.0, "fim": ini("f9"), "k": "TAILÂNDIA · ENCHENTE DESDE SETEMBRO",
      "contador": cont("f8", "978", 978, 0, "#5ec8ff", "MIL PESSOAS ATINGIDAS"),
      "l": "978.112 pessoas · 20 províncias e Bangkok (DDPM, 27/10) · Phuket: retirada urgente em Karon (29/10)", "borda": "rgba(94,200,255,.7)"},
-    {"ini": em("f9", "225") - 1.0, "fim": em("f9", "Grécia") - .3, "k": "E AGORA? · SUPERTUFÃO IN-FA · PREVISÃO",
+    {"ini": em("f9", "225") - 1.0, "fim": em("f9", "Grécia") - .3, "k": "E AGORA? · SUPERTUFêO IN-FA · PREVISêO",
      "contador": cont("f9", "225", 225, 0, "#ff8c1a", "KM/H DE VENTO SUSTENTADO"),
      "l": "Laço lento a oeste das Marianas, depois enfraquece aos poucos (NOAA)", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f9", "Grécia") - .3, "fim": ini("f10"), "k": "E AGORA? · GRÉCIA E TURQUIA · PRÓXIMOS DIAS",
      "itens": [it("f9", "Grécia", "🌧️ Grécia central: alerta de chuva forte"),
                it("f9", "Turquia", "🌊 oeste da Turquia: alerta de enchente")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f10", "região", "🗺️ Sua região?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f10", "regiêo", "🗺️ Sua regiêo?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Síria: ministro de Emergência via <b>Reuters</b>, 30/10 · Mayon: Phivolcs · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
-    {"ini": ini("f2"), "fim": ini("f3"), "html": "Ministério de Emergência e Gestão de Desastres da Síria via <b>Reuters</b>, 30/10/2026 · SANA"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Síria: ministro de Emergência via <b>Reuters</b>, 30/10 · Mayon: Phivolcs · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": ini("f2"), "fim": ini("f3"), "html": "Ministério de Emergência e Gestêo de Desastres da Síria via <b>Reuters</b>, 30/10/2026 · SANA"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Phivolcs, boletim de 30/10/2026, via Philstar e Rappler"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>NOAA</b>/NWS Tiyan, Guam, avisos 25A e 29 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 29/10"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Al Jazeera e AP, 28 e 29/10 · governo de Odisha via Indian Express, 30/10 · imagem: <b>NASA</b> GIBS, 28/10"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "Autoridades turcas via Al Jazeera, 27/10/2026 · MetDesk via The Guardian, 30/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "BBC, 27/10/2026 · ENA · imagem: <b>NASA</b> GIBS, VIIRS SNPP, 25/10"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "DDPM via Nation Thailand, 27 e 29/10/2026 · imagem: VIIRS NOAA-20"},
-    {"ini": ini("f9"), "fim": DUR, "html": "<b>NOAA</b>/NWS Guam, aviso 29 · MetDesk via The Guardian, 30/10 · previsão, pode mudar"},
+    {"ini": ini("f9"), "fim": DUR, "html": "<b>NOAA</b>/NWS Guam, aviso 29 · MetDesk via The Guardian, 30/10 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -220,4 +220,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

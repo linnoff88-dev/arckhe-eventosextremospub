@@ -1,13 +1,13 @@
 [
  {
   "id": "f1",
-  "fala": "Sábado, vinte e quatro de outubro. Alerta vermelho de tempestade hoje em trezentas e vinte e cinco cidades do Sul, e Barracão, no Paraná, com mais de cem milímetros.",
-  "legenda": "Sábado, 24 de outubro. Alerta vermelho de tempestade hoje em 325 cidades do Sul, e Barracão, no Paraná, com mais de 100 milímetros."
+  "fala": "Sábado, vinte e quatro de outubro. Alerta vermelho de tempestade hoje em trezentas e vinte e cinco cidades do Sul, e Barracêo, no Paraná, com mais de cem milímetros.",
+  "legenda": "Sábado, 24 de outubro. Alerta vermelho de tempestade hoje em 325 cidades do Sul, e Barracêo, no Paraná, com mais de 100 milímetros."
  },
  {
   "id": "f2",
-  "fala": "No sudoeste do Paraná, Barracão marcou cento e três milímetros, vinte e cinco numa só hora.",
-  "legenda": "No sudoeste do Paraná, Barracão marcou 103 milímetros, 25 numa só hora."
+  "fala": "No sudoeste do Paraná, Barracêo marcou cento e três milímetros, vinte e cinco numa só hora.",
+  "legenda": "No sudoeste do Paraná, Barracêo marcou 103 milímetros, 25 numa só hora."
  },
  {
   "id": "f3",
@@ -31,8 +31,8 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã, domingo de eleição, São Paulo não deve passar dos vinte e um graus.",
-  "legenda": "Amanhã, domingo de eleição, São Paulo não deve passar dos 21 graus."
+  "fala": "Amanhê, domingo de eleiçêo, Sêo Paulo nêo deve passar dos vinte e um graus.",
+  "legenda": "Amanhê, domingo de eleiçêo, Sêo Paulo nêo deve passar dos 21 graus."
  },
  {
   "id": "f8",
@@ -46,8 +46,8 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui."
  },
  {
   "id": "f11",

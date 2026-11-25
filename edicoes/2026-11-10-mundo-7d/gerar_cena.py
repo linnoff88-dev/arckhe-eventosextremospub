@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Monta cena.js do Short 9:16 "O clima no mundo · 7 dias" (4 a 10/11/2026) a partir de tempos.json e de pesquisa/noticias.md.
-Fundo: mundo (NASA Blue Marble) + VIIRS NOAA-20 do centro do Vietnã em 10/11 (NASA GIBS, sat/).
+Fundo: mundo (NASA Blue Marble) + VIIRS NOAA-20 do centro do Vietnê em 10/11 (NASA GIBS, sat/).
 Render só mapa: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --avatar (ou --canto) usa avatar/tempos.json; depois GEO=geo-br.js [LAYOUT=canto] motor/compor_avatar.sh <esta pasta>"""
 import difflib, json, re, sys, unicodedata
@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -71,8 +71,8 @@ VIETNA = {"lon": 107.6, "lat": 16.4, "zoom": 6.4}
 IBERIA = {"lon": -7.8, "lat": 38.6, "zoom": 5.6}
 K = lambda t, r, pitch=0, bearing=0: {"t": t, **r, "pitch": pitch, "bearing": bearing}
 camera = [
-    K(0, MALASIA_W), K(em("f1", "Vietnã") - .9, {**MALASIA_W, "zoom": 1.9}),
-    K(em("f1", "Vietnã") + .5, VIETNA_W), K(em("f1", "Portugal") - .6, {**VIETNA_W, "zoom": 1.9}),
+    K(0, MALASIA_W), K(em("f1", "Vietnê") - .9, {**MALASIA_W, "zoom": 1.9}),
+    K(em("f1", "Vietnê") + .5, VIETNA_W), K(em("f1", "Portugal") - .6, {**VIETNA_W, "zoom": 1.9}),
     K(em("f1", "Portugal") + .6, IBERIA_W), K(fim("f1") - .3, {**IBERIA_W, "zoom": 2.0}),
     K(ini("f2") + 1.0, ANDHRA, 30, -6), K(fim("f2") - .3, {**ANDHRA, "zoom": 6.4}, 38, 6),
     K(ini("f3") + 1.0, EQUADOR, 30, -6), K(fim("f3") - .3, {**EQUADOR, "zoom": 6.4}, 38, 6),
@@ -80,8 +80,8 @@ camera = [
     K(ini("f5") + 1.0, GAZA_C, 30, -6), K(fim("f5") - .3, {**GAZA_C, "zoom": 9.0}, 38, 6),
     K(ini("f6") + 1.0, IRA_C, 25, -4), K(fim("f6") - .3, {**IRA_C, "zoom": 5.6}, 32, 4),
     K(ini("f7") + 1.0, HUE_C, 30, -6), K(fim("f7") - .3, {**HUE_C, "zoom": 8.4}, 38, 6),
-    K(ini("f8") + 1.0, IBERIA, 25, -4), K(em("f8", "Vietnã") - .8, {**IBERIA, "zoom": 6.0}, 32, 4),
-    K(em("f8", "Vietnã") + 1.2, VIETNA, 25, -4), K(fim("f8") - .3, {**VIETNA, "zoom": 6.6}, 32, 4),
+    K(ini("f8") + 1.0, IBERIA, 25, -4), K(em("f8", "Vietnê") - .8, {**IBERIA, "zoom": 6.0}, 32, 4),
+    K(em("f8", "Vietnê") + 1.2, VIETNA, 25, -4), K(fim("f8") - .3, {**VIETNA, "zoom": 6.6}, 32, 4),
     K(ini("f9") + 1.0, MUNDO), K(DUR, {**MUNDO, "lon": -10.0, "zoom": 1.6}),
 ]
 
@@ -110,8 +110,8 @@ GUAYAQUIL = (-79.89, -2.19)
 ESMERALDAS = (-79.65, 0.96)
 BABAHOYO = (-79.53, -1.80)
 ERBIL = (44.01, 36.19)
-AHVAZ = (48.67, 31.32)        # Khuzistão: 2 vítimas por raio
-KHORRAM = (48.35, 33.49)      # Lorestão: 190 vilarejos isolados
+AHVAZ = (48.67, 31.32)        # Khuzistêo: 2 vítimas por raio
+KHORRAM = (48.35, 33.49)      # Lorestêo: 190 vilarejos isolados
 YASUJ = (51.59, 30.67)        # Kohgiluyeh e Boyer-Ahmad: feridos
 HAMAMATSU = (137.73, 34.71)   # oeste de Shizuoka: epicentro
 AICHI = (137.20, 35.00)       # Aichi: feridos
@@ -124,8 +124,8 @@ LISBOA = (-9.14, 38.72)
 SEVILHA = (-5.98, 37.39)
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
-    P("Rio Pertak · Malásia", "8 arrastados · 5 vítimas", *PERTAK, em("f1", "Malásia"), em("f1", "Vietnã"), 60),
-    P("Pico Bach Ma · Vietnã", "mais de 1.000 mm em 2 dias", *BACHMA, em("f1", "Vietnã"), em("f1", "Portugal"), 60),
+    P("Rio Pertak · Malásia", "8 arrastados · 5 vítimas", *PERTAK, em("f1", "Malásia"), em("f1", "Vietnê"), 60),
+    P("Pico Bach Ma · Vietnê", "mais de 1.000 mm em 2 dias", *BACHMA, em("f1", "Vietnê"), em("f1", "Portugal"), 60),
     P("Lisboa · Portugal", "escolas fechadas na quarta", *LISBOA, em("f1", "Portugal"), ini("f2"), 60),
     P("Bapatla", "5 vítimas", *BAPATLA, em("f2", "8"), em("f2", "mar"), 300),
     P("Guntur", "2 vítimas", *GUNTUR, em("f2", "vítimas"), em("f2", "mar"), 180),
@@ -139,21 +139,21 @@ pinos = [
     P("Ponte Senget", "4 achados na terça", *SENGET, em("f4", "5"), ini("f5"), 260),
     P("Al Berka · Deir al-Balah", "duna desabou sobre barracas", *BERKA, em("f5", "duna"), ini("f6"), 120),
     P("Nuseirat", "acampamentos alagados", *NUSEIRAT, em("f5", "70"), ini("f6"), 260),
-    P("Khuzistão", "2 vítimas por raio", *AHVAZ, em("f6", "4"), ini("f7"), 60),
+    P("Khuzistêo", "2 vítimas por raio", *AHVAZ, em("f6", "4"), ini("f7"), 60),
     P("Kohgiluyeh", "feridos", *YASUJ, em("f6", "11"), ini("f7"), 60),
-    P("Lorestão", "190 vilarejos isolados", *KHORRAM, em("f6", "190"), ini("f7"), 60),
+    P("Lorestêo", "190 vilarejos isolados", *KHORRAM, em("f6", "190"), ini("f7"), 60),
     P("Pico Bach Ma", "1.002,6 mm", *BACHMA, em("f7", "Bach"), ini("f8"), 120),
     P("Rio Bo · Phu Oc", "acima do alerta 2", *PHUOC, em("f7", "Bo"), ini("f8"), 260),
-    P("Lisboa", "aviso vermelho · quarta", *LISBOA, em("f8", "Portugal"), em("f8", "Vietnã") - .3, 200),
-    P("Faro", "aviso vermelho · quarta", *FARO, em("f8", "8"), em("f8", "Vietnã") - .3, 120),
-    P("Hue", "mais de 500 mm em pontos · previsão", *HUE, em("f8", "Vietnã"), ini("f9"), 200),
+    P("Lisboa", "aviso vermelho · quarta", *LISBOA, em("f8", "Portugal"), em("f8", "Vietnê") - .3, 200),
+    P("Faro", "aviso vermelho · quarta", *FARO, em("f8", "8"), em("f8", "Vietnê") - .3, 120),
+    P("Hue", "mais de 500 mm em pontos · previsêo", *HUE, em("f8", "Vietnê"), ini("f9"), 200),
 ]
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
                  '<div class="t1">MALÁSIA</div><div class="t2" style="font-size:92px;line-height:1.05">RIO ARRASTA<br>8 PESSOAS<br><span style="color:#ff2a1f">5 VÍTIMAS</span></div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">🌧️ Vietnã: mais de 1.000 mm em 2 dias · 🌀 Portugal fecha escolas</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">🌧️ Vietnê: mais de 1.000 mm em 2 dias · 🌀 Portugal fecha escolas</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 cont = lambda fid, pal, ate, dec, cor, unid, k=1: {"de": 0, "ate": ate, "dec": dec, "ini": em(fid, pal, k) - 1.0, "dur": 1.0, "cor": cor, "unid": unid}
@@ -167,7 +167,7 @@ paineis = [
     {"ini": em("f3", "57") - 1.0, "fim": em("f3", "12") - 1.0, "k": "EQUADOR · CHUVAS DO EL NIÑO · DESDE AGOSTO",
      "contador": cont("f3", "57", 56798, 0, "#ff8c1a", "PESSOAS ATINGIDAS"),
      "l": "28 rios fora do leito em 6 províncias", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f3", "12") - 1.0, "fim": ini("f4"), "k": "EQUADOR · GESTÃO DE RISCOS",
+    {"ini": em("f3", "12") - 1.0, "fim": ini("f4"), "k": "EQUADOR · GESTêO DE RISCOS",
      "contador": cont("f3", "12", 12, 0, "#ff2a1f", "VÍTIMAS"),
      "l": "Balanço de sexta (6/11)", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f4", "8") - 1.0, "fim": em("f4", "5") - 1.0, "k": "MALÁSIA · SEGUNDA (9/11), 17H55",
@@ -175,7 +175,7 @@ paineis = [
      "l": "Rio Pertak, Kuala Kubu Bharu · Hulu Selangor", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f4", "5") - 1.0, "fim": em("f4", "3") - 1.0, "k": "MALÁSIA · BOMBEIROS DE SELANGOR",
      "contador": cont("f4", "5", 5, 0, "#ff2a1f", "VÍTIMAS"),
-     "l": "4 achadas na manhã de terça (10/11)", "borda": "rgba(255,42,31,.8)"},
+     "l": "4 achadas na manhê de terça (10/11)", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f4", "3") - 1.0, "fim": ini("f5"), "k": "MALÁSIA · BUSCAS",
      "contador": cont("f4", "3", 3, 0, "#ff8c1a", "DESAPARECIDOS"),
      "l": "Busca até a represa do rio Selangor", "borda": "rgba(255,140,26,.8)"},
@@ -187,43 +187,43 @@ paineis = [
      "l": "Entre elas crianças · Reuters, BBC e ONU", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f5", "70") - 1.0, "fim": ini("f6"), "k": "GAZA · DESDE SÁBADO (7/11)",
      "contador": cont("f5", "70", 70000, 0, "#3c96ff", "BARRACAS ALAGADAS"),
-     "l": "1,4 milhão de pessoas vivem em barracas (ONU)", "borda": "rgba(60,150,255,.8)"},
-    {"ini": em("f6", "4") - 1.0, "fim": em("f6", "190") - 1.0, "k": "IRÃ · TEMPORAIS DESDE SEXTA (6/11)",
+     "l": "1,4 milhêo de pessoas vivem em barracas (ONU)", "borda": "rgba(60,150,255,.8)"},
+    {"ini": em("f6", "4") - 1.0, "fim": em("f6", "190") - 1.0, "k": "IRê · TEMPORAIS DESDE SEXTA (6/11)",
      "contador": cont("f6", "4", 4, 0, "#ff2a1f", "VÍTIMAS"),
-     "l": "2 por raio no Khuzistão · 11 feridos", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f6", "190") - 1.0, "fim": ini("f7"), "k": "IRÃ · LORESTÃO",
+     "l": "2 por raio no Khuzistêo · 11 feridos", "borda": "rgba(255,42,31,.8)"},
+    {"ini": em("f6", "190") - 1.0, "fim": ini("f7"), "k": "IRê · LORESTêO",
      "contador": cont("f6", "190", 190, 0, "#ff8c1a", "VILAREJOS ISOLADOS"),
      "l": "140 mm em 24 h em Sepiddasht", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f7", "1.002") - 1.0, "fim": em("f7", "Bo") - .3, "k": "VIETNÃ · HUE · DOMINGO (8/11) A TERÇA (10/11)",
+    {"ini": em("f7", "1.002") - 1.0, "fim": em("f7", "Bo") - .3, "k": "VIETNê · HUE · DOMINGO (8/11) A TERÇA (10/11)",
      "contador": cont("f7", "1.002", 1002.6, 1, "#5ec8ff", "MM NO PICO BACH MA"),
      "l": "Khe Tre 684,8 mm · serra 400 a 550 mm", "borda": "rgba(94,200,255,.8)"},
-    {"ini": em("f7", "Bo") - .3, "fim": ini("f8"), "k": "VIETNÃ · RIO BO EM PHU OC",
+    {"ini": em("f7", "Bo") - .3, "fim": ini("f8"), "k": "VIETNê · RIO BO EM PHU OC",
      "itens": [it("f7", "Bo", "🌊 0,74 m acima do alerta 2"),
                it("f7", "alerta", "🚨 famílias retiradas de áreas de risco")], "borda": "rgba(60,150,255,.8)"},
     {"ini": em("f8", "8") - 1.0, "fim": em("f8", "140") - 1.0, "k": "E AGORA? · PORTUGAL · QUARTA (11/11)",
      "contador": cont("f8", "8", 8, 0, "#ff2a1f", "DISTRITOS EM AVISO VERMELHO"),
-     "l": "Escolas e serviços não essenciais fechados · estado de alerta", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f8", "140") - 1.0, "fim": em("f8", "500") - 1.0, "k": "TEMPESTADE CHARLES · PREVISÃO",
+     "l": "Escolas e serviços nêo essenciais fechados · estado de alerta", "borda": "rgba(255,42,31,.8)"},
+    {"ini": em("f8", "140") - 1.0, "fim": em("f8", "500") - 1.0, "k": "TEMPESTADE CHARLES · PREVISêO",
      "contador": cont("f8", "140", 140, 0, "#ff8c1a", "KM/H DE RAJADAS · ATÉ"),
      "l": "IPMA · Espanha: mais de 120 mm em 12 h em Cáceres e Ávila", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f8", "500") - 1.0, "fim": ini("f9"), "k": "HUE, VIETNÃ · PREVISÃO ATÉ QUINTA (12/11)",
+    {"ini": em("f8", "500") - 1.0, "fim": ini("f9"), "k": "HUE, VIETNê · PREVISêO ATÉ QUINTA (12/11)",
      "contador": cont("f8", "500", 500, 0, "#5ec8ff", "MM EM ALGUNS PONTOS · MAIS DE"),
-     "l": "Em geral 170 a 350 mm · estação de Hue", "borda": "rgba(94,200,255,.8)"},
+     "l": "Em geral 170 a 350 mm · estaçêo de Hue", "borda": "rgba(94,200,255,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f9", "regiêo", "🗺️ Sua regiêo?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Malay Mail · Báo Thanh tra · Reuters · capa: ilustração · mapa: <b>NASA</b>"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Malay Mail · Báo Thanh tra · Reuters · capa: ilustraçêo · mapa: <b>NASA</b>"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "The News Minute, 6/11 · DT Next, 10/11/2026"},
-    {"ini": ini("f3"), "fim": ini("f4"), "html": "Secretaria de Gestão de Riscos do Equador via Extra.ec, 6/11/2026"},
+    {"ini": ini("f3"), "fim": ini("f4"), "html": "Secretaria de Gestêo de Riscos do Equador via Extra.ec, 6/11/2026"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Bombeiros de Selangor via Malay Mail e NST, 10/11/2026"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Reuters e BBC, 9/11 · ONU/OCHA, 9/11/2026"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": "Emergência nacional do Irã (ISNA) via Iran International, 8/11/2026"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": "Emergência nacional do Irê (ISNA) via Iran International, 8/11/2026"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Boletim de Hue via Báo Thanh tra, 10/11 · imagem: <b>NASA</b> GIBS, 10/11"},
-    {"ini": ini("f8"), "fim": DUR, "html": "Governo de Portugal e IPMA via Reuters e Plataforma · estação de Hue via Báo Thanh tra, 10/11 · previsão"},
+    {"ini": ini("f8"), "fim": DUR, "html": "Governo de Portugal e IPMA via Reuters e Plataforma · estaçêo de Hue via Báo Thanh tra, 10/11 · previsêo"},
 ]
 
 AM = "#FACC15"
@@ -252,4 +252,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

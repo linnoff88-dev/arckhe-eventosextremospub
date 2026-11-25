@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 11/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Brasil em 24 horas" de 11/10/2026 a partir de tempos.json (palavras da narraçêo),
 do timelapse do GOES-19 (NASA GIBS), dos focos do INPE e dos avisos do INMET (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -83,7 +83,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) na abertura
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -135,13 +135,13 @@ estados = [
 ]
 
 pinos = [
-    {"nome": "Capitão Leônidas Marques", "sub": "124,7 mm em 24 h", "lon": -53.61, "lat": -25.48, "ini": em("f2", "Leônidas"), "fim": ini("f3"), "h": 200},
-    {"nome": "São Miguel do Iguaçu", "sub": "42,8 mm em 3 h", "lon": -54.24, "lat": -25.35, "ini": em("f2", "Miguel"), "fim": ini("f3"), "h": 110},
+    {"nome": "Capitêo Leônidas Marques", "sub": "124,7 mm em 24 h", "lon": -53.61, "lat": -25.48, "ini": em("f2", "Leônidas"), "fim": ini("f3"), "h": 200},
+    {"nome": "Sêo Miguel do Iguaçu", "sub": "42,8 mm em 3 h", "lon": -54.24, "lat": -25.35, "ini": em("f2", "Miguel"), "fim": ini("f3"), "h": 110},
     {"nome": "Manaus", "sub": "38 °C ontem", "lon": -60.02, "lat": -3.1, "ini": em("f3", "Amazonas"), "fim": ini("f4"), "h": 170},
     {"nome": "Autazes", "sub": "109 focos: 1º do país", "lon": -59.13, "lat": -3.58, "ini": em("f3", "494"), "fim": ini("f4"), "h": 110},
     {"nome": "Brasília", "sub": "umidade 14%", "lon": -47.93, "lat": -15.78, "ini": em("f4", "Brasília"), "fim": ini("f5"), "h": 170},
-    {"nome": "Belém", "sub": "Círio: sensação de até 40 °C", "lon": -48.5, "lat": -1.45, "ini": em("f5", "Belém"), "fim": ini("f6"), "h": 170},
-    {"nome": "Teresina", "sub": "até 39 °C hoje (previsão)", "lon": -42.8, "lat": -5.09, "ini": em("f7", "Teresina"), "fim": ini("f8"), "h": 170},
+    {"nome": "Belém", "sub": "Círio: sensaçêo de até 40 °C", "lon": -48.5, "lat": -1.45, "ini": em("f5", "Belém"), "fim": ini("f6"), "h": 170},
+    {"nome": "Teresina", "sub": "até 39 °C hoje (previsêo)", "lon": -42.8, "lat": -5.09, "ini": em("f7", "Teresina"), "fim": ini("f8"), "h": 170},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -154,7 +154,7 @@ hero = [{"ini": 0, "fim": ini("f2") - .05,
 paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "OESTE DO PARANÁ · CHUVA EM 24 H",
      "contador": {"de": 0, "ate": 124, "dec": 0, "ini": em("f2", "124"), "dur": 1.4, "cor": "#5ec8ff", "unid": "MM"},
-     "l": "em Capitão Leônidas Marques · São Miguel do Iguaçu: 42,8 mm em 3 h", "borda": "rgba(60,150,255,.7)"},
+     "l": "em Capitêo Leônidas Marques · Sêo Miguel do Iguaçu: 42,8 mm em 3 h", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "FOCOS DE FOGO · 10/10",
      "contador": {"de": 0, "ate": 1155, "dec": 0, "ini": em("f3", "1.155"), "dur": 1.4, "cor": "#ff5a14", "unid": "NO BRASIL"},
      "l": "494 só no Amazonas · satélite de referência do INPE", "borda": "rgba(255,90,20,.7)"},
@@ -162,12 +162,12 @@ paineis = [
      "contador": {"de": 60, "ate": 14, "dec": 0, "ini": em("f4", "umidade"), "dur": 1.4, "cor": "#ff8c1a", "unid": "%"},
      "l": "💧 beba água · ☀️ fuja do sol do meio-dia", "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "BELÉM · CÍRIO DE NAZARÉ",
-     "itens": [{"t": em("f5", "Círio"), "txt": "🙏 Círio hoje"}, {"t": em("f5", "sensação"), "txt": "🌡️ sensação de até 40 °C"}],
+     "itens": [{"t": em("f5", "Círio"), "txt": "🙏 Círio hoje"}, {"t": em("f5", "sensaçêo"), "txt": "🌡️ sensaçêo de até 40 °C"}],
      "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "HOJE · ALERTA LARANJA DE TEMPESTADE",
      "contador": {"de": 0, "ate": 1373, "dec": 0, "ini": em("f6", "1.373"), "dur": 1.2, "cor": "#ff2a1f", "unid": "CIDADES"},
      "l": "SP · PR · MG · RJ · MS · GO — vento de 60 a 100 km/h e granizo", "borda": "rgba(255,42,31,.7)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "AMANHÃ, 12/10 · E HOJE NO NORDESTE",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "AMANHê, 12/10 · E HOJE NO NORDESTE",
      "itens": [{"t": em("f7", "Sul"), "txt": "⛈️ 449 cidades em alerta laranja (PR · SC · RS · MS)"},
                {"t": em("f7", "Teresina"), "txt": "🌡️ Teresina até 39 °C hoje"}],
      "borda": "rgba(255,42,31,.7)"},
@@ -182,12 +182,12 @@ club = {"ini": em("f9", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos 
 
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 10/10 05h a 11/10 05h · chuva: <b>CEMADEN</b> · 38 °C e umidade: METAR (<b>NOAA</b>), 10/10"},
-    {"ini": ini("f2"), "fim": ini("f3"), "html": "Pluviômetros do <b>CEMADEN</b>: Capitão Leônidas Marques (estação Centro) 124,7 mm em 24 h · São Miguel do Iguaçu 42,8 mm em 3 h · até 11/10 05h30"},
+    {"ini": ini("f2"), "fim": ini("f3"), "html": "Pluviômetros do <b>CEMADEN</b>: Capitêo Leônidas Marques (estaçêo Centro) 124,7 mm em 24 h · Sêo Miguel do Iguaçu 42,8 mm em 3 h · até 11/10 05h30"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INPE</b> Programa Queimadas, 10/10 · contagem pelo satélite de referência (AQUA) · pontos = VIIRS · Manaus 38 °C: METAR (<b>NOAA</b>), 10/10 16h"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Umidade de Brasília calculada do METAR do aeroporto (<b>NOAA</b>), 10/10 16h: 34 °C, orvalho 3 °C"},
-    {"ini": ini("f5"), "fim": ini("f6"), "html": "Previsão do meteorologista José Raimundo de Sousa, <b>INMET</b> (entrevista ao IPAM, Portal Amazônia, 06/10)"},
+    {"ini": ini("f5"), "fim": ini("f6"), "html": "Previsêo do meteorologista José Raimundo de Sousa, <b>INMET</b> (entrevista ao IPAM, Portal Amazônia, 06/10)"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INMET</b>, aviso laranja de tempestade para 11/10 (1.373 municípios)"},
-    {"ini": ini("f7"), "fim": DUR, "html": "<b>INMET</b>, aviso laranja de tempestade para 12/10 (449 municípios) · em laranja: baixa umidade hoje (291) · Teresina: previsão <b>Open-Meteo</b> para 11/10"},
+    {"ini": ini("f7"), "fim": DUR, "html": "<b>INMET</b>, aviso laranja de tempestade para 12/10 (449 municípios) · em laranja: baixa umidade hoje (291) · Teresina: previsêo <b>Open-Meteo</b> para 11/10"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -215,4 +215,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · {len(fogo)} pontos de fogo · tempestade hoje {TEMP} · amanhã {AMANHA} · seco {SECO}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · {len(fogo)} pontos de fogo · tempestade hoje {TEMP} · amanhê {AMANHA} · seco {SECO}")

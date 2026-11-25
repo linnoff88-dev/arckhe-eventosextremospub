@@ -46,7 +46,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -96,44 +96,44 @@ pinos = [
     P("Bangkok · Tailândia", "71 vítimas desde setembro", 100.5, 13.75, em("f2", "Tailândia"), ini("f3"), 170),
     P("Destin · Flórida · sexta 09/10", "rajadas de 188 km/h · 4 vítimas", -86.5, 30.4, em("f3", "Flórida"), ini("f4"), 170),
     P("Herrera · Panamá · sexta 09/10", "magnitude 7,7", -80.5, 7.4, em("f4", "Panamá"), ini("f5"), 170),
-    P("Furacão Simon · Jalisco", "categoria 4 · 220 km/h", -105.7, 20.4, em("f5", "Simon"), ini("f6"), 170),
+    P("Furacêo Simon · Jalisco", "categoria 4 · 220 km/h", -105.7, 20.4, em("f5", "Simon"), ini("f6"), 170),
     P("Amazônia · sexta 09/10", "1.282 focos num dia", -55.0, -4.5, em("f6", "Amazônia"), ini("f7"), 160),
     P("Gorkha · Nepal · domingo 11/10", "5 desaparecidos", 84.9, 28.5, em("f7", "Nepal"), ini("f8"), 170),
-    P("Simon · hoje", "furacão, 150 km/h", -107.4, 20.2, em("f8", "Simon"), ini("f9"), 150),
-    P("Trudy · hoje", "deve virar furacão forte até sexta", -96.4, 10.6, em("f8", "Trudy"), ini("f9"), 150),
+    P("Simon · hoje", "furacêo, 150 km/h", -107.4, 20.2, em("f8", "Simon"), ini("f9"), 150),
+    P("Trudy · hoje", "deve virar furacêo forte até sexta", -96.4, 10.6, em("f8", "Trudy"), ini("f9"), 150),
 ]
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
                  '<div class="t1">71 VÍTIMAS</div><div class="t2">NA TAILÂNDIA</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">🌎 terremoto 7,7 no Panamá · furacão Simon ainda ativo</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">🌎 terremoto 7,7 no Panamá · furacêo Simon ainda ativo</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "TAILÂNDIA · DESDE 16/09",
      "contador": {"de": 0, "ate": 71, "dec": 0, "ini": em("f2", "71"), "dur": 1.2, "cor": "#ff2a1f", "unid": "VÍTIMAS"},
      "l": "quase 2,5 milhões ainda atingidos nesta terça · 20 províncias e Bangkok", "borda": "rgba(94,200,255,.7)"},
-    {"ini": ini("f3"), "fim": ini("f4"), "k": "FURACÃO ISAIAS · FLÓRIDA · SEXTA 09/10",
+    {"ini": ini("f3"), "fim": ini("f4"), "k": "FURACêO ISAIAS · FLÓRIDA · SEXTA 09/10",
      "itens": [it("f3", "188", "💨 rajadas de 188 km/h"), it("f3", "Cerca", "⚠️ 4 vítimas (Flórida e Alabama)"),
                it("f3", "900", "💡 ~900 mil clientes sem luz")], "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "TERREMOTO · PANAMÁ · SEXTA 09/10",
      "contador": {"de": 0, "ate": 7.7, "dec": 1, "ini": em("f4", "7,7"), "dur": 1.2, "cor": "#ff2a1f", "unid": "MAGNITUDE"},
      "l": "alerta de tsunami em 6 países · 27 feridos · +400 prédios danificados", "borda": "rgba(255,42,31,.7)"},
-    {"ini": ini("f5"), "fim": ini("f6"), "k": "FURACÃO SIMON · MÉXICO",
+    {"ini": ini("f5"), "fim": ini("f6"), "k": "FURACêO SIMON · MÉXICO",
      "itens": [it("f5", "categoria", "🌀 categoria 4 · 220 km/h"), it("f5", "Jalisco", "📍 colado à costa de Jalisco"),
-               it("f5", "terça", "⚠️ terça: ainda furacão, 150 km/h")], "borda": "rgba(255,140,26,.8)"},
+               it("f5", "terça", "⚠️ terça: ainda furacêo, 150 km/h")], "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "AMAZÔNIA · SEXTA 09/10",
      "contador": {"de": 0, "ate": 1282, "dec": 0, "ini": em("f6", "1.282"), "dur": 1.4, "cor": "#ff5a14", "unid": "FOCOS"},
      "l": "num dia só · o pior dia de setembro teve 1.208 · satélite de referência do INPE", "borda": "rgba(255,90,20,.8)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "NEPAL · GORKHA · DOMINGO 11/10",
      "contador": {"de": 0, "ate": 5, "dec": 0, "ini": ini("f7") + .6, "dur": .8, "cor": "#5ec8ff", "unid": "DESAPARECIDOS"},
      "l": "deslizamento represou o rio Budhi Gandaki; a água estourou e levou casas", "borda": "rgba(94,200,255,.7)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "E AGORA? · PREVISÃO DO NHC",
-     "itens": [it("f8", "Simon", "🌀 Simon: risco de furacão no México até quinta"),
-               it("f8", "Trudy", "🌀 Trudy: deve virar furacão forte até sexta")], "borda": "rgba(255,42,31,.7)"},
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "E AGORA? · PREVISêO DO NHC",
+     "itens": [it("f8", "Simon", "🌀 Simon: risco de furacêo no México até quinta"),
+               it("f8", "Trudy", "🌀 Trudy: deve virar furacêo forte até sexta")], "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f9", "regiêo", "🗺️ Sua regiêo?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
@@ -146,7 +146,7 @@ fontes = [
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Simon: AP via PBS (11/10) e CNN (12/10) · <b>NOAA</b>/NHC, aviso 25, 13/10/2026 · imagem: VIIRS NOAA-20, 11/10"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INPE</b> Queimadas: satélite de referência, bioma Amazônia, 09/10/2026 (contagem própria dos dados abertos) · pontos VIIRS 01 a 11/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Nepal: AFP e Reuters via Al Jazeera, 11/10/2026"},
-    {"ini": ini("f8"), "fim": DUR, "html": "Centro Nacional de Furacões (<b>NOAA</b>/NHC), avisos de 13/10/2026: Simon nº 25 e Trudy nº 2 · previsão, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "Centro Nacional de Furacões (<b>NOAA</b>/NHC), avisos de 13/10/2026: Simon nº 25 e Trudy nº 2 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -174,4 +174,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · {len(fogo)} pontos de fogo")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · {len(fogo)} pontos de fogo")

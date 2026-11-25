@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Conta os focos do bioma Amazônia pelo satélite de referência do INPE (AQUA_M-T), 2003 a 2026.
 Anuais: bruto/focos_br_ref_<ano>.zip (só o satélite de referência). 2026: mensais (todos os satélites; filtra AQUA_M-T).
-uso: contar.py [DD/MM de corte, padrão 14/10]  → grava bruto/serie.json e imprime o resumo."""
+uso: contar.py [DD/MM de corte, padrêo 14/10]  → grava bruto/serie.json e imprime o resumo."""
 import csv, io, json, sys, zipfile
 from collections import Counter, defaultdict
 from pathlib import Path

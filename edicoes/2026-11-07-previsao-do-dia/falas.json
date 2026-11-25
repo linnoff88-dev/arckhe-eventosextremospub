@@ -1,13 +1,13 @@
 [
  {
   "id": "f1",
-  "fala": "Mais de cem milímetros de chuva num só dia: é o risco de hoje no Paraná. É a previsão deste sábado, sete de novembro.",
-  "legenda": "Mais de 100 milímetros de chuva num só dia: é o risco de hoje no Paraná. É a previsão deste sábado, 7 de novembro."
+  "fala": "Mais de cem milímetros de chuva num só dia: é o risco de hoje no Paraná. É a previsêo deste sábado, sete de novembro.",
+  "legenda": "Mais de 100 milímetros de chuva num só dia: é o risco de hoje no Paraná. É a previsêo deste sábado, 7 de novembro."
  },
  {
   "id": "f2",
-  "fala": "Uma baixa pressão se forma e dá origem a uma frente fria. Os temporais podem vir com raios, granizo e vendaval.",
-  "legenda": "Uma baixa pressão se forma e dá origem a uma frente fria. Os temporais podem vir com raios, granizo e vendaval."
+  "fala": "Uma baixa pressêo se forma e dá origem a uma frente fria. Os temporais podem vir com raios, granizo e vendaval.",
+  "legenda": "Uma baixa pressêo se forma e dá origem a uma frente fria. Os temporais podem vir com raios, granizo e vendaval."
  },
  {
   "id": "f3",
@@ -21,13 +21,13 @@
  },
  {
   "id": "f5",
-  "fala": "Se você está no oeste ou no meio-oeste de Santa Catarina, no sudoeste do Paraná ou no noroeste gaúcho, atenção redobrada hoje.",
-  "legenda": "Se você está no oeste ou no meio-oeste de Santa Catarina, no sudoeste do Paraná ou no noroeste gaúcho, atenção redobrada hoje."
+  "fala": "Se você está no oeste ou no meio-oeste de Santa Catarina, no sudoeste do Paraná ou no noroeste gaúcho, atençêo redobrada hoje.",
+  "legenda": "Se você está no oeste ou no meio-oeste de Santa Catarina, no sudoeste do Paraná ou no noroeste gaúcho, atençêo redobrada hoje."
  },
  {
   "id": "f6",
-  "fala": "No Vale do Itajaí, a região de Rio do Sul também fica em alerta. Os rios já dão sinais de cheia.",
-  "legenda": "No Vale do Itajaí, a região de Rio do Sul também fica em alerta. Os rios já dão sinais de cheia."
+  "fala": "No Vale do Itajaí, a regiêo de Rio do Sul também fica em alerta. Os rios já dêo sinais de cheia.",
+  "legenda": "No Vale do Itajaí, a regiêo de Rio do Sul também fica em alerta. Os rios já dêo sinais de cheia."
  },
  {
   "id": "f7",
@@ -41,8 +41,8 @@
  },
  {
   "id": "f9",
-  "fala": "Segunda e terça devem ter tempo seco e frio de manhã. A partir de quarta, as pancadas voltam.",
-  "legenda": "Segunda e terça devem ter tempo seco e frio de manhã. A partir de quarta, as pancadas voltam."
+  "fala": "Segunda e terça devem ter tempo seco e frio de manhê. A partir de quarta, as pancadas voltam.",
+  "legenda": "Segunda e terça devem ter tempo seco e frio de manhê. A partir de quarta, as pancadas voltam."
  },
  {
   "id": "f10",

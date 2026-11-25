@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Dezessete de outubro de dois mil e vinte e seis. Tufão Champi categoria quatro ao lado de Guam, furacão Trudy no México e setenta e uma vítimas na Tailândia.",
+  "fala": "Dezessete de outubro de dois mil e vinte e seis. Tufêo Champi categoria quatro ao lado de Guam, furacêo Trudy no México e setenta e uma vítimas na Tailândia.",
   "ini": 0.0,
   "fim": 11.199,
   "palavras": [
@@ -31,7 +31,7 @@
     "f": 1.98
    },
    {
-    "w": "Tufão",
+    "w": "Tufêo",
     "t": 2.88,
     "f": 3.44
    },
@@ -71,7 +71,7 @@
     "f": 5.76
    },
    {
-    "w": "Furacão,",
+    "w": "Furacêo,",
     "t": 6.58,
     "f": 7.14
    },
@@ -704,7 +704,7 @@
  },
  {
   "id": "f7",
-  "fala": "Deve passar ao sul de Guam e pode virar super tufão. A meteorologia americana manda todos se abrigarem: ondas de até dez metros.",
+  "fala": "Deve passar ao sul de Guam e pode virar super tufêo. A meteorologia americana manda todos se abrigarem: ondas de até dez metros.",
   "ini": 59.34,
   "fim": 69.572,
   "palavras": [
@@ -759,7 +759,7 @@
     "f": 62.1
    },
    {
-    "w": "tufão.",
+    "w": "tufêo.",
     "t": 62.1,
     "f": 62.6
    },
@@ -1033,7 +1033,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 87.282,
   "fim": 91.06,
   "palavras": [
@@ -1048,7 +1048,7 @@
     "f": 87.542
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 87.542,
     "f": 88.102
    },

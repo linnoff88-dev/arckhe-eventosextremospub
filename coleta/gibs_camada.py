@@ -2,7 +2,7 @@
 """Baixa uma camada qualquer do NASA GIBS (WMS EPSG:3857) recortada numa bbox.
 uso: coleta/gibs_camada.py <saida.png|jpg> --camada GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies
                            --quando 2026-10-07 --bbox -160,-56,-28,22 [--largura 2400]
-O formato sai da extensão da saída (png mantém transparência, ex.: terra sem dado na anomalia do mar)."""
+O formato sai da extensêo da saída (png mantém transparência, ex.: terra sem dado na anomalia do mar)."""
 import argparse, math, urllib.request
 from pathlib import Path
 

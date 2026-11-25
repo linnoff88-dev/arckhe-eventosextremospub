@@ -295,7 +295,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Nordeste, tem pancada do Crato a Fortaleza e no sertão. Em alguns pontos, a chuva passa do previsto.",
+  "fala": "No Nordeste, tem pancada do Crato a Fortaleza e no sertêo. Em alguns pontos, a chuva passa do previsto.",
   "ini": 17.63,
   "fim": 23.35,
   "palavras": [
@@ -350,7 +350,7 @@
     "f": 20.56
    },
    {
-    "w": "Sertão.",
+    "w": "Sertêo.",
     "t": 20.56,
     "f": 20.96
    },
@@ -521,7 +521,7 @@
  },
  {
   "id": "f6",
-  "fala": "O calor fica comportado: vinte e sete graus em São Paulo e vinte e nove em Porto Alegre.",
+  "fala": "O calor fica comportado: vinte e sete graus em Sêo Paulo e vinte e nove em Porto Alegre.",
   "ini": 29.55,
   "fim": 33.37,
   "palavras": [
@@ -561,7 +561,7 @@
     "f": 31.56
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 31.56,
     "f": 31.68
    },
@@ -599,12 +599,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã, o alerta de tempestade sobe para duas mil e oitenta e quatro cidades, mais em São Paulo e Minas.",
+  "fala": "Amanhê, o alerta de tempestade sobe para duas mil e oitenta e quatro cidades, mais em Sêo Paulo e Minas.",
   "ini": 33.37,
   "fim": 38.83,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 33.5,
     "f": 33.98
    },
@@ -664,7 +664,7 @@
     "f": 37.82
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 37.82,
     "f": 37.94
    },
@@ -687,7 +687,7 @@
  },
  {
   "id": "f8",
-  "fala": "E esfria: São Joaquim fica abaixo de dez graus, e na sexta a serra deve marcar de cinco a oito graus.",
+  "fala": "E esfria: Sêo Joaquim fica abaixo de dez graus, e na sexta a serra deve marcar de cinco a oito graus.",
   "ini": 38.83,
   "fim": 44.65,
   "palavras": [
@@ -702,7 +702,7 @@
     "f": 39.48
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 39.58,
     "f": 40.0
    },
@@ -800,7 +800,7 @@
  },
  {
   "id": "f9",
-  "fala": "No fim de semana, a chuva deve ganhar força no Nordeste: Maranhão, Piauí, sertão de Pernambuco e Bahia.",
+  "fala": "No fim de semana, a chuva deve ganhar força no Nordeste: Maranhêo, Piauí, sertêo de Pernambuco e Bahia.",
   "ini": 44.65,
   "fim": 50.93,
   "palavras": [
@@ -860,7 +860,7 @@
     "f": 47.58
    },
    {
-    "w": "Maranhão,",
+    "w": "Maranhêo,",
     "t": 47.76,
     "f": 48.4
    },
@@ -870,7 +870,7 @@
     "f": 49.04
    },
    {
-    "w": "Sertão",
+    "w": "Sertêo",
     "t": 49.2,
     "f": 49.7
    },
@@ -898,7 +898,7 @@
  },
  {
   "id": "f10",
-  "fala": "Até o dia vinte e um, a previsão é de chuva acima da média no centro-sul. No Vale do Itajaí, domingo e segunda pode chover mais.",
+  "fala": "Até o dia vinte e um, a previsêo é de chuva acima da média no centro-sul. No Vale do Itajaí, domingo e segunda pode chover mais.",
   "ini": 50.93,
   "fim": 58.15,
   "palavras": [
@@ -928,7 +928,7 @@
     "f": 52.46
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 52.46,
     "f": 52.8
    },

@@ -431,7 +431,7 @@
  },
  {
   "id": "f6",
-  "fala": "No fogo, setecentos e sessenta e sete focos na sexta, três em cada quatro no Maranhão, Ceará e Piauí.",
+  "fala": "No fogo, setecentos e sessenta e sete focos na sexta, três em cada quatro no Maranhêo, Ceará e Piauí.",
   "ini": 40.205,
   "fim": 47.378,
   "palavras": [
@@ -491,7 +491,7 @@
     "f": 44.865
    },
    {
-    "w": "Maranhão,",
+    "w": "Maranhêo,",
     "t": 44.865,
     "f": 45.365
    },
@@ -562,7 +562,7 @@
  },
  {
   "id": "f8",
-  "fala": "E hoje? Aviso amarelo de tempestade em mil trezentas e trinta cidades, com granizo e vento forte. Amanhã, sobe para duas mil seiscentas e trinta e três cidades.",
+  "fala": "E hoje? Aviso amarelo de tempestade em mil trezentas e trinta cidades, com granizo e vento forte. Amanhê, sobe para duas mil seiscentas e trinta e três cidades.",
   "ini": 53.571,
   "fim": 66.108,
   "palavras": [
@@ -642,7 +642,7 @@
     "f": 60.431
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 60.611,
     "f": 61.391
    },
@@ -946,7 +946,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 90.514,
   "fim": 94.41,
   "palavras": [
@@ -961,7 +961,7 @@
     "f": 90.754
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 90.754,
     "f": 91.174
    },

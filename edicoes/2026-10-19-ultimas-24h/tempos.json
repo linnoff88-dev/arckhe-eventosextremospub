@@ -975,7 +975,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 88.283,
   "fim": 92.122,
   "palavras": [
@@ -990,7 +990,7 @@
     "f": 88.583
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 88.583,
     "f": 89.063
    },

@@ -1,7 +1,7 @@
 # Dados — leitura de 16/11/2026
-Janela exclusiva: 17 a 23/11/2026. Open-Meteo best_match, grade 1,5°. Valores por ponto: não representam todo o estado.
+Janela exclusiva: 17 a 23/11/2026. Open-Meteo best_match, grade 1,5°. Valores por ponto: nêo representam todo o estado.
 Fonte bruta: om/prev15_grade.json, om/prev15_resumo.json e om/prev15_capitais.json. URL: https://api.open-meteo.com/v1/forecast
-Não usar por_uf.chuva_max na fala: o resumo arredonda. Valores exatos extraídos da grade abaixo.
+Nêo usar por_uf.chuva_max na fala: o resumo arredonda. Valores exatos extraídos da grade abaixo.
 
 ## MG — lon/lat [-43.5, -16.5]; acumulado 142.3 mm
 dia | chuva mm | máxima °C | mínima °C | rajada km/h

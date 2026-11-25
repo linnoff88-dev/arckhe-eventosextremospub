@@ -237,7 +237,7 @@
  },
  {
   "id": "f3",
-  "fala": "No sertão da Paraíba, Nova Olinda teve até sessenta e nove milímetros em menos de seis horas.",
+  "fala": "No sertêo da Paraíba, Nova Olinda teve até sessenta e nove milímetros em menos de seis horas.",
   "ini": 11.95,
   "fim": 16.91,
   "palavras": [
@@ -247,7 +247,7 @@
     "f": 12.48
    },
    {
-    "w": "sertão",
+    "w": "sertêo",
     "t": 12.48,
     "f": 12.82
    },
@@ -597,7 +597,7 @@
  },
  {
   "id": "f8",
-  "fala": "E hoje? Aviso amarelo de tempestade em duas mil seiscentas e trinta e três cidades, com granizo e vento forte. Amanhã, são duas mil oitocentas e dezenove cidades.",
+  "fala": "E hoje? Aviso amarelo de tempestade em duas mil seiscentas e trinta e três cidades, com granizo e vento forte. Amanhê, sêo duas mil oitocentas e dezenove cidades.",
   "ini": 36.05,
   "fim": 46.07,
   "palavras": [
@@ -677,12 +677,12 @@
     "f": 42.68
    },
    {
-    "w": "Amanhã",
+    "w": "Amanhê",
     "t": 43.1,
     "f": 43.64
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 43.64,
     "f": 44.08
    },
@@ -971,7 +971,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 66.05,
   "fim": 68.85,
   "palavras": [
@@ -986,7 +986,7 @@
     "f": 66.58
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 66.58,
     "f": 66.92
    },

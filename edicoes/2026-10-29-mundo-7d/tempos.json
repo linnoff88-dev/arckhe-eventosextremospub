@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Vinte e nove de outubro de dois mil e vinte e seis. Na Síria, enxurradas deixaram cinco vítimas, quatro delas crianças. E um supertufão de categoria quatro chega às Ilhas Marianas.",
+  "fala": "Vinte e nove de outubro de dois mil e vinte e seis. Na Síria, enxurradas deixaram cinco vítimas, quatro delas crianças. E um supertufêo de categoria quatro chega às Ilhas Marianas.",
   "ini": 0.0,
   "fim": 12.495,
   "palavras": [
@@ -91,7 +91,7 @@
     "f": 8.54
    },
    {
-    "w": "supertufão",
+    "w": "supertufêo",
     "t": 8.54,
     "f": 9.36
    },
@@ -581,7 +581,7 @@
  },
  {
   "id": "f6",
-  "fala": "Em Taiwan, o Champi, o tufão mais forte do ano, deixou uma vítima e seiscentos e dezesseis feridos até sábado.",
+  "fala": "Em Taiwan, o Champi, o tufêo mais forte do ano, deixou uma vítima e seiscentos e dezesseis feridos até sábado.",
   "ini": 46.662,
   "fim": 54.228,
   "palavras": [
@@ -611,7 +611,7 @@
     "f": 48.662
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 48.662,
     "f": 49.002
    },
@@ -777,7 +777,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? O supertufão In fa, com mais de duzentos e quarenta quilômetros por hora, está sob aviso de tufão e deve passar perto de Agrihan na sexta.",
+  "fala": "E agora? O supertufêo In fa, com mais de duzentos e quarenta quilômetros por hora, está sob aviso de tufêo e deve passar perto de Agrihan na sexta.",
   "ini": 63.679,
   "fim": 74.795,
   "palavras": [
@@ -797,7 +797,7 @@
     "f": 64.739
    },
    {
-    "w": "supertufão",
+    "w": "supertufêo",
     "t": 64.739,
     "f": 65.539
    },
@@ -862,7 +862,7 @@
     "f": 70.719
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 70.719,
     "f": 71.099
    },
@@ -892,7 +892,7 @@
     "f": 72.959
    },
    {
-    "w": "Agriã",
+    "w": "Agriê",
     "t": 72.959,
     "f": 73.319
    },
@@ -1013,7 +1013,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 82.902,
   "fim": 86.598,
   "palavras": [
@@ -1028,7 +1028,7 @@
     "f": 83.102
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 83.102,
     "f": 83.582
    },

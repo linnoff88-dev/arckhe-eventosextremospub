@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Sábado, vinte e quatro de outubro. Alerta vermelho de tempestade hoje em trezentas e vinte e cinco cidades do Sul, e Barracão, no Paraná, com mais de cem milímetros.",
+  "fala": "Sábado, vinte e quatro de outubro. Alerta vermelho de tempestade hoje em trezentas e vinte e cinco cidades do Sul, e Barracêo, no Paraná, com mais de cem milímetros.",
   "ini": 0.0,
   "fim": 8.25,
   "palavras": [
@@ -81,7 +81,7 @@
     "f": 5.6
    },
    {
-    "w": "Barracão,",
+    "w": "Barracêo,",
     "t": 5.6,
     "f": 6.08
    },
@@ -124,7 +124,7 @@
  },
  {
   "id": "f2",
-  "fala": "No sudoeste do Paraná, Barracão marcou cento e três milímetros, vinte e cinco numa só hora.",
+  "fala": "No sudoeste do Paraná, Barracêo marcou cento e três milímetros, vinte e cinco numa só hora.",
   "ini": 8.25,
   "fim": 13.27,
   "palavras": [
@@ -149,7 +149,7 @@
     "f": 9.7
    },
    {
-    "w": "Barracão",
+    "w": "Barracêo",
     "t": 9.74,
     "f": 10.34
    },
@@ -559,12 +559,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã, domingo de eleição, São Paulo não deve passar dos vinte e um graus.",
+  "fala": "Amanhê, domingo de eleiçêo, Sêo Paulo nêo deve passar dos vinte e um graus.",
   "ini": 35.01,
   "fim": 38.61,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 35.34,
     "f": 35.84
    },
@@ -579,12 +579,12 @@
     "f": 36.38
    },
    {
-    "w": "eleição,",
+    "w": "eleiçêo,",
     "t": 36.38,
     "f": 36.64
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 36.8,
     "f": 37.02
    },
@@ -594,7 +594,7 @@
     "f": 37.28
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 37.28,
     "f": 37.4
    },
@@ -918,7 +918,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 57.67,
   "fim": 60.73,
   "palavras": [
@@ -933,7 +933,7 @@
     "f": 58.26
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 58.26,
     "f": 58.64
    },

@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Previsão do Dia (Nei, 15/10/2026): pega o último vídeo do canal de previsão (YouTube UCGEnQh_FXX9Qny0BqmUbZ2g), baixa e transcreve (inemavox) em <ED>/fonte/.
+# Previsêo do Dia (Nei, 15/10/2026): pega o último vídeo do canal de previsêo (YouTube UCGEnQh_FXX9Qny0BqmUbZ2g), baixa e transcreve (inemavox) em <ED>/fonte/.
 # O canal é só a fonte da verdade: nunca é citado no vídeo (mesma regra do Clima do DIA).
-# Prefere o vídeo de HOJE (o canal posta entre 08:30 e 09:45, às vezes ao meio-dia): procura de 10 em 10 min até ESPERA (padrão 12:00);
-# sem vídeo de hoje, usa o último ainda não usado de ONTEM; nada disso → sai 3. Vídeo já usado fica em auto/previsao-usados.txt.
-# uso: auto/fonte-previsao.sh <pasta da edição> <AAAA-MM-DD>   → 0 = fonte/transcript.txt pronto; 3 = sem vídeo novo
+# Prefere o vídeo de HOJE (o canal posta entre 08:30 e 09:45, às vezes ao meio-dia): procura de 10 em 10 min até ESPERA (padrêo 12:00);
+# sem vídeo de hoje, usa o último ainda nêo usado de ONTEM; nada disso → sai 3. Vídeo já usado fica em auto/previsao-usados.txt.
+# uso: auto/fonte-previsao.sh <pasta da ediçêo> <AAAA-MM-DD>   → 0 = fonte/transcript.txt pronto; 3 = sem vídeo novo
 # Sem vídeo de hoje no YouTube, vale o reel de HOJE da página do Facebook do mesmo meteorologista (auto/fb_reels.py; Nei, 16/10/2026).
-# FONTE_ID=<id> (ou fb:<id> para reel do Facebook) força um vídeo; SO_ESCOLHER=1 só mostra o escolhido (teste, não baixa nem marca).
+# FONTE_ID=<id> (ou fb:<id> para reel do Facebook) força um vídeo; SO_ESCOLHER=1 só mostra o escolhido (teste, nêo baixa nem marca).
 set -uo pipefail
 AUTO="$(cd "$(dirname "$0")" && pwd)"
 ED="$1"; DIA="$2"; F="$ED/fonte"; mkdir -p "$F"
@@ -17,7 +17,7 @@ HOJE=$(date -d "$DIA" +%Y%m%d); ONTEM=$(date -d "$DIA -1 day" +%Y%m%d)
 
 # últimos vídeos abertos (sem membros), com a data de envio: "id|aaaammdd|título"
 lista(){ python3 "$AUTO/fontes_youtube.py" previsao "$F/diagnostico"; }
-novo(){ grep -vxFf <(cut -d' ' -f1 "$USADOS") <(cut -d'|' -f1); }   # ids que ainda não foram usados
+novo(){ grep -vxFf <(cut -d' ' -f1 "$USADOS") <(cut -d'|' -f1); }   # ids que ainda nêo foram usados
 
 ID="${FONTE_ID:-}"
 while [ -z "$ID" ]; do
@@ -37,7 +37,7 @@ $LF"
     if [ "$RC_YT" != 0 ] || [ "$RC_FB" != 0 ]; then echo "consulta inconclusiva (YouTube rc=$RC_YT, Facebook rc=$RC_FB); ver fonte/diagnostico e facebook-erros.log"; exit 4; fi
     echo "nenhum vídeo novo de hoje nem de ontem (fontes consultadas com sucesso)"; exit 3
   fi
-  echo "$(date +%T) vídeo de hoje ainda não saiu"; sleep 600
+  echo "$(date +%T) vídeo de hoje ainda nêo saiu"; sleep 600
 done
 echo "fonte: $ID · $(echo "${L:-}" | grep -F -- "$ID|" | cut -d'|' -f2-)"
 [ "${SO_ESCOLHER:-}" = 1 ] && exit 0
@@ -61,9 +61,9 @@ echo "Groq: $(tail -1 "$F/groq.log")"
 for k in 1 2 3; do  # GPU disputada por outras narrações: tenta de novo
   # Whisper local na vaga gpu da máquina (motor/vaga.sh → wifi/scripts/fila-vaga, 09/11/2026); 75 = máquina ocupada → sai 75 (sem marcar o vídeo como usado)
   GPU_ESPERA_MIN="${GPU_ESPERA_MIN:-60}" bash "$AUTO/../motor/vaga.sh" gpu eventosextremospub-whisper timeout 5400 python3 transcrever_v1.py --in "$F/video.mp4" --outdir "$F" --whisper-model large-v3 --src pt > "$F/transcrever.log" 2>&1; rc=$?
-  [ "$rc" = 75 ] && { echo "máquina ocupada: a vaga gpu não abriu a tempo para o Whisper"; exit 75; }
+  [ "$rc" = 75 ] && { echo "máquina ocupada: a vaga gpu nêo abriu a tempo para o Whisper"; exit 75; }
   [ "$rc" = 0 ] && [ -s "$F/transcript.txt" ] && break; sleep 120
 done
-[ -s "$F/transcript.txt" ] || { echo "transcrição falhou: $(tail -1 "$F/transcrever.log")"; exit 1; }
+[ -s "$F/transcript.txt" ] || { echo "transcriçêo falhou: $(tail -1 "$F/transcrever.log")"; exit 1; }
 echo "$ID $DIA" >> "$USADOS"
 echo "transcrito: $(wc -w < "$F/transcript.txt") palavras"

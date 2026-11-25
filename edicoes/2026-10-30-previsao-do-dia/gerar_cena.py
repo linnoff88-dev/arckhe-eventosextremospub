@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Monta cena.js da "Previsão do dia" de 30/10/2026 a partir de tempos.json (palavras da narração),
-da previsão do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
-e da previsão Open-Meteo das capitais (pesquisa/bruto).
+"""Monta cena.js da "Previsêo do dia" de 30/10/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
+e da previsêo Open-Meteo das capitais (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
-Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "ATÉ 300 MM DE CHUVA NO SUL"), infravermelho do GOES-19 (baixa pressão
+Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "ATÉ 300 MM DE CHUVA NO SUL"), infravermelho do GOES-19 (baixa pressêo
 fraca no Sul), colunas 3D da chuva das últimas 24 h na Serra Catarinense (Bocaina do Sul 97, Bom Retiro 85), hoje no Sul (aviso
 INMET 666) e fora do Sul (aviso 1.500, MG 795), gráfico dos 7 dias (Sul esquenta no fim de semana, chuva volta na quarta 4/11),
-baixa pressão no Paraguai em Finados, aviso laranja de tempestade de 2/11 (366, PR 337), foto do granizo (ilustração) em 3 e 4/11
+baixa pressêo no Paraguai em Finados, aviso laranja de tempestade de 2/11 (366, PR 337), foto do granizo (ilustraçêo) em 3 e 4/11
 e colunas 3D da chuva projetada até 15/11 (até 300 mm no PR e oeste de SC).
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
@@ -18,7 +18,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "30/10/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -72,7 +72,7 @@ SERRA = {"lon": -50.6, "lat": -27.9, "zoom": 6.0}    # f2: Serra Catarinense, co
 SUL = {"lon": -50.5, "lat": -26.5, "zoom": 5.0}      # f3: hoje SC e norte gaúcho; PR e SP pancadas
 FORA = {"lon": -47.0, "lat": -16.0, "zoom": 4.3}     # f4: aviso de chuvas intensas fora do Sul (1.500, MG 795)
 G7 = {"lon": -51.5, "lat": -27.0, "zoom": 4.8}       # f5: fim de semana quente no Sul + gráfico dos 7 dias
-PARAG = {"lon": -55.0, "lat": -23.5, "zoom": 5.0}    # f6: baixa pressão sobre o Paraguai em Finados
+PARAG = {"lon": -55.0, "lat": -23.5, "zoom": 5.0}    # f6: baixa pressêo sobre o Paraguai em Finados
 PR = {"lon": -51.5, "lat": -24.8, "zoom": 5.6}       # f7: aviso laranja de tempestade 2/11 (PR 337)
 OESTE = {"lon": -53.0, "lat": -26.8, "zoom": 5.4}    # f8: terça e quarta, frente fria no oeste do Sul
 COL = {"lon": -52.6, "lat": -26.6, "zoom": 5.5}      # f9: colunas 3D da chuva projetada até 15/11
@@ -99,7 +99,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) (f1–f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 130]
 assert len(BONS) >= 36, BONS
@@ -117,12 +117,12 @@ SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint
               "ini": CAPA - .3, "fim": NOV - .5, "dur": NOV - CAPA, "alfa": .9, "rotulo": "GOES-19 · últimas 24 h"}}
 IR_DE, IR_ATE = brt(TS[BONS[0]]), brt(TS[BONS[-1]])
 
-# ---------------------------------------------------------------- colunas 3D: chuva das últimas 24 h na serra (f2) e projeção até 15/11 (f9)
-OBS = {"Bocaina do Sul": ((-49.94, -27.74), 97), "Bom Retiro": ((-49.49, -27.80), 85), "São Joaquim": ((-49.93, -28.29), 60),
+# ---------------------------------------------------------------- colunas 3D: chuva das últimas 24 h na serra (f2) e projeçêo até 15/11 (f9)
+OBS = {"Bocaina do Sul": ((-49.94, -27.74), 97), "Bom Retiro": ((-49.49, -27.80), 85), "Sêo Joaquim": ((-49.93, -28.29), 60),
        "Vargem Bonita": ((-51.74, -27.01), 51), "Chapecó": ((-52.62, -27.10), 32)}
 cor_mm = lambda mm: [255, 42, 31] if mm >= 80 else [255, 140, 26] if mm >= 50 else [120, 90, 255]
 obs = [{"id": i, "p": list(p), "v": v, "cor": cor_mm(v)} for i, (c, (p, v)) in enumerate(OBS.items())]
-# projeção do modelo citada na previsão: "acima dos 200, 300 mm" no PR, oeste de SC e pontas do noroeste gaúcho, de 30/10 a 14–15/11
+# projeçêo do modelo citada na previsêo: "acima dos 200, 300 mm" no PR, oeste de SC e pontas do noroeste gaúcho, de 30/10 a 14–15/11
 PROJ = {"Oeste do PR": ((-53.6, -24.9), 300), "Sudoeste do PR": ((-52.9, -25.9), 300), "Oeste de SC": ((-52.7, -26.9), 300),
         "Centro-sul do PR": ((-51.2, -25.4), 250), "Noroeste gaúcho": ((-54.0, -27.7), 200)}
 proj = [{"id": i, "p": list(p), "v": v, "cor": [255, 42, 31] if v >= 300 else [255, 140, 26]} for i, (c, (p, v)) in enumerate(PROJ.items())]
@@ -131,7 +131,7 @@ colunas = [{"id": "obs24h", "ini": NOV - .5, "fim": ini("f3") + .4, "dados": obs
            {"id": "proj15d", "ini": P300 - 1.0, "fim": ini("f10") + .4, "dados": proj, "raio": 22000, "escala": 1500,
             "ordem": {c["id"]: i * .12 for i, c in enumerate(proj)}, "varredura": 1}]
 
-# ---------------------------------------------------------------- previsão Open-Meteo (7 dias): gráfico
+# ---------------------------------------------------------------- previsêo Open-Meteo (7 dias): gráfico
 P7 = json.loads((B / "previsao7d.json").read_text())
 HOJE = "2026-10-30"
 assert P7["dias"][0] == HOJE and len(P7["dias"]) == 7
@@ -148,7 +148,7 @@ rios = []
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa e granizo
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/granizo.png", "ini": GRANIZO - .1, "fim": ini("f9") + .3, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": GRANIZO - .1, "fim": ini("f9") + .3, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -181,22 +181,22 @@ estados = [
 ]
 
 pinos = [
-    {"nome": "Oeste do Sul", "sub": "até 300 mm até 15/11 (projeção)", "lon": -53.0, "lat": -26.0, "ini": em("f1", "oeste"), "fim": ini("f2"), "h": 220},
+    {"nome": "Oeste do Sul", "sub": "até 300 mm até 15/11 (projeçêo)", "lon": -53.0, "lat": -26.0, "ini": em("f1", "oeste"), "fim": ini("f2"), "h": 220},
     {"nome": "Bocaina do Sul", "sub": "97 mm em 24 h", "lon": -49.94, "lat": -27.74, "ini": em("f2", "Bocaina"), "fim": ini("f3"), "h": 340},
     {"nome": "Bom Retiro", "sub": "85 mm em 24 h", "lon": -49.49, "lat": -27.80, "ini": em("f2", "Bom"), "fim": ini("f3"), "h": 160},
-    {"nome": "Santa Catarina", "sub": "chuva hoje (previsão)", "lon": -50.5, "lat": -27.2, "ini": em("f3", "Santa"), "fim": ini("f4"), "h": 40},
-    {"nome": "Norte gaúcho", "sub": "chuva hoje (previsão)", "lon": -53.8, "lat": -28.8, "ini": em("f3", "norte"), "fim": ini("f4"), "h": 30},
+    {"nome": "Santa Catarina", "sub": "chuva hoje (previsêo)", "lon": -50.5, "lat": -27.2, "ini": em("f3", "Santa"), "fim": ini("f4"), "h": 40},
+    {"nome": "Norte gaúcho", "sub": "chuva hoje (previsêo)", "lon": -53.8, "lat": -28.8, "ini": em("f3", "norte"), "fim": ini("f4"), "h": 30},
     {"nome": "Paraná", "sub": "pancadas à tarde", "lon": -51.5, "lat": -24.6, "ini": em("f3", "Paraná"), "fim": ini("f4"), "h": 160},
-    {"nome": "São Paulo", "sub": "pancadas à tarde", "lon": -48.5, "lat": -22.3, "ini": em("f3", "São"), "fim": ini("f4"), "h": 100},
+    {"nome": "Sêo Paulo", "sub": "pancadas à tarde", "lon": -48.5, "lat": -22.3, "ini": em("f3", "Sêo"), "fim": ini("f4"), "h": 100},
     {"nome": "Tocantins", "sub": "82 cidades em aviso", "lon": -48.3, "lat": -10.2, "ini": em("f4", "Tocantins"), "fim": ini("f5"), "h": 100},
     {"nome": "Minas Gerais", "sub": "795 cidades em aviso", "lon": -44.5, "lat": -18.5, "ini": em("f4", "795"), "fim": ini("f5"), "h": 180},
     {"nome": "Sul do Brasil", "sub": "perto de 30 °C no fim de semana", "lon": -52.0, "lat": -28.0, "ini": em("f5", "30"), "fim": ini("f6"), "h": 90},
-    {"nome": "Baixa pressão", "sub": "sobre o Paraguai · Finados", "lon": -57.0, "lat": -23.5, "ini": em("f6", "Paraguai"), "fim": ini("f7"), "h": 200},
-    {"nome": "Mato Grosso do Sul", "sub": "temporais (previsão)", "lon": -54.6, "lat": -20.8, "ini": em("f6", "Mato"), "fim": ini("f7"), "h": 120},
-    {"nome": "Oeste do Paraná", "sub": "temporais (previsão)", "lon": -53.5, "lat": -24.9, "ini": em("f6", "oeste"), "fim": ini("f7"), "h": 80},
+    {"nome": "Baixa pressêo", "sub": "sobre o Paraguai · Finados", "lon": -57.0, "lat": -23.5, "ini": em("f6", "Paraguai"), "fim": ini("f7"), "h": 200},
+    {"nome": "Mato Grosso do Sul", "sub": "temporais (previsêo)", "lon": -54.6, "lat": -20.8, "ini": em("f6", "Mato"), "fim": ini("f7"), "h": 120},
+    {"nome": "Oeste do Paraná", "sub": "temporais (previsêo)", "lon": -53.5, "lat": -24.9, "ini": em("f6", "oeste"), "fim": ini("f7"), "h": 80},
     {"nome": "Paraná", "sub": "337 cidades · tempestade 2/11", "lon": -51.5, "lat": -24.6, "ini": em("f7", "337"), "fim": ini("f8"), "h": 200},
-    {"nome": "Oeste do Sul", "sub": "granizo e vendaval 3 e 4/11 (previsão)", "lon": -53.2, "lat": -26.9, "ini": em("f8", "frente"), "fim": GRANIZO, "h": 200},
-    {"nome": "Oeste do PR e de SC", "sub": "até 300 mm até 15/11 (projeção)", "lon": -53.2, "lat": -25.8, "ini": em("f9", "Paraná"), "fim": ini("f10"), "h": 320},
+    {"nome": "Oeste do Sul", "sub": "granizo e vendaval 3 e 4/11 (previsêo)", "lon": -53.2, "lat": -26.9, "ini": em("f8", "frente"), "fim": GRANIZO, "h": 200},
+    {"nome": "Oeste do PR e de SC", "sub": "até 300 mm até 15/11 (projeçêo)", "lon": -53.2, "lat": -25.8, "ini": em("f9", "Paraná"), "fim": ini("f10"), "h": 320},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -212,14 +212,14 @@ def conta(ate, fid, palavra, cor, unid, dec=0, de=0, k=1):
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,   # a data grande e o número da capa ficam toda a f1
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISÃO DO DIA</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISêO DO DIA</div>'
                  '<div class="t1" style="font-size:92px;color:#FACC15">ATÉ 300 MM</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">de chuva no oeste do Sul até 15/11 · projeção</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">de chuva no oeste do Sul até 15/11 · projeçêo</div>'}]
 paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "SERRA CATARINENSE · ÚLTIMAS 24 H",
      "contador": conta(97, "f2", "97", "#ff2a1f", "MM EM BOCAINA DO SUL"),
-     "l": "Bom Retiro 85 · São Joaquim 60 · Vargem Bonita 51 mm", "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE NO SUL (PREVISÃO)",
+     "l": "Bom Retiro 85 · Sêo Joaquim 60 · Vargem Bonita 51 mm", "borda": "rgba(255,42,31,.8)"},
+    {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE NO SUL (PREVISêO)",
      "itens": [{"t": em("f3", "Santa"), "txt": "🌧️ Chuva em SC e norte gaúcho"}, {"t": em("f3", "Paraná"), "txt": "⛈️ PR e SP: pancadas à tarde"}],
      "l": "aviso de chuvas intensas em 666 cidades (INMET)", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "HOJE, 30/10 · FORA DO SUL",
@@ -228,8 +228,8 @@ paineis = [
     {"ini": ini("f5"), "fim": ini("f6"), "k": "PRÓXIMOS 7 DIAS · CHUVA PREVISTA",
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 0, "ini": ini("f5") + .3, "dur": 1.6},
      "l": "Sul quase seco e quente no fim de semana · mm somados nas capitais", "borda": "rgba(255,140,26,.7)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "FINADOS, 2/11 (PREVISÃO)",
-     "itens": [{"t": em("f6", "baixa"), "txt": "🌀 Baixa pressão no Paraguai"}, {"t": em("f6", "temporais"), "txt": "⛈️ Temporais em MS e oeste do PR"}],
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "FINADOS, 2/11 (PREVISêO)",
+     "itens": [{"t": em("f6", "baixa"), "txt": "🌀 Baixa pressêo no Paraguai"}, {"t": em("f6", "temporais"), "txt": "⛈️ Temporais em MS e oeste do PR"}],
      "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "SEGUNDA, 2/11 · AVISO LARANJA",
      "contador": conta(366, "f7", "366", "#ff8c1a", "CIDADES · TEMPESTADE"),
@@ -237,7 +237,7 @@ paineis = [
     {"ini": ini("f8"), "fim": GRANIZO - .1, "k": "TERÇA E QUARTA, 3 E 4/11",
      "itens": [{"t": em("f8", "alerta"), "txt": "⚠️ Dias de alerta no oeste do Sul"}, {"t": em("f8", "frente"), "txt": "🌀 Nova frente fria"}],
      "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f9") + .3, "fim": ini("f10"), "k": "ATÉ 15/11 (PROJEÇÃO)",
+    {"ini": ini("f9") + .3, "fim": ini("f10"), "k": "ATÉ 15/11 (PROJEÇêO)",
      "contador": conta(300, "f9", "300", "#ff2a1f", "MM NO PR E OESTE DE SC"),
      "l": "outra frente fria em 6 e 7/11 · 200 a 300 mm", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
@@ -257,15 +257,15 @@ club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprend
 
 GOES = f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE}"
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": f"<b>{MET}</b>, projeção de 30/10 a 15/11 · {GOES}"},
+    {"ini": CAPA, "fim": ini("f2"), "html": f"<b>{MET}</b>, projeçêo de 30/10 a 15/11 · {GOES}"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": f"<b>{MET}</b>, chuva medida nas últimas 24 h · {GOES}"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de chuvas intensas para 30/10 (666 municípios)"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INMET</b>, aviso amarelo de chuvas intensas para 30/10 (1.500 municípios)"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>{MET}</b> · {OM}, 30/10 a 05/11"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b>"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>INMET</b>, aviso laranja de tempestade para 02/11 (366 municípios)"},
-    {"ini": ini("f8"), "fim": ini("f9") + .3, "html": f"<b>{MET}</b> · foto do granizo: ilustração"},
-    {"ini": ini("f9") + .3, "fim": ini("f10"), "html": f"<b>{MET}</b>, projeção de chuva acumulada até 15/11"},
+    {"ini": ini("f8"), "fim": ini("f9") + .3, "html": f"<b>{MET}</b> · foto do granizo: ilustraçêo"},
+    {"ini": ini("f9") + .3, "fim": ini("f10"), "html": f"<b>{MET}</b>, projeçêo de chuva acumulada até 15/11"},
     {"ini": ini("f10"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
 
@@ -295,9 +295,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
+     "marca": "ARCKHÉ · PREVISêO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
      "camera": camera, "sat": SAT, "imagens": [], "colunas": colunas, "rios": rios, "telas": telas, "estados": estados, "pinos": pinos,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"sul {SUL_} · fora {FORA_} · finados {FIN_} · 7 dias {ROTD} · Sul {SULV} · Sudeste {SEV} · CO {COV}")

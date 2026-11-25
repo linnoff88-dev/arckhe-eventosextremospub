@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -70,8 +70,8 @@ PORTUGAL = {"lon": -11.5, "lat": 36.0, "zoom": 4.4}
 NORTE_PT = {"lon": -8.2, "lat": 41.3, "zoom": 6.4}
 K = lambda t, r, pitch=0, bearing=0: {"t": t, **r, "pitch": pitch, "bearing": bearing}
 camera = [
-    K(0, IBERIA_W), K(em("f1", "Vietnã") - .9, {**IBERIA_W, "zoom": 1.9}),
-    K(em("f1", "Vietnã") + .5, VIETNA_W), K(em("f1", "Indonésia") - .6, {**VIETNA_W, "zoom": 1.9}),
+    K(0, IBERIA_W), K(em("f1", "Vietnê") - .9, {**IBERIA_W, "zoom": 1.9}),
+    K(em("f1", "Vietnê") + .5, VIETNA_W), K(em("f1", "Indonésia") - .6, {**VIETNA_W, "zoom": 1.9}),
     K(em("f1", "Indonésia") + .6, INDONESIA_W), K(fim("f1") - .3, {**INDONESIA_W, "zoom": 2.0}),
     K(ini("f2") + 1.0, PERTAK_C, 30, -6), K(fim("f2") - .3, {**PERTAK_C, "zoom": 9.0}, 38, 6),
     K(ini("f3") + 1.0, GAZA_C, 30, -6), K(fim("f3") - .3, {**GAZA_C, "zoom": 9.0}, 38, 6),
@@ -91,10 +91,10 @@ imagens = [I(IB_IMG, IB_BOX, ini("f7") - .2, ini("f8") + .6)]
 pontos = []
 
 PERTAK = (101.72, 3.62)       # Lata Jebus, rio Pertak, Kuala Kubu Bharu: 8 arrastados
-REPRESA = (101.68, 3.53)      # represa do rio Selangor: liberação de água suspensa
+REPRESA = (101.68, 3.53)      # represa do rio Selangor: liberaçêo de água suspensa
 BERKA = (34.33, 31.42)        # Al Berka / Ard al-Ribat, Deir al-Balah: duna caiu
-AHVAZ = (48.67, 31.32)        # Khuzistão: 2 vítimas por raio
-KHORRAM = (48.35, 33.49)      # Lorestão: 190 vilarejos isolados
+AHVAZ = (48.67, 31.32)        # Khuzistêo: 2 vítimas por raio
+KHORRAM = (48.35, 33.49)      # Lorestêo: 190 vilarejos isolados
 PIDIE = (96.25, 5.23)         # Meureudu, Pidie Jaya (Aceh): 8.608 casas
 BACHMA = (107.85, 16.20)      # pico Bach Ma: 1.242 mm
 PHUOC = (107.50, 16.55)       # rio Bo em Phu Oc: 0,77 m acima do alerta II
@@ -104,28 +104,28 @@ FUNCHAL = (-16.91, 32.65)
 PORTO = (-8.61, 41.15)
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
-    P("Lisboa · Portugal", "escolas fechadas · tempestade Charles", *LISBOA, em("f1", "Charles"), em("f1", "Vietnã"), 60),
-    P("Pico Bach Ma · Vietnã", "mais de 1.200 mm", *BACHMA, em("f1", "Vietnã"), em("f1", "Indonésia"), 60),
+    P("Lisboa · Portugal", "escolas fechadas · tempestade Charles", *LISBOA, em("f1", "Charles"), em("f1", "Vietnê"), 60),
+    P("Pico Bach Ma · Vietnê", "mais de 1.200 mm", *BACHMA, em("f1", "Vietnê"), em("f1", "Indonésia"), 60),
     P("Aceh · Indonésia", "mais de 32 mil atingidos", *PIDIE, em("f1", "Indonésia"), ini("f2"), 60),
     P("Rio Pertak", "8 arrastados · 5 vítimas", *PERTAK, em("f2", "Pertak"), ini("f3"), 120),
     P("Represa do rio Selangor", "água retida para a busca", *REPRESA, em("f2", "represa"), ini("f3"), 280),
     P("Ard al-Ribat · Deir al-Balah", "duna desabou sobre barracas", *BERKA, em("f3", "duna"), ini("f4"), 120),
-    P("Khuzistão", "2 vítimas por raio", *AHVAZ, em("f4", "4"), ini("f5"), 60),
-    P("Lorestão", "190 vilarejos isolados", *KHORRAM, em("f4", "190"), ini("f5"), 60),
+    P("Khuzistêo", "2 vítimas por raio", *AHVAZ, em("f4", "4"), ini("f5"), 60),
+    P("Lorestêo", "190 vilarejos isolados", *KHORRAM, em("f4", "190"), ini("f5"), 60),
     P("Pidie Jaya · Aceh", "8.608 casas alagadas", *PIDIE, em("f5", "Aceh"), ini("f6"), 140),
     P("Pico Bach Ma", "1.242 mm", *BACHMA, em("f6", "Bach"), ini("f7"), 120),
     P("Rio Bo · Phu Oc", "0,77 m acima do alerta II", *PHUOC, em("f6", "Bo"), ini("f7"), 260),
     P("Lisboa", "ruas alagadas", *LISBOA, em("f7", "Portugal"), ini("f8"), 220),
     P("Faro", "último aviso vermelho", *FARO, em("f7", "rajadas"), ini("f8"), 120),
     P("Funchal · Madeira", "cerca de 200 ocorrências", *FUNCHAL, em("f7", "300"), ini("f8"), 160),
-    P("Porto · norte", "100 a 150 mm em 3 dias · previsão", *PORTO, em("f8", "corredor"), ini("f9"), 180),
+    P("Porto · norte", "100 a 150 mm em 3 dias · previsêo", *PORTO, em("f8", "corredor"), ini("f9"), 180),
 ]
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
                  '<div class="t1">PORTUGAL</div><div class="t2" style="font-size:92px;line-height:1.05">TEMPESTADE<br>CHARLES<br><span style="color:#ff2a1f">ESCOLAS FECHADAS</span></div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">🌧️ Vietnã: mais de 1.200 mm · 🌊 Indonésia: mais de 32 mil atingidos</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">🌧️ Vietnê: mais de 1.200 mm · 🌊 Indonésia: mais de 32 mil atingidos</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 cont = lambda fid, pal, ate, dec, cor, unid, k=1: {"de": 0, "ate": ate, "dec": dec, "ini": em(fid, pal, k) - 1.0, "dur": 1.0, "cor": cor, "unid": unid}
@@ -148,10 +148,10 @@ paineis = [
     {"ini": em("f3", "150") - 1.0, "fim": ini("f4"), "k": "GAZA · ONU (OCHA)",
      "contador": cont("f3", "150", 150000, 0, "#3c96ff", "BARRACAS FORA DE GAZA · MAIS DE"),
      "l": "Compradas por parceiros e países, prontas para entrar", "borda": "rgba(60,150,255,.8)"},
-    {"ini": em("f4", "4") - 1.0, "fim": em("f4", "190") - 1.0, "k": "IRÃ · TEMPORAIS DESDE SEXTA (6/11)",
+    {"ini": em("f4", "4") - 1.0, "fim": em("f4", "190") - 1.0, "k": "IRê · TEMPORAIS DESDE SEXTA (6/11)",
      "contador": cont("f4", "4", 4, 0, "#ff2a1f", "VÍTIMAS"),
-     "l": "2 por raio no Khuzistão · 11 feridos", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f4", "190") - 1.0, "fim": ini("f5"), "k": "IRÃ · LORESTÃO",
+     "l": "2 por raio no Khuzistêo · 11 feridos", "borda": "rgba(255,42,31,.8)"},
+    {"ini": em("f4", "190") - 1.0, "fim": ini("f5"), "k": "IRê · LORESTêO",
      "contador": cont("f4", "190", 190, 0, "#ff8c1a", "VILAREJOS ISOLADOS"),
      "l": "140 mm em 24 h em Sepiddasht", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f5", "8.608") - 1.0, "fim": em("f5", "32") - 1.0, "k": "INDONÉSIA · ACEH · DOMINGO (8/11)",
@@ -160,10 +160,10 @@ paineis = [
     {"ini": em("f5", "32") - 1.0, "fim": ini("f6"), "k": "INDONÉSIA · AGÊNCIA DE DESASTRES (BNPB)",
      "contador": cont("f5", "32", 32000, 0, "#ff8c1a", "PESSOAS ATINGIDAS · MAIS DE"),
      "l": "Água ainda cobria vilarejos na terça (10/11)", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f6", "1.242") - 1.0, "fim": em("f6", "Bo") - .3, "k": "VIETNÃ · HUE · DOMINGO (8/11) A QUARTA (11/11)",
+    {"ini": em("f6", "1.242") - 1.0, "fim": em("f6", "Bo") - .3, "k": "VIETNê · HUE · DOMINGO (8/11) A QUARTA (11/11)",
      "contador": cont("f6", "1.242", 1242, 0, "#5ec8ff", "MM NO PICO BACH MA"),
      "l": "Khe Tre 732 mm · lago A La 631 mm", "borda": "rgba(94,200,255,.8)"},
-    {"ini": em("f6", "Bo") - .3, "fim": ini("f7"), "k": "VIETNÃ · RIO BO EM PHU OC",
+    {"ini": em("f6", "Bo") - .3, "fim": ini("f7"), "k": "VIETNê · RIO BO EM PHU OC",
      "itens": [it("f6", "Bo", "🌊 pico 0,77 m acima do alerta II"),
                it("f6", "alerta", "📉 quarta à tarde: rios abaixo do alerta 2")], "borda": "rgba(60,150,255,.8)"},
     {"ini": em("f7", "8") - 1.0, "fim": em("f7", "300") - 1.0, "k": "PORTUGAL · TEMPESTADE CHARLES · QUARTA (11/11)",
@@ -175,27 +175,27 @@ paineis = [
     {"ini": em("f7", "120") - 1.0, "fim": ini("f8"), "k": "IPMA · RAJADAS",
      "contador": cont("f7", "120", 120, 0, "#5ec8ff", "KM/H · MAIS DE"),
      "l": "Madeira: cerca de 200 ocorrências numa noite", "borda": "rgba(94,200,255,.8)"},
-    {"ini": em("f8", "corredor") - .2, "fim": em("f8", "150") - 1.0, "k": "E AGORA? · PORTUGAL · PREVISÃO",
+    {"ini": em("f8", "corredor") - .2, "fim": em("f8", "150") - 1.0, "k": "E AGORA? · PORTUGAL · PREVISêO",
      "itens": [it("f8", "corredor", "🌀 novo corredor de tempestades"),
                it("f8", "domingo", "📅 a partir de domingo (15/11)")], "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f8", "150") - 1.0, "fim": ini("f9"), "k": "E AGORA? · PORTUGAL · A PARTIR DE DOMINGO (15/11)",
      "contador": cont("f8", "150", 150, 0, "#5ec8ff", "MM EM 3 DIAS · ATÉ"),
-     "l": "Norte e serras · novo corredor de tempestades · previsão", "borda": "rgba(94,200,255,.8)"},
+     "l": "Norte e serras · novo corredor de tempestades · previsêo", "borda": "rgba(94,200,255,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f9", "regiêo", "🗺️ Sua regiêo?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Al Jazeera/AP · Vietnam.vn · Bernama · capa: ilustração · mapa: <b>NASA</b>"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Al Jazeera/AP · Vietnam.vn · Bernama · capa: ilustraçêo · mapa: <b>NASA</b>"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Bombeiros de Selangor via The Star, 11/11 · Malay Mail, 10/11/2026"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Al Jazeera, 11/11 · ONU/OCHA, 9/11/2026"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": "Emergência nacional do Irã (ISNA) via Iran International, 8/11/2026"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": "Emergência nacional do Irê (ISNA) via Iran International, 8/11/2026"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Agência de desastres da Indonésia (BNPB) via Bernama/The Star, 11/11/2026"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": "Depto. de Irrigação de Hue via Báo Xây dựng, 11/11/2026"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": "Depto. de Irrigaçêo de Hue via Báo Xây dựng, 11/11/2026"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Al Jazeera/AP e IPMA, 11/11 · imagem: <b>NASA</b> GIBS, MODIS, 11/11/2026"},
-    {"ini": ini("f8"), "fim": DUR, "html": "CNN Portugal via Portugal Resident, 11/11/2026 · previsão"},
+    {"ini": ini("f8"), "fim": DUR, "html": "CNN Portugal via Portugal Resident, 11/11/2026 · previsêo"},
 ]
 
 AM = "#FACC15"
@@ -224,4 +224,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

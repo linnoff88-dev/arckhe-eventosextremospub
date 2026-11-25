@@ -89,7 +89,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na região, foram de cento e sessenta a duzentos milímetros: mais chuva do que estava previsto para trinta dias.",
+  "fala": "Na regiêo, foram de cento e sessenta a duzentos milímetros: mais chuva do que estava previsto para trinta dias.",
   "ini": 6.37,
   "fim": 12.35,
   "palavras": [
@@ -99,7 +99,7 @@
     "f": 7.0
    },
    {
-    "w": "região,",
+    "w": "regiêo,",
     "t": 7.0,
     "f": 7.28
    },
@@ -182,7 +182,7 @@
  },
  {
   "id": "f3",
-  "fala": "No Brasil, a chuva está irregular. A previsão aponta um canal de umidade ganhando corpo em dezembro, espalhando chuva por várias regiões.",
+  "fala": "No Brasil, a chuva está irregular. A previsêo aponta um canal de umidade ganhando corpo em dezembro, espalhando chuva por várias regiões.",
   "ini": 12.35,
   "fim": 19.57,
   "palavras": [
@@ -222,7 +222,7 @@
     "f": 14.94
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 14.94,
     "f": 15.28
    },
@@ -511,7 +511,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Nordeste, a Bahia tem indicação de chuva. Maranhão e Piauí continuam com distribuição irregular nas próximas semanas.",
+  "fala": "No Nordeste, a Bahia tem indicaçêo de chuva. Maranhêo e Piauí continuam com distribuiçêo irregular nas próximas semanas.",
   "ini": 34.65,
   "fim": 40.71,
   "palavras": [
@@ -541,7 +541,7 @@
     "f": 36.28
    },
    {
-    "w": "indicação",
+    "w": "indicaçêo",
     "t": 36.28,
     "f": 36.58
    },
@@ -556,7 +556,7 @@
     "f": 37.12
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 37.24,
     "f": 37.84
    },
@@ -581,7 +581,7 @@
     "f": 38.96
    },
    {
-    "w": "distribuição",
+    "w": "distribuiçêo",
     "t": 38.96,
     "f": 39.4
    },
@@ -609,7 +609,7 @@
  },
  {
   "id": "f7",
-  "fala": "No Norte, preocupa a irregularidade no Pará, Amazonas, Rondônia, Acre e norte do Tocantins. Chover não significa repor tudo.",
+  "fala": "No Norte, preocupa a irregularidade no Pará, Amazonas, Rondônia, Acre e norte do Tocantins. Chover nêo significa repor tudo.",
   "ini": 40.71,
   "fim": 49.31,
   "palavras": [
@@ -689,7 +689,7 @@
     "f": 47.98
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 47.98,
     "f": 48.22
    },

@@ -4,7 +4,7 @@
   "MATO GROSSO": 1542,
   "AMAZONAS": 1058,
   "RONDÔNIA": 1043,
-  "MARANHÃO": 752,
+  "MARANHêO": 752,
   "ACRE": 459,
   "AMAPÁ": 212,
   "RORAIMA": 73,
@@ -15,7 +15,7 @@
   "RONDÔNIA": 994,
   "AMAZONAS": 992,
   "MATO GROSSO": 913,
-  "MARANHÃO": 320,
+  "MARANHêO": 320,
   "ACRE": 216,
   "AMAPÁ": 175,
   "TOCANTINS": 115,
@@ -27,7 +27,7 @@
   "RONDÔNIA": 1029,
   "ACRE": 960,
   "AMAZONAS": 853,
-  "MARANHÃO": 248,
+  "MARANHêO": 248,
   "AMAPÁ": 108,
   "TOCANTINS": 65,
   "RORAIMA": 52
@@ -40,7 +40,7 @@
   "AMAPÁ": 208,
   "ACRE": 189,
   "RORAIMA": 77,
-  "MARANHÃO": 70,
+  "MARANHêO": 70,
   "TOCANTINS": 23
  },
  "2019": {
@@ -50,7 +50,7 @@
   "ACRE": 280,
   "RONDÔNIA": 262,
   "AMAPÁ": 126,
-  "MARANHÃO": 104,
+  "MARANHêO": 104,
   "TOCANTINS": 28,
   "RORAIMA": 13
  },
@@ -60,7 +60,7 @@
   "MATO GROSSO": 1817,
   "ACRE": 1427,
   "AMAZONAS": 945,
-  "MARANHÃO": 279,
+  "MARANHêO": 279,
   "AMAPÁ": 136,
   "TOCANTINS": 33,
   "RORAIMA": 24
@@ -71,7 +71,7 @@
   "RONDÔNIA": 1113,
   "MATO GROSSO": 809,
   "ACRE": 779,
-  "MARANHÃO": 302,
+  "MARANHêO": 302,
   "AMAPÁ": 146,
   "RORAIMA": 66,
   "TOCANTINS": 50
@@ -82,7 +82,7 @@
   "ACRE": 836,
   "RONDÔNIA": 636,
   "MATO GROSSO": 578,
-  "MARANHÃO": 442,
+  "MARANHêO": 442,
   "AMAPÁ": 261,
   "RORAIMA": 99,
   "TOCANTINS": 35
@@ -94,7 +94,7 @@
   "RONDÔNIA": 655,
   "MATO GROSSO": 630,
   "AMAPÁ": 444,
-  "MARANHÃO": 267,
+  "MARANHêO": 267,
   "RORAIMA": 235,
   "TOCANTINS": 32
  },
@@ -104,7 +104,7 @@
   "MATO GROSSO": 1058,
   "RONDÔNIA": 970,
   "ACRE": 954,
-  "MARANHÃO": 330,
+  "MARANHêO": 330,
   "AMAPÁ": 143,
   "RORAIMA": 38,
   "TOCANTINS": 23
@@ -115,7 +115,7 @@
   "ACRE": 485,
   "AMAZONAS": 385,
   "RONDÔNIA": 258,
-  "MARANHÃO": 215,
+  "MARANHêO": 215,
   "AMAPÁ": 95,
   "RORAIMA": 50,
   "TOCANTINS": 36
@@ -125,7 +125,7 @@
   "AMAZONAS": 1639,
   "ACRE": 575,
   "AMAPÁ": 387,
-  "MARANHÃO": 286,
+  "MARANHêO": 286,
   "MATO GROSSO": 255,
   "RONDÔNIA": 215,
   "RORAIMA": 174,

@@ -8,10 +8,10 @@ Ordem:
 3. f4: Taiwan/Champi, quinta a sábado: 1 vítima, 616 feridos (CEOC). Painel: 340 mil casas sem luz.
 4. f5: Tibete, quinta à noite: 16 vítimas, 76 feridos (Reuters). Painel: 339 casas.
 5. f6: Novo México, desde quarta: centenas de resgates, San Juan 60 cm acima do recorde de 1909, famílias nos telhados (Guardian). Novo, em andamento.
-6. f7: Tailândia: 1,1 milhão de pessoas atingidas (DDPM 23/10). Em andamento.
-7. f8: E agora? Champi rumo ao Japão (CWA); tempo ruim pode voltar à Escócia (governo escocês).
+6. f7: Tailândia: 1,1 milhêo de pessoas atingidas (DDPM 23/10). Em andamento.
+7. f8: E agora? Champi rumo ao Japêo (CWA); tempo ruim pode voltar à Escócia (governo escocês).
 8. f9: E agora? Vance rebaixado a tempestade tropical (110 km/h no painel), até ~178 mm em Colima e Jalisco até quinta (NOAA/NHC aviso 18).
 9. f10: pergunta; f11: CTA ARCKHÉ AI.
 
-Fora: Adam (sem atualização, tempo), Austen na França (só no yt.txt), Austrália (menor), Nepal (data duvidosa), Arnab/Argentina/Penang (fora da lista), Bonin/Vanuatu (sem danos), Brasil (nada entre os mais graves).
+Fora: Adam (sem atualizaçêo, tempo), Austen na França (só no yt.txt), Austrália (menor), Nepal (data duvidosa), Arnab/Argentina/Penang (fora da lista), Bonin/Vanuatu (sem danos), Brasil (nada entre os mais graves).
 Falas: 228 palavras.

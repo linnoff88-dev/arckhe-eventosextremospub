@@ -7,15 +7,15 @@ eventosextremospub, raiz ~/projetos/eventosextremospub. Refazer os 3 vídeos que
 Concluído.
 
 ## Estado aceito
-- [confirmed] Regra: portão no auto/rodar.sh + linha em auto/roteiro*.md + CLAUDE.md (f53e07e).
+- [confirmed] Regra: portêo no auto/rodar.sh + linha em auto/roteiro*.md + CLAUDE.md (f53e07e).
 - [confirmed] Enviados ao bot v3: 13/10 video-avatar-v2.mp4 (msg 1314), 14/10 video-v2.mp4 (1316), 15/10 video-avatar-v2.mp4 (1318). Commit 0c01312, push feito.
 
-## Proposto / tentado, não confirmado
+## Proposto / tentado, nêo confirmado
 - nenhum
 
 ## Decisões e restrições
 - Sem avatar novo; o envio ao estúdio do 14/10 ficou sem uso (avatar/video_id-nao-usado.txt).
-- lives10: não republicado nem removido; depende do Nei.
+- lives10: nêo republicado nem removido; depende do Nei.
 
 ## Arquivos alterados
 - `motor/cortar_avatar.py`, `motor/cortar_narracao.py`, `CLAUDE.md`, `FALHAS.md`, edições 13/14 mundo-7d e 15 ultimas-24h.
@@ -24,17 +24,17 @@ Concluído.
 ## Memória e regras duráveis tocadas
 - `CLAUDE.md` — palavra morte proibida; testar cortes transcrevendo o trecho.
 
-## Verificação
+## Verificaçêo
 - Rodado: retempo/Whisper nos 3 → sem "mort*"; ebur128 13/10 -13.4, 14/10 -14.9, 15/10 -13.7 LUFS; quadros conferidos.
 
-## Estado em execução
+## Estado em execuçêo
 - nenhum
 
 ## Perguntas abertas e adiados
-- Aberta: republicar no lives10 e tirar DfdtX9HbkWg / mtxeOkz6r2I (remoção exige ok individual).
+- Aberta: republicar no lives10 e tirar DfdtX9HbkWg / mtxeOkz6r2I (remoçêo exige ok individual).
 - Aberta: el-nino-explicado, mundo-clima 12/10 e semana-mundo 13/10 (só no bot) também falam "mortos".
 
-## Próxima ação exata
+## Próxima açêo exata
 Aguardar resposta do Nei sobre lives10 e os outros 3 vídeos.
 
 ## Mapa de retomada

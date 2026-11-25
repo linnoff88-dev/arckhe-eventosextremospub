@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Atenção: na sexta-feira treze, duas mil e quarenta e sete cidades estão em alerta de tempestade. É o alerta da semana, quarta, onze de novembro.",
+  "fala": "Atençêo: na sexta-feira treze, duas mil e quarenta e sete cidades estêo em alerta de tempestade. É o alerta da semana, quarta, onze de novembro.",
   "ini": 0.0,
   "fim": 7.53,
   "palavras": [
    {
-    "w": "Atenção!",
+    "w": "Atençêo!",
     "t": 0.0,
     "f": 0.56
    },
@@ -46,7 +46,7 @@
     "f": 3.2
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 3.2,
     "f": 3.54
    },
@@ -119,7 +119,7 @@
  },
  {
   "id": "f2",
-  "fala": "Minas Gerais é a mais atingida: oitocentas e trinta e cinco cidades, quase o estado inteiro. São Paulo tem trezentas e sessenta e nove. Goiás, duzentas e quarenta e seis cidades.",
+  "fala": "Minas Gerais é a mais atingida: oitocentas e trinta e cinco cidades, quase o estado inteiro. Sêo Paulo tem trezentas e sessenta e nove. Goiás, duzentas e quarenta e seis cidades.",
   "ini": 7.53,
   "fim": 16.55,
   "palavras": [
@@ -184,7 +184,7 @@
     "f": 11.98
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 12.32,
     "f": 12.62
    },
@@ -222,7 +222,7 @@
  },
  {
   "id": "f3",
-  "fala": "No aviso estão Belo Horizonte, São Paulo, Rio e Brasília. Pode cair até cinquenta milímetros num dia, com vento forte e granizo.",
+  "fala": "No aviso estêo Belo Horizonte, Sêo Paulo, Rio e Brasília. Pode cair até cinquenta milímetros num dia, com vento forte e granizo.",
   "ini": 16.55,
   "fim": 23.73,
   "palavras": [
@@ -237,7 +237,7 @@
     "f": 17.24
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 17.24,
     "f": 17.38
    },
@@ -252,7 +252,7 @@
     "f": 17.98
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 18.14,
     "f": 18.44
    },
@@ -340,7 +340,7 @@
  },
  {
   "id": "f4",
-  "fala": "A tempestade começa amanhã: na quinta, são duas mil quinhentas e trinta e cinco cidades em alerta, seiscentas e quarenta e quatro só em São Paulo.",
+  "fala": "A tempestade começa amanhê: na quinta, sêo duas mil quinhentas e trinta e cinco cidades em alerta, seiscentas e quarenta e quatro só em Sêo Paulo.",
   "ini": 23.73,
   "fim": 30.65,
   "palavras": [
@@ -360,7 +360,7 @@
     "f": 24.88
    },
    {
-    "w": "amanhã.",
+    "w": "amanhê.",
     "t": 24.88,
     "f": 25.36
    },
@@ -375,7 +375,7 @@
     "f": 26.14
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 26.14,
     "f": 26.24
    },
@@ -420,7 +420,7 @@
     "f": 30.22
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 30.22,
     "f": 30.34
    },
@@ -782,7 +782,7 @@
  },
  {
   "id": "f8",
-  "fala": "Se prepare: não fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
+  "fala": "Se prepare: nêo fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
   "ini": 51.55,
   "fim": 59.83,
   "palavras": [
@@ -797,7 +797,7 @@
     "f": 52.26
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 52.48,
     "f": 52.82
    },
@@ -900,7 +900,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
   "ini": 59.83,
   "fim": 63.73,
   "palavras": [
@@ -915,7 +915,7 @@
     "f": 60.38
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 60.38,
     "f": 60.78
    },

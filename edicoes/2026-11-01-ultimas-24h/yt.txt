@@ -4,5 +4,5 @@ Centro-Oeste: no sábado (31/10), rajada de 61 km/h em Goiânia e em Cuiabá; em
 Fogo: o satélite de referência do INPE contou 699 focos no sábado (31/10); o Ceará lidera, com 184.
 Calor e ar seco: Teresina chegou a 39 °C; alerta de baixa umidade do INMET em 665 cidades do Nordeste até hoje.
 Hoje (1/11): alerta amarelo de tempestade em 1.092 cidades. Segunda (2/11): alerta laranja de tempestade em 366 cidades, 337 no Paraná, com 50 a 100 mm no dia, vento de 60 a 100 km/h e granizo (INMET).
-Próximos 7 dias (previsão Open-Meteo, 27 capitais): quinta (5/11) deve ser o dia mais chuvoso (135,1 mm somados); o Sul deve acumular mais (202,4 mm); Teresina deve passar dos 40 °C; 652,4 mm somados nas capitais. Volumes: os pluviômetros do CEMADEN juntaram mais de 7.100 mm em 24 h, mais de 4.300 em Minas (soma, não chuva média).
+Próximos 7 dias (previsêo Open-Meteo, 27 capitais): quinta (5/11) deve ser o dia mais chuvoso (135,1 mm somados); o Sul deve acumular mais (202,4 mm); Teresina deve passar dos 40 °C; 652,4 mm somados nas capitais. Volumes: os pluviômetros do CEMADEN juntaram mais de 7.100 mm em 24 h, mais de 4.300 em Minas (soma, nêo chuva média).
 Fontes: CEMADEN, INMET, INPE, NOAA (METAR e GOES-19 via NASA GIBS), Open-Meteo.

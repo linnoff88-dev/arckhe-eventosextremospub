@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -89,7 +89,7 @@ pontos = []
 
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
-    P("Super tufão Champi", "o mais forte de 2026", 128.4, 19.0, em("f1", "Champi"), ini("f2"), 170),
+    P("Super tufêo Champi", "o mais forte de 2026", 128.4, 19.0, em("f1", "Champi"), ini("f2"), 170),
     P("Córsega · França", "chuva recorde", 9.4, 42.0, em("f1", "Córsega"), ini("f2"), 110),
     P("Tailândia", "82 vítimas", 100.5, 13.75, em("f1", "Tailândia"), ini("f2"), 40),
     P("Champi · quarta (21/10)", "mais de 280 km/h", 128.4, 19.0, em("f2", "Champi"), ini("f3"), 190),
@@ -107,12 +107,12 @@ hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
                  '<div class="t1">MAIS FORTE</div><div class="t2" style="font-size:112px">DO ANO</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">🌀 Super tufão Champi · 🌧️ recorde na Córsega · 82 vítimas na Tailândia</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">🌀 Super tufêo Champi · 🌧️ recorde na Córsega · 82 vítimas na Tailândia</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 cont = lambda fid, pal, ate, dec, cor, unid, k=1: {"de": 0, "ate": ate, "dec": dec, "ini": em(fid, pal, k) - 1.0, "dur": 1.0, "cor": cor, "unid": unid}
 paineis = [
-    {"ini": em("f2", "280") - 1.0, "fim": ini("f3"), "k": "SUPER TUFÃO CHAMPI · NOAA/NWS",
+    {"ini": em("f2", "280") - 1.0, "fim": ini("f3"), "k": "SUPER TUFêO CHAMPI · NOAA/NWS",
      "contador": cont("f2", "280", 281, 0, "#ff8c1a", "KM/H"),
      "l": "175 mph nesta quarta (aviso 28) · a tempestade mais forte de 2026 (Scientific American)", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f3", "538") - 1.0, "fim": ini("f4"), "k": "CÓRSEGA · FRANÇA · TERÇA (20/10)",
@@ -120,35 +120,35 @@ paineis = [
      "l": "em Solenzara · valor inédito na França, diz a Météo-France · 1 vítima em Ghisonaccia", "borda": "rgba(94,200,255,.7)"},
     {"ini": em("f4", "82") - 1.0, "fim": ini("f5"), "k": "TAILÂNDIA · DESDE 16/09",
      "contador": cont("f4", "82", 82, 0, "#ff2a1f", "VÍTIMAS"),
-     "l": "1,22 milhão de pessoas atingidas nesta quarta (21/10) · 19 províncias e Bangkok com água", "borda": "rgba(94,200,255,.7)"},
+     "l": "1,22 milhêo de pessoas atingidas nesta quarta (21/10) · 19 províncias e Bangkok com água", "borda": "rgba(94,200,255,.7)"},
     {"ini": em("f5", "4") - 1.0, "fim": ini("f6"), "k": "INCÊNDIO · BASE MILITAR · ALBERTA · 17/10",
      "contador": cont("f5", "4", 4, 0, "#ff5a14", "MILITARES VÍTIMAS"),
      "l": "39 feridos · o fogo no capim andou 1 km em até 1 minuto com o vento forte", "borda": "rgba(255,90,20,.8)"},
     {"ini": em("f6", "5") - 1.0, "fim": ini("f7"), "k": "TEMPESTADE ADAM · ESPANHA · DESDE 17/10",
      "contador": cont("f6", "5", 5, 0, "#ff2a1f", "VÍTIMAS (PELO MENOS)"),
      "l": "mais de 700 mm em 48 h em cidades da Safor e da Marina, perto de Valência", "borda": "rgba(255,42,31,.7)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "E AGORA? · CHAMPI · PREVISÃO",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "E AGORA? · CHAMPI · PREVISêO",
      "itens": [it("f7", "força", "🌀 enfraquece aos poucos (NOAA)"),
                it("f7", "Taiwan", "🌧️ Taiwan: chuva forte a extrema nas montanhas do norte"),
-               it("f7", "sábado", "📅 sexta e sábado · previsão, pode mudar")], "borda": "rgba(255,140,26,.8)"},
+               it("f7", "sábado", "📅 sexta e sábado · previsêo, pode mudar")], "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "E AGORA? · TAILÂNDIA · DDPM",
      "itens": [it("f8", "chuva", "🌧️ chuva forte e risco de enchente"),
-               it("f8", "25", "📅 até 25/10 · previsão, pode mudar")], "borda": "rgba(94,200,255,.7)"},
+               it("f8", "25", "📅 até 25/10 · previsêo, pode mudar")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f9", "regiêo", "🗺️ Sua regiêo?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Champi: Scientific American e <b>NOAA</b>, 21/10 · Córsega: Météo-France via France 3 · Tailândia: Bangkok Post · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Champi: Scientific American e <b>NOAA</b>, 21/10 · Córsega: Météo-France via France 3 · Tailândia: Bangkok Post · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "<b>NOAA</b>/NWS Guam, aviso 28 do Champi (21/10/2026) · Scientific American, 21/10 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 21/10"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Météo-France via France 3 Corse (franceinfo), 21/10/2026"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Bangkok Post, 21/10/2026 · DDPM via Nation Thailand, 21/10 · imagem: VIIRS NOAA-20"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "BBC, 20/10/2026 · AP, 19/10 (Forças Armadas do Canadá)"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "Euronews, 21/10/2026 (pelo menos 5 vítimas) · La Vanguardia, 20/10 (mais de 700 mm em 48 h)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>NOAA</b>/NWS Guam, aviso 28 · CWA de Taiwan via Taipei Times, 21/10/2026 · previsão, pode mudar"},
-    {"ini": ini("f8"), "fim": DUR, "html": "DDPM (Defesa Civil da Tailândia) via Nation Thailand, 19/10/2026 · previsão, pode mudar"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>NOAA</b>/NWS Guam, aviso 28 · CWA de Taiwan via Taipei Times, 21/10/2026 · previsêo, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "DDPM (Defesa Civil da Tailândia) via Nation Thailand, 19/10/2026 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -176,4 +176,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

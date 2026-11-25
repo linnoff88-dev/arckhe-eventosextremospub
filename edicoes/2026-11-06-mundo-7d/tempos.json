@@ -759,7 +759,7 @@
  },
  {
   "id": "f7",
-  "fala": "Nas Filipinas, o vulcão Mayon segue em alerta três, com quase quatro mil pessoas fora de casa.",
+  "fala": "Nas Filipinas, o vulcêo Mayon segue em alerta três, com quase quatro mil pessoas fora de casa.",
   "ini": 69.402,
   "fim": 76.295,
   "palavras": [
@@ -779,7 +779,7 @@
     "f": 70.682
    },
    {
-    "w": "vulcão",
+    "w": "vulcêo",
     "t": 70.682,
     "f": 71.162
    },
@@ -995,7 +995,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 88.718,
   "fim": 92.872,
   "palavras": [
@@ -1010,7 +1010,7 @@
     "f": 88.998
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 88.998,
     "f": 89.438
    },

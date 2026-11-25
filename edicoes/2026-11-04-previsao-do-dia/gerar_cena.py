@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Monta cena.js da "Previsão do dia" de 04/11/2026 a partir de tempos.json (palavras da narração),
-da previsão do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
-e da previsão Open-Meteo das capitais (pesquisa/bruto).
+"""Monta cena.js da "Previsêo do dia" de 04/11/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
+e da previsêo Open-Meteo das capitais (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "AVISO VERMELHO NO SUL · RAJADAS ACIMA DE 100 KM/H"),
-infravermelho do GOES-19 (complexo de tempestades sobre o RS, frente fria à noite), foto do vendaval (ilustração),
+infravermelho do GOES-19 (complexo de tempestades sobre o RS, frente fria à noite), foto do vendaval (ilustraçêo),
 aviso vermelho do INMET (705 cidades) → total do país em aviso de tempestade (2.026), quinta no Paraná,
 colunas 3D de 100 a 200 mm previstos no oeste do Sul com câmera inclinada girando, 80–100 mm no centro-leste de SP e MG,
 calor de 45 °C no Nordeste, gráfico dos 7 dias no Sul (sábado nova frente fria, geada fraca no domingo).
@@ -18,7 +18,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "04/11/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -104,7 +104,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) (f1–f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 130]
 assert len(BONS) >= 36, BONS
@@ -124,7 +124,7 @@ SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint
 IR_DE, IR_ATE = brt(TS[BONS[0]]), brt(TS[BONS[-1]])
 
 # ---------------------------------------------------------------- colunas 3D: 100 a 200 mm previstos no oeste do Sul (f6)
-# a previsão disse "uns colocam 100, 150, 200 mm… o oeste da região Sul é a área mais afetada": 200 no núcleo, 100–150 nas bordas
+# a previsêo disse "uns colocam 100, 150, 200 mm… o oeste da regiêo Sul é a área mais afetada": 200 no núcleo, 100–150 nas bordas
 PROJ = {"Oeste do PR": ((-53.6, -24.9), 150), "Sudoeste do PR": ((-52.9, -25.9), 150), "Oeste de SC": ((-52.7, -26.9), 200),
         "Meio-oeste de SC": ((-51.5, -27.1), 150), "Noroeste gaúcho": ((-54.0, -27.8), 200), "Missões (RS)": ((-55.0, -28.4), 150),
         "Centro do RS": ((-53.5, -29.5), 100)}
@@ -133,7 +133,7 @@ COL0 = em("f6", "chuva") - .3
 colunas = [{"id": "proj", "ini": COL0, "fim": ini("f7") + .4, "dados": proj, "raio": 22000, "escala": 2600,
             "ordem": {c["id"]: i * .12 for i, c in enumerate(proj)}, "varredura": 1}]
 
-# ---------------------------------------------------------------- previsão Open-Meteo (7 dias): gráfico
+# ---------------------------------------------------------------- previsêo Open-Meteo (7 dias): gráfico
 P7 = json.loads((B / "previsao7d.json").read_text())
 HOJE_D = "2026-11-04"
 assert P7["dias"][0] == HOJE_D and len(P7["dias"]) == 7
@@ -151,7 +151,7 @@ rios = []
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa e vendaval
 assert VFIM - VENDAVAL > 1.0, (VENDAVAL, VFIM)
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/vendaval.png", "ini": VENDAVAL - .1, "fim": VFIM, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/vendaval.png", "ini": VENDAVAL - .1, "fim": VFIM, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -165,7 +165,7 @@ por_uf = lambda i, uf: sum(UF[c[:2]] == uf for c in geo(i))
 VERMELHO = ufs_av(56266)  # tempestade VERMELHO (Grande Perigo) hoje 4/11: 705 (RS 332, SC 295 = todo o estado, PR 78)
 assert len(geo(56266)) == 705 and por_uf(56266, "RS") == 332 and por_uf(56266, "SC") == 295 and por_uf(56266, "PR") == 78
 assert aviso[56266]["descricao"] == "Tempestade" and aviso[56266]["severidade"] == "Grande Perigo" and aviso[56266]["inicio"].startswith("2026-11-04")
-TEMP_HOJE = geo(56266) | geo(56265) | geo(56269)   # união dos avisos de tempestade de hoje (vermelho, laranja, amarelo)
+TEMP_HOJE = geo(56266) | geo(56265) | geo(56269)   # uniêo dos avisos de tempestade de hoje (vermelho, laranja, amarelo)
 assert len(TEMP_HOJE) == 2026, len(TEMP_HOJE)
 assert all(aviso[i]["descricao"] == "Tempestade" and aviso[i]["inicio"].startswith("2026-11-04") for i in (56265, 56269))
 PAIS_UF = sorted({UF[c[:2]] for c in TEMP_HOJE if sum(x[:2] == c[:2] for x in TEMP_HOJE) >= 5})
@@ -185,21 +185,21 @@ estados = [
 ]
 
 pinos = [
-    {"nome": "Sul do Brasil", "sub": "aviso vermelho · rajadas acima de 100 km/h (previsão)", "lon": -52.0, "lat": -28.0, "ini": em("f1", "Sul"), "fim": ini("f2"), "h": 200},
+    {"nome": "Sul do Brasil", "sub": "aviso vermelho · rajadas acima de 100 km/h (previsêo)", "lon": -52.0, "lat": -28.0, "ini": em("f1", "Sul"), "fim": ini("f2"), "h": 200},
     {"nome": "Rio Grande do Sul", "sub": "complexo de tempestades agora", "lon": -54.0, "lat": -29.5, "ini": em("f2", "Rio"), "fim": em("f2", "baixa"), "h": 160},
-    {"nome": "Frente fria", "sub": "deve se formar hoje à noite (previsão)", "lon": -54.5, "lat": -31.0, "ini": em("f2", "frente"), "fim": ini("f3"), "h": 120},
-    {"nome": "Rio Grande do Sul", "sub": "temporais à tarde e à noite (previsão)", "lon": -53.5, "lat": -29.5, "ini": em("f3", "Rio"), "fim": ini("f4"), "h": 140},
-    {"nome": "Santa Catarina", "sub": "vendaval e chuva forte (previsão)", "lon": -50.5, "lat": -27.2, "ini": em("f3", "Santa"), "fim": ini("f4"), "h": 60},
+    {"nome": "Frente fria", "sub": "deve se formar hoje à noite (previsêo)", "lon": -54.5, "lat": -31.0, "ini": em("f2", "frente"), "fim": ini("f3"), "h": 120},
+    {"nome": "Rio Grande do Sul", "sub": "temporais à tarde e à noite (previsêo)", "lon": -53.5, "lat": -29.5, "ini": em("f3", "Rio"), "fim": ini("f4"), "h": 140},
+    {"nome": "Santa Catarina", "sub": "vendaval e chuva forte (previsêo)", "lon": -50.5, "lat": -27.2, "ini": em("f3", "Santa"), "fim": ini("f4"), "h": 60},
     {"nome": "Santa Catarina", "sub": "todas as 295 cidades em aviso vermelho", "lon": -50.5, "lat": -27.2, "ini": em("f4", "Santa"), "fim": PAIS_T, "h": 80},
-    {"nome": "Paraná", "sub": "chuva na madrugada de quinta (previsão)", "lon": -51.5, "lat": -24.6, "ini": em("f5", "Paraná"), "fim": ini("f6"), "h": 120},
-    {"nome": "Oeste do Sul", "sub": "100 a 200 mm somados (previsão)", "lon": -53.0, "lat": -25.9, "ini": em("f6", "oeste"), "fim": ini("f7"), "h": 340},
-    {"nome": "Centro-leste de SP", "sub": "80 a 100 mm (previsão)", "lon": -47.5, "lat": -22.5, "ini": em("f7", "Paulo"), "fim": ini("f8"), "h": 120},
-    {"nome": "Centro-leste de MG", "sub": "80 a 100 mm (previsão)", "lon": -43.8, "lat": -19.6, "ini": em("f7", "Minas"), "fim": ini("f8"), "h": 220},
-    {"nome": "Nordeste", "sub": "até 45 °C · mais quente na sexta (previsão)", "lon": -40.5, "lat": -9.0, "ini": em("f8", "45"), "fim": MATO, "h": 160},
-    {"nome": "Mato Grosso", "sub": "calor forte (previsão)", "lon": -55.5, "lat": -13.0, "ini": MATO, "fim": ini("f9"), "h": 120},
-    {"nome": "Pará", "sub": "calor forte (previsão)", "lon": -52.0, "lat": -4.5, "ini": em("f8", "Pará"), "fim": ini("f9"), "h": 200},
-    {"nome": "Sul do Brasil", "sub": "nova frente fria no sábado, 7/11 (previsão)", "lon": -52.0, "lat": -27.5, "ini": em("f9", "frente"), "fim": em("f9", "geada"), "h": 260},
-    {"nome": "Serra gaúcha", "sub": "geada fraca no domingo, 8/11 (previsão)", "lon": -50.8, "lat": -28.9, "ini": em("f9", "geada"), "fim": ini("f10"), "h": 180},
+    {"nome": "Paraná", "sub": "chuva na madrugada de quinta (previsêo)", "lon": -51.5, "lat": -24.6, "ini": em("f5", "Paraná"), "fim": ini("f6"), "h": 120},
+    {"nome": "Oeste do Sul", "sub": "100 a 200 mm somados (previsêo)", "lon": -53.0, "lat": -25.9, "ini": em("f6", "oeste"), "fim": ini("f7"), "h": 340},
+    {"nome": "Centro-leste de SP", "sub": "80 a 100 mm (previsêo)", "lon": -47.5, "lat": -22.5, "ini": em("f7", "Paulo"), "fim": ini("f8"), "h": 120},
+    {"nome": "Centro-leste de MG", "sub": "80 a 100 mm (previsêo)", "lon": -43.8, "lat": -19.6, "ini": em("f7", "Minas"), "fim": ini("f8"), "h": 220},
+    {"nome": "Nordeste", "sub": "até 45 °C · mais quente na sexta (previsêo)", "lon": -40.5, "lat": -9.0, "ini": em("f8", "45"), "fim": MATO, "h": 160},
+    {"nome": "Mato Grosso", "sub": "calor forte (previsêo)", "lon": -55.5, "lat": -13.0, "ini": MATO, "fim": ini("f9"), "h": 120},
+    {"nome": "Pará", "sub": "calor forte (previsêo)", "lon": -52.0, "lat": -4.5, "ini": em("f8", "Pará"), "fim": ini("f9"), "h": 200},
+    {"nome": "Sul do Brasil", "sub": "nova frente fria no sábado, 7/11 (previsêo)", "lon": -52.0, "lat": -27.5, "ini": em("f9", "frente"), "fim": em("f9", "geada"), "h": 260},
+    {"nome": "Serra gaúcha", "sub": "geada fraca no domingo, 8/11 (previsêo)", "lon": -50.8, "lat": -28.9, "ini": em("f9", "geada"), "fim": ini("f10"), "h": 180},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -215,12 +215,12 @@ def conta(ate, fid, palavra, cor, unid, dec=0, de=0, k=1, desde=None):
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,   # a data grande e o fato da capa ficam toda a f1
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISÃO DO DIA</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISêO DO DIA</div>'
                  '<div class="t1" style="font-size:76px;color:#ff2a1f">AVISO VERMELHO NO SUL</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">rajadas acima de 100 km/h · previsão</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">rajadas acima de 100 km/h · previsêo</div>'}]
 paineis = [
-    {"ini": ini("f2"), "fim": ini("f3"), "k": "POR QUE (PREVISÃO)",
-     "itens": [{"t": em("f2", "complexo"), "txt": "⛈️ Complexo de tempestades no RS"}, {"t": em("f2", "pressão"), "txt": "🌀 Baixa pressão"},
+    {"ini": ini("f2"), "fim": ini("f3"), "k": "POR QUE (PREVISêO)",
+     "itens": [{"t": em("f2", "complexo"), "txt": "⛈️ Complexo de tempestades no RS"}, {"t": em("f2", "pressêo"), "txt": "🌀 Baixa pressêo"},
                {"t": em("f2", "frente"), "txt": "❄️ Frente fria hoje à noite"}],
      "borda": "rgba(255,42,31,.8)"},
     {"ini": VFIM, "fim": ini("f4"), "k": "HOJE, 4/11 · TARDE E NOITE",   # entra depois da foto do vendaval
@@ -237,12 +237,12 @@ paineis = [
                {"t": em("f5", "vendaval"), "txt": "💨 Risco de vendaval forte"}],
      "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "OESTE DO SUL · CHUVA SOMADA",
-     "contador": conta(200, "f6", "200", "#ff2a1f", "MM (PREVISÃO)", de=100),
+     "contador": conta(200, "f6", "200", "#ff2a1f", "MM (PREVISêO)", de=100),
      "l": "mais de 100 mm · alguns modelos até 200 mm", "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "CENTRO-LESTE DE SP E MG",
-     "contador": conta(100, "f7", "100", "#5ec8ff", "MM (PREVISÃO)", de=80),
+     "contador": conta(100, "f7", "100", "#5ec8ff", "MM (PREVISêO)", de=80),
      "l": "chuva prevista entre 80 e 100 mm", "borda": "rgba(60,150,255,.8)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "NORDESTE · MÁXIMA (PREVISÃO)",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "NORDESTE · MÁXIMA (PREVISêO)",
      "contador": conta(45, "f8", "45", "#ff2a1f", "°C"),
      "l": "mais quente na sexta · calor forte também em MT, MS e PA", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "SUL · PRÓXIMOS 7 DIAS (CHUVA PREVISTA)",
@@ -267,7 +267,7 @@ GOES = f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 
 fontes = [
     {"ini": CAPA, "fim": ini("f2"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso vermelho de tempestade para 04/11 · {GOES}"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": f"<b>{MET}</b> · {GOES}"},
-    {"ini": ini("f3"), "fim": ini("f4"), "html": f"<b>{MET}</b> · foto do vendaval: ilustração"},
+    {"ini": ini("f3"), "fim": ini("f4"), "html": f"<b>{MET}</b> · foto do vendaval: ilustraçêo"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · <b>INMET</b>, avisos de tempestade para 04/11 (vermelho: 705 municípios; todos: 2.026)"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso laranja de tempestade para 05/11 (502 municípios, 251 no PR)"},
     {"ini": ini("f6"), "fim": ini("f8"), "html": f"<b>{MET}</b>, chuva somada prevista para os próximos dias"},
@@ -301,9 +301,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
+     "marca": "ARCKHÉ · PREVISêO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
      "camera": camera, "sat": SAT, "imagens": [], "colunas": colunas, "rios": rios, "telas": telas, "estados": estados, "pinos": pinos,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"vermelho {VERMELHO} · país {PAIS_UF} · quinta {QUI_} · Sul {SULV}")

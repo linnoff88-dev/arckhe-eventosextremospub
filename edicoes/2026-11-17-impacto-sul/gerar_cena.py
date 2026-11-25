@@ -46,7 +46,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -91,8 +91,8 @@ preferidos={1:ini('f4')+3,2:ini('f4')+6,3:em('f4','granizo'),
 15:ini('f1')+3,16:ini('f1')+6,17:em('f2','árvores'),18:ini('f8'),
 19:ini('f8')+3,20:ini('f7')+3,21:ini('f9')+3,22:ini('f5')+7}
 assert len(slots)>=22,('sem espaço para cenas fortes',len(slots))
-# Reserve primeiro os registros argentinos na explicação do sistema.
-# Isso impede que a compressão do avatar os desloque para a previsão brasileira.
+# Reserve primeiro os registros argentinos na explicaçêo do sistema.
+# Isso impede que a compressêo do avatar os desloque para a previsêo brasileira.
 arg_slots=[j for j,(a,b) in enumerate(slots) if (a+b)/2>=ini('f4') and (a+b)/2<=fim('f4')]
 if len(arg_slots)<3:
     centro=(ini('f4')+fim('f4'))/2
@@ -147,30 +147,30 @@ def painel(fid,k,linhas,contador=None):
     else:z['itens']=[{'t':a+i*.25,'txt':txt} for i,txt in enumerate(linhas)]
     return z
 paineis=[
-painel('f1','INMET · AMANHÃ · PREVISÃO',['Paraná · aviso laranja'],(294,'294','CIDADES / PR')),
+painel('f1','INMET · AMANHê · PREVISêO',['Paraná · aviso laranja'],(294,'294','CIDADES / PR')),
 painel('f2','HOJE · OESTE DO PARANÁ',['Mercedes e Marechal Cândido Rondon','Árvores, postes e telhados atingidos']),
 painel('f3','HOJE · MISSÕES / RS',['Nuvens prateleira','Chuva forte e rajadas']),
 painel('f4','SISTEMA DE TEMPESTADES',['Ar quente alimenta o temporal','Reforço vindo do Paraguai']),
-painel('f5','PARANÁ · PREVISÃO',['Noite: chuva cruza o estado','Quarta: granizo no aviso'],(294,'294','CIDADES')),
-painel('f6','RS · QUARTA · PREVISÃO',['Aviso laranja'],(468,'468','CIDADES')),
-painel('f7','SC · QUARTA · PREVISÃO',['Novas chuvas podem voltar'],(277,'277','CIDADES')),
-painel('f8','SUL · QUARTA · PREVISÃO',['468 RS + 277 SC + 294 PR'],(1039,'1.039','CIDADES')),
-painel('f9','PROTEJA-SE',['Evite fios e árvores','Não atravesse água']),
+painel('f5','PARANÁ · PREVISêO',['Noite: chuva cruza o estado','Quarta: granizo no aviso'],(294,'294','CIDADES')),
+painel('f6','RS · QUARTA · PREVISêO',['Aviso laranja'],(468,'468','CIDADES')),
+painel('f7','SC · QUARTA · PREVISêO',['Novas chuvas podem voltar'],(277,'277','CIDADES')),
+painel('f8','SUL · QUARTA · PREVISêO',['468 RS + 277 SC + 294 PR'],(1039,'1.039','CIDADES')),
+painel('f9','PROTEJA-SE',['Evite fios e árvores','Nêo atravesse água']),
 painel('f10','COMENTA AQUI',['DE ONDE VOCÊ É?','COMO ESTÁ AÍ?'])]
 for fid,valor,unid,rotulo in [('f6',100,'mm/dia · ATÉ','INMET · RS · CHUVA PREVISTA'),('f8',100,'km/h · ATÉ','INMET · SUL · VENTO PREVISTO')]:
     troca=em(fid,str(valor))-1
     atual=next(p for p in paineis if p['fid']==fid);atual['fim']=troca
     z=painel(fid,rotulo,['Nas áreas do aviso laranja'],(valor,str(valor),unid));z['ini']=troca;paineis.append(z)
 troca_pr=em('f5','294')-1
-paineis.append({'fid':'f5-intro','ini':ini('f5'),'fim':troca_pr,'k':'PARANÁ · ESTA NOITE · PREVISÃO','itens':[{'t':ini('f5'),'txt':'Instabilidade cruza o estado'}]})
+paineis.append({'fid':'f5-intro','ini':ini('f5'),'fim':troca_pr,'k':'PARANÁ · ESTA NOITE · PREVISêO','itens':[{'t':ini('f5'),'txt':'Instabilidade cruza o estado'}]})
 paineis[0]['ini']=CAPA
 paineis.sort(key=lambda p:p['ini'])
 for a,b in zip(paineis,paineis[1:]):a['fim']=min(a['fim'],b['ini'])
-fontes=[{'ini':0,'fim':CAPA,'html':'<b>INMET · 17/11/2026</b> · previsão de quarta; foto: estragos de hoje em Rondon / PR'}]
+fontes=[{'ini':0,'fim':CAPA,'html':'<b>INMET · 17/11/2026</b> · previsêo de quarta; foto: estragos de hoje em Rondon / PR'}]
 for v in visual:
     prev= v['ini']<ini('f2') or v['ini']>=ini('f5') and v['ini']<ini('f9')
-    fontes.append({'ini':v['ini'],'fim':v['fim'],'html':f"<b>{v['lugar']}</b> · {MET}"+ (' · números: INMET / previsão' if prev else '')})
-fontes.append({'ini':MAP0,'fim':MAP1,'html':'<b>INMET · 17/11/2026</b> · aviso 56442 · previsão quarta 18/11'})
+    fontes.append({'ini':v['ini'],'fim':v['fim'],'html':f"<b>{v['lugar']}</b> · {MET}"+ (' · números: INMET / previsêo' if prev else '')})
+fontes.append({'ini':MAP0,'fim':MAP1,'html':'<b>INMET · 17/11/2026</b> · aviso 56442 · previsêo quarta 18/11'})
 cta={'ini':ini('f11'),'fim':DUR,'a':'APRENDA IA','b':'ARCKHÉ AI'}
 club={'ini':em('f11','ARCKHÉ'),'fim':DUR,'a':'ARCKHÉ AI','b':'aprenda de graça · inteligência artificial'}
 

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 16/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 16/10/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS)
 e dos avisos do INMET (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, geada no fim de semana e -3 °C na serra), infravermelho do GOES-19
 no ciclone e na frente fria, alerta laranja de MG e o total do Brasil, colunas 3D da chuva prevista até domingo (Open-Meteo),
-foto do temporal no Rio e da geada (ilustração), frio por dia (sábado, domingo, segunda).
+foto do temporal no Rio e da geada (ilustraçêo), frio por dia (sábado, domingo, segunda).
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import difflib, json, re, sys, unicodedata
@@ -54,7 +54,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -102,7 +102,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) no ciclone e na frente fria (f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -125,7 +125,7 @@ CAPS = ast.literal_eval(re.search(r"^CAP = (\{.*?\})\n", (AQUI / "../../coleta/u
 OM = dict(zip(CAPS, json.loads((B / "openmeteo_capitais_3d.json").read_text())))
 assert OM["Rio de Janeiro"]["daily"]["time"][:3] == ["2026-10-16", "2026-10-17", "2026-10-18"]
 mm3 = lambda c: round(sum(OM[c]["daily"]["precipitation_sum"][:3]), 1)
-SE4 = ["Rio de Janeiro", "Vitória", "São Paulo", "Belo Horizonte"]
+SE4 = ["Rio de Janeiro", "Vitória", "Sêo Paulo", "Belo Horizonte"]
 MM = {c: mm3(c) for c in SE4}
 assert 49 <= MM["Rio de Janeiro"] <= 55, MM   # a fala diz "50 milímetros no Rio"
 col = [{"id": i, "p": [CAPS[c][2], CAPS[c][1]], "v": MM[c], "cor": [60, 150, 255] if MM[c] >= 45 else [120, 190, 255]} for i, c in enumerate(SE4)]
@@ -135,8 +135,8 @@ fmm = lambda v: f"{v:.1f}".replace(".", ",")
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa, temporal no Rio e geada
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/temporal.png", "ini": TEMPORAL - .1, "fim": ini("f6") + .3, "fade": .25, "selo": "ilustração"},
-         {"src": "capa-dia/geada.png", "ini": em("f8", "0") - .1, "fim": ini("f9") + .3, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/temporal.png", "ini": TEMPORAL - .1, "fim": ini("f6") + .3, "fade": .25, "selo": "ilustraçêo"},
+         {"src": "capa-dia/geada.png", "ini": em("f8", "0") - .1, "fim": ini("f9") + .3, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -172,7 +172,7 @@ estados = [
 pinos = [
     {"nome": "Serra Catarinense", "sub": "até -3 °C na segunda", "lon": -49.93, "lat": -28.29, "ini": SER, "fim": ini("f2"), "h": 200},
     {"nome": "Belo Horizonte", "sub": "chuva hoje", "lon": -43.94, "lat": -19.92, "ini": em("f4", "Belo"), "fim": em("f4", "Bahia") - .3, "h": 330},
-    {"nome": "São Paulo e Campinas", "sub": "chuva hoje", "lon": -46.63, "lat": -23.55, "ini": em("f4", "Paulo"), "fim": em("f4", "Bahia") - .3, "h": 60},
+    {"nome": "Sêo Paulo e Campinas", "sub": "chuva hoje", "lon": -46.63, "lat": -23.55, "ini": em("f4", "Paulo"), "fim": em("f4", "Bahia") - .3, "h": 60},
     {"nome": "Rio de Janeiro", "sub": "chuva hoje", "lon": -43.20, "lat": -22.90, "ini": em("f4", "Rio"), "fim": em("f4", "Bahia") - .3, "h": 110},
     {"nome": "Espírito Santo", "sub": "chuva hoje", "lon": -40.34, "lat": -20.32, "ini": em("f4", "Espírito"), "fim": em("f4", "Bahia") - .3, "h": 200},
     {"nome": "Sul da Bahia", "sub": "chuva hoje", "lon": -39.05, "lat": -14.79, "ini": em("f4", "Bahia"), "fim": ini("f5"), "h": 140},
@@ -183,7 +183,7 @@ pinos = [
     {"nome": "Serra Catarinense", "sub": "geada no domingo", "lon": -49.93, "lat": -28.29, "ini": em("f8", "Serra"), "fim": em("f8", "0"), "h": 200},
     {"nome": "Campos de Palmas (PR)", "sub": "geada no domingo", "lon": -51.99, "lat": -26.48, "ini": em("f8", "Palmas") - .2, "fim": em("f8", "0"), "h": 160},
     {"nome": "Sul de MS", "sub": "abaixo de 10 °C", "lon": -55.73, "lat": -22.54, "ini": em("f9", "Mato"), "fim": ini("f10"), "h": 150},
-    {"nome": "São Paulo", "sub": "abaixo de 10 °C", "lon": -46.63, "lat": -23.55, "ini": em("f9", "Paulo"), "fim": ini("f10"), "h": 130},
+    {"nome": "Sêo Paulo", "sub": "abaixo de 10 °C", "lon": -46.63, "lat": -23.55, "ini": em("f9", "Paulo"), "fim": ini("f10"), "h": 130},
     {"nome": "Sul de Minas", "sub": "abaixo de 10 °C", "lon": -45.94, "lat": -22.23, "ini": em("f9", "Minas"), "fim": ini("f10"), "h": 230},
 ]
 
@@ -199,7 +199,7 @@ hero = [{"ini": CAPA - .2, "fim": H,
                  '<div class="t4" style="font-size:44px;line-height:1.35">no domingo · -3 °C na serra na segunda</div>'}]
 D_BR = max(BRASIL + .4, em("f3", "563") - LEAD)   # o total do Brasil sobe de 364 a 563 até a palavra
 paineis = [
-    {"ini": H + .1, "fim": ini("f2"), "k": "SERRA CATARINENSE · SEGUNDA (PREVISÃO)",
+    {"ini": H + .1, "fim": ini("f2"), "k": "SERRA CATARINENSE · SEGUNDA (PREVISêO)",
      "contador": conta(-3, "f1", "3", "#96d2ff", "°C", de=15, lead=em("f1", "3") - SER),   # a temperatura cai até o -3
      "l": "2 a 3 graus abaixo de zero · geada", "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "POR QUE VAI ESFRIAR",
@@ -214,32 +214,32 @@ paineis = [
      "contador": {"de": 364, "ate": 563, "dec": 0, "ini": D_BR, "dur": max(.4, em("f3", "563") - D_BR), "cor": "#ff8c1a", "unid": "CIDADES NO BRASIL"},
      "l": "MG 364 · RJ 92 · SP 55 · ES 52", "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "HOJE · SEXTA, 16/10 · CHUVA",
-     "itens": [{"t": em("f4", "Belo"), "txt": "🌧️ BH, São Paulo e Campinas"},
+     "itens": [{"t": em("f4", "Belo"), "txt": "🌧️ BH, Sêo Paulo e Campinas"},
                {"t": em("f4", "Rio"), "txt": "🌧️ Rio e Espírito Santo"},
                {"t": em("f4", "Bahia"), "txt": "🌧️ sul da Bahia"}],
      "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f5"), "fim": ini("f6"), "k": "CHUVA ATÉ DOMINGO (PREVISÃO)",
+    {"ini": ini("f5"), "fim": ini("f6"), "k": "CHUVA ATÉ DOMINGO (PREVISêO)",
      "contador": conta(50, "f5", "50", "#5ec8ff", "MM NO RIO"),
-     "l": f"Rio {fmm(MM['Rio de Janeiro'])} · Vitória {fmm(MM['Vitória'])} · SP {fmm(MM['São Paulo'])} · BH {fmm(MM['Belo Horizonte'])} mm",
+     "l": f"Rio {fmm(MM['Rio de Janeiro'])} · Vitória {fmm(MM['Vitória'])} · SP {fmm(MM['Sêo Paulo'])} · BH {fmm(MM['Belo Horizonte'])} mm",
      "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "NORDESTE SECO · CALOR",
      "contador": conta(38, "f6", "38", "#ff2a1f", "°C"),
      "l": "35 a 38 °C · baixa umidade em 830 cidades (INMET)", "borda": "rgba(255,42,31,.7)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "SÁBADO, 17/10 · VENTO (PREVISÃO)",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "SÁBADO, 17/10 · VENTO (PREVISêO)",
      "contador": conta(70, "f7", "70", "#5ec8ff", "KM/H"),
      "l": "rajadas na serra e no litoral do Sul · 5 °C na campanha gaúcha", "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "DOMINGO, 18/10 · GEADA (PREVISÃO)",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "DOMINGO, 18/10 · GEADA (PREVISêO)",
      "contador": conta(0, "f8", "0", "#96d2ff", "°C", de=8, lead=em("f8", "0") - ini("f8") - .2),
      "l": "0 a 3 °C · Serra Catarinense e Campos de Palmas", "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "SEGUNDA, 19/10 · FRIO (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "SEGUNDA, 19/10 · FRIO (PREVISêO)",
      "contador": conta(10, "f9", "10", "#96d2ff", "°C", de=20, lead=em("f9", "10") - ini("f9") - .2),
      "l": "abaixo de 10 °C no sul de MS, em SP e no sul de Minas", "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f10"), "fim": ini("f11"), "k": "PRÓXIMOS DIAS (PREVISÃO)",
+    {"ini": ini("f10"), "fim": ini("f11"), "k": "PRÓXIMOS DIAS (PREVISêO)",
      "itens": [{"t": em("f10", "chuva"), "txt": "🌧️ quarta, 21/10: chuva volta ao Sul"},
                {"t": em("f10", "massa"), "txt": "🌬️ nova massa de ar frio no fim do mês"}],
      "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f11", "região"), "txt": "📍 DE ONDE VOCÊ É?"}, {"t": em("f11", "tempo"), "txt": "🌦️ COMO ESTÁ AÍ?"}],
+     "itens": [{"t": em("f11", "regiêo"), "txt": "📍 DE ONDE VOCÊ É?"}, {"t": em("f11", "tempo"), "txt": "🌦️ COMO ESTÁ AÍ?"}],
      "borda": "rgba(250,204,21,.8)"},
 ]
 for a, b in zip(paineis, paineis[1:]):
@@ -253,15 +253,15 @@ cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": f"<b>{MET}</b> · previsão de temperatura mínima"},
+    {"ini": CAPA, "fim": ini("f2"), "html": f"<b>{MET}</b> · previsêo de temperatura mínima"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": f"Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>{MET}</b>"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INMET</b>, aviso laranja de tempestade para 16/10 (563 municípios)"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b>"},
-    {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>Open-Meteo</b>, chuva prevista de 16 a 18/10 nas capitais · <b>{MET}</b> · foto do temporal: ilustração"},
+    {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>Open-Meteo</b>, chuva prevista de 16 a 18/10 nas capitais · <b>{MET}</b> · foto do temporal: ilustraçêo"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · baixa umidade: <b>INMET</b> · Teresina: <b>Open-Meteo</b>, máxima prevista para 16/10"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsão"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · previsão · foto da geada: ilustração"},
-    {"ini": ini("f9"), "fim": DUR, "html": f"<b>{MET}</b> · previsão"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsêo"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · previsêo · foto da geada: ilustraçêo"},
+    {"ini": ini("f9"), "fim": DUR, "html": f"<b>{MET}</b> · previsêo"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -291,5 +291,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"tempestade hoje {HOJE} · chuva até domingo {MM}")

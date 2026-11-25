@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -87,15 +87,15 @@ pontos = []
 
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
-    P("Champi · Guam", "super tufão", 144.8, 13.45, em("f1", "Champi"), ini("f2"), 170),
+    P("Champi · Guam", "super tufêo", 144.8, 13.45, em("f1", "Champi"), ini("f2"), 170),
     P("Espanha", "alerta vermelho de chuva", -0.38, 39.47, em("f1", "Espanha"), ini("f2"), 110),
     P("Tailândia", "71 vítimas", 100.5, 13.75, em("f1", "Tailândia"), ini("f2"), 40),
     P("Bangkok · Tailândia", "71 vítimas desde setembro", 100.5, 13.75, em("f2", "Tailândia"), ini("f3"), 170),
     P("Istambul · Turquia · qua e qui", "4 vítimas · +2.700 retirados", 28.97, 41.01, em("f3", "Istambul"), ini("f4"), 170),
     P("Cabrera de Mar · Barcelona", "1 vítima · sábado", 2.39, 41.53, em("f4", "Barcelona"), ini("f5"), 150),
     P("Valência, Alicante e Ibiza", "alerta vermelho · domingo", -0.38, 39.47, em("f4", "Valência"), ini("f5"), 120),
-    P("Merizo · sul de Guam", "super tufão passou ao sul", 144.67, 13.27, em("f5", "Guam"), ini("f6"), 170),
-    P("Furacão Trudy · domingo", "categoria 2 · 155 km/h", -107.0, 19.5, em("f6", "Trudy"), ini("f7"), 150),
+    P("Merizo · sul de Guam", "super tufêo passou ao sul", 144.67, 13.27, em("f5", "Guam"), ini("f6"), 170),
+    P("Furacêo Trudy · domingo", "categoria 2 · 155 km/h", -107.0, 19.5, em("f6", "Trudy"), ini("f7"), 150),
     P("Colima e Jalisco", "costa castigada", -104.3, 19.05, em("f6", "Colima"), ini("f7"), 120),
     P("San Clemente · Califórnia", "incêndio Norte · desde sexta", -117.61, 33.43, em("f7", "Norte"), ini("f8"), 170),
     P("Champi · domingo", "225 km/h · a ~400 km de Guam", 140.9, 13.7, em("f8", "Champi"), ini("f9"), 210),
@@ -106,7 +106,7 @@ pinos = [
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
-                 '<div class="t1">SUPER</div><div class="t2" style="font-size:112px">TUFÃO</div>'
+                 '<div class="t1">SUPER</div><div class="t2" style="font-size:112px">TUFêO</div>'
                  '<div class="t4" style="font-size:44px;line-height:1.35">Champi em Guam · 240 km/h · 🌧️ alerta vermelho na Espanha · 71 vítimas na Tailândia</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
@@ -122,38 +122,38 @@ paineis = [
      "itens": [it("f4", "1", "🌊 1 vítima arrastada pela água em Cabrera de Mar (sábado)"),
                it("f4", "domingo", "🔴 domingo: alerta vermelho de chuva"),
                it("f4", "Ibiza", "📍 Valência, Alicante, Ibiza e Formentera")], "borda": "rgba(255,42,31,.7)"},
-    {"ini": em("f5", "240") - 1.0, "fim": ini("f6"), "k": "SUPER TUFÃO CHAMPI · GUAM · NOAA/NWS",
+    {"ini": em("f5", "240") - 1.0, "fim": ini("f6"), "k": "SUPER TUFêO CHAMPI · GUAM · NOAA/NWS",
      "contador": cont("f5", "240", 240, 0, "#ff8c1a", "KM/H"),
-     "l": "super tufão ao passar ao sul de Guam (manhã de domingo, hora local) · emergência federal dos EUA", "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "FURACÃO TRUDY · MÉXICO · NOAA/NHC",
+     "l": "super tufêo ao passar ao sul de Guam (manhê de domingo, hora local) · emergência federal dos EUA", "borda": "rgba(255,140,26,.8)"},
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "FURACêO TRUDY · MÉXICO · NOAA/NHC",
      "itens": [it("f6", "Trudy", "🌀 categoria 2 · 155 km/h"),
                it("f6", "Colima", "🌧️ chuva e vento na costa de Colima e Jalisco"),
                it("f6", "afasta", "↗️ avisos cancelados · deve perder força")], "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "INCÊNDIO NORTE · SUL DA CALIFÓRNIA · EUA",
      "itens": [it("f7", "casas", "🔥 pelo menos 6 casas queimadas desde sexta (16/10)"),
                it("f7", "50", "🧯 50% contido neste domingo · 570 acres (~230 ha)")], "borda": "rgba(255,90,20,.8)"},
-    {"ini": em("f8", "225") - 1.0, "fim": ini("f9"), "k": "E AGORA? · CHAMPI · PREVISÃO",
+    {"ini": em("f8", "225") - 1.0, "fim": ini("f9"), "k": "E AGORA? · CHAMPI · PREVISêO",
      "contador": cont("f8", "225", 225, 0, "#ff8c1a", "KM/H"),
-     "l": "a ~400 km a oeste de Guam · pode chegar à categoria 5 na segunda (FEMA/NWS) · previsão", "borda": "rgba(255,140,26,.8)"},
+     "l": "a ~400 km a oeste de Guam · pode chegar à categoria 5 na segunda (FEMA/NWS) · previsêo", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f9", "300") - 1.0, "fim": ini("f10"), "k": "E AGORA? · ESPANHA · AEMET",
      "contador": cont("f9", "300", 300, 0, "#5ec8ff", "MM EM <24 H"),
-     "l": "previsão nas áreas em alerta vermelho · na segunda, sul de Valência e norte de Alicante", "borda": "rgba(255,42,31,.7)"},
+     "l": "previsêo nas áreas em alerta vermelho · na segunda, sul de Valência e norte de Alicante", "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f10", "região", "🗺️ Sua região?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f10", "regiêo", "🗺️ Sua regiêo?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Champi: <b>NOAA</b>/NWS Guam, 18/10 · Espanha: AEMET e Bombers (EFE) · Tailândia: Reuters · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Champi: <b>NOAA</b>/NWS Guam, 18/10 · Espanha: AEMET e Bombers (EFE) · Tailândia: Reuters · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Ministério do Interior da Tailândia via Reuters, 12/10/2026 (71 vítimas desde 16/09) · DDPM via Khaosod, 14/10 (2,45 milhões atingidos) · imagem: VIIRS NOAA-20"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Istambul: AP, 16/10/2026 (ministro do Interior da Turquia) · AP e dpa, 15/10"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Bombers de la Generalitat e AEMET, via EFE, 18/10/2026"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "<b>NOAA</b>/NWS Guam, aviso 14 do Champi (18/10, hora de Guam) · AP, 18/10 (emergência federal) · GDACS, alerta vermelho"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "Centro Nacional de Furacões (<b>NOAA</b>/NHC), aviso 22 do Trudy, 18/10/2026 · AP, 18/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "CAL FIRE / Orange County Fire Authority, 18/10/2026 · AP, 17/10"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>NOAA</b>/NWS Guam, aviso 17 · FEMA via AP, 18/10/2026 · previsão, pode mudar"},
-    {"ini": ini("f9"), "fim": DUR, "html": "AEMET (Agência Estatal de Meteorologia da Espanha), via EFE, 18/10/2026 · previsão, pode mudar"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>NOAA</b>/NWS Guam, aviso 17 · FEMA via AP, 18/10/2026 · previsêo, pode mudar"},
+    {"ini": ini("f9"), "fim": DUR, "html": "AEMET (Agência Estatal de Meteorologia da Espanha), via EFE, 18/10/2026 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -181,4 +181,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

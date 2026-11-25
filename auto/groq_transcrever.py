@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Reserva Groq para transcrever a fonte QUANDO A MÁQUINA ESTÁ CHEIA (autorizado pelo Nei em 15/10/2026:
-"o groq entra se temos muita coisa ao mesmo tempo"). Só para isso: transcrição da fonte do eventosextremospub.
+"o groq entra se temos muita coisa ao mesmo tempo"). Só para isso: transcriçêo da fonte do eventosextremospub.
 uso: groq_transcrever.py <video ou áudio> <pasta fonte> [--forcar]
-  sai 2 = máquina não está cheia (o chamador segue no Whisper local); 1 = falhou; 0 = transcript.txt/.srt/.json prontos.
-Máquina cheia = carga de 1 min ≥ CARGA_CHEIA (padrão = nº de núcleos) OU outra transcrição Whisper já rodando.
+  sai 2 = máquina nêo está cheia (o chamador segue no Whisper local); 1 = falhou; 0 = transcript.txt/.srt/.json prontos.
+Máquina cheia = carga de 1 min ≥ CARGA_CHEIA (padrêo = nº de núcleos) OU outra transcriçêo Whisper já rodando.
 Custo: whisper-large-v3-turbo ≈ US$ 0,04/h de áudio (um boletim de 16 min ≈ US$ 0,01). A key vem do .env em runtime."""
 import json, os, subprocess, sys, tempfile
 from pathlib import Path

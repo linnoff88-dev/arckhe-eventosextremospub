@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 27/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 27/10/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md), da anomalia da temperatura do mar (GHRSST MUR via NASA GIBS, 25/10),
 do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET e da chuva prevista de 28/10 a 11/11 na grade do Brasil
 (Open-Meteo, om/prev15_grade.json, gravado por coleta/previsao15d.py --dia 2026-10-27).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, El Niño +2,9 °C), anomalia real do mar no Pacífico (Niño 3.4, boias,
-20 milhões de km² de água quente) e na mancha fria perto da Bacia do Prata, foto da geada de hoje (ilustração), pinos da geada
+20 milhões de km² de água quente) e na mancha fria perto da Bacia do Prata, foto da geada de hoje (ilustraçêo), pinos da geada
 prevista em novembro (Guarapuava, Palmas, serra de SC, norte gaúcho), Sul abaixo da média até 10/12, colunas 3D da chuva prevista
-até 11/11 (Open-Meteo), infravermelho do GOES-19 no Sul e foto do granizo (ilustração), centro-norte com veranico, Nordeste quente.
+até 11/11 (Open-Meteo), infravermelho do GOES-19 no Sul e foto do granizo (ilustraçêo), centro-norte com veranico, Nordeste quente.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import difflib, json, re, sys, unicodedata
@@ -56,7 +56,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -101,7 +101,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) no Sul (f8, tempo severo)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -142,8 +142,8 @@ assert TOPO["uf"] == "RS" and VTOPO == 183, (TOPO, VTOPO)
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa, geada e granizo
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/geada.png", "ini": GEA4 - .1, "fim": ini("f5") + .3, "fade": .25, "selo": "ilustração"},
-         {"src": "capa-dia/granizo.png", "ini": GRAN - .1, "fim": ini("f9") + .3, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/geada.png", "ini": GEA4 - .1, "fim": ini("f5") + .3, "fade": .25, "selo": "ilustraçêo"},
+         {"src": "capa-dia/granizo.png", "ini": GRAN - .1, "fim": ini("f9") + .3, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET (só a nota do tempo severo)
 AV = json.loads((B / "inmet_avisos_ativos.json").read_text())
@@ -176,13 +176,13 @@ pinos = [
     {"nome": "Centro do Pacífico · Niño 3.4", "sub": "+2,9 °C acima da média", "lon": -112.0, "lat": -2.0, "ini": em("f1", "2,9") - .2, "fim": ini("f2"), "h": 200},
     {"nome": "Boias do Pacífico", "sub": "mais de 3 °C acima da média", "lon": -135.0, "lat": -1.0, "ini": em("f2", "boias"), "fim": ini("f3"), "h": 200},
     {"nome": "Bacia do Prata", "sub": "mancha de água fria (25/10)", "lon": -54.5, "lat": -37.5, "ini": em("f4", "Prata") - .2, "fim": GEA4 - .1, "h": 180},
-    {"nome": "Guarapuava (PR)", "sub": "geada em novembro (previsão)", "lon": -51.46, "lat": -25.39, "ini": em("f5", "Guarapuava"), "fim": ini("f6"), "h": 280},
-    {"nome": "Palmas (PR)", "sub": "geada em novembro (previsão)", "lon": -51.99, "lat": -26.48, "ini": em("f5", "Palmas"), "fim": ini("f6"), "h": 90},
-    {"nome": "Serra catarinense", "sub": "geada em novembro (previsão)", "lon": -49.93, "lat": -28.29, "ini": em("f5", "serra"), "fim": ini("f6"), "h": 160},
-    {"nome": "Norte gaúcho", "sub": "geada em novembro (previsão)", "lon": -50.93, "lat": -28.51, "ini": em("f5", "gaúcho"), "fim": ini("f6"), "h": 260},
+    {"nome": "Guarapuava (PR)", "sub": "geada em novembro (previsêo)", "lon": -51.46, "lat": -25.39, "ini": em("f5", "Guarapuava"), "fim": ini("f6"), "h": 280},
+    {"nome": "Palmas (PR)", "sub": "geada em novembro (previsêo)", "lon": -51.99, "lat": -26.48, "ini": em("f5", "Palmas"), "fim": ini("f6"), "h": 90},
+    {"nome": "Serra catarinense", "sub": "geada em novembro (previsêo)", "lon": -49.93, "lat": -28.29, "ini": em("f5", "serra"), "fim": ini("f6"), "h": 160},
+    {"nome": "Norte gaúcho", "sub": "geada em novembro (previsêo)", "lon": -50.93, "lat": -28.51, "ini": em("f5", "gaúcho"), "fim": ini("f6"), "h": 260},
     {"nome": f"{VTOPO} mm até 11/11", "sub": f"maior soma prevista ({TOPO['uf']}) · Open-Meteo", "lon": TOPO["p"][0], "lat": TOPO["p"][1],
      "ini": em("f7", "Sul", 1), "fim": ini("f8"), "h": 220},
-    {"nome": "Matopiba", "sub": "risco de veranico (previsão)", "lon": -46.0, "lat": -9.5, "ini": em("f9", "Matopiba"), "fim": ini("f10"), "h": 160},
+    {"nome": "Matopiba", "sub": "risco de veranico (previsêo)", "lon": -46.0, "lat": -9.5, "ini": em("f9", "Matopiba"), "fim": ini("f10"), "h": 160},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -206,25 +206,25 @@ paineis = [
      "l": "nas boias, mais de 3 °C acima da média", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "OCEANO AQUECIDO HÁ QUASE",
      "contador": conta(6, "f3", "6", "#ff2a1f", "MESES"),
-     "l": "deve durar até julho de 2027 (previsão)", "borda": "rgba(255,42,31,.8)"},
+     "l": "deve durar até julho de 2027 (previsêo)", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f4"), "fim": GEA4 - .1, "k": "POR QUE ESFRIA NO SUL",
      "itens": [{"t": em("f4", "fria"), "txt": "🌊 água fria perto da Bacia do Prata"},
                {"t": GEA4 - .5, "txt": "❄️ geada hoje cedo"}],
      "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f5"), "fim": ini("f6"), "k": "GEADA EM NOVEMBRO (PREVISÃO)",
+    {"ini": ini("f5"), "fim": ini("f6"), "k": "GEADA EM NOVEMBRO (PREVISêO)",
      "itens": [{"t": em("f5", "Guarapuava"), "txt": "❄️ de Guarapuava a Palmas (PR)"},
                {"t": em("f5", "serra"), "txt": "❄️ serra catarinense"},
                {"t": em("f5", "gaúcho"), "txt": "❄️ norte gaúcho"}],
      "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "SUL · ATÉ 10/12 (PREVISÃO)",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "SUL · ATÉ 10/12 (PREVISêO)",
      "itens": [{"t": em("f6", "abaixo"), "txt": "🧊 temperatura abaixo da média"},
                {"t": em("f6", "onda"), "txt": "🚫 sem onda de calor prolongada"}],
      "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "NOVEMBRO · CHUVA ACIMA DA MÉDIA",
      "itens": [{"t": em("f7", "Sul"), "txt": "🌧️ Sul e Mato Grosso do Sul"},
-               {"t": em("f7", "Paulo"), "txt": "🌧️ São Paulo e Minas"},
+               {"t": em("f7", "Paulo"), "txt": "🌧️ Sêo Paulo e Minas"},
                {"t": em("f7", "Goiás"), "txt": "🌧️ sul de Goiás"}],
-     "l": f"Open-Meteo: até {VTOPO} mm de 28/10 a 11/11 (previsão)", "borda": "rgba(60,150,255,.7)"},
+     "l": f"Open-Meteo: até {VTOPO} mm de 28/10 a 11/11 (previsêo)", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f8"), "fim": GRAN - .1, "k": "SUL · RISCO DE TEMPO SEVERO",
      "itens": [{"t": em("f8", "frequente"), "txt": "🌧️ chuva frequente"},
                {"t": em("f8", "severo"), "txt": "⛈️ granizo e vento forte"}],
@@ -254,11 +254,11 @@ club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprend
 
 fontes = [
     {"ini": CAPA, "fim": ini("f4"), "html": f"<b>{MET}</b> · anomalia da temperatura do mar em 25/10: GHRSST MUR via <b>NASA</b> GIBS"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · anomalia do mar em 25/10: GHRSST MUR via <b>NASA</b> GIBS · foto da geada: ilustração"},
-    {"ini": ini("f5"), "fim": ini("f7"), "html": f"<b>{MET}</b> · previsão"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · anomalia do mar em 25/10: GHRSST MUR via <b>NASA</b> GIBS · foto da geada: ilustraçêo"},
+    {"ini": ini("f5"), "fim": ini("f7"), "html": f"<b>{MET}</b> · previsêo"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · <b>Open-Meteo</b>, chuva prevista somada de 28/10 a 11/11"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": f"Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>INMET</b>, aviso para 29/10 · foto do granizo: ilustração"},
-    {"ini": ini("f9"), "fim": ini("f11"), "html": f"<b>{MET}</b> · previsão"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": f"Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>INMET</b>, aviso para 29/10 · foto do granizo: ilustraçêo"},
+    {"ini": ini("f9"), "fim": ini("f11"), "html": f"<b>{MET}</b> · previsêo"},
     {"ini": ini("f11"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
 
@@ -288,5 +288,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"anomalia do mar {ANOM_DIA} · colunas {len(col)} ({len(ACIMA)} ≥ 100 mm, topo {VTOPO} mm em {TOPO['uf']} {TOPO['p']})")

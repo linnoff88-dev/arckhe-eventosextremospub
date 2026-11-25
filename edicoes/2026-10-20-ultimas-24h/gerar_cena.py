@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 20/10/2026 a partir de tempos.json (palavras da narração),
-do timelapse do GOES-19 (NASA GIBS), dos focos do INPE, dos pluviômetros do CEMADEN, dos avisos do INMET e da previsão Open-Meteo (pesquisa/).
+"""Monta cena.js do "Brasil em 24 horas" de 20/10/2026 a partir de tempos.json (palavras da narraçêo),
+do timelapse do GOES-19 (NASA GIBS), dos focos do INPE, dos pluviômetros do CEMADEN, dos avisos do INMET e da previsêo Open-Meteo (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import csv, difflib, json, re, sys, unicodedata
@@ -47,21 +47,21 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
 fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 CAPA = 2.2  # quadro 0 = capa cheia do Codex (impacto) até aqui (Nei, 15/10/2026)
-telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustração"}] if (AQUI / "capa-dia/abertura.png").exists() else []
+telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustraçêo"}] if (AQUI / "capa-dia/abertura.png").exists() else []
 if not telas:
     CAPA = 0
 LAR, AMA, VERM, AZC = [255, 140, 26], [250, 204, 21], [255, 42, 31], [150, 210, 255]
 
 # ---------------------------------------------------------------- câmera
 BR = {"lon": -53.0, "lat": -14.0, "zoom": 3.75}
-SUL = {"lon": -50.6, "lat": -24.9, "zoom": 6.2}      # serra de SC (Urupema, São Joaquim) e centro-sul do PR (Guarapuava, União da Vitória)
+SUL = {"lon": -50.6, "lat": -24.9, "zoom": 6.2}      # serra de SC (Urupema, Sêo Joaquim) e centro-sul do PR (Guarapuava, Uniêo da Vitória)
 PA = {"lon": -52.2, "lat": -0.6, "zoom": 5.2}        # Pará: Portel, Uruará
 AMZ = {"lon": -63.8, "lat": -6.1, "zoom": 6.9}       # Tapauá e Canutama (AM)
 MAC = {"lon": -40.4, "lat": -15.6, "zoom": 7.4}      # Macarani (BA)
@@ -97,7 +97,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
 assert TS[0].startswith("2026-10-19T08") and TS[-1].startswith("2026-10-20T08"), (TS[0], TS[-1])
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -108,7 +108,7 @@ def brt(z):
     return f"{DIAS[d.weekday()]} {d:%Hh%M}"
 
 
-# fundo: Blue Marble do mundo (copiado de 2026-10-19-ultimas-24h) por baixo, senão a borda do geocolor aparece preta com a câmera inclinada
+# fundo: Blue Marble do mundo (copiado de 2026-10-19-ultimas-24h) por baixo, senêo a borda do geocolor aparece preta com a câmera inclinada
 SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint": [170, 170, 175]},
        "base": "sat/web/geocolor.jpg", "bbox": [-76, -35, -33, 7], "tint": [170, 170, 175],
        "ir": {"frames": [f"sat/web/ir{i:02d}.jpg" for i in BONS], "tempos": [brt(TS[i]) for i in BONS],
@@ -133,8 +133,8 @@ assert (ref, ref_pa) == (1011, 465), (ref, ref_pa)
 assert .45 < ref_pa / ref < .5                                 # "quase metade"
 assert (ref_mun["PORTEL"], ref_mun["URUARÁ"], ref_mun["ANAPU"]) == (68, 45, 24)
 RKF = sorted(ref_uf.items(), key=lambda x: -x[1])[:5]
-assert [u for u, _ in RKF] == ["PARÁ", "MARANHÃO", "MINAS GERAIS", "BAHIA", "AMAPÁ"], RKF
-SIGLA = {"PARÁ": "PA", "MARANHÃO": "MA", "MINAS GERAIS": "MG", "BAHIA": "BA", "AMAPÁ": "AP"}
+assert [u for u, _ in RKF] == ["PARÁ", "MARANHêO", "MINAS GERAIS", "BAHIA", "AMAPÁ"], RKF
+SIGLA = {"PARÁ": "PA", "MARANHêO": "MA", "MINAS GERAIS": "MG", "BAHIA": "BA", "AMAPÁ": "AP"}
 fogo = sorted(grade.values(), key=lambda p: -p[1] + p[0] * .01)
 fogo = [{"p": p, "i": i} for i, p in enumerate(fogo)]
 pontos = [{"id": "fogo", "ini": ini("f3"), "fim": ini("f4") + .3, "dados": fogo, "dur": 3.0, "raio": 2.4, "cor": [255, 90, 20]}]
@@ -194,7 +194,7 @@ assert 3600 < sum(SEMV.values()) < 3610                       # "mais de 3.600" 
 RK = sorted(SEMV.items(), key=lambda x: -x[1])[:5]
 assert [u for u, _ in RK] == ["MG", "RJ", "BA", "AM", "ES"], RK
 
-# ---------------------------------------------------------------- previsão 7 dias (Open-Meteo, 27 capitais)
+# ---------------------------------------------------------------- previsêo 7 dias (Open-Meteo, 27 capitais)
 P7 = json.loads((B / "previsao7d.json").read_text())
 assert P7["dias"][0] == "2026-10-20" and len(P7["dias"]) == 7
 ROTD = [DIAS[datetime.strptime(d, "%Y-%m-%d").weekday()] for d in P7["dias"]]
@@ -216,9 +216,9 @@ assert PICO["Teresina"] == 40.3 and PICO["Cuiabá"] == 40.4    # "Teresina e Cui
 
 pinos = [
     {"nome": "Urupema (SC)", "sub": "-2,0 °C", "lon": -49.87, "lat": -27.95, "ini": em("f2", "Urupema"), "fim": ini("f3"), "h": 200},
-    {"nome": "São Joaquim (SC)", "sub": "-1,3 °C · geada", "lon": -49.93, "lat": -28.29, "ini": em("f2", "zero"), "fim": ini("f3"), "h": 110},
+    {"nome": "Sêo Joaquim (SC)", "sub": "-1,3 °C · geada", "lon": -49.93, "lat": -28.29, "ini": em("f2", "zero"), "fim": ini("f3"), "h": 110},
     {"nome": "Guarapuava (PR)", "sub": "3 °C · menor de outubro desde 1997", "lon": -51.47, "lat": -25.39, "ini": em("f2", "Guarapuava"), "fim": ini("f3"), "h": 190},
-    {"nome": "União da Vitória (PR)", "sub": "4,7 °C · desde 1997", "lon": -51.09, "lat": -26.23, "ini": em("f2", "1997"), "fim": ini("f3"), "h": 130},
+    {"nome": "Uniêo da Vitória (PR)", "sub": "4,7 °C · desde 1997", "lon": -51.09, "lat": -26.23, "ini": em("f2", "1997"), "fim": ini("f3"), "h": 130},
     {"nome": "Portel (PA)", "sub": "68 focos", "lon": -50.82, "lat": -1.94, "ini": em("f3", "Pará"), "fim": ini("f4"), "h": 170},
     {"nome": "Uruará (PA)", "sub": "45 focos", "lon": -53.74, "lat": -3.72, "ini": em("f3", "Pará") + .3, "fim": ini("f4"), "h": 130},
     {"nome": "Tapauá (AM)", "sub": "72,4 mm em 24 h", "lon": -63.18, "lat": -5.63, "ini": em("f4", "Tapauá"), "fim": BAHIA_T, "h": 180},
@@ -236,9 +236,9 @@ hero = [{"ini": CAPA - .2 if CAPA else 0, "fim": ini("f2") - .05,
 paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "SUL · MÍNIMAS DA SEGUNDA, 19/10",
      "contador": {"de": 10, "ate": -2.0, "dec": 1, "ini": em("f2", "2") - 1.0, "dur": 1.0, "cor": "#96d2ff", "unid": "°C EM URUPEMA (SC)"},
-     "itens": [{"t": em("f2", "zero"), "txt": "São Joaquim -1,3 °C, com geada"},
+     "itens": [{"t": em("f2", "zero"), "txt": "Sêo Joaquim -1,3 °C, com geada"},
                {"t": em("f2", "Guarapuava"), "txt": "PR: menores de outubro desde 1997"}],
-     "l": "Guarapuava 3 °C · União da Vitória 4,7 °C (estações de 1997) · Simepar e MetSul", "borda": "rgba(150,210,255,.7)"},
+     "l": "Guarapuava 3 °C · Uniêo da Vitória 4,7 °C (estações de 1997) · Simepar e MetSul", "borda": "rgba(150,210,255,.7)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "FOCOS DE FOGO · SEGUNDA, 19/10",
      "contador": {"de": 0, "ate": ref, "dec": 0, "ini": em("f3", "1.011") - 1.0, "dur": 1.0, "cor": "#ff5a14", "unid": "FOCOS NO BRASIL · SATÉLITE DE REFERÊNCIA"},
      "ranking": {"itens": [{"nome": SIGLA[u], "v": v} for u, v in RKF], "cor": "#ff5a14", "unid": "focos", "ini": em("f3", "Pará") - .2, "dur": 1.2},
@@ -266,15 +266,15 @@ paineis = [
     {"ini": ini("f7"), "fim": ini("f8"), "k": "CHUVA PREVISTA · 7 DIAS (MM SOMADOS NAS CAPITAIS)",
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 1, "ini": ini("f7") + .3, "dur": 1.6,
                  "linha": {"nome": "máx. °C (média)", "cor": "#ff2a1f", "v": tmax}},
-     "l": "previsão Open-Meteo · domingo 25/10: 142,1 mm somados (Sul 72,9) · Sul 195 mm na semana · Curitiba 113,5 mm · Cuiabá até 40,4 °C, Teresina até 40,3 °C", "borda": "rgba(244,114,182,.7)"},
+     "l": "previsêo Open-Meteo · domingo 25/10: 142,1 mm somados (Sul 72,9) · Sul 195 mm na semana · Curitiba 113,5 mm · Cuiabá até 40,4 °C, Teresina até 40,3 °C", "borda": "rgba(244,114,182,.7)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "VOLUMES SOMADOS · 24 H",
      "contador": {"de": 0, "ate": 848, "dec": 0, "ini": em("f8", "840") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": "MM EM MG · 197 PLUVIÔMETROS"},
      "ranking": {"itens": [{"nome": u, "v": int(v)} for u, v in RK], "cor": "#5ec8ff", "unid": "mm", "ini": em("f8", "840") + .3, "dur": 1.2},
      "itens": [{"t": em("f8", "3.600"), "txt": "Brasil: 3.600,7 mm somados em 24 h (782 pluviômetros)"},
                {"t": em("f8", "593"), "txt": "7 dias nas capitais: 593,4 mm previstos"}],
-     "l": "soma dos pluviômetros, não chuva média", "borda": "rgba(60,150,255,.7)"},
+     "l": "soma dos pluviômetros, nêo chuva média", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f9", "região"), "txt": "🗺️ Sua região?"}, {"t": em("f9", "cidade"), "txt": "📍 Sua cidade?"}],
+     "itens": [{"t": em("f9", "regiêo"), "txt": "🗺️ Sua regiêo?"}, {"t": em("f9", "cidade"), "txt": "📍 Sua cidade?"}],
      "borda": "rgba(250,204,21,.8)"},
 ]
 
@@ -288,8 +288,8 @@ fontes = [
     {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>CEMADEN</b>: pluviômetros de Tapauá, Canutama e Macarani, chuva em 24 h até 20/10 5h"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "<b>INMET</b>: aviso laranja de acumulado de chuva (38 municípios, 20/10) e amarelo de chuvas intensas (1.144, até 20/10) · é aviso, pode mudar"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INMET</b>: aviso amarelo de tempestade para 21/10 (407 municípios) e 22/10 (2.745) · é aviso, pode mudar"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": "Previsão <b>Open-Meteo</b> (20 a 26/10) nas 27 capitais: chuva somada por região e máxima média · é previsão, pode mudar"},
-    {"ini": ini("f8"), "fim": DUR, "html": "<b>CEMADEN</b>: soma das leituras de 24 h (782 pluviômetros; sem 2 sensores descartados, em Angra e MG) · previsão <b>Open-Meteo</b>: 593,4 mm somados nas capitais em 7 dias"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": "Previsêo <b>Open-Meteo</b> (20 a 26/10) nas 27 capitais: chuva somada por regiêo e máxima média · é previsêo, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "<b>CEMADEN</b>: soma das leituras de 24 h (782 pluviômetros; sem 2 sensores descartados, em Angra e MG) · previsêo <b>Open-Meteo</b>: 593,4 mm somados nas capitais em 7 dias"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -321,5 +321,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · fogo {ref} ({len(fogo)} pontos) · "
-      f"laranja {LARANJA} · quarta {QUARTA} · quinta {len(QUINTA)} UFs · 7 dias {ROTD} · capa {'sim' if telas else 'não'}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · fogo {ref} ({len(fogo)} pontos) · "
+      f"laranja {LARANJA} · quarta {QUARTA} · quinta {len(QUINTA)} UFs · 7 dias {ROTD} · capa {'sim' if telas else 'nêo'}")

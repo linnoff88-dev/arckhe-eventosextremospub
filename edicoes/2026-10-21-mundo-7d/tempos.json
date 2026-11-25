@@ -134,7 +134,7 @@
  },
  {
   "id": "f2",
-  "fala": "No Pacífico, o super tufão Champi é a tempestade mais forte de dois mil e vinte e seis; nesta quarta, ainda passava de duzentos e oitenta quilômetros por hora.",
+  "fala": "No Pacífico, o super tufêo Champi é a tempestade mais forte de dois mil e vinte e seis; nesta quarta, ainda passava de duzentos e oitenta quilômetros por hora.",
   "ini": 12.254,
   "fim": 23.192,
   "palavras": [
@@ -154,7 +154,7 @@
     "f": 13.314
    },
    {
-    "w": "supertufão",
+    "w": "supertufêo",
     "t": 13.314,
     "f": 14.114
    },
@@ -380,7 +380,7 @@
  },
  {
   "id": "f4",
-  "fala": "Na Tailândia, a enchente desde setembro já soma oitenta e duas vítimas; nesta quarta, um milhão e duzentas mil pessoas seguiam atingidas.",
+  "fala": "Na Tailândia, a enchente desde setembro já soma oitenta e duas vítimas; nesta quarta, um milhêo e duzentas mil pessoas seguiam atingidas.",
   "ini": 35.787,
   "fim": 45.834,
   "palavras": [
@@ -450,7 +450,7 @@
     "f": 42.487
    },
    {
-    "w": "milhão",
+    "w": "milhêo",
     "t": 42.487,
     "f": 42.947
    },
@@ -975,7 +975,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 87.672,
   "fim": 91.296,
   "palavras": [
@@ -990,7 +990,7 @@
     "f": 87.932
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 87.932,
     "f": 88.392
    },

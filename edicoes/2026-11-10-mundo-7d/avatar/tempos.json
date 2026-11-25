@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Dez de novembro de dois mil e vinte e seis. Na Malásia, uma enxurrada arrastou oito pessoas num rio: cinco vítimas. No Vietnã, mais de mil milímetros em dois dias. E Portugal fecha escolas para a tempestade Charles.",
+  "fala": "Dez de novembro de dois mil e vinte e seis. Na Malásia, uma enxurrada arrastou oito pessoas num rio: cinco vítimas. No Vietnê, mais de mil milímetros em dois dias. E Portugal fecha escolas para a tempestade Charles.",
   "ini": 0.0,
   "fim": 12.01,
   "palavras": [
@@ -91,7 +91,7 @@
     "f": 6.8
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 6.8,
     "f": 7.22
    },
@@ -631,7 +631,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Irã, os temporais desde sexta deixaram quatro vítimas e onze feridos; cento e noventa vilarejos ficaram isolados.",
+  "fala": "No Irê, os temporais desde sexta deixaram quatro vítimas e onze feridos; cento e noventa vilarejos ficaram isolados.",
   "ini": 40.85,
   "fim": 46.87,
   "palavras": [
@@ -641,7 +641,7 @@
     "f": 41.24
    },
    {
-    "w": "Irã,",
+    "w": "Irê,",
     "t": 41.24,
     "f": 41.5
    },
@@ -719,7 +719,7 @@
  },
  {
   "id": "f7",
-  "fala": "No Vietnã, em Hue, o pico Bach Ma recebeu mil e dois milímetros de domingo até terça. O rio Bo passou do segundo nível de alerta.",
+  "fala": "No Vietnê, em Hue, o pico Bach Ma recebeu mil e dois milímetros de domingo até terça. O rio Bo passou do segundo nível de alerta.",
   "ini": 46.87,
   "fim": 53.89,
   "palavras": [
@@ -729,7 +729,7 @@
     "f": 47.24
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 47.24,
     "f": 47.66
    },
@@ -847,7 +847,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? Nesta quarta, Portugal fecha escolas e serviços não essenciais: oito distritos em aviso vermelho, com rajadas de até cento e quarenta quilômetros por hora. E em Hue, no Vietnã, alguns pontos podem receber mais de quinhentos milímetros até quinta.",
+  "fala": "E agora? Nesta quarta, Portugal fecha escolas e serviços nêo essenciais: oito distritos em aviso vermelho, com rajadas de até cento e quarenta quilômetros por hora. E em Hue, no Vietnê, alguns pontos podem receber mais de quinhentos milímetros até quinta.",
   "ini": 53.89,
   "fim": 67.95,
   "palavras": [
@@ -897,7 +897,7 @@
     "f": 56.76
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 56.76,
     "f": 56.92
    },
@@ -992,7 +992,7 @@
     "f": 63.26
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 63.26,
     "f": 63.68
    },
@@ -1050,7 +1050,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 67.95,
   "fim": 70.43,
   "palavras": [
@@ -1065,7 +1065,7 @@
     "f": 68.36
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 68.36,
     "f": 68.7
    },

@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Treze de novembro de dois mil e vinte e seis. No Canadá, uma enchente deixou três vítimas. Na Malásia, já são sete vítimas. E em Gaza, um bebê vítima do frio.",
+  "fala": "Treze de novembro de dois mil e vinte e seis. No Canadá, uma enchente deixou três vítimas. Na Malásia, já sêo sete vítimas. E em Gaza, um bebê vítima do frio.",
   "ini": 0.0,
   "fim": 11.855,
   "palavras": [
@@ -81,7 +81,7 @@
     "f": 7.44
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 7.44,
     "f": 7.72
    },
@@ -656,7 +656,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Vietnã, a chuva alagou duas mil setecentas e trinta e quatro casas em Gia Lai e Dak Lak, e mil oitocentas e oitenta e sete famílias foram retiradas.",
+  "fala": "No Vietnê, a chuva alagou duas mil setecentas e trinta e quatro casas em Gia Lai e Dak Lak, e mil oitocentas e oitenta e sete famílias foram retiradas.",
   "ini": 56.053,
   "fim": 65.825,
   "palavras": [
@@ -666,7 +666,7 @@
     "f": 56.233
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 56.233,
     "f": 56.773
    },
@@ -1005,7 +1005,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 86.651,
   "fim": 90.83,
   "palavras": [
@@ -1020,7 +1020,7 @@
     "f": 86.971
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 86.971,
     "f": 87.511
    },

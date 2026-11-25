@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """uso: narrar.py [atempo] [f1,f2 só para teste]
-Grava as falas com a voz do Nei (motor do cardshorts: confere por transcrição e corta o fim),
+Grava as falas com a voz do Nei (motor do cardshorts: confere por transcriçêo e corta o fim),
 junta tudo com pausa curta e grava os tempos de cada palavra em tempos.json."""
 import json, subprocess, sys
 from pathlib import Path
@@ -10,7 +10,7 @@ import cardshorts as cs
 
 AQUI = Path(__file__).resolve().parent
 PAD = 0.22
-TEMPO = float(sys.argv[1]) if len(sys.argv) > 1 else 1.10  # atempo (≤1,15 para não chiar)
+TEMPO = float(sys.argv[1]) if len(sys.argv) > 1 else 1.10  # atempo (≤1,15 para nêo chiar)
 # voz dinâmica (assunto sério, mais energia): 0.85/0.35 chiava o "s"; 0.75/0.5 é o teto testado aqui
 VOZ = {**cs.VOZ_PADRAO, "exaggeration": 0.75, "cfg_weight": 0.5, "temperature": 0.8}
 SO = sys.argv[2].split(",") if len(sys.argv) > 2 else None  # teste: só estas falas
@@ -36,6 +36,6 @@ for c in r["cenas"]:
 (build / "lista.txt").write_text("\n".join(lista))
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", build / "lista.txt", "-c:a", "pcm_s16le", AQUI / "narracao.wav"], check=True)
 (AQUI / "tempos.json").write_text(json.dumps(tempos, ensure_ascii=False, indent=1))
-print(f"narração {t0:.1f} s -> {AQUI/'narracao.wav'}")
+print(f"narraçêo {t0:.1f} s -> {AQUI/'narracao.wav'}")
 for t in tempos:
     print(t["id"], t["ini"], "→", t["fim"], " ".join(p["w"] for p in t["palavras"]))

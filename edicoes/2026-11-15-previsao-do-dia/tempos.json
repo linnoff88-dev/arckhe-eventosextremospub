@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Mais de trezentos milímetros podem atingir pontos do oeste do Sul até trinta de novembro. É a previsão deste domingo, quinze de novembro.",
+  "fala": "Mais de trezentos milímetros podem atingir pontos do oeste do Sul até trinta de novembro. É a previsêo deste domingo, quinze de novembro.",
   "ini": 0.0,
   "fim": 10.069,
   "palavras": [
@@ -91,7 +91,7 @@
     "f": 5.86
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 5.86,
     "f": 6.3
    },
@@ -124,7 +124,7 @@
  },
  {
   "id": "f2",
-  "fala": "Calor, umidade e queda da pressão devem alimentar tempestades muito irregulares: uma cidade pode ser atingida e a vizinha escapar.",
+  "fala": "Calor, umidade e queda da pressêo devem alimentar tempestades muito irregulares: uma cidade pode ser atingida e a vizinha escapar.",
   "ini": 10.069,
   "fim": 19.69,
   "palavras": [
@@ -154,7 +154,7 @@
     "f": 12.069
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 12.069,
     "f": 12.529
    },
@@ -423,12 +423,12 @@
  },
  {
   "id": "f5",
-  "fala": "Amanhã, as pancadas devem ser isoladas no Sul. No Sudeste e Centro-Oeste, os temporais podem vir mais fortes.",
+  "fala": "Amanhê, as pancadas devem ser isoladas no Sul. No Sudeste e Centro-Oeste, os temporais podem vir mais fortes.",
   "ini": 34.183,
   "fim": 42.422,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 34.183,
     "f": 34.743
    },
@@ -697,7 +697,7 @@
  },
  {
   "id": "f8",
-  "fala": "De quarta para quinta, uma baixa pressão pode puxar umidade da Amazônia e reforçar tempestades no oeste do Sul.",
+  "fala": "De quarta para quinta, uma baixa pressêo pode puxar umidade da Amazônia e reforçar tempestades no oeste do Sul.",
   "ini": 56.386,
   "fim": 63.665,
   "palavras": [
@@ -732,7 +732,7 @@
     "f": 58.606
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 58.606,
     "f": 59.086
    },
@@ -893,7 +893,7 @@
  },
  {
   "id": "f10",
-  "fala": "Até dia trinta, a projeção indica cem a cento e cinquenta milímetros no oeste do Sul, com picos acima de trezentos milímetros.",
+  "fala": "Até dia trinta, a projeçêo indica cem a cento e cinquenta milímetros no oeste do Sul, com picos acima de trezentos milímetros.",
   "ini": 70.956,
   "fim": 81.368,
   "palavras": [
@@ -918,7 +918,7 @@
     "f": 72.516
    },
    {
-    "w": "projeção",
+    "w": "projeçêo",
     "t": 72.516,
     "f": 73.056
    },

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Alerta da semana" de 13/11/2026 (sexta) a partir de tempos.json (palavras da narração),
-da previsão do Open-Meteo (om/prev15_*.json, só os 7 dias de 14/11 a 20/11) e dos avisos do INMET (pesquisa/bruto).
+"""Monta cena.js do "Alerta da semana" de 13/11/2026 (sexta) a partir de tempos.json (palavras da narraçêo),
+da previsêo do Open-Meteo (om/prev15_*.json, só os 7 dias de 14/11 a 20/11) e dos avisos do INMET (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import difflib, json, re, sys, unicodedata
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -88,7 +88,7 @@ conta = lambda cods, uf: sum(UF.get(c[:2]) == uf for c in cods)
 DOM = set(geo(56399))
 assert aviso[56399]["descricao"] == "Tempestade" and aviso[56399]["inicio"].startswith("2026-11-15") and len(DOM) == 4299
 assert conta(DOM, "MG") == 853 and conta(DOM, "SP") == 645 and conta(DOM, "BA") == 417 and conta(DOM, "PR") == 399
-assert all(c in DOM for c in ("3106200", "3550308", "3304557", "5300108"))  # BH, São Paulo, Rio, Brasília
+assert all(c in DOM for c in ("3106200", "3550308", "3304557", "5300108"))  # BH, Sêo Paulo, Rio, Brasília
 DOMUF = sorted({UF[c[:2]] for c in DOM})
 assert len(DOMUF) == 24, DOMUF
 
@@ -116,7 +116,7 @@ camera = [
 camera.sort(key=lambda k: k["t"])
 assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com tempos fora de ordem"
 
-# fundo: Blue Marble do mundo por baixo, senão a borda do geocolor aparece preta com a câmera inclinada (Lesson 13/10)
+# fundo: Blue Marble do mundo por baixo, senêo a borda do geocolor aparece preta com a câmera inclinada (Lesson 13/10)
 SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint": [170, 170, 175]},
        "base": "sat/web/geocolor.jpg", "bbox": [-76, -35, -33, 7], "tint": [170, 170, 175]}
 
@@ -147,7 +147,7 @@ colunas = [{"id": "sem", "ini": -1.0, "fim": ini("f6") + .3, "dados": CS, "escal
 pinos = [
     {"nome": "Norte do ES", "sub": "90,4 mm previstos · qui 19/11", "lon": -40.5, "lat": -19.5, "ini": ini("f2"), "fim": ini("f3"), "h": 280},
     {"nome": "Belo Horizonte", "sub": "em alerta · dom 15/11", "lon": -43.94, "lat": -19.92, "ini": em("f3", "Horizonte"), "fim": ini("f4"), "h": 200},
-    {"nome": "São Paulo", "sub": "em alerta · dom 15/11", "lon": -46.63, "lat": -23.55, "ini": em("f3", "Paulo"), "fim": ini("f4"), "h": 60},
+    {"nome": "Sêo Paulo", "sub": "em alerta · dom 15/11", "lon": -46.63, "lat": -23.55, "ini": em("f3", "Paulo"), "fim": ini("f4"), "h": 60},
     {"nome": "Rio de Janeiro", "sub": "em alerta · dom 15/11", "lon": -43.20, "lat": -22.91, "ini": em("f3", "Rio"), "fim": ini("f4"), "h": 140},
     {"nome": "Brasília", "sub": "em alerta · dom 15/11", "lon": -47.88, "lat": -15.79, "ini": em("f3", "Brasília"), "fim": ini("f4"), "h": 180},
     {"nome": "Centro-norte de GO", "sub": "194,9 mm previstos em 7 dias", "lon": -49.5, "lat": -15.0, "ini": em("f4", "Goiás"), "fim": ini("f5"), "h": 300},
@@ -189,11 +189,11 @@ paineis = [
      "contador": {"de": 0, "ate": 74.2, "dec": 1, "ini": chega("f6", "74"), "dur": 1.0, "cor": "#ffd23f", "unid": "KM/H"},
      "l": "maior rajada prevista no Brasil na semana", "borda": "rgba(255,210,63,.8)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "SE PREPARE ⚠️",
-     "itens": [{"t": em("f7", "alagada"), "txt": "🌊 Não atravesse rua alagada"}, {"t": em("f7", "carro"), "txt": "🚗 Carro fora de área baixa"},
+     "itens": [{"t": em("f7", "alagada"), "txt": "🌊 Nêo atravesse rua alagada"}, {"t": em("f7", "carro"), "txt": "🚗 Carro fora de área baixa"},
                {"t": em("f7", "árvores"), "txt": "🌳 Longe de árvores"}, {"t": em("f7", "199"), "txt": "📞 Defesa Civil: 199"}],
      "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f8", "região"), "txt": "🗺️ Sua região"}, {"t": em("f8", "cidade"), "txt": "📍 Sua cidade"},
+     "itens": [{"t": em("f8", "regiêo"), "txt": "🗺️ Sua regiêo"}, {"t": em("f8", "cidade"), "txt": "📍 Sua cidade"},
                {"t": em("f8", "tempo"), "txt": "🌦️ O tempo aí"}],
      "borda": "rgba(255,210,63,.8)"},
 ]
@@ -201,11 +201,11 @@ paineis = [
 cta = {"ini": ini("f9"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f9", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
-OM = f"<b>Open-Meteo</b>, previsão lida em {DATA}"
+OM = f"<b>Open-Meteo</b>, previsêo lida em {DATA}"
 fontes = [
     {"ini": .5, "fim": ini("f3"), "html": f"{OM} · chuva somada de 14/11 a 20/11, grade de 1,5°"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": f"<b>INMET</b>, aviso de tempestade (perigo potencial) para 15/11, 4.299 municípios · lido em {DATA}"},
-    {"ini": ini("f4"), "fim": ini("f7"), "html": f"{OM} · previsão de 14/11 a 20/11, grade de 1,5° e capitais"},
+    {"ini": ini("f4"), "fim": ini("f7"), "html": f"{OM} · previsêo de 14/11 a 20/11, grade de 1,5° e capitais"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>INMET</b>, instruções do aviso de tempestade · Defesa Civil 199"},
 ]
 
@@ -234,4 +234,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "estados": estados, "colunas": colunas, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · colunas {len(CS)} · alerta 15/11 {len(DOM)} cidades {len(DOMUF)} UFs")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · colunas {len(CS)} · alerta 15/11 {len(DOM)} cidades {len(DOMUF)} UFs")

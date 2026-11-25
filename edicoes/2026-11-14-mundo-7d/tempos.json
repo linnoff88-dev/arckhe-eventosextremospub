@@ -184,7 +184,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na Malásia, o rio Pertak arrastou oito pessoas na segunda. Já são sete vítimas, e uma segue desaparecida.",
+  "fala": "Na Malásia, o rio Pertak arrastou oito pessoas na segunda. Já sêo sete vítimas, e uma segue desaparecida.",
   "ini": 17.954,
   "fim": 25.652,
   "palavras": [
@@ -244,7 +244,7 @@
     "f": 22.234
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 22.234,
     "f": 22.434
    },
@@ -1020,7 +1020,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 86.147,
   "fim": 89.606,
   "palavras": [
@@ -1035,7 +1035,7 @@
     "f": 86.387
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 86.387,
     "f": 86.867
    },

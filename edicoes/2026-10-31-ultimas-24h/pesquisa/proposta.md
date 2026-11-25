@@ -15,9 +15,9 @@ Capa (Codex): temporal sobre cidade amazônica; "TEMPORAL / EM MANAUS / E ALERTA
 | f5 fogo | 919 focos; Pará 674, sete em cada dez | 919; 674 | INPE AQUA 30/10 | medido |
 | f6 calor/seco | Teresina 38 °C; Petrolina 25% de umidade; aviso de baixa umidade em 665 cidades | 38; 25; 665 | METAR; INMET 56226 | medido + aviso |
 | f7 hoje | amarelo chuvas intensas 1.886 cidades, 8 capitais; segunda laranja 366 (PR 337), até 100 mm e 100 km/h, granizo | 1.886; 366; 337 | INMET 56218, 56227 | aviso |
-| f8 7 dias | quarta mais chuvosa (125,3; Sul 90,9); Sudeste acumula mais (157,7); Teresina 40 °C na quinta | | Open-Meteo | previsão |
-| f9 volumes | 12.833 sem o isolado ("mais de 12 mil e 800"); MG 6.730,9 ("mais de 6.700"); capitais 563,5 em 7 dias ("mais de 560") | | CEMADEN; Open-Meteo | medido + previsão |
-| f10 | "De que região e de que cidade você é?" | — | — | — |
+| f8 7 dias | quarta mais chuvosa (125,3; Sul 90,9); Sudeste acumula mais (157,7); Teresina 40 °C na quinta | | Open-Meteo | previsêo |
+| f9 volumes | 12.833 sem o isolado ("mais de 12 mil e 800"); MG 6.730,9 ("mais de 6.700"); capitais 563,5 em 7 dias ("mais de 560") | | CEMADEN; Open-Meteo | medido + previsêo |
+| f10 | "De que regiêo e de que cidade você é?" | — | — | — |
 | f11 | ARCKHÉ AI | — | — | — |
 
-Ressalvas: Visconde do Rio Branco 134 isolado, fora (ver dados.md). Nova Canaã do Norte e Ituporanga sensores únicos: só na soma.
+Ressalvas: Visconde do Rio Branco 134 isolado, fora (ver dados.md). Nova Canaê do Norte e Ituporanga sensores únicos: só na soma.

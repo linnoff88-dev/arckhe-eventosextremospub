@@ -109,7 +109,7 @@
  },
  {
   "id": "f2",
-  "fala": "Hoje o sol dominou, e a tarde esquentou. Mas atenção: o tempo vira de novo.",
+  "fala": "Hoje o sol dominou, e a tarde esquentou. Mas atençêo: o tempo vira de novo.",
   "ini": 6.83,
   "fim": 10.83,
   "palavras": [
@@ -159,7 +159,7 @@
     "f": 9.24
    },
    {
-    "w": "atenção,",
+    "w": "atençêo,",
     "t": 9.24,
     "f": 9.54
    },
@@ -192,7 +192,7 @@
  },
  {
   "id": "f3",
-  "fala": "A chuva volta pela fronteira oeste gaúcha já na manhã de quarta. À tarde, ela avança entre o Rio Grande do Sul e Santa Catarina.",
+  "fala": "A chuva volta pela fronteira oeste gaúcha já na manhê de quarta. À tarde, ela avança entre o Rio Grande do Sul e Santa Catarina.",
   "ini": 10.83,
   "fim": 17.07,
   "palavras": [
@@ -242,7 +242,7 @@
     "f": 13.3
    },
    {
-    "w": "manhã",
+    "w": "manhê",
     "t": 13.3,
     "f": 13.52
    },
@@ -403,7 +403,7 @@
  },
  {
   "id": "f5",
-  "fala": "No litoral gaúcho e catarinense, o vento já preocupa: oitenta e três cidades estão em aviso de ventos costeiros até quarta de manhã.",
+  "fala": "No litoral gaúcho e catarinense, o vento já preocupa: oitenta e três cidades estêo em aviso de ventos costeiros até quarta de manhê.",
   "ini": 22.75,
   "fim": 29.91,
   "palavras": [
@@ -463,7 +463,7 @@
     "f": 27.02
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 27.02,
     "f": 27.42
    },
@@ -508,7 +508,7 @@
     "f": 29.62
    },
    {
-    "w": "manhã.",
+    "w": "manhê.",
     "t": 29.62,
     "f": 29.86
    }
@@ -772,7 +772,7 @@
  },
  {
   "id": "f8",
-  "fala": "Em Florianópolis, a previsão é de vinte milímetros de chuva na quinta-feira. Se você mora na região, fique de olho no céu.",
+  "fala": "Em Florianópolis, a previsêo é de vinte milímetros de chuva na quinta-feira. Se você mora na regiêo, fique de olho no céu.",
   "ini": 43.73,
   "fim": 50.89,
   "palavras": [
@@ -792,7 +792,7 @@
     "f": 45.34
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 45.34,
     "f": 45.76
    },
@@ -862,7 +862,7 @@
     "f": 48.44
    },
    {
-    "w": "região,",
+    "w": "regiêo,",
     "t": 48.44,
     "f": 48.68
    },

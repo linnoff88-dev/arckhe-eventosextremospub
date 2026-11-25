@@ -1,20 +1,20 @@
-# Previsão do Dia · 11/11/2026 (quarta) — pontos da fonte
+# Previsêo do Dia · 11/11/2026 (quarta) — pontos da fonte
 
-Fonte: vídeo de previsão enviado em 11/11/2026 (hoje). Título: "Baixa pressão provoca chuva mal distribuída e risco de temporais. Calorão no final de semana".
+Fonte: vídeo de previsêo enviado em 11/11/2026 (hoje). Título: "Baixa pressêo provoca chuva mal distribuída e risco de temporais. Calorêo no final de semana".
 Tempos aproximados (transcript.srt / telas).
 
 ## Sistema
-- 00:00 Baixa pressão fraca sobre o Sul: nuvens carregadas no RS, que se espalham à tarde e à noite para SC e PR, de forma totalmente irregular (numa área chove, na vizinha nada, noutra algum temporal).
-- 00:30 Quinta (12/11): chuva e temporais aumentam no Sul; ainda a baixa pressão fraca + perturbação em níveis médios. Quinta é o dia com mais chance de temporal.
+- 00:00 Baixa pressêo fraca sobre o Sul: nuvens carregadas no RS, que se espalham à tarde e à noite para SC e PR, de forma totalmente irregular (numa área chove, na vizinha nada, noutra algum temporal).
+- 00:30 Quinta (12/11): chuva e temporais aumentam no Sul; ainda a baixa pressêo fraca + perturbaçêo em níveis médios. Quinta é o dia com mais chance de temporal.
 
 ## Fim de semana
-- 00:50 Sexta e fim de semana: massa de ar quente domina o Sul; sol forte, máximas próximas ou acima de 30 °C. Pancadas isoladas de verão (granizo localizado, ventania) possíveis, muito irregulares. Fim de semana quente e abafado.
+- 00:50 Sexta e fim de semana: massa de ar quente domina o Sul; sol forte, máximas próximas ou acima de 30 °C. Pancadas isoladas de verêo (granizo localizado, ventania) possíveis, muito irregulares. Fim de semana quente e abafado.
 - Domingo já pode ter pancadas e alguns temporais no Sul.
 
 ## Próxima semana / tendência
 - 01:30 Simulações apontam semana que vem mais instável no Sul: segunda, terça e quarta já com chuva.
-- 03:00 Até o fim do mês (dias 22 a 25): volumes que podem passar de 100 e 200 mm, pontualmente 300 mm no Sul. Foco das chuvas concentradas no Sul (super El Niño, não citado no vídeo nosso).
-- 03:20 Solo encharcado: lavouras vertendo água; 100 mm em cima disso → alagamento, enxurrada, transtornos. Próximos 10 a 15 dias de atenção.
+- 03:00 Até o fim do mês (dias 22 a 25): volumes que podem passar de 100 e 200 mm, pontualmente 300 mm no Sul. Foco das chuvas concentradas no Sul (super El Niño, nêo citado no vídeo nosso).
+- 03:20 Solo encharcado: lavouras vertendo água; 100 mm em cima disso → alagamento, enxurrada, transtornos. Próximos 10 a 15 dias de atençêo.
 
 ## Hoje no resto do país
 - 02:00 Sudeste e Centro-Oeste: instabilidade com temporais de quarta a sexta (MT, norte do MS, SP, MG, RJ, ES).

@@ -1,21 +1,21 @@
-# Previsão do Dia · quinta-feira, 29/10/2026 — pontos da fonte
+# Previsêo do Dia · quinta-feira, 29/10/2026 — pontos da fonte
 
-Fonte: vídeo de previsão enviado em 29/10/2026 (manhã) — vale para hoje. Tempos (mm:ss) na transcrição.
+Fonte: vídeo de previsêo enviado em 29/10/2026 (manhê) — vale para hoje. Tempos (mm:ss) na transcriçêo.
 
 ## Sistema
-- 00:00 Baixa pressão de fraca intensidade se desloca sobre o Sul do Brasil: chuva e alguns temporais isolados, pouco volumosa.
-- 01:00 Padrão de tempo instável no Centro-Oeste e no Sudeste.
-- 00:20 / 04:04 O que mais chama atenção: frente fria na metade da próxima semana (por volta de 3 e 4/11 — a transcrição ouviu "dia 13 e dia 4"; tela mostra baixa de 999 hPa sobre PR/SC/Paraguai), bem ativa e organizada, potencial elevado de tempo severo, tempestades e volumes altos de chuva. Ainda em atualização.
+- 00:00 Baixa pressêo de fraca intensidade se desloca sobre o Sul do Brasil: chuva e alguns temporais isolados, pouco volumosa.
+- 01:00 Padrêo de tempo instável no Centro-Oeste e no Sudeste.
+- 00:20 / 04:04 O que mais chama atençêo: frente fria na metade da próxima semana (por volta de 3 e 4/11 — a transcriçêo ouviu "dia 13 e dia 4"; tela mostra baixa de 999 hPa sobre PR/SC/Paraguai), bem ativa e organizada, potencial elevado de tempo severo, tempestades e volumes altos de chuva. Ainda em atualizaçêo.
 
 ## Hoje (quinta, 29/10)
 - 00:12 Chuva mais em SC, áreas do PR e norte gaúcho; outras regiões mais tempo seco.
 - 01:05 Pancadas em MS, MT, SP, MG, RJ, GO, TO e no Sul.
-- 01:25 Manhã: chuva no norte do PR; 01:32 SC, PR e norte gaúcho: chuva a qualquer hora da tarde e noite, temporais isolados; idem Sudeste e Centro-Oeste.
+- 01:25 Manhê: chuva no norte do PR; 01:32 SC, PR e norte gaúcho: chuva a qualquer hora da tarde e noite, temporais isolados; idem Sudeste e Centro-Oeste.
 - 01:43 Tempo mais seco: norte de MG, ES, sudeste da BA; 01:48 centro-sul do RS sem chuva, sol.
-- 02:01 Temperaturas: centro-sul RS 23–25 °C; Florianópolis 24–25; São Miguel do Oeste 26–27; Chapecó 27–28; Campo Grande 27–28; litoral de SP 18–20; norte de SP 27–30.
+- 02:01 Temperaturas: centro-sul RS 23–25 °C; Florianópolis 24–25; Sêo Miguel do Oeste 26–27; Chapecó 27–28; Campo Grande 27–28; litoral de SP 18–20; norte de SP 27–30.
 
-## Amanhã (sexta, 30/10)
-- 02:33 Baixa pressão segue ativa no Sul; Sudeste e Centro-Oeste com pancadas e risco de temporais localizados; centro-sul do RS seco.
+## Amanhê (sexta, 30/10)
+- 02:33 Baixa pressêo segue ativa no Sul; Sudeste e Centro-Oeste com pancadas e risco de temporais localizados; centro-sul do RS seco.
 
 ## Fim de semana (31/10 e 1/11)
 - 02:57 Sol, nuvens, calor; pancadas à tarde e à noite em MT, MS, GO, MG, RJ, ES, SP, centro-leste de SC e PR. RS com dias secos (03:32).

@@ -1,13 +1,13 @@
 [
  {
   "id": "f1",
-  "fala": "Atenção: na quinta, duas mil quinhentas e setenta e quatro cidades estão em alerta de tempestade. É o alerta da semana, terça, dez de novembro.",
-  "legenda": "Atenção: na quinta, 2.574 cidades estão em alerta de tempestade. É o alerta da semana, terça, 10 de novembro."
+  "fala": "Atençêo: na quinta, duas mil quinhentas e setenta e quatro cidades estêo em alerta de tempestade. É o alerta da semana, terça, dez de novembro.",
+  "legenda": "Atençêo: na quinta, 2.574 cidades estêo em alerta de tempestade. É o alerta da semana, terça, 10 de novembro."
  },
  {
   "id": "f2",
-  "fala": "São Paulo tem seiscentas e quarenta e cinco delas. Minas, quatrocentas e noventa e quatro. O Paraná, trezentas e vinte e duas cidades.",
-  "legenda": "São Paulo tem 645 delas. Minas, 494. O Paraná, 322 cidades."
+  "fala": "Sêo Paulo tem seiscentas e quarenta e cinco delas. Minas, quatrocentas e noventa e quatro. O Paraná, trezentas e vinte e duas cidades.",
+  "legenda": "Sêo Paulo tem 645 delas. Minas, 494. O Paraná, 322 cidades."
  },
  {
   "id": "f3",
@@ -16,8 +16,8 @@
  },
  {
   "id": "f4",
-  "fala": "E a tempestade já começa amanhã: oitocentas e quarenta e duas cidades em alerta. Em setenta e oito, no Centro-Oeste, o alerta é de perigo, com vento de até cem quilômetros por hora.",
-  "legenda": "E a tempestade já começa amanhã: 842 cidades em alerta. Em 78, no Centro-Oeste, o alerta é de perigo, com vento de até 100 quilômetros por hora."
+  "fala": "E a tempestade já começa amanhê: oitocentas e quarenta e duas cidades em alerta. Em setenta e oito, no Centro-Oeste, o alerta é de perigo, com vento de até cem quilômetros por hora.",
+  "legenda": "E a tempestade já começa amanhê: 842 cidades em alerta. Em 78, no Centro-Oeste, o alerta é de perigo, com vento de até 100 quilômetros por hora."
  },
  {
   "id": "f5",
@@ -36,13 +36,13 @@
  },
  {
   "id": "f8",
-  "fala": "Se prepare: não fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
-  "legenda": "Se prepare: não fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue 199, da Defesa Civil."
+  "fala": "Se prepare: nêo fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
+  "legenda": "Se prepare: nêo fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue 199, da Defesa Civil."
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui como está o tempo aí."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí."
  },
  {
   "id": "f10",

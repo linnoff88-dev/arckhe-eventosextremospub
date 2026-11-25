@@ -7,8 +7,8 @@
  "falhas": [
   {
    "fonte": "inmet_estacoes",
-   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\")",
-   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\n"
+   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\")",
+   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\n"
   },
   {
    "fonte": "openmeteo_capitais",
@@ -230,7 +230,7 @@
     "tipo": 1
    },
    {
-    "cidade": "São Braz Do Piauí",
+    "cidade": "Sêo Braz Do Piauí",
     "uf": "PI",
     "estacao": "G2-220955901A",
     "acc24": 97.6,
@@ -241,7 +241,7 @@
     "tipo": 1
    },
    {
-    "cidade": "São Braz Do Piauí",
+    "cidade": "Sêo Braz Do Piauí",
     "uf": "PI",
     "estacao": "G2-220955903A",
     "acc24": 88.0,
@@ -318,7 +318,7 @@
     "tipo": 1
    },
    {
-    "cidade": "São Braz Do Piauí",
+    "cidade": "Sêo Braz Do Piauí",
     "uf": "PI",
     "estacao": "G2-220955902A",
     "acc24": 65.2,
@@ -483,7 +483,7 @@
     "tipo": 1
    },
    {
-    "cidade": "Muquém De São Francisco",
+    "cidade": "Muquém De Sêo Francisco",
     "uf": "BA",
     "estacao": "G2-292225002A",
     "acc24": 49.4,
@@ -692,7 +692,7 @@
     5395
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     1279
    ],
    [
@@ -782,7 +782,7 @@
     1171
    ],
    [
-    "São Félix Do Xingu/Pará",
+    "Sêo Félix Do Xingu/Pará",
     592
    ],
    [
@@ -976,7 +976,7 @@
    [
     48,
     "SBSL",
-    "São Luís/Machado Intl, MA, BR",
+    "Sêo Luís/Machado Intl, MA, BR",
     "18/10 13:00Z",
     "METAR SBSL 181300Z 08014G26KT 040V110 9999 FEW030 31/21 Q1012"
    ],
@@ -1055,7 +1055,7 @@
    [
     25,
     "SBRP",
-    "Ribeirão Preto/Lopes Arpt, SP, BR",
+    "Ribeirêo Preto/Lopes Arpt, SP, BR",
     "18/10 19:00Z",
     29
    ],

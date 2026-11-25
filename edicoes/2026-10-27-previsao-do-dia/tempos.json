@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, terça-feira, vinte e sete de outubro. Temporais devem voltar na quinta e na sexta, e o calor pode chegar a quarenta e quatro graus no domingo.",
+  "fala": "Previsêo do dia, terça-feira, vinte e sete de outubro. Temporais devem voltar na quinta e na sexta, e o calor pode chegar a quarenta e quatro graus no domingo.",
   "ini": 0.0,
   "fim": 10.816,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.54
    },
@@ -139,7 +139,7 @@
  },
  {
   "id": "f2",
-  "fala": "Hoje, uma alta pressão com ar seco ainda segura as nuvens de chuva sobre o Sul, mas vai perdendo força.",
+  "fala": "Hoje, uma alta pressêo com ar seco ainda segura as nuvens de chuva sobre o Sul, mas vai perdendo força.",
   "ini": 10.816,
   "fim": 17.604,
   "palavras": [
@@ -159,7 +159,7 @@
     "f": 12.116
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 12.116,
     "f": 12.616
    },
@@ -247,7 +247,7 @@
  },
  {
   "id": "f3",
-  "fala": "Deve ter garoa só no litoral do Paraná, de São Paulo, do Rio e do Espírito Santo. No resto, tempo firme.",
+  "fala": "Deve ter garoa só no litoral do Paraná, de Sêo Paulo, do Rio e do Espírito Santo. No resto, tempo firme.",
   "ini": 17.604,
   "fim": 25.286,
   "palavras": [
@@ -297,7 +297,7 @@
     "f": 20.364
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 20.364,
     "f": 20.544
    },
@@ -360,7 +360,7 @@
  },
  {
   "id": "f4",
-  "fala": "Em Mato Grosso do Sul, algumas pancadas. O oeste do Sul deve ser a área mais quente hoje e amanhã.",
+  "fala": "Em Mato Grosso do Sul, algumas pancadas. O oeste do Sul deve ser a área mais quente hoje e amanhê.",
   "ini": 25.286,
   "fim": 32.401,
   "palavras": [
@@ -460,7 +460,7 @@
     "f": 31.346
    },
    {
-    "w": "amanhã.",
+    "w": "amanhê.",
     "t": 31.346,
     "f": 31.866
    }
@@ -566,7 +566,7 @@
  },
  {
   "id": "f6",
-  "fala": "Na quinta e na sexta, uma baixa pressão traz nuvens carregadas e risco de temporais no Sudeste e no Centro-Oeste.",
+  "fala": "Na quinta e na sexta, uma baixa pressêo traz nuvens carregadas e risco de temporais no Sudeste e no Centro-Oeste.",
   "ini": 40.813,
   "fim": 49.384,
   "palavras": [
@@ -606,7 +606,7 @@
     "f": 43.413
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 43.413,
     "f": 43.853
    },
@@ -840,7 +840,7 @@
  },
  {
   "id": "f9",
-  "fala": "No fim de semana, o sol volta ao Sul. No domingo, Piauí, Ceará, Maranhão e Pará podem chegar a quarenta e quatro graus.",
+  "fala": "No fim de semana, o sol volta ao Sul. No domingo, Piauí, Ceará, Maranhêo e Pará podem chegar a quarenta e quatro graus.",
   "ini": 62.344,
   "fim": 70.38,
   "palavras": [
@@ -910,7 +910,7 @@
     "f": 66.804
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 66.984,
     "f": 67.684
    },
@@ -953,7 +953,7 @@
  },
  {
   "id": "f10",
-  "fala": "E novembro deve começar mais instável, com frentes frias previstas por volta dos dias três, seis e oito. Ainda são projeções.",
+  "fala": "E novembro deve começar mais instável, com frentes frias previstas por volta dos dias três, seis e oito. Ainda sêo projeções.",
   "ini": 70.38,
   "fim": 81.069,
   "palavras": [
@@ -1053,7 +1053,7 @@
     "f": 78.66
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 78.66,
     "f": 78.86
    },

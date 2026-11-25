@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # O clima no mundo (16:9): o estúdio recusou o envio 4× (21:03–21:18, fila cheia com os 4 reels r7e).
 # Espera os avatares dos reels chegarem, tenta de novo até 3× (20 min entre elas), monta com avatar e manda ao bot v3.
-# NÃO publica no YouTube. uso: systemd-run --user --unit=mundo-avatar-depois --setenv=PATH="$PATH" --setenv=DISPLAY=:99 bash <este>
+# NêO publica no YouTube. uso: systemd-run --user --unit=mundo-avatar-depois --setenv=PATH="$PATH" --setenv=DISPLAY=:99 bash <este>
 set -uo pipefail
 export PATH="$HOME/.npm-global/bin:$PATH"
 RAIZ="$HOME/projetos/eventosextremospub"; E="$RAIZ/edicoes/2026-10-12-mundo-clima"; R7="$HOME/projetos/reel7etapas/edicoes"
@@ -17,7 +17,7 @@ for t in 1 2 3; do
   bash "$RAIZ/auto/avatar.sh" "$E" "EVX-mundo-clima-t$t" > "$E/avatar.log" 2>&1 && { log "avatar ok (tentativa $t, $(cat "$E/avatar/video_id.txt"))"; break; }
   log "tentativa $t falhou: $(grep -h ERRO "$E/avatar.log" | tail -1 | cut -c1-120)"; [ $t -lt 3 ] && sleep 1200
 done
-[ -s "$E/avatar/avatar.mp4" ] || { log "SEM avatar: fica a versão sem avatar (video.mp4)"; exit 1; }
+[ -s "$E/avatar/avatar.mp4" ] || { log "SEM avatar: fica a versêo sem avatar (video.mp4)"; exit 1; }
 ( cd "$E" && python3 gerar_cena.py --avatar ) >> "$E/avatar.log" 2>&1 || { log "FALHOU gerar_cena --avatar"; exit 1; }
 ( cd "$RAIZ" && GEO=geo-br.js LAYOUT=largo motor/compor_avatar.sh "$E" "$E/video-avatar.mp4" ) > "$E/build-avatar.log" 2>&1 || { log "FALHOU compor"; exit 1; }
 I=$(ffmpeg -nostats -i "$E/video-avatar.mp4" -af ebur128 -f null - 2>&1 | grep -E '^\s+I:' | tail -1 | awk '{print $2}')

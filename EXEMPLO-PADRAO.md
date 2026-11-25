@@ -1,7 +1,7 @@
-# Exemplo padrão — vídeo avulso (16:9 explicativo + 9:16) do eventosextremospub
+# Exemplo padrêo — vídeo avulso (16:9 explicativo + 9:16) do eventosextremospub
 
 Pedido típico: "quero um vídeo eventosextremospub 16:9 e 9:16 sobre <assunto/link>, publica no lives10 e manda no v3".
-Siga ESTE caminho; não copie a receita de um molde antigo sem conferir (o "Big techs" usou flux só porque o Codex estava sem
+Siga ESTE caminho; nêo copie a receita de um molde antigo sem conferir (o "Big techs" usou flux só porque o Codex estava sem
 crédito em 19/10, e isso foi herdado por engano em 21/10).
 
 Caso real completo: `~/projetos/output/explica-fim-mundo-1960/` (21/10/2026; `ESTADO.md`, `cadeia.sh`, `publicar.sh`,
@@ -10,11 +10,11 @@ Caso real completo: `~/projetos/output/explica-fim-mundo-1960/` (21/10/2026; `ES
 ## 1. Chamada e roteiro
 - Mostrar ao Nei a chamada inicial (data dd/mm/aaaa + número viral com fonte) antes de produzir.
 - Roteiro em `<OUT>/roteiro/pt.json` (cenas `{chapter,title,kind,labels,takeaway,source,svg:null,speech}`), números por extenso,
-  "você", emoção primeiro e número/fonte na tela. **Um bloco só, ≤ 520 palavras** (o 9:16 tem teto de 160 s; o mesmo avatar
-  serve os dois formatos). Nunca "morte/mortos/morreu/mortalidade" (use "vítimas", "sobreviver"). Fala não termina em número.
+  "você", emoçêo primeiro e número/fonte na tela. **Um bloco só, ≤ 520 palavras** (o 9:16 tem teto de 160 s; o mesmo avatar
+  serve os dois formatos). Nunca "morte/mortos/morreu/mortalidade" (use "vítimas", "sobreviver"). Fala nêo termina em número.
 - Fecho: "No ARCKHÉ AI você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." (banner `motor/cta-ARCKHÉ.webp` na tela) + pergunta de comentário positiva.
 
-## 2. Motor = explicavideos v2 perfil viral (não o `LAYOUT=largo`)
+## 2. Motor = explicavideos v2 perfil viral (nêo o `LAYOUT=largo`)
 - Três configs: `<id>.json` (v1, HeyGen), `<id>-v2.json` (16:9, `profile_visual: viral`, `marca: ARCKHÉ · EVENTOS EXTREMOS`)
   e `<id>-v2-916.json` (9:16, `avatar_916: pip`, `pip_cena: 2`, `capa_segura: true`). `python3 explica.py --config … prepare`.
 - Avatar pelo ESTÚDIO HeyGen (liberado sempre, sem pedir ok): `submeter.sh` grava o id no manifest.

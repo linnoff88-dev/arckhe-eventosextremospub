@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, sábado, trinta e um de outubro. Depois do calorão, o Sul pode ter tempestades severas com granizo na quarta-feira.",
+  "fala": "Previsêo do dia, sábado, trinta e um de outubro. Depois do calorêo, o Sul pode ter tempestades severas com granizo na quarta-feira.",
   "ini": 0.0,
   "fim": 9.802,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.48
    },
@@ -51,7 +51,7 @@
     "f": 3.8
    },
    {
-    "w": "calorão,",
+    "w": "calorêo,",
     "t": 3.8,
     "f": 4.26
    },
@@ -423,7 +423,7 @@
  },
  {
   "id": "f5",
-  "fala": "No domingo, pancadas no Paraná e em São Paulo; no oeste do Sul, manhãs de treze graus e tardes acima de trinta graus.",
+  "fala": "No domingo, pancadas no Paraná e em Sêo Paulo; no oeste do Sul, manhês de treze graus e tardes acima de trinta graus.",
   "ini": 34.215,
   "fim": 42.596,
   "palavras": [
@@ -463,7 +463,7 @@
     "f": 36.595
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 36.595,
     "f": 36.835
    },
@@ -493,7 +493,7 @@
     "f": 38.495
    },
    {
-    "w": "manhãs",
+    "w": "manhês",
     "t": 38.655,
     "f": 39.295
    },
@@ -664,7 +664,7 @@
  },
  {
   "id": "f7",
-  "fala": "Na terça, o risco aumenta, e no Paraná já de manhã; na quarta, a chuva somada nas capitais do Sul pode chegar a quarenta e seis milímetros.",
+  "fala": "Na terça, o risco aumenta, e no Paraná já de manhê; na quarta, a chuva somada nas capitais do Sul pode chegar a quarenta e seis milímetros.",
   "ini": 53.295,
   "fim": 64.049,
   "palavras": [
@@ -719,7 +719,7 @@
     "f": 56.455
    },
    {
-    "w": "manhã,",
+    "w": "manhê,",
     "t": 56.455,
     "f": 56.875
    },

@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, quinta-feira, vinte e dois de outubro. Cidades do Paraná podem passar de duzentos milímetros de chuva até domingo.",
+  "fala": "Previsêo do dia, quinta-feira, vinte e dois de outubro. Cidades do Paraná podem passar de duzentos milímetros de chuva até domingo.",
   "ini": 0.0,
   "fim": 6.83,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.48
    },
@@ -433,7 +433,7 @@
  },
  {
   "id": "f5",
-  "fala": "Em São Paulo, pode haver temporais. Em Minas e em Goiás, pancadas passageiras à tarde e à noite.",
+  "fala": "Em Sêo Paulo, pode haver temporais. Em Minas e em Goiás, pancadas passageiras à tarde e à noite.",
   "ini": 24.91,
   "fim": 30.31,
   "palavras": [
@@ -443,7 +443,7 @@
     "f": 25.36
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 25.36,
     "f": 25.5
    },
@@ -654,7 +654,7 @@
  },
  {
   "id": "f7",
-  "fala": "Para sexta, quinhentas e noventa cidades já estão em alerta laranja, quase todas no Sul.",
+  "fala": "Para sexta, quinhentas e noventa cidades já estêo em alerta laranja, quase todas no Sul.",
   "ini": 36.23,
   "fim": 41.43,
   "palavras": [
@@ -684,7 +684,7 @@
     "f": 38.88
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 38.88,
     "f": 39.16
    },
@@ -898,7 +898,7 @@
  },
  {
   "id": "f10",
-  "fala": "No domingo, a chuva diminui no oeste do Sul. O Planalto Norte e o Vale do Itajaí ficam em atenção.",
+  "fala": "No domingo, a chuva diminui no oeste do Sul. O Planalto Norte e o Vale do Itajaí ficam em atençêo.",
   "ini": 52.21,
   "fim": 58.39,
   "palavras": [
@@ -998,7 +998,7 @@
     "f": 57.04
    },
    {
-    "w": "atenção.",
+    "w": "atençêo.",
     "t": 57.04,
     "f": 57.34
    }

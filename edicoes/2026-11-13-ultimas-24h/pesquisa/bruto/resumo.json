@@ -7,8 +7,8 @@
  "falhas": [
   {
    "fonte": "inmet_estacoes",
-   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\")",
-   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\n"
+   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\")",
+   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\n"
   }
  ],
  "inmet_avisos": {
@@ -173,7 +173,7 @@
     "tipo": 1
    },
    {
-    "cidade": "São Paulo",
+    "cidade": "Sêo Paulo",
     "uf": "SP",
     "estacao": "Cidade Tiradentes",
     "acc24": 69.44,
@@ -195,7 +195,7 @@
     "tipo": 1
    },
    {
-    "cidade": "Aquidabã",
+    "cidade": "Aquidabê",
     "uf": "SE",
     "estacao": "AQUIDABA",
     "acc24": 62.0,
@@ -217,7 +217,7 @@
     "tipo": 1
    },
    {
-    "cidade": "Conceição Da Barra",
+    "cidade": "Conceiçêo Da Barra",
     "uf": "ES",
     "estacao": "G2-320160502A",
     "acc24": 60.0,
@@ -230,7 +230,7 @@
    {
     "cidade": "Santo André",
     "uf": "SP",
-    "estacao": "Cidade São Jorge",
+    "estacao": "Cidade Sêo Jorge",
     "acc24": 59.97,
     "acc1": "-",
     "acc3": "-",
@@ -616,7 +616,7 @@
     3424
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     2167
    ],
    [
@@ -716,7 +716,7 @@
     20
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     13
    ],
    [
@@ -792,7 +792,7 @@
     283
    ],
    [
-    "Mazagão/Amapá",
+    "Mazagêo/Amapá",
     283
    ],
    [
@@ -975,7 +975,7 @@
    [
     54,
     "SBSL",
-    "São Luís/Machado Intl, MA, BR",
+    "Sêo Luís/Machado Intl, MA, BR",
     "12/11 12:00Z",
     "METAR SBSL 121200Z 09018G29KT 9999 BKN030 30/23 Q1015"
    ],
@@ -1082,7 +1082,7 @@
    [
     38,
     "SBRP",
-    "Ribeirão Preto/Lopes Arpt, SP, BR",
+    "Ribeirêo Preto/Lopes Arpt, SP, BR",
     "12/11 20:00Z",
     32
    ],
@@ -1645,7 +1645,7 @@
     "urmin": 83
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-13",
     "tmax": 32.7,
@@ -1655,7 +1655,7 @@
     "urmin": 56
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-14",
     "tmax": 32.9,
@@ -1665,7 +1665,7 @@
     "urmin": 51
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-15",
     "tmax": 32.7,
@@ -1675,7 +1675,7 @@
     "urmin": 52
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-16",
     "tmax": 32.7,
@@ -1685,7 +1685,7 @@
     "urmin": 58
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-17",
     "tmax": 32.4,
@@ -1695,7 +1695,7 @@
     "urmin": 58
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-18",
     "tmax": 33.1,
@@ -1705,7 +1705,7 @@
     "urmin": 55
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-11-19",
     "tmax": 33.7,
@@ -1925,7 +1925,7 @@
     "urmin": 53
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-13",
     "tmax": 29.2,
@@ -1935,7 +1935,7 @@
     "urmin": 67
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-14",
     "tmax": 29.7,
@@ -1945,7 +1945,7 @@
     "urmin": 65
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-15",
     "tmax": 29.5,
@@ -1955,7 +1955,7 @@
     "urmin": 68
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-16",
     "tmax": 29.7,
@@ -1965,7 +1965,7 @@
     "urmin": 64
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-17",
     "tmax": 30.1,
@@ -1975,7 +1975,7 @@
     "urmin": 65
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-18",
     "tmax": 29.9,
@@ -1985,7 +1985,7 @@
     "urmin": 62
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-11-19",
     "tmax": 30.0,
@@ -2485,7 +2485,7 @@
     "urmin": 70
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-13",
     "tmax": 26.3,
@@ -2495,7 +2495,7 @@
     "urmin": 63
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-14",
     "tmax": 26.8,
@@ -2505,7 +2505,7 @@
     "urmin": 51
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-15",
     "tmax": 28.5,
@@ -2515,7 +2515,7 @@
     "urmin": 52
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-16",
     "tmax": 25.2,
@@ -2525,7 +2525,7 @@
     "urmin": 60
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-17",
     "tmax": 27.7,
@@ -2535,7 +2535,7 @@
     "urmin": 52
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-18",
     "tmax": 29.7,
@@ -2545,7 +2545,7 @@
     "urmin": 50
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-11-19",
     "tmax": 28.1,
@@ -3252,7 +3252,7 @@
      33.7
     ]
    ],
-   "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"
+   "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; nêo é lâmina média do país"
   }
  }
 }

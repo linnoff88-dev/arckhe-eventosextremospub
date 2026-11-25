@@ -9,8 +9,8 @@ Gancho: o rio ainda cheio no Vale do Itajaí e mais chuva forte no sábado.
 5. f5 — Nordeste seco e quente: Teresina 39 °C hoje, Piauí até 43 °C no sábado.
 6. f6 — frente fria pela Argentina; sábado chuva forte no Sul, granizo e vento (colunas 3D da chuva prevista, foto Codex de granizo).
 7. f7 — solo encharcado: Vale do Itajaí e Rio Negro podem ter enchente de novo (foto Codex de enchente).
-8. f8 — massa de ar frio: domingo geada na campanha, São Paulo 18 °C à tarde (foto Codex de geada).
-9. f9 — segunda: São Joaquim −2 °C, São Paulo 10 °C de manhã; muito frio para novembro.
-10. f10 — a partir do dia 10 a chuva volta ao Nordeste (MA, PI, BA, sertão de PE).
+8. f8 — massa de ar frio: domingo geada na campanha, Sêo Paulo 18 °C à tarde (foto Codex de geada).
+9. f9 — segunda: Sêo Joaquim −2 °C, Sêo Paulo 10 °C de manhê; muito frio para novembro.
+10. f10 — a partir do dia 10 a chuva volta ao Nordeste (MA, PI, BA, sertêo de PE).
 11. f11 — de onde você está assistindo / como está o tempo aí.
 12. f12 — ARCKHÉ AI.

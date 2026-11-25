@@ -1,17 +1,17 @@
-# Previsão do dia · sexta-feira, 16/10/2026
+# Previsêo do dia · sexta-feira, 16/10/2026
 
-Fonte da verdade: previsão de um meteorologista publicada em 16/10/2026 (noite) — fonte/transcript.txt. Nunca citar a origem; na tela, "Meteorologia · 16/10/2026".
-O vídeo é de HOJE à noite: "hoje" = fim de tarde e noite de sexta (16/10); "sábado" = amanhã (17/10).
+Fonte da verdade: previsêo de um meteorologista publicada em 16/10/2026 (noite) — fonte/transcript.txt. Nunca citar a origem; na tela, "Meteorologia · 16/10/2026".
+O vídeo é de HOJE à noite: "hoje" = fim de tarde e noite de sexta (16/10); "sábado" = amanhê (17/10).
 
 ## O sistema
 - 02:25 Frente fria ligada a um **ciclone extratropical sobre o Atlântico**, ao largo do RS (telas 05–07: espiral de isóbaras 1004–1008 hPa a leste do RS).
 - 00:10 / 01:48 Depois dela, o tempo firma no Sul por uns 4 dias: sol, e o destaque é o **frio** nas madrugadas.
 
 ## Hoje (sexta, 16/10, fim de tarde e noite)
-- 00:00 Tempo instável no centro-leste do Sul; temporais localizados não descartados.
+- 00:00 Tempo instável no centro-leste do Sul; temporais localizados nêo descartados.
 - 01:08–01:30 Pancadas no litoral do PR, em SP, MS, MG, GO e RJ; no oeste do Sul o tempo melhora, pancadas isoladas.
 - INMET (bruto): tempestade laranja (Perigo, id 56091) em 563 municípios hoje — MG 364, RJ 92, SP 55, ES 52; amarela (56090) em 2.590.
-- Open-Meteo (bruto): chuva prevista hoje em São Paulo capital 31,6 mm, Rio 13,3, Florianópolis 11, Brasília 10,2, BH 9,8.
+- Open-Meteo (bruto): chuva prevista hoje em Sêo Paulo capital 31,6 mm, Rio 13,3, Florianópolis 11, Brasília 10,2, BH 9,8.
 
 ## Sábado (17/10)
 - 01:54 Ciclone provoca **rajadas de 50 a 70 km/h no litoral do RS, Lagoa dos Patos**; garoa/chuvisco à tarde e noite no litoral.

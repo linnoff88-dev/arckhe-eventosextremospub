@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Monta cena.js do REEL 9:16 "Queimadas na Amazônia" (versão curta do 16:9 em ../2026-10-15-queimadas-amazonia).
+"""Monta cena.js do REEL 9:16 "Queimadas na Amazônia" (versêo curta do 16:9 em ../2026-10-15-queimadas-amazonia).
 Pedido do Nei (15/10/2026): o 16:9 ficou com mapa liso; aqui o visual é 3D realista:
-- fundo NASA Blue Marble Next Generation (cor real, sem nuvem) do GIBS em alta resolução + céu no horizonte (C.ceu);
+- fundo NASA Blue Marble Next Generation (cor real, sem nuvem) do GIBS em alta resoluçêo + céu no horizonte (C.ceu);
 - câmera bem inclinada (pitch 50–62) que voa e gira o tempo todo;
-- focos de 01 a 14/10 (INPE) somados numa grade de 0,3° e erguidos como colunas de fogo 3D com brilho no chão.
+- focos de 01 a 14/10 (INPE) somados numa grade de 0,3° e erguidos como colunas de fogo 3D com brilho no chêo.
 Prévia: python3 estimar.py && python3 gerar_cena.py → DISPLAY=:99 GEO=geo-br.js node motor/render.mjs <pasta> --quadros ...
 Com avatar: gerar_cena.py --canto (avatar/tempos.json) → DISPLAY=:99 GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <pasta> <saida>"""
 import difflib, json, math, re, sys, unicodedata
@@ -52,7 +52,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -109,11 +109,11 @@ estados = [
 ]
 pinos = [
     {"nome": "Altamira · PA", "sub": "1.878 focos em 2026", "lon": -52.21, "lat": -3.20, "ini": em("f3", "Altamira"), "fim": ini("f4"), "h": 230},
-    {"nome": "São Félix do Xingu · PA", "sub": "1.547 focos em 2026", "lon": -51.99, "lat": -6.64, "ini": em("f3", "Félix"), "fim": ini("f4"), "h": 170},
+    {"nome": "Sêo Félix do Xingu · PA", "sub": "1.547 focos em 2026", "lon": -51.99, "lat": -6.64, "ini": em("f3", "Félix"), "fim": ini("f4"), "h": 170},
     {"nome": "Manaus", "sub": "ar péssimo pela fumaça", "lon": -60.02, "lat": -3.10, "ini": em("f4", "Manaus"), "fim": ini("f5"), "h": 220},
 ]
 
-TELA = lambda src, a, b, selo="ilustração": {"src": f"capa/{src}", "ini": a, "fim": b, "fade": .4, "zoom": .07, "selo": selo}
+TELA = lambda src, a, b, selo="ilustraçêo": {"src": f"capa/{src}", "ini": a, "fim": b, "fade": .4, "zoom": .07, "selo": selo}
 telas = [
     {"src": "capa/mata-chamas.png", "ini": -1.0, "fim": CAPA, "fade": .4, "zoom": .06},
     TELA("manaus-fumaca.png", em("f4", "fumaça") + .9, fim("f4")),
@@ -143,22 +143,22 @@ paineis = [
      "grafico": g_out, "l": "2026: 9.141 · 2,9× 2025 · acima de 2024", "borda": B_RED},
     {"ini": ini("f3"), "fim": ini("f4") - .05, "k": "PARÁ · OUTUBRO, DE 01 A 14",
      "contador": {"de": 0, "ate": 5549, "dec": 0, "ini": chega("f3", "5.549"), "dur": 1.0, "cor": "#ff2a1f", "unid": "FOCOS"},
-     "l": "o maior desde pelo menos 2015 · Altamira e São Félix do Xingu lideram 2026", "borda": B_RED},
+     "l": "o maior desde pelo menos 2015 · Altamira e Sêo Félix do Xingu lideram 2026", "borda": B_RED},
     {"ini": ini("f4"), "fim": ini("f5") - .05, "k": "AMAZONAS · EMERGÊNCIA",
      "contador": {"de": 0, "ate": 36, "dec": 0, "ini": chega("f4", "36"), "dur": 1.0, "cor": "#FACC15", "unid": "MUNICÍPIOS"},
      "l": "Manaus: fumaça fina (PM2,5) de 196 µg/m³ em 10/10 · nível péssimo", "borda": B_YEL},
     {"ini": ini("f5"), "fim": ini("f6") - .05, "k": "POR QUE AGORA",
-     "itens": [it("f5", "Niño", "🌊 El Niño seca o norte"), it("f5", "sozinha", "🌳 floresta úmida não pega fogo sozinha"),
-               it("f5", "humana", "👤 fogo de ação humana"), it("f5", "193", "📞 viu fogo? 193")], "borda": B_ORG},
+     "itens": [it("f5", "Niño", "🌊 El Niño seca o norte"), it("f5", "sozinha", "🌳 floresta úmida nêo pega fogo sozinha"),
+               it("f5", "humana", "👤 fogo de açêo humana"), it("f5", "193", "📞 viu fogo? 193")], "borda": B_ORG},
 ]
-cta = {"ini": em("f6", "conta"), "fim": DUR, "a": "DE QUE REGIÃO, DE QUE CIDADE VOCÊ É? 👇", "b": "Fogo na Amazônia: 9.141 focos em 14 dias de outubro."}
+cta = {"ini": em("f6", "conta"), "fim": DUR, "a": "DE QUE REGIêO, DE QUE CIDADE VOCÊ É? 👇", "b": "Fogo na Amazônia: 9.141 focos em 14 dias de outubro."}
 club = {"ini": em("f6", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
-INPE = "<b>INPE</b> Programa Queimadas, satélite de referência (AQUA), bioma Amazônia · colunas: focos de 01 a 14/10/2026 numa grade de ~55 km · foco de calor não é igual a incêndio · imagem <b>NASA</b> Blue Marble"
+INPE = "<b>INPE</b> Programa Queimadas, satélite de referência (AQUA), bioma Amazônia · colunas: focos de 01 a 14/10/2026 numa grade de ~55 km · foco de calor nêo é igual a incêndio · imagem <b>NASA</b> Blue Marble"
 fontes = [
     {"ini": .3, "fim": ini("f4"), "html": INPE},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": "Governo federal: emergência em 36 municípios do AM · <b>Prefeitura de Manaus</b>, PM2,5 196 µg/m³ (10/10) · foto: ilustração"},
-    {"ini": ini("f5"), "fim": DUR, "html": "<b>NOAA</b>/CPC 08/10/2026 · Ministro do Meio Ambiente: fogo de ação humana · Bombeiros 193 · foto: ilustração"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": "Governo federal: emergência em 36 municípios do AM · <b>Prefeitura de Manaus</b>, PM2,5 196 µg/m³ (10/10) · foto: ilustraçêo"},
+    {"ini": ini("f5"), "fim": DUR, "html": "<b>NOAA</b>/CPC 08/10/2026 · Ministro do Meio Ambiente: fogo de açêo humana · Bombeiros 193 · foto: ilustraçêo"},
 ]
 
 CORES = {"fogo": "#ff5a14", "focos": "#ff5a14", "fumaca": "#ff8c1a", "pessimo": "#ff2a1f", "emergencia": "#FACC15", "humana": "#ff2a1f",
@@ -184,4 +184,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "colunas": colunas, "estados": estados, "pinos": pinos, "telas": telas, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(col)} colunas ({len(P)} focos) · máx {max(d['v'] for d in col)} por célula · {len(legenda)} blocos")
+print(f"cena.js ok, duraçêo {DUR} · {len(col)} colunas ({len(P)} focos) · máx {max(d['v'] for d in col)} por célula · {len(legenda)} blocos")

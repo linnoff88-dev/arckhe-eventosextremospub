@@ -1,17 +1,17 @@
 [
  {
   "id": "f1",
-  "fala": "Atenção: amanhã, seiscentas e cinquenta e quatro cidades estão em alerta de tempestade. É o alerta da semana, segunda, nove de novembro.",
+  "fala": "Atençêo: amanhê, seiscentas e cinquenta e quatro cidades estêo em alerta de tempestade. É o alerta da semana, segunda, nove de novembro.",
   "ini": 0.0,
   "fim": 10.773,
   "palavras": [
    {
-    "w": "Atenção,",
+    "w": "Atençêo,",
     "t": 0.0,
     "f": 0.72
    },
    {
-    "w": "amanhã,",
+    "w": "amanhê,",
     "t": 0.74,
     "f": 1.58
    },
@@ -26,7 +26,7 @@
     "f": 3.94
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 3.94,
     "f": 4.48
    },
@@ -300,7 +300,7 @@
  },
  {
   "id": "f4",
-  "fala": "Goiás tem cento e setenta e uma cidades em alerta amanhã e cento e setenta e oito na quarta. Goiânia pode somar quase oitenta milímetros.",
+  "fala": "Goiás tem cento e setenta e uma cidades em alerta amanhê e cento e setenta e oito na quarta. Goiânia pode somar quase oitenta milímetros.",
   "ini": 29.157,
   "fim": 39.688,
   "palavras": [
@@ -345,7 +345,7 @@
     "f": 32.857
    },
    {
-    "w": "Amanhã",
+    "w": "Amanhê",
     "t": 32.857,
     "f": 33.457
    },
@@ -403,7 +403,7 @@
  },
  {
   "id": "f5",
-  "fala": "No sul da Bahia, até cento e cinco milímetros. O INMET avisa: chuva acumulada em setenta e uma cidades baianas, de amanhã até sexta.",
+  "fala": "No sul da Bahia, até cento e cinco milímetros. O INMET avisa: chuva acumulada em setenta e uma cidades baianas, de amanhê até sexta.",
   "ini": 39.688,
   "fim": 50.602,
   "palavras": [
@@ -493,7 +493,7 @@
     "f": 48.648
    },
    {
-    "w": "amanhã",
+    "w": "amanhê",
     "t": 48.648,
     "f": 49.188
    },
@@ -599,7 +599,7 @@
  },
  {
   "id": "f7",
-  "fala": "No Sul, amanhã ainda faz frio: oito graus de mínima no planalto catarinense, dez em Curitiba. E na próxima segunda, rajadas de quase setenta quilômetros por hora em Florianópolis.",
+  "fala": "No Sul, amanhê ainda faz frio: oito graus de mínima no planalto catarinense, dez em Curitiba. E na próxima segunda, rajadas de quase setenta quilômetros por hora em Florianópolis.",
   "ini": 58.173,
   "fim": 71.101,
   "palavras": [
@@ -614,7 +614,7 @@
     "f": 58.653
    },
    {
-    "w": "amanhã",
+    "w": "amanhê",
     "t": 58.773,
     "f": 59.473
    },
@@ -860,7 +860,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
   "ini": 79.433,
   "fim": 84.266,
   "palavras": [
@@ -875,7 +875,7 @@
     "f": 79.653
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 79.653,
     "f": 80.133
    },

@@ -119,12 +119,12 @@
  },
  {
   "id": "f2",
-  "fala": "São trezentas e vinte e cinco cidades no Sul, e aviso de tempestade em três mil cento e setenta cidades do Brasil.",
+  "fala": "Sêo trezentas e vinte e cinco cidades no Sul, e aviso de tempestade em três mil cento e setenta cidades do Brasil.",
   "ini": 8.153,
   "fim": 15.209,
   "palavras": [
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 8.153,
     "f": 8.393
    },
@@ -574,7 +574,7 @@
  },
  {
   "id": "f7",
-  "fala": "Na passagem da frente, o vento pode chegar a oitenta quilômetros por hora no litoral de São Paulo e do Rio.",
+  "fala": "Na passagem da frente, o vento pode chegar a oitenta quilômetros por hora no litoral de Sêo Paulo e do Rio.",
   "ini": 42.879,
   "fim": 49.722,
   "palavras": [
@@ -659,7 +659,7 @@
     "f": 48.179
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 48.179,
     "f": 48.319
    },
@@ -687,7 +687,7 @@
  },
  {
   "id": "f8",
-  "fala": "E a temperatura despenca: São Paulo vai de trinta graus no sábado para dezoito no domingo.",
+  "fala": "E a temperatura despenca: Sêo Paulo vai de trinta graus no sábado para dezoito no domingo.",
   "ini": 49.722,
   "fim": 55.838,
   "palavras": [
@@ -712,7 +712,7 @@
     "f": 51.102
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 51.342,
     "f": 51.882
    },
@@ -775,7 +775,7 @@
  },
  {
   "id": "f9",
-  "fala": "Domingo de manhã pode ter geada na campanha gaúcha. Na segunda, a serra catarinense deve ficar abaixo de zero.",
+  "fala": "Domingo de manhê pode ter geada na campanha gaúcha. Na segunda, a serra catarinense deve ficar abaixo de zero.",
   "ini": 55.838,
   "fim": 63.556,
   "palavras": [
@@ -790,7 +790,7 @@
     "f": 56.398
    },
    {
-    "w": "manhã",
+    "w": "manhê",
     "t": 56.398,
     "f": 56.798
    },

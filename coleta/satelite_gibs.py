@@ -9,7 +9,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 WMS = "https://gibs.earthdata.nasa.gov/wms/epsg3857/best/wms.cgi"
-BBOX = (-62.0, -36.5, -44.0, -19.5)  # lon/lat padrão (Sul); tem que ser o mesmo sat.bbox da cena
+BBOX = (-62.0, -36.5, -44.0, -19.5)  # lon/lat padrêo (Sul); tem que ser o mesmo sat.bbox da cena
 
 ap = argparse.ArgumentParser()
 ap.add_argument("pasta")
@@ -65,7 +65,7 @@ while t <= datetime.fromisoformat(a.ate):
 with cf.ThreadPoolExecutor(6) as ex:
     arqs = list(ex.map(lambda q: baixa("GOES-East_ABI_Band13_Clean_Infrared", q, bruto / f"{q}.jpg"), tempos))
 
-# o GIBS repete o último quadro quando a hora ainda não existe: tira repetidos seguidos
+# o GIBS repete o último quadro quando a hora ainda nêo existe: tira repetidos seguidos
 manter, ult = [], None
 for q, f in zip(tempos, arqs):
     h = hashlib.md5(f.read_bytes()).hexdigest()

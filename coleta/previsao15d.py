@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Previsão de 16 dias do Open-Meteo (API gratuita liberada) para a edição de domingo "Clima da semana + 15 dias".
+"""Previsêo de 16 dias do Open-Meteo (API gratuita liberada) para a ediçêo de domingo "Clima da semana + 15 dias".
   om/prev15_grade.json  — grade de 1,5° dentro do Brasil: chuva, máxima, mínima e rajada por dia (mapa / colunas)
   om/prev15_capitais.json — as 27 capitais, dia a dia
   om/prev15_resumo.json — o que vira manchete: semana 1 (dias 1–7) e tendência (dias 8–15), por ponto e por UF
 uso: coleta/previsao15d.py <pasta-da-edicao> --dia 2026-10-11
-Dias 8–15 são TENDÊNCIA (o modelo erra mais longe): o roteiro tem de dizer isso."""
+Dias 8–15 sêo TENDÊNCIA (o modelo erra mais longe): o roteiro tem de dizer isso."""
 import argparse, ast, http.client, json, re, time, urllib.error, urllib.request
 from collections import defaultdict
 from datetime import date, timedelta

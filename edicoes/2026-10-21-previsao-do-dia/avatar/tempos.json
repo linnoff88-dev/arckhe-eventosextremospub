@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, quarta-feira, vinte e um de outubro. O Paraná pode somar duzentos milímetros de chuva até domingo.",
+  "fala": "Previsêo do dia, quarta-feira, vinte e um de outubro. O Paraná pode somar duzentos milímetros de chuva até domingo.",
   "ini": 0.0,
   "fim": 5.57,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.48
    },
@@ -99,7 +99,7 @@
  },
  {
   "id": "f2",
-  "fala": "O motivo: uma baixa pressão se aprofunda no Sul e puxa ar quente e úmido da Amazônia.",
+  "fala": "O motivo: uma baixa pressêo se aprofunda no Sul e puxa ar quente e úmido da Amazônia.",
   "ini": 5.57,
   "fim": 10.75,
   "palavras": [
@@ -124,7 +124,7 @@
     "f": 7.18
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 7.18,
     "f": 7.5
    },
@@ -624,7 +624,7 @@
  },
  {
   "id": "f7",
-  "fala": "Para sexta, seiscentas e setenta e oito cidades já estão em alerta laranja. E sábado deve ser o pior dia.",
+  "fala": "Para sexta, seiscentas e setenta e oito cidades já estêo em alerta laranja. E sábado deve ser o pior dia.",
   "ini": 39.23,
   "fim": 46.19,
   "palavras": [
@@ -654,7 +654,7 @@
     "f": 42.7
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 42.7,
     "f": 42.9
    },

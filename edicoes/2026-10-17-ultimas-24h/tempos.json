@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Sábado, dezessete de outubro. Uma casa desabou em Niterói e dois irmãos saíram dos escombros. O fogo dobrou no Brasil.",
+  "fala": "Sábado, dezessete de outubro. Uma casa desabou em Niterói e dois irmêos saíram dos escombros. O fogo dobrou no Brasil.",
   "ini": 0.0,
   "fim": 7.979,
   "palavras": [
@@ -61,7 +61,7 @@
     "f": 4.34
    },
    {
-    "w": "irmãos",
+    "w": "irmêos",
     "t": 4.34,
     "f": 4.72
    },
@@ -109,7 +109,7 @@
  },
  {
   "id": "f2",
-  "fala": "Foi na sexta de manhã, no Caramujo, em meio às chuvas. Os irmãos, de dezesseis e vinte e cinco anos, foram para o hospital.",
+  "fala": "Foi na sexta de manhê, no Caramujo, em meio às chuvas. Os irmêos, de dezesseis e vinte e cinco anos, foram para o hospital.",
   "ini": 7.979,
   "fim": 17.496,
   "palavras": [
@@ -134,7 +134,7 @@
     "f": 8.879
    },
    {
-    "w": "manhã,",
+    "w": "manhê,",
     "t": 8.879,
     "f": 9.319
    },
@@ -174,7 +174,7 @@
     "f": 12.499
    },
    {
-    "w": "irmãos,",
+    "w": "irmêos,",
     "t": 12.499,
     "f": 13.039
    },
@@ -305,7 +305,7 @@
  },
  {
   "id": "f4",
-  "fala": "No litoral paulista, Mongaguá teve setenta milímetros em um dia. Cubatão, sessenta e nove.",
+  "fala": "No litoral paulista, Mongaguá teve setenta milímetros em um dia. Cubatêo, sessenta e nove.",
   "ini": 24.099,
   "fim": 30.44,
   "palavras": [
@@ -360,7 +360,7 @@
     "f": 28.459
    },
    {
-    "w": "Cubatão,",
+    "w": "Cubatêo,",
     "t": 28.539,
     "f": 29.439
    },
@@ -481,7 +481,7 @@
  },
  {
   "id": "f6",
-  "fala": "Foram mil cento e quarenta e dois focos ontem, o dobro da véspera. O Maranhão teve trezentos e trinta e seis.",
+  "fala": "Foram mil cento e quarenta e dois focos ontem, o dobro da véspera. O Maranhêo teve trezentos e trinta e seis.",
   "ini": 37.285,
   "fim": 43.808,
   "palavras": [
@@ -546,7 +546,7 @@
     "f": 41.705
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 41.705,
     "f": 42.145
    },
@@ -870,7 +870,7 @@
  },
  {
   "id": "f9",
-  "fala": "Volumes somados: os pluviômetros de São Paulo juntaram mais de sete mil e trezentos milímetros. No Brasil, mais de vinte mil. Em sete dias, as capitais devem somar quatrocentos e trinta e oito milímetros.",
+  "fala": "Volumes somados: os pluviômetros de Sêo Paulo juntaram mais de sete mil e trezentos milímetros. No Brasil, mais de vinte mil. Em sete dias, as capitais devem somar quatrocentos e trinta e oito milímetros.",
   "ini": 70.723,
   "fim": 85.859,
   "palavras": [
@@ -900,7 +900,7 @@
     "f": 72.963
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 72.963,
     "f": 73.143
    },
@@ -1018,7 +1018,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 85.859,
   "fim": 90.236,
   "palavras": [
@@ -1033,7 +1033,7 @@
     "f": 86.059
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 86.059,
     "f": 86.599
    },

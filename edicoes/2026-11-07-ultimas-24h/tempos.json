@@ -325,7 +325,7 @@
  },
  {
   "id": "f4",
-  "fala": "Em Tupanciretã, um homem de setenta e um anos foi achado no carro arrastado pela enxurrada. Pode ser a quinta vítima dos temporais.",
+  "fala": "Em Tupanciretê, um homem de setenta e um anos foi achado no carro arrastado pela enxurrada. Pode ser a quinta vítima dos temporais.",
   "ini": 29.017,
   "fim": 39.331,
   "palavras": [
@@ -335,7 +335,7 @@
     "f": 29.177
    },
    {
-    "w": "Tupanciretã,",
+    "w": "Tupanciretê,",
     "t": 29.177,
     "f": 29.957
    },
@@ -496,7 +496,7 @@
  },
  {
   "id": "f6",
-  "fala": "No fogo, foram dois mil cento e trinta e nove focos na sexta, setecentos e vinte e nove no Maranhão.",
+  "fala": "No fogo, foram dois mil cento e trinta e nove focos na sexta, setecentos e vinte e nove no Maranhêo.",
   "ini": 44.615,
   "fim": 50.464,
   "palavras": [
@@ -551,7 +551,7 @@
     "f": 49.495
    },
    {
-    "w": "Maranhão.",
+    "w": "Maranhêo.",
     "t": 49.495,
     "f": 49.935
    }
@@ -973,7 +973,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 84.668,
   "fim": 88.168,
   "palavras": [
@@ -988,7 +988,7 @@
     "f": 84.888
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 84.888,
     "f": 85.328
    },

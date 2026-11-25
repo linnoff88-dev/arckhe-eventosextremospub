@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Mil duzentas e setenta e três cidades em alerta de tempestade hoje, da Bahia a Goiás. É a previsão desta segunda, nove de novembro.",
+  "fala": "Mil duzentas e setenta e três cidades em alerta de tempestade hoje, da Bahia a Goiás. É a previsêo desta segunda, nove de novembro.",
   "ini": 0.0,
   "fim": 9.425,
   "palavras": [
@@ -76,7 +76,7 @@
     "f": 5.38
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 5.38,
     "f": 5.86
    },
@@ -109,7 +109,7 @@
  },
  {
   "id": "f2",
-  "fala": "Ar seco segura o tempo no Sul e em São Paulo. Mas no Centro-Oeste e no Sudeste, o calor arma pancadas com trovoada.",
+  "fala": "Ar seco segura o tempo no Sul e em Sêo Paulo. Mas no Centro-Oeste e no Sudeste, o calor arma pancadas com trovoada.",
   "ini": 9.425,
   "fim": 17.556,
   "palavras": [
@@ -159,7 +159,7 @@
     "f": 11.585
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 11.585,
     "f": 11.825
    },
@@ -408,7 +408,7 @@
  },
  {
   "id": "f5",
-  "fala": "Em sete dias, a previsão soma noventa e dois milímetros em Palmas e passa de setenta em Goiânia e Brasília.",
+  "fala": "Em sete dias, a previsêo soma noventa e dois milímetros em Palmas e passa de setenta em Goiânia e Brasília.",
   "ini": 34.255,
   "fim": 40.697,
   "palavras": [
@@ -433,7 +433,7 @@
     "f": 35.275
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 35.275,
     "f": 35.775
    },
@@ -506,12 +506,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, o alerta de tempestade segue para seiscentas e cinquenta e quatro cidades, de Goiás ao Piauí.",
+  "fala": "Amanhê, o alerta de tempestade segue para seiscentas e cinquenta e quatro cidades, de Goiás ao Piauí.",
   "ini": 40.697,
   "fim": 47.593,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 40.697,
     "f": 41.297
    },
@@ -845,12 +845,12 @@
  },
  {
   "id": "f9",
-  "fala": "Atenção depois do dia dezenove: a chuva pode voltar ao Sul com cem a cento e cinquenta milímetros, sobre solo encharcado e rios cheios.",
+  "fala": "Atençêo depois do dia dezenove: a chuva pode voltar ao Sul com cem a cento e cinquenta milímetros, sobre solo encharcado e rios cheios.",
   "ini": 67.795,
   "fim": 79.028,
   "palavras": [
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 67.795,
     "f": 68.335
    },

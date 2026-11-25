@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 27/10/2026 a partir de tempos.json (palavras da narração),
-do timelapse do GOES-19 (NASA GIBS), dos pluviômetros do CEMADEN, dos METAR da NOAA, dos avisos do INMET e da previsão Open-Meteo (pesquisa/).
+"""Monta cena.js do "Brasil em 24 horas" de 27/10/2026 a partir de tempos.json (palavras da narraçêo),
+do timelapse do GOES-19 (NASA GIBS), dos pluviômetros do CEMADEN, dos METAR da NOAA, dos avisos do INMET e da previsêo Open-Meteo (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import csv, difflib, json, re, sys, unicodedata
@@ -47,14 +47,14 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
 fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 CAPA = 2.2  # quadro 0 = capa cheia do Codex (impacto) até aqui (Nei, 15/10/2026)
-telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustração"}] if (AQUI / "capa-dia/abertura.png").exists() else []
+telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustraçêo"}] if (AQUI / "capa-dia/abertura.png").exists() else []
 if not telas:
     CAPA = 0
 LAR, AMA, VERM, AZC, AZU = [255, 140, 26], [250, 204, 21], [255, 42, 31], [150, 210, 255], [60, 150, 255]
@@ -64,7 +64,7 @@ BR = {"lon": -53.0, "lat": -14.0, "zoom": 3.75}
 MGC = {"lon": -44.3, "lat": -19.2, "zoom": 6.3}      # Minas: BH (temporal de domingo, Cemig)
 BAC = {"lon": -39.8, "lat": -14.2, "zoom": 7.0}      # sul da Bahia: Ibicuí e Camacan
 RJC = {"lon": -42.3, "lat": -22.0, "zoom": 6.9}      # Petrópolis e Campos
-NNE = {"lon": -51.5, "lat": 3.5, "zoom": 4.4}       # Boa Vista, Teresina e o fogo no Maranhão
+NNE = {"lon": -51.5, "lat": 3.5, "zoom": 4.4}       # Boa Vista, Teresina e o fogo no Maranhêo
 RSC = {"lon": -53.8, "lat": -27.6, "zoom": 6.0}      # frio: Santo Ângelo, serras
 HOJ = {"lon": -46.0, "lat": -15.0, "zoom": 4.2}      # amarelo de tempestade (BA, MG, GO, TO)
 PREV = {"lon": -51.0, "lat": -16.0, "zoom": 3.9}     # próximos 7 dias (gráfico em cima)
@@ -90,7 +90,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
 assert TS[0].startswith("2026-10-26T08") and TS[-1].startswith("2026-10-27T08"), (TS[0], TS[-1])
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -101,7 +101,7 @@ def brt(z):
     return f"{DIAS[d.weekday()]} {d:%Hh%M}"
 
 
-# fundo: Blue Marble do mundo por baixo, senão a borda do geocolor aparece preta com a câmera inclinada
+# fundo: Blue Marble do mundo por baixo, senêo a borda do geocolor aparece preta com a câmera inclinada
 SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint": [170, 170, 175]},
        "base": "sat/web/geocolor.jpg", "bbox": [-76, -35, -33, 7], "tint": [170, 170, 175],
        "ir": {"frames": [f"sat/web/ir{i:02d}.jpg" for i in BONS], "tempos": [brt(TS[i]) for i in BONS],
@@ -120,13 +120,13 @@ with open(B / "inpe_focos_diario_br_20261026.csv", encoding="utf-8") as f:
             ref += 1
             uf = r["estado"].strip().upper()
             ref_uf[uf] = ref_uf.get(uf, 0) + 1
-assert (ref, ref_uf["MARANHÃO"]) == (468, 142), (ref, ref_uf["MARANHÃO"])          # "o Maranhão liderou os focos"
+assert (ref, ref_uf["MARANHêO"]) == (468, 142), (ref, ref_uf["MARANHêO"])          # "o Maranhêo liderou os focos"
 RKF = sorted(ref_uf.items(), key=lambda x: -x[1])[:5]
-assert [u for u, _ in RKF] == ["MARANHÃO", "BAHIA", "PIAUÍ", "AMAZONAS", "CEARÁ"], RKF
-SIGLA = {"MARANHÃO": "MA", "BAHIA": "BA", "PIAUÍ": "PI", "AMAZONAS": "AM", "CEARÁ": "CE"}
+assert [u for u, _ in RKF] == ["MARANHêO", "BAHIA", "PIAUÍ", "AMAZONAS", "CEARÁ"], RKF
+SIGLA = {"MARANHêO": "MA", "BAHIA": "BA", "PIAUÍ": "PI", "AMAZONAS": "AM", "CEARÁ": "CE"}
 fogo = sorted(grade.values(), key=lambda p: -p[1] + p[0] * .01)
 fogo = [{"p": p, "i": i} for i, p in enumerate(fogo)]
-pontos = [{"id": "fogo", "ini": em("f5", "Maranhão") - .3, "fim": ini("f6") + .3, "dados": fogo, "dur": 2.0, "raio": 2.4, "cor": [255, 90, 20]}]
+pontos = [{"id": "fogo", "ini": em("f5", "Maranhêo") - .3, "fim": ini("f6") + .3, "dados": fogo, "dur": 2.0, "raio": 2.4, "cor": [255, 90, 20]}]
 
 # ---------------------------------------------------------------- avisos do INMET (só amarelo hoje: nenhum laranja/vermelho vigente)
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -154,7 +154,7 @@ estados = [
     {"id": "ba", "ini": ini("f3"), "fim": ini("f4") + .3, "ufs": ["BA"], "cor": AZU, "alfa": .35},
     {"id": "rj", "ini": ini("f4"), "fim": ini("f5") + .3, "ufs": ["RJ"], "cor": AZU, "alfa": .4},
     {"id": "calor", "ini": ini("f5"), "fim": ini("f6") + .3, "ufs": ["PI", "RR"], "cor": VERM, "alfa": .35},
-    {"id": "ma", "ini": em("f5", "Maranhão"), "fim": ini("f6") + .3, "ufs": ["MA"], "cor": LAR, "alfa": .4},
+    {"id": "ma", "ini": em("f5", "Maranhêo"), "fim": ini("f6") + .3, "ufs": ["MA"], "cor": LAR, "alfa": .4},
     {"id": "frio", "ini": ini("f6"), "fim": ini("f7") + .3, "ufs": ["RS", "SC"], "cor": AZC, "alfa": .4},
     {"id": "hoje", "ini": ini("f7"), "fim": em("f7", "quinta") + .3, "ufs": TEMP, "cor": AMA, "alfa": .35},
     {"id": "quinta", "ini": em("f7", "quinta"), "fim": ini("f8") + .3, "ufs": QUI, "cor": LAR, "alfa": .35},
@@ -167,7 +167,7 @@ CRU = {(e["uf"], e["cidade"], e["nomeestacao"]): e for e in json.loads((B / "cem
 acc = lambda u, c, e, k="acc24hr": CRU[(u, c, e)][k]
 assert acc("BA", "IBICUÍ", "G2-291230101A") == 141.2 and acc("BA", "IBICUÍ", "G2-291230101A", "acc3hr") == 138.6   # "141 milímetros, quase tudo em 3 horas"
 assert acc("BA", "IBICUÍ", "G2-291230102A") == 131
-assert acc("BA", "CAMACAN", "São João do Panelinha", "acc1hr") == 68.25                                           # "Camacan, 68 em uma hora"
+assert acc("BA", "CAMACAN", "Sêo Joêo do Panelinha", "acc1hr") == 68.25                                           # "Camacan, 68 em uma hora"
 assert acc("RJ", "PETRÓPOLIS", "LNCC - Geo 2") == 67.2                                                             # "67 milímetros"
 # sensores isolados (vizinhos sem leitura), fora das somas
 DESC = {"MG": acc("MG", "VISCONDE DO RIO BRANCO", "Rio Xopoto"), "BA": acc("BA", "SALVADOR", "Doron")}
@@ -197,7 +197,7 @@ assert SAN["temp"] == 9 and SAN["reportTime"].startswith("2026-10-27T08:00"), SA
 CWB = min((o for o in MT if o["icaoId"] == "SBCT" and o.get("temp") is not None), key=lambda o: o["temp"])
 assert CWB["temp"] == 10, CWB["rawOb"]
 
-# ---------------------------------------------------------------- previsão 7 dias (Open-Meteo, 27 capitais)
+# ---------------------------------------------------------------- previsêo 7 dias (Open-Meteo, 27 capitais)
 P7 = json.loads((B / "previsao7d.json").read_text())
 assert P7["dias"][0] == "2026-10-27" and len(P7["dias"]) == 7
 ROTD = [DIAS[datetime.strptime(d, "%Y-%m-%d").weekday()] for d in P7["dias"]]
@@ -250,14 +250,14 @@ paineis = [
      "l": "CEMADEN · aeroporto de Campos (METAR)", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "NORTE E NORDESTE · CALOR E FOGO",
      "contador": {"de": 0, "ate": 38, "dec": 0, "ini": em("f5", "38") - 1.0, "dur": 1.0, "cor": "#ff2a1f", "unid": "°C EM TERESINA E BOA VISTA"},
-     "ranking": {"itens": [{"nome": SIGLA[u], "v": v} for u, v in RKF], "cor": "#ff5a14", "unid": "focos", "ini": em("f5", "Maranhão") + .3, "dur": 1.2},
-     "itens": [{"t": em("f5", "fogo"), "txt": f"{ref} focos no Brasil em 26/10 · {ref_uf['MARANHÃO']} no Maranhão"}],
+     "ranking": {"itens": [{"nome": SIGLA[u], "v": v} for u, v in RKF], "cor": "#ff5a14", "unid": "focos", "ini": em("f5", "Maranhêo") + .3, "dur": 1.2},
+     "itens": [{"t": em("f5", "fogo"), "txt": f"{ref} focos no Brasil em 26/10 · {ref_uf['MARANHêO']} no Maranhêo"}],
      "l": "pontos no mapa: focos dos satélites VIIRS · contagem no satélite de referência", "borda": "rgba(255,90,20,.8)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "SUL · FRIO FORA DE ÉPOCA",
      "contador": {"de": 0, "ate": 9, "dec": 0, "ini": em("f6", "9") - 1.0, "dur": 1.0, "cor": "#96d2ff", "unid": "°C EM SANTO ÂNGELO (RS) · 5H"},
      "itens": [{"t": em("f6", "9") + .4, "txt": "Curitiba: 10 °C às 5h"},
                {"t": em("f6", "gear"), "txt": "INMET: geada fraca e isolada nas serras gaúcha e catarinense hoje"}],
-     "l": "é previsão, pode mudar", "borda": "rgba(150,210,255,.8)"},
+     "l": "é previsêo, pode mudar", "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "HOJE · ALERTA AMARELO DE TEMPESTADE",
      "contador": {"de": 0, "ate": HOJE_N, "dec": 0, "ini": em("f7", "1.058") - 1.0, "dur": 1.0, "cor": "#facc15", "unid": "CIDADES · BA 349 · MG 308 · GO 145"},
      "itens": [{"t": em("f7", "cidades") + .3, "txt": "Até 50 mm no dia, vento de 40 a 60 km/h e granizo"},
@@ -266,14 +266,14 @@ paineis = [
     {"ini": ini("f8"), "fim": ini("f9"), "k": "CHUVA PREVISTA · 7 DIAS (MM SOMADOS NAS CAPITAIS)",
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 1, "ini": ini("f8") + .3, "dur": 1.6,
                  "linha": {"nome": "máx. °C (média)", "cor": "#ff2a1f", "v": tmax}},
-     "l": "previsão Open-Meteo · sexta 30/10: 207,8 mm somados · Sudeste 235,5 mm na semana · Porto Velho 91,8 mm · Teresina até 39,5 °C no domingo", "borda": "rgba(244,114,182,.7)"},
+     "l": "previsêo Open-Meteo · sexta 30/10: 207,8 mm somados · Sudeste 235,5 mm na semana · Porto Velho 91,8 mm · Teresina até 39,5 °C no domingo", "borda": "rgba(244,114,182,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "VOLUMES SOMADOS · 24 H",
      "contador": {"de": 0, "ate": int(BRASIL), "dec": 0, "ini": em("f9", "8.700") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": f"MM NO BRASIL · {NEST:,} PLUVIÔMETROS".replace(",", ".")},
      "ranking": {"itens": [{"nome": u, "v": int(v)} for u, v in RK], "cor": "#5ec8ff", "unid": "mm", "ini": em("f9", "3.000") + .1, "dur": 1.2},
      "itens": [{"t": em("f9", "770"), "txt": "7 dias nas capitais: 775,8 mm previstos"}],
-     "l": "soma dos pluviômetros, não chuva média · MG soma mais por ter mais pluviômetros", "borda": "rgba(60,150,255,.7)"},
+     "l": "soma dos pluviômetros, nêo chuva média · MG soma mais por ter mais pluviômetros", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f10", "região"), "txt": "🗺️ Sua região?"}, {"t": em("f10", "cidade"), "txt": "📍 Sua cidade?"}],
+     "itens": [{"t": em("f10", "regiêo"), "txt": "🗺️ Sua regiêo?"}, {"t": em("f10", "cidade"), "txt": "📍 Sua cidade?"}],
      "borda": "rgba(250,204,21,.8)"},
 ]
 
@@ -286,10 +286,10 @@ fontes = [
     {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>CEMADEN</b>: pluviômetros da BA, chuva em 24 h até 27/10 5h20"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>CEMADEN</b>: pluviômetros de Petrópolis · <b>NOAA</b>: METAR de Campos (32 nós às 15h de 26/10)"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "<b>NOAA</b>: METAR de Teresina e Boa Vista (26/10) · <b>INPE</b>: focos de 26/10 (AQUA tarde, satélite de referência)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>NOAA</b>: METAR de Santo Ângelo e Curitiba (27/10 5h) · <b>INMET</b> (previsão de 26/10) · é previsão"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>NOAA</b>: METAR de Santo Ângelo e Curitiba (27/10 5h) · <b>INMET</b> (previsêo de 26/10) · é previsêo"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>INMET</b>: avisos amarelos de tempestade de 27/10 (1.058 municípios) e 29/10 (2.777) · é aviso, pode mudar"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": "Previsão <b>Open-Meteo</b> (27/10 a 2/11) nas 27 capitais: chuva somada por região e máxima média · é previsão, pode mudar"},
-    {"ini": ini("f9"), "fim": DUR, "html": f"<b>CEMADEN</b>: soma das leituras de 24 h ({NEST:,} pluviômetros; sem 2 sensores isolados) · previsão <b>Open-Meteo</b>: 775,8 mm somados nas capitais em 7 dias".replace(",", ".", 1)},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": "Previsêo <b>Open-Meteo</b> (27/10 a 2/11) nas 27 capitais: chuva somada por regiêo e máxima média · é previsêo, pode mudar"},
+    {"ini": ini("f9"), "fim": DUR, "html": f"<b>CEMADEN</b>: soma das leituras de 24 h ({NEST:,} pluviômetros; sem 2 sensores isolados) · previsêo <b>Open-Meteo</b>: 775,8 mm somados nas capitais em 7 dias".replace(",", ".", 1)},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -321,5 +321,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · "
-      f"amarelo {TEMP} · quinta {QUI} · fogo {len(fogo)} · 7 dias {ROTD} · capa {'sim' if telas else 'não'}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · "
+      f"amarelo {TEMP} · quinta {QUI} · fogo {len(fogo)} · 7 dias {ROTD} · capa {'sim' if telas else 'nêo'}")

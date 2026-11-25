@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Segunda-feira, doze de outubro, feriado. Em vinte e quatro horas, setenta e uma árvores no chão no interior paulista, trinta e oito graus em Teresina e ar de deserto no Ceará.",
+  "fala": "Segunda-feira, doze de outubro, feriado. Em vinte e quatro horas, setenta e uma árvores no chêo no interior paulista, trinta e oito graus em Teresina e ar de deserto no Ceará.",
   "ini": 0.0,
   "fim": 9.55,
   "palavras": [
@@ -66,7 +66,7 @@
     "f": 4.88
    },
    {
-    "w": "chão,",
+    "w": "chêo,",
     "t": 4.88,
     "f": 5.18
    },
@@ -139,7 +139,7 @@
  },
  {
   "id": "f2",
-  "fala": "Em São Paulo, a Defesa Civil mandou vinte e nove alertas de temporal no domingo. Em Cesário Lange caíram setenta e uma árvores. Uma família ficou fora de casa.",
+  "fala": "Em Sêo Paulo, a Defesa Civil mandou vinte e nove alertas de temporal no domingo. Em Cesário Lange caíram setenta e uma árvores. Uma família ficou fora de casa.",
   "ini": 9.55,
   "fim": 17.97,
   "palavras": [
@@ -149,7 +149,7 @@
     "f": 10.16
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 10.16,
     "f": 10.3
    },
@@ -272,7 +272,7 @@
  },
  {
   "id": "f3",
-  "fala": "Em Estiva Gerbi, choveu setenta e um milímetros em um dia. Em Ribeirão Preto, rajada de cinquenta e nove quilômetros por hora.",
+  "fala": "Em Estiva Gerbi, choveu setenta e um milímetros em um dia. Em Ribeirêo Preto, rajada de cinquenta e nove quilômetros por hora.",
   "ini": 17.97,
   "fim": 24.67,
   "palavras": [
@@ -327,7 +327,7 @@
     "f": 21.92
    },
    {
-    "w": "Ribeirão",
+    "w": "Ribeirêo",
     "t": 21.92,
     "f": 22.2
    },
@@ -370,7 +370,7 @@
  },
  {
   "id": "f4",
-  "fala": "No calorão, Teresina e Itaituba, no Pará, bateram trinta e oito graus ontem.",
+  "fala": "No calorêo, Teresina e Itaituba, no Pará, bateram trinta e oito graus ontem.",
   "ini": 24.67,
   "fim": 29.23,
   "palavras": [
@@ -380,7 +380,7 @@
     "f": 25.26
    },
    {
-    "w": "Calorão,",
+    "w": "Calorêo,",
     "t": 25.26,
     "f": 25.62
    },
@@ -659,12 +659,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã o Paraná inteiro fica em alerta laranja: seiscentas e uma cidades. Curitiba pode ter quarenta e quatro milímetros de chuva.",
+  "fala": "Amanhê o Paraná inteiro fica em alerta laranja: seiscentas e uma cidades. Curitiba pode ter quarenta e quatro milímetros de chuva.",
   "ini": 41.57,
   "fim": 48.05,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 41.86,
     "f": 42.3
    },

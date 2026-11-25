@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "Cem milímetros de chuva em Belo Horizonte nesta semana. Cinquenta e oito só na segunda. Atenção, é o alerta da semana, domingo, oito de novembro.",
-  "legenda": "100 milímetros de chuva em Belo Horizonte nesta semana. 58 só na segunda. Atenção, é o alerta da semana, domingo, 8 de novembro."
+  "fala": "Cem milímetros de chuva em Belo Horizonte nesta semana. Cinquenta e oito só na segunda. Atençêo, é o alerta da semana, domingo, oito de novembro.",
+  "legenda": "100 milímetros de chuva em Belo Horizonte nesta semana. 58 só na segunda. Atençêo, é o alerta da semana, domingo, 8 de novembro."
  },
  {
   "id": "f2",
@@ -21,8 +21,8 @@
  },
  {
   "id": "f5",
-  "fala": "Frio fora de época: na segunda, a serra gaúcha pode ter seis graus de mínima. Em São Paulo, a máxima fica em quinze graus.",
-  "legenda": "Frio fora de época: na segunda, a serra gaúcha pode ter 6 graus de mínima. Em São Paulo, a máxima fica em 15 graus."
+  "fala": "Frio fora de época: na segunda, a serra gaúcha pode ter seis graus de mínima. Em Sêo Paulo, a máxima fica em quinze graus.",
+  "legenda": "Frio fora de época: na segunda, a serra gaúcha pode ter 6 graus de mínima. Em Sêo Paulo, a máxima fica em 15 graus."
  },
  {
   "id": "f6",
@@ -36,8 +36,8 @@
  },
  {
   "id": "f8",
-  "fala": "E nos próximos quinze dias? A tendência é a chuva disparar no Centro-Oeste e voltar a São Paulo e ao Paraná.",
-  "legenda": "E nos próximos 15 dias? A tendência é a chuva disparar no Centro-Oeste e voltar a São Paulo e ao Paraná."
+  "fala": "E nos próximos quinze dias? A tendência é a chuva disparar no Centro-Oeste e voltar a Sêo Paulo e ao Paraná.",
+  "legenda": "E nos próximos 15 dias? A tendência é a chuva disparar no Centro-Oeste e voltar a Sêo Paulo e ao Paraná."
  },
  {
   "id": "f9",
@@ -46,13 +46,13 @@
  },
  {
   "id": "f10",
-  "fala": "E o calor não dá trégua no Piauí: a tendência é de quarenta e dois graus.",
-  "legenda": "E o calor não dá trégua no Piauí: a tendência é de 42 graus."
+  "fala": "E o calor nêo dá trégua no Piauí: a tendência é de quarenta e dois graus.",
+  "legenda": "E o calor nêo dá trégua no Piauí: a tendência é de 42 graus."
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui como está o tempo aí."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí."
  },
  {
   "id": "f12",

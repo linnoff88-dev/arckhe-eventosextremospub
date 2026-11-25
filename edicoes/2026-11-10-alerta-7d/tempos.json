@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Atenção: na quinta, duas mil quinhentas e setenta e quatro cidades estão em alerta de tempestade. É o alerta da semana, terça, dez de novembro.",
+  "fala": "Atençêo: na quinta, duas mil quinhentas e setenta e quatro cidades estêo em alerta de tempestade. É o alerta da semana, terça, dez de novembro.",
   "ini": 0.0,
   "fim": 10.051,
   "palavras": [
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 0.0,
     "f": 0.7
    },
@@ -36,7 +36,7 @@
     "f": 4.06
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 4.06,
     "f": 4.34
    },
@@ -109,12 +109,12 @@
  },
  {
   "id": "f2",
-  "fala": "São Paulo tem seiscentas e quarenta e cinco delas. Minas, quatrocentas e noventa e quatro. O Paraná, trezentas e vinte e duas cidades.",
+  "fala": "Sêo Paulo tem seiscentas e quarenta e cinco delas. Minas, quatrocentas e noventa e quatro. O Paraná, trezentas e vinte e duas cidades.",
   "ini": 10.051,
   "fim": 19.843,
   "palavras": [
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 10.051,
     "f": 10.251
    },
@@ -265,7 +265,7 @@
  },
  {
   "id": "f4",
-  "fala": "E a tempestade já começa amanhã: oitocentas e quarenta e duas cidades em alerta. Em setenta e oito, no Centro-Oeste, o alerta é de perigo, com vento de até cem quilômetros por hora.",
+  "fala": "E a tempestade já começa amanhê: oitocentas e quarenta e duas cidades em alerta. Em setenta e oito, no Centro-Oeste, o alerta é de perigo, com vento de até cem quilômetros por hora.",
   "ini": 27.178,
   "fim": 38.647,
   "palavras": [
@@ -295,7 +295,7 @@
     "f": 28.498
    },
    {
-    "w": "amanhã",
+    "w": "amanhê",
     "t": 28.498,
     "f": 29.038
    },
@@ -747,7 +747,7 @@
  },
  {
   "id": "f8",
-  "fala": "Se prepare: não fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
+  "fala": "Se prepare: nêo fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
   "ini": 67.991,
   "fim": 79.024,
   "palavras": [
@@ -762,7 +762,7 @@
     "f": 68.491
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 68.771,
     "f": 69.071
    },
@@ -865,7 +865,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
   "ini": 79.024,
   "fim": 83.922,
   "palavras": [
@@ -880,7 +880,7 @@
     "f": 79.304
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 79.304,
     "f": 79.764
    },

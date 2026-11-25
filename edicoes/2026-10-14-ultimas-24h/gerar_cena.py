@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 14/10/2026 a partir de tempos.json (palavras da narração),
-do timelapse do GOES-19 (NASA GIBS), dos pluviômetros do CEMADEN, do METAR (NOAA), dos focos do INPE, dos avisos do INMET e da previsão Open-Meteo (pesquisa/).
+"""Monta cena.js do "Brasil em 24 horas" de 14/10/2026 a partir de tempos.json (palavras da narraçêo),
+do timelapse do GOES-19 (NASA GIBS), dos pluviômetros do CEMADEN, do METAR (NOAA), dos focos do INPE, dos avisos do INMET e da previsêo Open-Meteo (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import csv, difflib, json, re, sys, unicodedata
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -58,11 +58,11 @@ LAR, AMA, VERM = [255, 140, 26], [250, 204, 21], [255, 42, 31]
 # ---------------------------------------------------------------- câmera
 BR = {"lon": -53.0, "lat": -14.0, "zoom": 3.75}
 NPR = {"lon": -52.4, "lat": -23.35, "zoom": 7.0}    # noroeste/norte do PR: Santa Cruz de Monte Castelo, Paranavaí, Londrina
-CGR = {"lon": -51.2, "lat": -21.2, "zoom": 5.6}     # Campo Grande (MS) e Ribeirão Preto (SP)
-NE = {"lon": -42.5, "lat": -10.0, "zoom": 4.9}      # fogo: Bahia, Piauí, Maranhão
+CGR = {"lon": -51.2, "lat": -21.2, "zoom": 5.6}     # Campo Grande (MS) e Ribeirêo Preto (SP)
+NE = {"lon": -42.5, "lat": -10.0, "zoom": 4.9}      # fogo: Bahia, Piauí, Maranhêo
 NOR = {"lon": -48.5, "lat": -5.5, "zoom": 5.0}      # Itaituba e Teresina
 SE = {"lon": -48.8, "lat": -21.0, "zoom": 4.9}      # hoje: tempestade laranja MS → ES
-BAM = {"lon": -46.0, "lat": -15.5, "zoom": 4.6}     # ar seco BA/MG e amarelo de amanhã
+BAM = {"lon": -46.0, "lat": -15.5, "zoom": 4.6}     # ar seco BA/MG e amarelo de amanhê
 PREV = {"lon": -51.0, "lat": -16.0, "zoom": 3.9}    # próximos 7 dias (gráfico em cima)
 K = lambda t, r, pitch=0, bearing=0: {"t": t, **r, "pitch": pitch, "bearing": bearing}
 camera = [
@@ -85,7 +85,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
 assert TS[0].startswith("2026-10-13T08") and TS[-1].startswith("2026-10-14T08"), (TS[0], TS[-1])
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -96,7 +96,7 @@ def brt(z):
     return f"{DIAS[d.weekday()]} {d:%Hh%M}"
 
 
-# fundo: Blue Marble do mundo (copiado de 2026-10-13-clima-do-dia) por baixo, senão a borda leste do geocolor aparece preta no Nordeste
+# fundo: Blue Marble do mundo (copiado de 2026-10-13-clima-do-dia) por baixo, senêo a borda leste do geocolor aparece preta no Nordeste
 SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint": [170, 170, 175]},
        "base": "sat/web/geocolor.jpg", "bbox": [-76, -35, -33, 7], "tint": [170, 170, 175],
        "ir": {"frames": [f"sat/web/ir{i:02d}.jpg" for i in BONS], "tempos": [brt(TS[i]) for i in BONS],
@@ -137,8 +137,8 @@ assert aviso[56061]["severidade"] == "Perigo" and aviso[56061]["descricao"] == "
 assert aviso[56062]["severidade"] == "Perigo Potencial" and aviso[56062]["descricao"] == "Tempestade" and aviso[56062]["inicio"].startswith("2026-10-15")
 estados = [
     {"id": "hoje", "ini": ini("f6"), "fim": ini("f7") + .3, "ufs": HOJE, "cor": LAR, "alfa": .55},
-    {"id": "seco", "ini": ini("f7"), "fim": em("f7", "Amanhã") + .3, "ufs": SECO, "cor": LAR, "alfa": .55},
-    {"id": "amanha", "ini": em("f7", "Amanhã"), "fim": ini("f8") + .3, "ufs": AMANHA, "cor": AMA, "alfa": .45},
+    {"id": "seco", "ini": ini("f7"), "fim": em("f7", "Amanhê") + .3, "ufs": SECO, "cor": LAR, "alfa": .55},
+    {"id": "amanha", "ini": em("f7", "Amanhê"), "fim": ini("f8") + .3, "ufs": AMANHA, "cor": AMA, "alfa": .45},
     {"id": "volpr", "ini": ini("f9"), "fim": ini("f10") + .3, "ufs": ["PR"], "cor": [60, 150, 255], "alfa": .5},
 ]
 
@@ -160,7 +160,7 @@ assert "G38KT" in raj["SBCG"] and "G37KT" in raj["SBRP"]        # 38 kt = 70,4 k
 assert int(38 * 1.852) == 70 and int(37 * 1.852) == 68
 assert [39, "SBTE"] == MT["tmax_top"][0][:2] and [39, "SBIH"] == MT["tmax_top"][1][:2] and MT["ur_min_top"][0][:2] == [20, "SBTE"]
 
-# ---------------------------------------------------------------- previsão 7 dias (Open-Meteo, 27 capitais)
+# ---------------------------------------------------------------- previsêo 7 dias (Open-Meteo, 27 capitais)
 P7 = json.loads((B / "previsao7d.json").read_text())
 assert P7["dias"][0] == "2026-10-14" and len(P7["dias"]) == 7
 ROTD = [DIAS[datetime.strptime(d, "%Y-%m-%d").weekday()] for d in P7["dias"]]
@@ -180,7 +180,7 @@ pinos = [
     {"nome": "Paranavaí", "sub": "101 mm", "lon": -52.47, "lat": -23.07, "ini": em("f2", "Paranavaí"), "fim": ini("f3"), "h": 120},
     {"nome": "Londrina", "sub": "76 mm", "lon": -51.16, "lat": -23.31, "ini": em("f2", "Londrina"), "fim": ini("f3"), "h": 160},
     {"nome": "Campo Grande", "sub": "rajada de 70 km/h", "lon": -54.65, "lat": -20.47, "ini": em("f3", "Campo"), "fim": ini("f4"), "h": 180},
-    {"nome": "Ribeirão Preto", "sub": "rajada de 68 km/h", "lon": -47.81, "lat": -21.18, "ini": em("f3", "Ribeirão"), "fim": ini("f4"), "h": 150},
+    {"nome": "Ribeirêo Preto", "sub": "rajada de 68 km/h", "lon": -47.81, "lat": -21.18, "ini": em("f3", "Ribeirêo"), "fim": ini("f4"), "h": 150},
     {"nome": "Bahia", "sub": "283 focos em 1 dia", "lon": -42.0, "lat": -12.0, "ini": em("f4", "Bahia"), "fim": ini("f5"), "h": 160},
     {"nome": "Teresina", "sub": "39 °C · umidade 20%", "lon": -42.8, "lat": -5.09, "ini": em("f5", "Teresina"), "fim": ini("f6"), "h": 170},
     {"nome": "Itaituba", "sub": "39 °C", "lon": -55.98, "lat": -4.28, "ini": em("f5", "Itaituba"), "fim": ini("f6"), "h": 170},
@@ -199,7 +199,7 @@ paineis = [
      "l": "em Santa Cruz de Monte Castelo · Paranavaí 101 mm · Londrina 76 mm", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "CAMPO GRANDE (MS) · COMEÇO DA NOITE",
      "contador": {"de": 0, "ate": 70, "dec": 0, "ini": em("f3", "70") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": "KM/H"},
-     "l": "rajada com tempestade forte · Ribeirão Preto (SP) 68 km/h", "borda": "rgba(60,150,255,.7)"},
+     "l": "rajada com tempestade forte · Ribeirêo Preto (SP) 68 km/h", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "FOGO · TERÇA, 13/10",
      "contador": {"de": 0, "ate": 1050, "dec": 0, "ini": em("f4", "1.050") - 1.0, "dur": 1.0, "cor": "#ff5a14", "unid": "FOCOS"},
      "l": "no Brasil · 283 na Bahia · 221 no Piauí", "borda": "rgba(255,90,20,.7)"},
@@ -209,20 +209,20 @@ paineis = [
     {"ini": ini("f6"), "fim": ini("f7"), "k": "HOJE · ALERTA LARANJA DE TEMPESTADE",
      "contador": {"de": 0, "ate": 1342, "dec": 0, "ini": em("f6", "1.342") - 1.0, "dur": 1.0, "cor": "#ff8c1a", "unid": "CIDADES"},
      "l": "SP 590 · PR 309 · MG 284 · RJ 92 · MS 54 · ES 13 — vento de 60 a 100 km/h e granizo", "borda": "rgba(255,140,26,.7)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "HOJE E AMANHÃ",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "HOJE E AMANHê",
      "itens": [{"t": em("f7", "96"), "txt": "🏜️ ar seco laranja em 96 cidades: BA 67 · MG 29 (umidade de 20% a 12%)"},
-               {"t": em("f7", "2.074"), "txt": "⛈️ amanhã, 15/10: amarelo de tempestade em 2.074 cidades"}],
+               {"t": em("f7", "2.074"), "txt": "⛈️ amanhê, 15/10: amarelo de tempestade em 2.074 cidades"}],
      "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "CHUVA PREVISTA · 7 DIAS (MM SOMADOS NAS CAPITAIS)",
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 1, "ini": ini("f8") + .3, "dur": 1.6,
                  "linha": {"nome": "máx. °C (média)", "cor": "#ff2a1f", "v": tmax}},
-     "l": "previsão Open-Meteo · quinta 148 mm somados · Teresina acima de 39 °C até domingo", "borda": "rgba(244,114,182,.7)"},
+     "l": "previsêo Open-Meteo · quinta 148 mm somados · Teresina acima de 39 °C até domingo", "borda": "rgba(244,114,182,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "VOLUMES SOMADOS · 24 H",
      "contador": {"de": 0, "ate": 4317, "dec": 0, "ini": em("f9", "4.300") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": "MM NO PR · 153 PLUVIÔMETROS"},
      "ranking": {"itens": [{"nome": u, "v": int(d["soma_mm"])} for u, d in RK], "cor": "#5ec8ff", "unid": "mm", "ini": em("f9", "4.300") + .3, "dur": 1.2},
-     "l": "soma dos pluviômetros, não chuva média · Brasil mais de 12 mil mm · 7 dias nas capitais: 539 mm previstos", "borda": "rgba(60,150,255,.7)"},
+     "l": "soma dos pluviômetros, nêo chuva média · Brasil mais de 12 mil mm · 7 dias nas capitais: 539 mm previstos", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f10", "região"), "txt": "🗺️ Sua região?"}, {"t": em("f10", "cidade"), "txt": "📍 Sua cidade?"}],
+     "itens": [{"t": em("f10", "regiêo"), "txt": "🗺️ Sua regiêo?"}, {"t": em("f10", "cidade"), "txt": "📍 Sua cidade?"}],
      "borda": "rgba(250,204,21,.8)"},
 ]
 
@@ -232,13 +232,13 @@ club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprend
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 13/10 05h a 14/10 05h · chuva: <b>CEMADEN</b> · vento e calor: METAR (<b>NOAA</b>)"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Pluviômetros do <b>CEMADEN</b>, 24 h até 14/10 05h: Santa Cruz de Monte Castelo 112,4 mm · Paranavaí 101,2 mm · Londrina 76,8 mm"},
-    {"ini": ini("f3"), "fim": ini("f4"), "html": "METAR dos aeroportos (<b>NOAA</b>), 13/10 ~18h30: Campo Grande rajada de 38 nós (70,4 km/h) com trovoada forte · Ribeirão Preto 37 nós (68,5 km/h)"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INPE</b> Programa Queimadas, 13/10 · contagem pelo satélite de referência (AQUA) · pontos = VIIRS · foco não é igual a incêndio"},
+    {"ini": ini("f3"), "fim": ini("f4"), "html": "METAR dos aeroportos (<b>NOAA</b>), 13/10 ~18h30: Campo Grande rajada de 38 nós (70,4 km/h) com trovoada forte · Ribeirêo Preto 37 nós (68,5 km/h)"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INPE</b> Programa Queimadas, 13/10 · contagem pelo satélite de referência (AQUA) · pontos = VIIRS · foco nêo é igual a incêndio"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "METAR dos aeroportos de Teresina (17h, umidade calculada) e Itaituba (15h) (<b>NOAA</b>), 13/10"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INMET</b>, aviso laranja de tempestade para 14/10 (1.342 municípios) · Defesa Civil de SP: alerta de chuva forte até 15/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>INMET</b>: aviso laranja de baixa umidade 14/10, 10h às 22h (96 municípios) · aviso amarelo de tempestade para 15/10 (2.074 municípios)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": "Previsão <b>Open-Meteo</b> (14 a 20/10) nas 27 capitais: chuva somada por região e máxima média · é previsão, pode mudar"},
-    {"ini": ini("f9"), "fim": DUR, "html": "<b>CEMADEN</b>: soma das leituras de 24 h (1.518 pluviômetros, 12.464 mm) · previsão <b>Open-Meteo</b>: 539 mm somados nas capitais em 7 dias"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": "Previsêo <b>Open-Meteo</b> (14 a 20/10) nas 27 capitais: chuva somada por regiêo e máxima média · é previsêo, pode mudar"},
+    {"ini": ini("f9"), "fim": DUR, "html": "<b>CEMADEN</b>: soma das leituras de 24 h (1.518 pluviômetros, 12.464 mm) · previsêo <b>Open-Meteo</b>: 539 mm somados nas capitais em 7 dias"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -268,5 +268,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · {len(fogo)} pontos de fogo · "
-      f"tempestade hoje {HOJE} · seco {SECO} · amanhã {AMANHA} · 7 dias {ROTD}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · {len(fogo)} pontos de fogo · "
+      f"tempestade hoje {HOJE} · seco {SECO} · amanhê {AMANHA} · 7 dias {ROTD}")

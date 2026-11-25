@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Até trezentos milímetros de chuva no Sul até o dia vinte e cinco. É a previsão desta quarta, onze de novembro.",
+  "fala": "Até trezentos milímetros de chuva no Sul até o dia vinte e cinco. É a previsêo desta quarta, onze de novembro.",
   "ini": 0.0,
   "fim": 7.826,
   "palavras": [
@@ -71,7 +71,7 @@
     "f": 5.02
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 5.02,
     "f": 5.44
    },
@@ -104,7 +104,7 @@
  },
  {
   "id": "f2",
-  "fala": "Hoje, uma baixa pressão arma temporais do Rio Grande do Sul ao Paraná, mas irregulares: numa cidade chove forte, na vizinha nada.",
+  "fala": "Hoje, uma baixa pressêo arma temporais do Rio Grande do Sul ao Paraná, mas irregulares: numa cidade chove forte, na vizinha nada.",
   "ini": 7.826,
   "fim": 16.969,
   "palavras": [
@@ -124,7 +124,7 @@
     "f": 9.046
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 9.046,
     "f": 9.606
    },
@@ -222,7 +222,7 @@
  },
  {
   "id": "f3",
-  "fala": "Até amanhã, quatrocentas e setenta e duas cidades estão em alerta de tempestade, a maioria em Santa Catarina.",
+  "fala": "Até amanhê, quatrocentas e setenta e duas cidades estêo em alerta de tempestade, a maioria em Santa Catarina.",
   "ini": 16.969,
   "fim": 24.241,
   "palavras": [
@@ -232,7 +232,7 @@
     "f": 17.229
    },
    {
-    "w": "amanhã,",
+    "w": "amanhê,",
     "t": 17.229,
     "f": 17.769
    },
@@ -247,7 +247,7 @@
     "f": 20.109
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 20.109,
     "f": 20.409
    },
@@ -456,12 +456,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, os temporais aumentam: duas mil e oitenta e quatro cidades em alerta, seiscentas e quarenta e quatro em São Paulo, com risco de granizo.",
+  "fala": "Amanhê, os temporais aumentam: duas mil e oitenta e quatro cidades em alerta, seiscentas e quarenta e quatro em Sêo Paulo, com risco de granizo.",
   "ini": 40.347,
   "fim": 51.3,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 40.347,
     "f": 40.887
    },
@@ -516,7 +516,7 @@
     "f": 48.827
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 48.827,
     "f": 48.967
    },
@@ -760,12 +760,12 @@
  },
  {
   "id": "f9",
-  "fala": "Atenção, Sul: na semana que vem, a chuva volta mais forte. Até o dia vinte e cinco, alguns pontos podem chegar a trezentos milímetros.",
+  "fala": "Atençêo, Sul: na semana que vem, a chuva volta mais forte. Até o dia vinte e cinco, alguns pontos podem chegar a trezentos milímetros.",
   "ini": 66.061,
   "fim": 76.681,
   "palavras": [
    {
-    "w": "Atenção,",
+    "w": "Atençêo,",
     "t": 66.061,
     "f": 66.741
    },

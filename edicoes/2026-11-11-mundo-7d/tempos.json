@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Onze de novembro de dois mil e vinte e seis. A tempestade Charles fechou as escolas de Portugal. No Vietnã, mais de mil e duzentos milímetros. E na Indonésia, mais de trinta e duas mil pessoas atingidas.",
+  "fala": "Onze de novembro de dois mil e vinte e seis. A tempestade Charles fechou as escolas de Portugal. No Vietnê, mais de mil e duzentos milímetros. E na Indonésia, mais de trinta e duas mil pessoas atingidas.",
   "ini": 0.0,
   "fim": 14.2,
   "palavras": [
@@ -76,7 +76,7 @@
     "f": 6.52
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 6.52,
     "f": 7.06
    },
@@ -420,7 +420,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Irã, os temporais desde sexta deixaram quatro vítimas e cento e noventa vilarejos isolados.",
+  "fala": "No Irê, os temporais desde sexta deixaram quatro vítimas e cento e noventa vilarejos isolados.",
   "ini": 36.159,
   "fim": 43.483,
   "palavras": [
@@ -430,7 +430,7 @@
     "f": 36.359
    },
    {
-    "w": "Irã,",
+    "w": "Irê,",
     "t": 36.359,
     "f": 36.719
    },
@@ -611,7 +611,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Vietnã, em Hue, o pico Bach Ma recebeu mil duzentos e quarenta e dois milímetros desde domingo. O rio Bo passou do segundo nível de alerta.",
+  "fala": "No Vietnê, em Hue, o pico Bach Ma recebeu mil duzentos e quarenta e dois milímetros desde domingo. O rio Bo passou do segundo nível de alerta.",
   "ini": 55.606,
   "fim": 65.558,
   "palavras": [
@@ -621,7 +621,7 @@
     "f": 55.766
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 55.766,
     "f": 56.386
    },
@@ -985,7 +985,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 88.163,
   "fim": 91.929,
   "palavras": [
@@ -1000,7 +1000,7 @@
     "f": 88.423
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 88.423,
     "f": 88.903
    },

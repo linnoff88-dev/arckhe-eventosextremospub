@@ -11,13 +11,13 @@
  },
  {
   "id": "f3",
-  "fala": "No Paraná, a chuva de sábado atingiu trinta e duas cidades, com cento e dezenove desabrigados. Pato Branco teve o maior volume já medido na estação.",
-  "legenda": "No Paraná, a chuva de sábado atingiu 32 cidades, com 119 desabrigados. Pato Branco teve o maior volume já medido na estação."
+  "fala": "No Paraná, a chuva de sábado atingiu trinta e duas cidades, com cento e dezenove desabrigados. Pato Branco teve o maior volume já medido na estaçêo.",
+  "legenda": "No Paraná, a chuva de sábado atingiu 32 cidades, com 119 desabrigados. Pato Branco teve o maior volume já medido na estaçêo."
  },
  {
   "id": "f4",
-  "fala": "Em São Paulo, a Marginal Tietê alagou, e Serra Negra marcou oitenta e seis milímetros.",
-  "legenda": "Em São Paulo, a Marginal Tietê alagou, e Serra Negra marcou 86 milímetros."
+  "fala": "Em Sêo Paulo, a Marginal Tietê alagou, e Serra Negra marcou oitenta e seis milímetros.",
+  "legenda": "Em Sêo Paulo, a Marginal Tietê alagou, e Serra Negra marcou 86 milímetros."
  },
  {
   "id": "f5",
@@ -46,8 +46,8 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui."
  },
  {
   "id": "f11",

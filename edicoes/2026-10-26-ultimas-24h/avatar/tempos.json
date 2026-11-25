@@ -212,7 +212,7 @@
  },
  {
   "id": "f3",
-  "fala": "No Paraná, a chuva de sábado atingiu trinta e duas cidades, com cento e dezenove desabrigados. Pato Branco teve o maior volume já medido na estação.",
+  "fala": "No Paraná, a chuva de sábado atingiu trinta e duas cidades, com cento e dezenove desabrigados. Pato Branco teve o maior volume já medido na estaçêo.",
   "ini": 15.23,
   "fim": 23.23,
   "palavras": [
@@ -322,7 +322,7 @@
     "f": 22.8
    },
    {
-    "w": "estação.",
+    "w": "estaçêo.",
     "t": 22.8,
     "f": 23.18
    }
@@ -330,7 +330,7 @@
  },
  {
   "id": "f4",
-  "fala": "Em São Paulo, a Marginal Tietê alagou, e Serra Negra marcou oitenta e seis milímetros.",
+  "fala": "Em Sêo Paulo, a Marginal Tietê alagou, e Serra Negra marcou oitenta e seis milímetros.",
   "ini": 23.23,
   "fim": 28.05,
   "palavras": [
@@ -340,7 +340,7 @@
     "f": 23.64
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 23.64,
     "f": 23.78
    },
@@ -988,7 +988,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 67.97,
   "fim": 70.67,
   "palavras": [
@@ -1003,7 +1003,7 @@
     "f": 68.46
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 68.46,
     "f": 68.86
    },

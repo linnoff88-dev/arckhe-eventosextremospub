@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Monta cena.js da "Previsão do dia" de 10/11/2026 a partir de tempos.json (palavras da narração),
-da previsão do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
-e da previsão Open-Meteo das capitais (pesquisa/bruto).
+"""Monta cena.js da "Previsêo do dia" de 10/11/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
+e da previsêo Open-Meteo das capitais (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
-Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "2.574 CIDADES EM ALERTA DE TEMPESTADE · NA QUINTA · 645 EM SÃO PAULO"),
-aviso de tempestade do INMET de quinta (2.574) pintado, ar seco no Sul hoje, chuva intensa hoje (655, de Goiás ao Maranhão),
-alerta de quarta no RS/SC (224) e nível de perigo no MS/MT/GO (78, vento até 100 km/h), quinta com granizo (ilustração) e
+Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "2.574 CIDADES EM ALERTA DE TEMPESTADE · NA QUINTA · 645 EM SêO PAULO"),
+aviso de tempestade do INMET de quinta (2.574) pintado, ar seco no Sul hoje, chuva intensa hoje (655, de Goiás ao Maranhêo),
+alerta de quarta no RS/SC (224) e nível de perigo no MS/MT/GO (78, vento até 100 km/h), quinta com granizo (ilustraçêo) e
 ranking por estado, colunas 3D da chuva prevista em 7 dias nas capitais do CO/Norte, gráfico do Sul (chuva + máxima de
 Porto Alegre 27 → 31 °C no sábado), tendência de frente fria e ciclone extratropical nos dias 15 e 16.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
@@ -18,7 +18,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "10/11/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -69,7 +69,7 @@ LAR, AMA, VERM, AZUL, FRIO = [255, 140, 26], [250, 204, 21], [255, 42, 31], [60,
 BR = {"lon": -50.0, "lat": -16.0, "zoom": 3.9}
 QUI = {"lon": -49.0, "lat": -22.5, "zoom": 4.5}       # f1: 2.574 cidades na quinta, 645 em SP
 SUL = {"lon": -51.0, "lat": -26.5, "zoom": 5.0}       # f2: ar seco no Sul; chuvisco no litoral PR/SP
-CON = {"lon": -50.0, "lat": -10.5, "zoom": 4.4}       # f3: chuva intensa hoje, de Goiás ao Maranhão
+CON = {"lon": -50.0, "lat": -10.5, "zoom": 4.4}       # f3: chuva intensa hoje, de Goiás ao Maranhêo
 RSSC = {"lon": -52.5, "lat": -28.5, "zoom": 5.4}      # f4: quarta, 224 cidades RS/SC
 MSMT = {"lon": -54.0, "lat": -18.5, "zoom": 5.0}      # f5: nível de perigo MS/MT/GO
 SPMG = {"lon": -46.5, "lat": -21.0, "zoom": 5.0}      # f6: quinta em SP/MG/RJ
@@ -98,7 +98,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) (f1–f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 130]
 assert len(BONS) >= 36, BONS
@@ -118,7 +118,7 @@ SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint
               "ini": CAPA - .3, "fim": IRF, "dur": IRF - CAPA, "alfa": .9, "rotulo": "GOES-19 · últimas 24 h"}}
 IR_DE, IR_ATE = brt(TS[BONS[0]]), brt(TS[BONS[-1]])
 
-# ---------------------------------------------------------------- previsão Open-Meteo nas capitais (7 dias)
+# ---------------------------------------------------------------- previsêo Open-Meteo nas capitais (7 dias)
 OMC = json.loads((B / "openmeteo_capitais_3d.json").read_text())
 CAPS = {"Cuiabá": (-15.64, -56.1), "Palmas": (-10.16, -48.32), "Brasília": (-15.78, -47.89), "Campo Grande": (-20.49, -54.65),
         "Goiânia": (-16.7, -49.26), "Porto Velho": (-8.75, -63.93), "Porto Alegre": (-30.03, -51.23)}
@@ -157,7 +157,7 @@ rios = []
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa, granizo
 assert GFIM - GRAN > 1.0, (GRAN, GFIM)
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .02},
-         {"src": "capa-dia/granizo.png", "ini": GRAN, "fim": GFIM, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": GRAN, "fim": GFIM, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -193,16 +193,16 @@ estados = [
 ]
 
 pinos = [
-    {"nome": "São Paulo, quinta", "sub": "645 cidades em alerta de tempestade (INMET)", "lon": -48.5, "lat": -22.3, "ini": em("f1", "645"), "fim": ini("f2"), "h": 200},
-    {"nome": "Sul, hoje", "sub": "sol e calor (previsão)", "lon": -53.0, "lat": -28.5, "ini": em("f2", "seco"), "fim": ini("f3"), "h": 120},
-    {"nome": "Litoral de SC, PR e SP", "sub": "nuvens e chuvisco (previsão)", "lon": -48.3, "lat": -25.3, "ini": em("f2", "litoral"), "fim": ini("f3"), "h": 220},
+    {"nome": "Sêo Paulo, quinta", "sub": "645 cidades em alerta de tempestade (INMET)", "lon": -48.5, "lat": -22.3, "ini": em("f1", "645"), "fim": ini("f2"), "h": 200},
+    {"nome": "Sul, hoje", "sub": "sol e calor (previsêo)", "lon": -53.0, "lat": -28.5, "ini": em("f2", "seco"), "fim": ini("f3"), "h": 120},
+    {"nome": "Litoral de SC, PR e SP", "sub": "nuvens e chuvisco (previsêo)", "lon": -48.3, "lat": -25.3, "ini": em("f2", "litoral"), "fim": ini("f3"), "h": 220},
     {"nome": "Goiás, hoje", "sub": "181 cidades em alerta de chuva intensa (INMET)", "lon": -49.6, "lat": -15.8, "ini": em("f3", "655"), "fim": ini("f4"), "h": 120},
-    {"nome": "Maranhão, hoje", "sub": "110 cidades em alerta (INMET)", "lon": -45.0, "lat": -5.5, "ini": em("f3", "655"), "fim": ini("f4"), "h": 220},
-    {"nome": "Rio Grande do Sul, amanhã", "sub": "184 cidades em alerta de tempestade (INMET)", "lon": -53.5, "lat": -29.5, "ini": em("f4", "224"), "fim": ini("f5"), "h": 150},
-    {"nome": "Mato Grosso do Sul", "sub": "42 cidades no nível de perigo amanhã (INMET)", "lon": -54.6, "lat": -20.8, "ini": em("f5", "78"), "fim": ini("f6"), "h": 180},
+    {"nome": "Maranhêo, hoje", "sub": "110 cidades em alerta (INMET)", "lon": -45.0, "lat": -5.5, "ini": em("f3", "655"), "fim": ini("f4"), "h": 220},
+    {"nome": "Rio Grande do Sul, amanhê", "sub": "184 cidades em alerta de tempestade (INMET)", "lon": -53.5, "lat": -29.5, "ini": em("f4", "224"), "fim": ini("f5"), "h": 150},
+    {"nome": "Mato Grosso do Sul", "sub": "42 cidades no nível de perigo amanhê (INMET)", "lon": -54.6, "lat": -20.8, "ini": em("f5", "78"), "fim": ini("f6"), "h": 180},
     {"nome": "Minas Gerais, quinta", "sub": "494 cidades em alerta (INMET)", "lon": -44.0, "lat": -18.6, "ini": GFIM, "fim": ini("f7"), "h": 60},
-    {"nome": "Cuiabá", "sub": f"{SOMA7['Cuiabá']} mm em 7 dias (previsão)", "lon": -56.1, "lat": -15.64, "ini": em("f7", "Cuiabá"), "fim": ini("f8"), "h": 260},
-    {"nome": "Porto Alegre", "sub": f"máxima {PA_TX[0]} °C hoje → {PA_TX[4]} °C sábado (previsão)", "lon": -51.23, "lat": -30.03, "ini": em("f8", "Porto"), "fim": ini("f9"), "h": 160},
+    {"nome": "Cuiabá", "sub": f"{SOMA7['Cuiabá']} mm em 7 dias (previsêo)", "lon": -56.1, "lat": -15.64, "ini": em("f7", "Cuiabá"), "fim": ini("f8"), "h": 260},
+    {"nome": "Porto Alegre", "sub": f"máxima {PA_TX[0]} °C hoje → {PA_TX[4]} °C sábado (previsêo)", "lon": -51.23, "lat": -30.03, "ini": em("f8", "Porto"), "fim": ini("f9"), "h": 160},
     {"nome": "Sul, dias 15 e 16", "sub": "frente fria e possível ciclone (tendência)", "lon": -50.3, "lat": -30.3, "ini": em("f9", "ciclone"), "fim": ini("f10"), "h": 140},
 ]
 
@@ -222,11 +222,11 @@ G31 = em("f8", "31")
 GCAL = em("f8", "calor")
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,   # a data grande e o fato da capa ficam toda a f1
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISÃO DO DIA</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISêO DO DIA</div>'
                  '<div class="t1" style="font-size:76px;color:#FACC15">2.574 CIDADES</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">em alerta de tempestade na quinta · 645 em São Paulo · INMET</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">em alerta de tempestade na quinta · 645 em Sêo Paulo · INMET</div>'}]
 paineis = [
-    {"ini": ini("f2"), "fim": ini("f3"), "k": "HOJE, 10/11 · PREVISÃO",
+    {"ini": ini("f2"), "fim": ini("f3"), "k": "HOJE, 10/11 · PREVISêO",
      "itens": [{"t": em("f2", "seco"), "txt": "☀️ Sol e calor em quase todo o Sul"}, {"t": em("f2", "litoral"), "txt": "🌫️ Nuvens e chuvisco no litoral, de SC a SP"}],
      "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE, 10/11 · CHUVA INTENSA",
@@ -234,7 +234,7 @@ paineis = [
      "l": "GO 181 · TO 139 · MA 110 · PI 97 · até 50 mm no dia (INMET)", "borda": "rgba(255,140,26,.85)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "QUARTA, 11/11 · ALERTA DE TEMPESTADE",
      "contador": conta(224, "f4", "224", "#ff8c1a", "CIDADES"),
-     "l": "RS 184 · SC 40 · pancadas de verão (INMET)", "borda": "rgba(255,140,26,.85)"},
+     "l": "RS 184 · SC 40 · pancadas de verêo (INMET)", "borda": "rgba(255,140,26,.85)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "QUARTA, 11/11 · NÍVEL DE PERIGO",
      "contador": conta(78, "f5", "78", "#ff2a1f", "CIDADES"),
      "l": "MS 42 · MT 19 · GO 17 · vento de 60 a 100 km/h e granizo (INMET)", "borda": "rgba(255,42,31,.85)"},
@@ -242,14 +242,14 @@ paineis = [
      "itens": [{"t": em("f6", "dispara"), "txt": "⛈️ Pancadas a qualquer hora em SP, MG e RJ"}],
      "borda": "rgba(255,140,26,.85)"},
     {"ini": GFIM, "fim": ini("f7"), "k": "QUINTA, 12/11 · CIDADES EM ALERTA",
-     "ranking": {"itens": [{"nome": "São Paulo", "v": 645}, {"nome": "Minas", "v": 494}, {"nome": "Paraná", "v": 322},
+     "ranking": {"itens": [{"nome": "Sêo Paulo", "v": 645}, {"nome": "Minas", "v": 494}, {"nome": "Paraná", "v": 322},
                            {"nome": "Santa Catarina", "v": 271}, {"nome": "Rio Grande do Sul", "v": 263}],
                  "cor": "#ff8c1a", "cor_top": "#FACC15", "unid": "", "ini": GFIM, "dur": max(.4, R494 - GFIM)},
      "l": "aviso de tempestade · 2.574 cidades no total (INMET)", "borda": "rgba(255,140,26,.85)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "CHUVA PREVISTA · 7 DIAS",
      "contador": conta(SOMA7["Cuiabá"], "f7", "83", "#5ec8ff", "MM EM CUIABÁ"),
      "l": f"Palmas {SOMA7['Palmas']} · Brasília {SOMA7['Brasília']} · Campo Grande {SOMA7['Campo Grande']} · Goiânia {SOMA7['Goiânia']} mm (Open-Meteo)", "borda": "rgba(60,150,255,.85)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "SUL · PRÓXIMOS 7 DIAS (PREVISÃO)",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "SUL · PRÓXIMOS 7 DIAS (PREVISêO)",
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 0, "ini": GCAL - 1.0, "dur": G31 - GCAL + 1.0,
                  "linha": {"nome": "Máxima em Porto Alegre", "cor": "#ff8c1a", "v": PA_TX, "unid": "°C"}},
      "l": f"Porto Alegre: {PA_TX[0]} °C hoje → {PA_TX[4]} °C no sábado · chuva em mm somados nas capitais do Sul (Open-Meteo)", "borda": "rgba(255,140,26,.7)"},
@@ -281,7 +281,7 @@ fontes = [
     {"ini": ini("f3"), "fim": ini("f4"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de chuvas intensas 10/11 (655 municípios)"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de tempestade 11/11 (224 municípios)"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "<b>INMET</b>, aviso de tempestade nível perigo 11/11 (78 municípios)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de tempestade 12/11 · foto do granizo: ilustração"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de tempestade 12/11 · foto do granizo: ilustraçêo"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": f"{OM}, 10/11 a 16/11"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · {OM}, 10/11 a 16/11"},
     {"ini": ini("f9"), "fim": DUR, "html": f"<b>{MET}</b>"},
@@ -314,9 +314,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
+     "marca": "ARCKHÉ · PREVISêO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
      "camera": camera, "sat": SAT, "imagens": [], "colunas": colunas, "rios": rios, "telas": telas, "estados": estados, "pinos": pinos,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"quinta {QUINTA} · hoje {HOJE} · perigo {PERIGO} · 7d {SOMA7} · Porto Alegre {PA_TX}")

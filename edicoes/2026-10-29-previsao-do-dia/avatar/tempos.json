@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, quinta-feira, vinte e nove de outubro. O aviso de chuvas intensas cobre duas mil oitocentas e quatro cidades.",
+  "fala": "Previsêo do dia, quinta-feira, vinte e nove de outubro. O aviso de chuvas intensas cobre duas mil oitocentas e quatro cidades.",
   "ini": 0.0,
   "fim": 5.75,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.44
    },
@@ -94,7 +94,7 @@
  },
  {
   "id": "f2",
-  "fala": "Uma baixa pressão fraca sobre o Sul traz chuva e temporais isolados, com pouco volume.",
+  "fala": "Uma baixa pressêo fraca sobre o Sul traz chuva e temporais isolados, com pouco volume.",
   "ini": 5.75,
   "fim": 10.05,
   "palavras": [
@@ -109,7 +109,7 @@
     "f": 6.52
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 6.52,
     "f": 6.8
    },
@@ -295,7 +295,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Centro-Oeste e no Sudeste, pode ter pancadas em Mato Grosso, Goiás, São Paulo, Minas e Rio de Janeiro.",
+  "fala": "No Centro-Oeste e no Sudeste, pode ter pancadas em Mato Grosso, Goiás, Sêo Paulo, Minas e Rio de Janeiro.",
   "ini": 16.57,
   "fim": 22.73,
   "palavras": [
@@ -365,7 +365,7 @@
     "f": 20.32
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 20.48,
     "f": 20.84
    },
@@ -544,12 +544,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã, a baixa segue ativa no Sul e o aviso de chuvas intensas sobe para três mil duzentas e vinte e seis cidades.",
+  "fala": "Amanhê, a baixa segue ativa no Sul e o aviso de chuvas intensas sobe para três mil duzentas e vinte e seis cidades.",
   "ini": 34.41,
   "fim": 40.97,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 34.36,
     "f": 35.3
    },
@@ -805,7 +805,7 @@
  },
  {
   "id": "f9",
-  "fala": "O ponto de atenção é três e quatro de novembro: uma frente fria organizada pode trazer tempestades e muita chuva ao Sul.",
+  "fala": "O ponto de atençêo é três e quatro de novembro: uma frente fria organizada pode trazer tempestades e muita chuva ao Sul.",
   "ini": 49.43,
   "fim": 56.27,
   "palavras": [
@@ -825,7 +825,7 @@
     "f": 50.22
    },
    {
-    "w": "atenção",
+    "w": "atençêo",
     "t": 50.22,
     "f": 50.46
    },
@@ -923,7 +923,7 @@
  },
  {
   "id": "f10",
-  "fala": "Em sete dias, a previsão soma sessenta e seis milímetros em Curitiba e setenta e seis em Belo Horizonte.",
+  "fala": "Em sete dias, a previsêo soma sessenta e seis milímetros em Curitiba e setenta e seis em Belo Horizonte.",
   "ini": 56.27,
   "fim": 62.49,
   "palavras": [
@@ -948,7 +948,7 @@
     "f": 57.58
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 57.58,
     "f": 57.98
    },

@@ -192,7 +192,7 @@
  },
  {
   "id": "f3",
-  "fala": "No norte de Minas, previsão de cento e cinquenta e quatro vírgula dois milímetros. Atenção na terça.",
+  "fala": "No norte de Minas, previsêo de cento e cinquenta e quatro vírgula dois milímetros. Atençêo na terça.",
   "ini": 13.23,
   "fim": 17.73,
   "palavras": [
@@ -217,7 +217,7 @@
     "f": 14.28
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 14.28,
     "f": 14.6
    },
@@ -242,7 +242,7 @@
     "f": 16.62
    },
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 16.76,
     "f": 17.22
    },
@@ -471,7 +471,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Norte, sudeste do Tocantins pode acumular cento e trinta e oito vírgula oito milímetros na semana. Atenção aos alagamentos.",
+  "fala": "No Norte, sudeste do Tocantins pode acumular cento e trinta e oito vírgula oito milímetros na semana. Atençêo aos alagamentos.",
   "ini": 32.85,
   "fim": 39.41,
   "palavras": [
@@ -536,7 +536,7 @@
     "f": 38.0
    },
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 38.26,
     "f": 38.8
    },
@@ -672,7 +672,7 @@
  },
  {
   "id": "f8",
-  "fala": "O aviso do INMET é de perigo potencial. Acompanhe a Defesa Civil. Não atravesse rua alagada.",
+  "fala": "O aviso do INMET é de perigo potencial. Acompanhe a Defesa Civil. Nêo atravesse rua alagada.",
   "ini": 48.07,
   "fim": 53.81,
   "palavras": [
@@ -737,7 +737,7 @@
     "f": 51.82
    },
    {
-    "w": "Não",
+    "w": "Nêo",
     "t": 52.02,
     "f": 52.4
    },
@@ -921,7 +921,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
   "ini": 68.19,
   "fim": 72.09,
   "palavras": [
@@ -936,7 +936,7 @@
     "f": 68.72
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 68.72,
     "f": 69.12
    },

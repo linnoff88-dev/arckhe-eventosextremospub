@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Trezentas e vinte e cinco cidades do Sul em grande perigo de tempestade neste sábado. É a previsão desta sexta, seis de novembro.",
+  "fala": "Trezentas e vinte e cinco cidades do Sul em grande perigo de tempestade neste sábado. É a previsêo desta sexta, seis de novembro.",
   "ini": 0.0,
   "fim": 6.23,
   "palavras": [
@@ -71,7 +71,7 @@
     "f": 4.5
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 4.5,
     "f": 4.84
    },
@@ -104,7 +104,7 @@
  },
  {
   "id": "f2",
-  "fala": "Uma baixa pressão se aprofunda e dá origem a uma frente fria. Ela chega com chuva forte, granizo e vendaval.",
+  "fala": "Uma baixa pressêo se aprofunda e dá origem a uma frente fria. Ela chega com chuva forte, granizo e vendaval.",
   "ini": 6.23,
   "fim": 11.95,
   "palavras": [
@@ -119,7 +119,7 @@
     "f": 6.9
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 6.9,
     "f": 7.24
    },
@@ -428,7 +428,7 @@
  },
  {
   "id": "f5",
-  "fala": "A chuva já começa no Paraná e em São Paulo, e desce para o sudoeste do Paraná e o oeste catarinense.",
+  "fala": "A chuva já começa no Paraná e em Sêo Paulo, e desce para o sudoeste do Paraná e o oeste catarinense.",
   "ini": 22.79,
   "fim": 28.53,
   "palavras": [
@@ -473,7 +473,7 @@
     "f": 24.86
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 24.86,
     "f": 25.0
    },
@@ -649,7 +649,7 @@
  },
  {
   "id": "f7",
-  "fala": "No sábado, atenção: os rios estão muito cheios, perto da cota de inundação. A chuva pode virar enchente.",
+  "fala": "No sábado, atençêo: os rios estêo muito cheios, perto da cota de inundaçêo. A chuva pode virar enchente.",
   "ini": 35.31,
   "fim": 41.53,
   "palavras": [
@@ -664,7 +664,7 @@
     "f": 36.32
    },
    {
-    "w": "atenção,",
+    "w": "atençêo,",
     "t": 36.34,
     "f": 36.64
    },
@@ -679,7 +679,7 @@
     "f": 37.48
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 37.48,
     "f": 37.68
    },
@@ -714,7 +714,7 @@
     "f": 39.26
    },
    {
-    "w": "inundação.",
+    "w": "inundaçêo.",
     "t": 39.26,
     "f": 39.68
    },
@@ -953,7 +953,7 @@
  },
  {
   "id": "f10",
-  "fala": "Segunda e terça devem ter sol e frio de manhã. Na quarta e na quinta, as pancadas voltam.",
+  "fala": "Segunda e terça devem ter sol e frio de manhê. Na quarta e na quinta, as pancadas voltam.",
   "ini": 53.07,
   "fim": 58.81,
   "palavras": [
@@ -1003,7 +1003,7 @@
     "f": 55.06
    },
    {
-    "w": "manhã.",
+    "w": "manhê.",
     "t": 55.06,
     "f": 55.32
    },

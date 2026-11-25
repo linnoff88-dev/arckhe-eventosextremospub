@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Alerta da semana + 15 dias" de 15/11/2026 a partir de tempos.json (palavras da narração),
-da previsão de 16 dias do Open-Meteo (om/prev15_*.json) e dos avisos do INMET (pesquisa/bruto).
+"""Monta cena.js do "Alerta da semana + 15 dias" de 15/11/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo de 16 dias do Open-Meteo (om/prev15_*.json) e dos avisos do INMET (pesquisa/bruto).
 Semana = 16/11 a 22/11 (previsto); dias 8 a 15 = 23/11 a 30/11 (tendência).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
@@ -48,7 +48,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -57,7 +57,7 @@ chega = lambda fid, palavra: round(em(fid, palavra) - 1.0, 3)  # contador chega 
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 AMAR, AZUL, VERM, LARANJA = [255, 210, 63], [60, 150, 255], [255, 42, 31], [255, 140, 26]
 
-# Dados desta edição; asserts impedem renderizar outra coleta por engano.
+# Dados desta ediçêo; asserts impedem renderizar outra coleta por engano.
 R=json.loads((AQUI/'om/prev15_resumo.json').read_text())
 G=json.loads((AQUI/'om/prev15_grade.json').read_text())['pts']
 CAP={c['cap']:c for c in json.loads((AQUI/'om/prev15_capitais.json').read_text())['capitais']}
@@ -118,16 +118,16 @@ paineis=[
  painel('f3',f'NORTE DE MINAS · PREVISTO {SEM}',154.2,'MM','154','Chuva acumulada na semana · ponto da grade'),
  painel('f4','NORTE DE GOIÁS · PREVISTO TERÇA 17/11',62.2,'MM','62','149,5 mm na semana · MT até 141,1 mm'),
  painel('f5','INTERIOR DO PIAUÍ · PREVISTO QUINTA 19/11',40.5,'°C','40','Beba água · evite esforço no sol','#ff2a1f'),
- painel('f6',f'SUDESTE DO TOCANTINS · PREVISTO {SEM}',138.8,'MM','138','Atenção aos alagamentos · acumulado na semana'),
+ painel('f6',f'SUDESTE DO TOCANTINS · PREVISTO {SEM}',138.8,'MM','138','Atençêo aos alagamentos · acumulado na semana'),
  painel('f7','INTERIOR PAULISTA · PREVISTO SEXTA 20/11',65.2,'KM/H','65','Serra gaúcha: mínima prevista 12,8 °C domingo','#ffd23f'),
- dict(ini=ini('f8'),fim=fim('f8'),k='INMET · SEGUNDA 16/11 · PERIGO POTENCIAL',itens=[dict(t=ini('f8'),txt='2.938 cidades no aviso de tempestade'),dict(t=em('f8','Defesa'),txt='Acompanhe a Defesa Civil'),dict(t=em('f8','atravesse'),txt='Não atravesse rua alagada')],borda='#ff8c1a'),
- painel('f9',f'VITÓRIA · TENDÊNCIA {TEND} · PODE MUDAR',254.1,'MM','254','Dias 8 a 15 · projeção do modelo, sem certeza','#ffd23f'),
- dict(ini=ini('f10'),fim=fim('f10'),k=f'TENDÊNCIA {TEND} · PODE MUDAR',itens=[dict(t=em('f10','Amazônia'),txt='Amazônia: mais chuva na projeção'),dict(t=em('f10','Piauí'),txt='Piauí: calor persistente no modelo')],borda='#ffd23f'),
- dict(ini=ini('f11'),fim=fim('f11'),k='COMENTA AQUI 👇',itens=[dict(t=em('f11','região'),txt='Sua região'),dict(t=em('f11','cidade'),txt='Sua cidade'),dict(t=em('f11','tempo'),txt='Como está o tempo aí?')],borda='#ffd23f')]
+ dict(ini=ini('f8'),fim=fim('f8'),k='INMET · SEGUNDA 16/11 · PERIGO POTENCIAL',itens=[dict(t=ini('f8'),txt='2.938 cidades no aviso de tempestade'),dict(t=em('f8','Defesa'),txt='Acompanhe a Defesa Civil'),dict(t=em('f8','atravesse'),txt='Nêo atravesse rua alagada')],borda='#ff8c1a'),
+ painel('f9',f'VITÓRIA · TENDÊNCIA {TEND} · PODE MUDAR',254.1,'MM','254','Dias 8 a 15 · projeçêo do modelo, sem certeza','#ffd23f'),
+ dict(ini=ini('f10'),fim=fim('f10'),k=f'TENDÊNCIA {TEND} · PODE MUDAR',itens=[dict(t=em('f10','Amazônia'),txt='Amazônia: mais chuva na projeçêo'),dict(t=em('f10','Piauí'),txt='Piauí: calor persistente no modelo')],borda='#ffd23f'),
+ dict(ini=ini('f11'),fim=fim('f11'),k='COMENTA AQUI 👇',itens=[dict(t=em('f11','regiêo'),txt='Sua regiêo'),dict(t=em('f11','cidade'),txt='Sua cidade'),dict(t=em('f11','tempo'),txt='Como está o tempo aí?')],borda='#ffd23f')]
 cta=dict(ini=ini('f12'),fim=DUR,a='APRENDA IA',b='ARCKHÉ AI')
 club=dict(ini=em('f12','ARCKHÉ'),fim=DUR,a='ARCKHÉ AI',b='aprenda de graça sobre inteligência artificial')
-OM=f'<b>Open-Meteo</b> · previsão lida em {DATA}'
-fontes=[dict(ini=-.5,fim=ini('f2'),html='INMET · aviso 56415, lido em 15/11/2026 · tempestade, perigo potencial · válido na segunda 16/11'),dict(ini=ini('f2'),fim=ini('f8'),html=f'{OM} · previsto 16–22/11 · pontos da grade de 1,5° · não é média estadual'),dict(ini=ini('f8'),fim=ini('f9'),html='INMET · aviso 56415 · 16/11, 00h–23h59 · 2.938 municípios únicos · lido em 15/11/2026'),dict(ini=ini('f9'),fim=ini('f11'),html=f'{OM} · <b>TENDÊNCIA 23–30/11</b>, dias 8 a 15 · pode mudar')]
+OM=f'<b>Open-Meteo</b> · previsêo lida em {DATA}'
+fontes=[dict(ini=-.5,fim=ini('f2'),html='INMET · aviso 56415, lido em 15/11/2026 · tempestade, perigo potencial · válido na segunda 16/11'),dict(ini=ini('f2'),fim=ini('f8'),html=f'{OM} · previsto 16–22/11 · pontos da grade de 1,5° · nêo é média estadual'),dict(ini=ini('f8'),fim=ini('f9'),html='INMET · aviso 56415 · 16/11, 00h–23h59 · 2.938 municípios únicos · lido em 15/11/2026'),dict(ini=ini('f9'),fim=ini('f11'),html=f'{OM} · <b>TENDÊNCIA 23–30/11</b>, dias 8 a 15 · pode mudar')]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
 CORES = {"chuva": "#5ec8ff", "milimetros": "#5ec8ff", "frio": "#9fd8ff", "minima": "#9fd8ff", "maxima": "#9fd8ff", "despenca": "#9fd8ff",
@@ -154,6 +154,6 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 
-C={"layout":"canto" if CANTO else "avatar" if AVATAR else "cheio","padding_baixo":640 if CANTO else 820,"padding_topo":560,"duracao":DUR,"marca":"ARCKHÉ · ALERTA DA SEMANA","selo":f"PREVISÃO · {SEM}","camera":camera,"sat":SAT,"estados":estados,"colunas":colunas,"pinos":pinos,"hero":hero,"paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
+C={"layout":"canto" if CANTO else "avatar" if AVATAR else "cheio","padding_baixo":640 if CANTO else 820,"padding_topo":560,"duracao":DUR,"marca":"ARCKHÉ · ALERTA DA SEMANA","selo":f"PREVISêO · {SEM}","camera":camera,"sat":SAT,"estados":estados,"colunas":colunas,"pinos":pinos,"hero":hero,"paineis":paineis,"cta":cta,"club":club,"fontes":fontes,"legenda":legenda}
 (AQUI/'cena.js').write_text('window.CENA='+json.dumps(C,ensure_ascii=False)+';')
 print(f'cena.js ok · {DUR}s · {len(legenda)} legendas · semana {SEM} · tendência {TEND} · {len(ALERTA)} UFs no aviso')

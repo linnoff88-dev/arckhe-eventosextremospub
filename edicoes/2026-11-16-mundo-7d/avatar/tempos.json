@@ -624,12 +624,12 @@
  },
  {
   "id": "f7",
-  "fala": "São períodos diferentes. Esses totais não representam impactos apenas de hoje.",
+  "fala": "Sêo períodos diferentes. Esses totais nêo representam impactos apenas de hoje.",
   "ini": 55.21,
   "fim": 59.21,
   "palavras": [
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 55.16,
     "f": 55.54
    },
@@ -654,7 +654,7 @@
     "f": 57.44
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 57.44,
     "f": 57.52
    },
@@ -687,7 +687,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? A previsão americana indica chuva abaixo da média no Nordeste do país entre quarta e sábado.",
+  "fala": "E agora? A previsêo americana indica chuva abaixo da média no Nordeste do país entre quarta e sábado.",
   "ini": 59.21,
   "fim": 65.93,
   "palavras": [
@@ -707,7 +707,7 @@
     "f": 60.6
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 60.6,
     "f": 60.98
    },
@@ -785,7 +785,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 65.93,
   "fim": 68.69,
   "palavras": [
@@ -800,7 +800,7 @@
     "f": 66.34
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 66.34,
     "f": 66.74
    },

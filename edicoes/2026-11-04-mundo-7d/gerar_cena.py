@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -55,8 +55,8 @@ CAPA = 2.2  # quadro 0 = capa cheia do Codex (impacto) até aqui (Nei, 15/10/202
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05}]
 M = "../2026-10-12-mundo-clima/"
 EQ_FOTO = (AQUI / "capa-dia/equador.png").exists()
-if EQ_FOTO:  # foto cheia do Codex quando o Equador fala dos rios (selo "ilustração"; Nei, 13/10/2026)
-    telas.append({"src": "capa-dia/equador.png", "ini": em("f2", "nesta") - .3, "fim": fim("f2") - .1, "fade": .4, "zoom": .06, "selo": "ilustração"})
+if EQ_FOTO:  # foto cheia do Codex quando o Equador fala dos rios (selo "ilustraçêo"; Nei, 13/10/2026)
+    telas.append({"src": "capa-dia/equador.png", "ini": em("f2", "nesta") - .3, "fim": fim("f2") - .1, "fade": .4, "zoom": .06, "selo": "ilustraçêo"})
 
 
 # ---------------------------------------------------------------- câmera (9:16), de país em país
@@ -128,7 +128,7 @@ pinos = [
     P("Ciclone Murasu · Índia", "2º ciclone em uma semana · terça", *ONGOLE, em("f1", "Índia"), ini("f2"), 200),
     P("El Niño · Equador", "11 vítimas desde agosto", *GUAYAQUIL, em("f1", "Equador"), ini("f2"), 150),
     P("Guayaquil · Guayas", "10 rios transbordados em Guayas", *GUAYAQUIL, em("f2", "Equador"), ini("f3"), 150),
-    P("Milagro", "inundação persiste", *MILAGRO, em("f2", "atingidas"), ini("f3"), 300),
+    P("Milagro", "inundaçêo persiste", *MILAGRO, em("f2", "atingidas"), ini("f3"), 300),
     P("Manabí", "6 rios transbordados", *JIPIJAPA, em("f2", "24"), ini("f3"), 230),
     P("Raqqa · Síria", "enxurradas · 28 a 30/10", *RAQQA, em("f3", "Síria"), ini("f4"), 200),
     P("Deir ez-Zor", "leste da Síria", *DEIR, em("f3", "enxurradas"), ini("f4"), 110),
@@ -138,10 +138,10 @@ pinos = [
     P("Vijayawada", "ruas alagadas · ~100 mm", *VIJAYAWADA, em("f6", "Pradesh"), ini("f7"), 320),
     P("Palm Bay · Brevard", "2 vítimas · centenas de resgates", *PALM_BAY, em("f7", "Flórida"), ini("f8"), 260),
     P("Grant-Valkaria", "627 mm em 2 dias e meio", *GRANT, em("f7", "627"), ini("f8"), 120),
-    P("Vulcão Mayon · Albay", "alerta 3 · cinzas a 1.600 m", *MAYON, em("f8", "Mayon"), ini("f9"), 200),
+    P("Vulcêo Mayon · Albay", "alerta 3 · cinzas a 1.600 m", *MAYON, em("f8", "Mayon"), ini("f9"), 200),
     P("Rodes · Grécia", "tempestade Agneta · 60 carros", *RODES_C, em("f9", "Grécia"), ini("f10"), 200),
-    P("Tufão In-fa", "145 km/h · enfraquece · NOAA", *CENTRO_IF, em("f10", "In-fa"), em("f10", "baixa") + .3, 200),
-    P("Iwo To · Japão", "ilhas Ogasawara: ondas altas", *IWO, em("f10", "sexta"), em("f10", "baixa") + .3, 110),
+    P("Tufêo In-fa", "145 km/h · enfraquece · NOAA", *CENTRO_IF, em("f10", "In-fa"), em("f10", "baixa") + .3, 200),
+    P("Iwo To · Japêo", "ilhas Ogasawara: ondas altas", *IWO, em("f10", "sexta"), em("f10", "baixa") + .3, 110),
     P("Bermudas", "baixa ao sul · 50% em 7 dias", *BERM, em("f10", "Bermudas"), ini("f11"), 200),
 ]
 
@@ -156,7 +156,7 @@ cont = lambda fid, pal, ate, dec, cor, unid, k=1: {"de": 0, "ate": ate, "dec": d
 paineis = [
     {"ini": em("f2", "49") - 1.0, "fim": em("f2", "24") - 1.0, "k": "EQUADOR · CHUVAS DO EL NIÑO · DESDE 29/08",
      "contador": cont("f2", "49", 48958, 0, "#3c96ff", "PESSOAS ATINGIDAS"),
-     "l": "1.086 eventos em 24 províncias · 11 vítimas (Secretaria de Gestão de Riscos)", "borda": "rgba(60,150,255,.8)"},
+     "l": "1.086 eventos em 24 províncias · 11 vítimas (Secretaria de Gestêo de Riscos)", "borda": "rgba(60,150,255,.8)"},
     {"ini": em("f2", "24") - 1.0, "fim": ini("f3"), "k": "EQUADOR · QUARTA (4/11)",
      "contador": cont("f2", "24", 24, 0, "#ff8c1a", "RIOS TRANSBORDADOS"),
      "l": "Guayas 10 · Manabí 6 · Los Ríos 4 · Santa Elena 3 · El Oro 1", "borda": "rgba(255,140,26,.8)"},
@@ -168,7 +168,7 @@ paineis = [
                it("f4", "barco", "🚤 barco com 139 migrantes")], "borda": "rgba(60,150,255,.8)"},
     {"ini": em("f4", "7") - 1.0, "fim": ini("f5"), "k": "RUMO ÀS CANÁRIAS · A 150 KM DE ARRECIFE",
      "contador": cont("f4", "7", 7, 0, "#ff2a1f", "VÍTIMAS NO BARCO"),
-     "l": "Resgate chegou na manhã de segunda (Al Jazeera)", "borda": "rgba(255,42,31,.8)"},
+     "l": "Resgate chegou na manhê de segunda (Al Jazeera)", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f5", "6") - 1.0, "fim": em("f5", "10") - 1.0, "k": "ODISHA, ÍNDIA · CICLONE ARNAB",
      "contador": cont("f5", "6", 6, 0, "#ff2a1f", "VÍTIMAS NO ESTADO"),
      "l": "Eram 4 no sábado · 2 corpos achados em Gidipabali", "borda": "rgba(255,42,31,.8)"},
@@ -187,27 +187,27 @@ paineis = [
     {"ini": em("f7", "2", 2) - 1.0, "fim": ini("f8"), "k": "ENCHENTE · PALM BAY, FLÓRIDA",
      "contador": cont("f7", "2", 2, 0, "#ff2a1f", "VÍTIMAS", 2),
      "l": "Centenas de resgates · estado de emergência ampliado", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f8", "4") - 1.0, "fim": ini("f9"), "k": "VULCÃO MAYON · FILIPINAS · ALERTA 3",
+    {"ini": em("f8", "4") - 1.0, "fim": ini("f9"), "k": "VULCêO MAYON · FILIPINAS · ALERTA 3",
      "contador": cont("f8", "4", 3903, 0, "#ff8c1a", "PESSOAS RETIRADAS EM ALBAY"),
      "l": "Cinzas a 1.600 m na terça · Phivolcs avalia subir para o nível 4", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f9", "60") - 1.0, "fim": ini("f10"), "k": "TEMPESTADE AGNETA · RODES, GRÉCIA",
      "contador": cont("f9", "60", 60, 0, "#3c96ff", "CARROS ARRASTADOS"),
      "l": "17 horas de chuva · escolas fechadas", "borda": "rgba(60,150,255,.8)"},
-    {"ini": em("f10", "In-fa") - .2, "fim": em("f10", "baixa") - .2, "k": "E AGORA? · TUFÃO IN-FA · PREVISÃO DA NOAA",
+    {"ini": em("f10", "In-fa") - .2, "fim": em("f10", "baixa") - .2, "k": "E AGORA? · TUFêO IN-FA · PREVISêO DA NOAA",
      "itens": [it("f10", "In-fa", "🌀 145 km/h, perdendo força"),
                it("f10", "sexta", "↗️ vira para nordeste e enfraquece até sexta")], "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f10", "baixa") - .2, "fim": ini("f11"), "k": "E AGORA? · ATLÂNTICO · PREVISÃO DO NHC",
-     "itens": [it("f10", "baixa", "🌀 baixa pressão ao sul das Bermudas"),
+    {"ini": em("f10", "baixa") - .2, "fim": ini("f11"), "k": "E AGORA? · ATLÂNTICO · PREVISêO DO NHC",
+     "itens": [it("f10", "baixa", "🌀 baixa pressêo ao sul das Bermudas"),
                it("f10", "tempestade", "📈 50% de chance de virar tempestade em 7 dias")], "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f11", "região", "🗺️ Sua região?"), it("f11", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f11", "regiêo", "🗺️ Sua regiêo?"), it("f11", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "<b>NOAA</b>/NWS Melbourne · WKMG · IMD via The Hindu · SNGR via Primicias · capa: ilustração · mapa: <b>NASA</b>"},
-    {"ini": ini("f2"), "fim": ini("f3"), "html": "Secretaria de Gestão de Riscos e COE do Equador via Primicias, 3 e 4/11/2026" + (" · foto: ilustração" if EQ_FOTO else "")},
+    {"ini": CAPA, "fim": ini("f2"), "html": "<b>NOAA</b>/NWS Melbourne · WKMG · IMD via The Hindu · SNGR via Primicias · capa: ilustraçêo · mapa: <b>NASA</b>"},
+    {"ini": ini("f2"), "fim": ini("f3"), "html": "Secretaria de Gestêo de Riscos e COE do Equador via Primicias, 3 e 4/11/2026" + (" · foto: ilustraçêo" if EQ_FOTO else "")},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Ministério de Emergência da Síria via <b>SANA</b>, 31/10/2026"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Al Jazeera, 2/11/2026"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Autoridades de Odisha via Millennium Post, 2/11/2026"},
@@ -215,7 +215,7 @@ fontes = [
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>NOAA</b>/NWS Melbourne, 3/11 · WKMG, 3/11/2026 · imagem: <b>NASA</b> GIBS, 2/11"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "Phivolcs e APSEMO via Daily Tribune, 3/11 · Manila Times, 2/11/2026"},
     {"ini": ini("f9"), "fim": ini("f10"), "html": "eKathimerini, 2/11/2026"},
-    {"ini": ini("f10"), "fim": DUR, "html": "<b>NOAA</b>/NWS Guam, aviso 48 · <b>NOAA</b>/NHC, 4/11/2026 · imagem: <b>NASA</b> GIBS, 3/11 · previsão, pode mudar"},
+    {"ini": ini("f10"), "fim": DUR, "html": "<b>NOAA</b>/NWS Guam, aviso 48 · <b>NOAA</b>/NHC, 4/11/2026 · imagem: <b>NASA</b> GIBS, 3/11 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -243,4 +243,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

@@ -222,7 +222,7 @@
  },
  {
   "id": "f3",
-  "fala": "Em Xanxerê, o vento virou caminhão e van na estrada; mais de duzentas e cinquenta famílias pediram lona.",
+  "fala": "Em Xanxerê, o vento virou caminhêo e van na estrada; mais de duzentas e cinquenta famílias pediram lona.",
   "ini": 13.51,
   "fim": 19.11,
   "palavras": [
@@ -252,7 +252,7 @@
     "f": 15.3
    },
    {
-    "w": "caminhão",
+    "w": "caminhêo",
     "t": 15.3,
     "f": 15.76
    },
@@ -262,7 +262,7 @@
     "f": 15.9
    },
    {
-    "w": "vã",
+    "w": "vê",
     "t": 15.9,
     "f": 16.16
    },
@@ -564,7 +564,7 @@
  },
  {
   "id": "f7",
-  "fala": "E hoje? Alerta laranja de tempestade em quinhentas e duas cidades do Paraná, São Paulo e Mato Grosso do Sul. E amanhã, alerta laranja de ar seco em trezentas e quarenta e uma cidades do Nordeste.",
+  "fala": "E hoje? Alerta laranja de tempestade em quinhentas e duas cidades do Paraná, Sêo Paulo e Mato Grosso do Sul. E amanhê, alerta laranja de ar seco em trezentas e quarenta e uma cidades do Nordeste.",
   "ini": 37.61,
   "fim": 47.59,
   "palavras": [
@@ -624,7 +624,7 @@
     "f": 41.6
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 41.68,
     "f": 41.96
    },
@@ -664,7 +664,7 @@
     "f": 43.8
    },
    {
-    "w": "amanhã,",
+    "w": "amanhê,",
     "t": 43.8,
     "f": 44.16
    },
@@ -958,7 +958,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 63.99,
   "fim": 67.15,
   "palavras": [
@@ -973,7 +973,7 @@
     "f": 64.64
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 64.64,
     "f": 65.02
    },

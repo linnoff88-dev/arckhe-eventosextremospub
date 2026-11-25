@@ -7,8 +7,8 @@
  "falhas": [
   {
    "fonte": "inmet_estacoes",
-   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\")",
-   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\n"
+   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\")",
+   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token nêo sai dado de estaçêo\n"
   }
  ],
  "inmet_avisos": {
@@ -317,7 +317,7 @@
   "erros_uf": {},
   "top": [
    {
-    "cidade": "Aquidabã",
+    "cidade": "Aquidabê",
     "uf": "SE",
     "estacao": "AQUIDABA",
     "acc24": 315.8,
@@ -352,7 +352,7 @@
    {
     "cidade": "Valinhos",
     "uf": "SP",
-    "estacao": "Vila São Sebastião",
+    "estacao": "Vila Sêo Sebastiêo",
     "acc24": 66.2,
     "acc1": "-",
     "acc3": 1.8,
@@ -449,7 +449,7 @@
     "tipo": 1
    },
    {
-    "cidade": "Dois Irmãos Do Buriti",
+    "cidade": "Dois Irmêos Do Buriti",
     "uf": "MS",
     "estacao": "Prefeitura Municipal",
     "acc24": 53.0,
@@ -484,7 +484,7 @@
    {
     "cidade": "Bragança Paulista",
     "uf": "SP",
-    "estacao": "Jardim São Miguel",
+    "estacao": "Jardim Sêo Miguel",
     "acc24": 51.4,
     "acc1": 0.2,
     "acc3": 0.2,
@@ -504,7 +504,7 @@
     "tipo": 1
    },
    {
-    "cidade": "Capitão Leônidas Marques",
+    "cidade": "Capitêo Leônidas Marques",
     "uf": "PR",
     "estacao": "Bom Jesus",
     "acc24": 48.85,
@@ -526,7 +526,7 @@
     "tipo": 1
    },
    {
-    "cidade": "São Gabriel",
+    "cidade": "Sêo Gabriel",
     "uf": "RS",
     "estacao": "G2-431830902A",
     "acc24": 46.2,
@@ -572,7 +572,7 @@
    {
     "cidade": "Jacareí",
     "uf": "SP",
-    "estacao": "São João",
+    "estacao": "Sêo Joêo",
     "acc24": 45.8,
     "acc1": "-",
     "acc3": "-",
@@ -696,7 +696,7 @@
     3120
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     2918
    ],
    [
@@ -776,7 +776,7 @@
     87
    ],
    [
-    "Maranhão",
+    "Maranhêo",
     64
    ],
    [
@@ -796,7 +796,7 @@
     36
    ],
    [
-    "São Paulo",
+    "Sêo Paulo",
     11
    ],
    [
@@ -860,11 +860,11 @@
     843
    ],
    [
-    "Muquém Do São Francisco/Bahia",
+    "Muquém Do Sêo Francisco/Bahia",
     763
    ],
    [
-    "São Félix Do Xingu/Pará",
+    "Sêo Félix Do Xingu/Pará",
     753
    ],
    [
@@ -872,7 +872,7 @@
     653
    ],
    [
-    "Novo Aripuanã/Amazonas",
+    "Novo Aripuanê/Amazonas",
     650
    ]
   ]
@@ -926,7 +926,7 @@
    [
     37,
     "SBRP",
-    "Ribeirão Preto/Lopes Arpt, SP, BR",
+    "Ribeirêo Preto/Lopes Arpt, SP, BR",
     "09/10 16:00Z"
    ],
    [
@@ -1027,7 +1027,7 @@
    [
     70,
     "SBRP",
-    "Ribeirão Preto/Lopes Arpt, SP, BR",
+    "Ribeirêo Preto/Lopes Arpt, SP, BR",
     "09/10 17:00Z",
     "METAR SBRP 091700Z 32022G38KT 290V010 9999 VCSH SCT030 FEW035TCU BKN085 30/16 Q1014"
    ],
@@ -1176,7 +1176,7 @@
    [
     25,
     "SBRP",
-    "Ribeirão Preto/Lopes Arpt, SP, BR",
+    "Ribeirêo Preto/Lopes Arpt, SP, BR",
     "09/10 16:00Z",
     37
    ],
@@ -1202,10 +1202,10 @@
    "SBLO Londrina Arpt, PR, BR",
    "SBMG Maringa Rgnl, PR, BR",
    "SBMT Campo de Marte Arpt, SP, BR",
-   "SBPP Ponta Porã Intl, MS, BR",
+   "SBPP Ponta Porê Intl, MS, BR",
    "SBPV Porto Velho Intl, RO, BR",
    "SBRB Rio Branco Intl, AC, BR",
-   "SBRP Ribeirão Preto/Lopes Arpt, SP, BR",
+   "SBRP Ribeirêo Preto/Lopes Arpt, SP, BR",
    "SBSJ Sao Jose dos Campos Arpt, SP, BR",
    "SBSP Sao Paulo/Congonhas, SP, BR",
    "SBTA Taubate, SP, BR",
@@ -1427,7 +1427,7 @@
     "urmin": 46
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-10-10",
     "tmax": 31.6,
@@ -1437,7 +1437,7 @@
     "urmin": 58
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-10-11",
     "tmax": 31.9,
@@ -1447,7 +1447,7 @@
     "urmin": 53
    },
    {
-    "cap": "São Luís",
+    "cap": "Sêo Luís",
     "uf": "MA",
     "dia": "2026-10-12",
     "tmax": 31.6,
@@ -1547,7 +1547,7 @@
     "urmin": 51
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-10-10",
     "tmax": 29.4,
@@ -1557,7 +1557,7 @@
     "urmin": 54
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-10-11",
     "tmax": 29.0,
@@ -1567,7 +1567,7 @@
     "urmin": 59
    },
    {
-    "cap": "João Pessoa",
+    "cap": "Joêo Pessoa",
     "uf": "PB",
     "dia": "2026-10-12",
     "tmax": 28.8,
@@ -1787,7 +1787,7 @@
     "urmin": 81
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-10-10",
     "tmax": 28.9,
@@ -1797,7 +1797,7 @@
     "urmin": 56
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-10-11",
     "tmax": 27.1,
@@ -1807,7 +1807,7 @@
     "urmin": 57
    },
    {
-    "cap": "São Paulo",
+    "cap": "Sêo Paulo",
     "uf": "SP",
     "dia": "2026-10-12",
     "tmax": 27.5,

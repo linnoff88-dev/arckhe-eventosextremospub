@@ -122,7 +122,7 @@
     "S": 16.8
    },
    "capitais_ge_30mm": [
-    "São Paulo"
+    "Sêo Paulo"
    ],
    "tmax_media": 29.2,
    "tmax_pico": [
@@ -149,7 +149,7 @@
    60.4
   ],
   [
-   "São Paulo",
+   "Sêo Paulo",
    54.3
   ],
   [
@@ -173,5 +173,5 @@
    36.3
   ]
  ],
- "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"
+ "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; nêo é lâmina média do país"
 }

@@ -19,7 +19,7 @@
   "video": "v1",
   "ini": 44.0,
   "fim": 55.0,
-  "o_que": "granizo na mão",
+  "o_que": "granizo na mêo",
   "nota": 4,
   "usado": "cenas/clip-19"
  },
@@ -51,7 +51,7 @@
   "video": "v2",
   "ini": 6.0,
   "fim": 15.0,
-  "o_que": "rua alagada vista do portão",
+  "o_que": "rua alagada vista do portêo",
   "nota": 5,
   "usado": "cenas/clip-16"
  },
@@ -67,7 +67,7 @@
   "video": "v2",
   "ini": 38.0,
   "fim": 45.0,
-  "o_que": "estrada sob chuva forte (mesma estrada do caminhão, clip-20 é mais forte)",
+  "o_que": "estrada sob chuva forte (mesma estrada do caminhêo, clip-20 é mais forte)",
   "nota": 3,
   "usado": "cenas/clip-12"
  },
@@ -107,7 +107,7 @@
   "video": "v3",
   "ini": 36.5,
   "fim": 43.0,
-  "o_que": "caminhão no meio do temporal",
+  "o_que": "caminhêo no meio do temporal",
   "nota": 4,
   "usado": "cenas/clip-20"
  },
@@ -147,7 +147,7 @@
   "video": "v4",
   "ini": 30.0,
   "fim": 33.0,
-  "o_que": "granizo na mão sobre a grama",
+  "o_que": "granizo na mêo sobre a grama",
   "nota": 4,
   "usado": "cenas/clip-07"
  },
@@ -155,7 +155,7 @@
   "video": "v4",
   "ini": 34.3,
   "fim": 39.0,
-  "o_que": "granizo grande na mão",
+  "o_que": "granizo grande na mêo",
   "nota": 5,
   "usado": "cenas/clip-18"
  },

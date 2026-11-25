@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Quinta-feira, quinze de outubro. No temporal de São Paulo, rajada de oitenta e oito quilômetros por hora e cento e quatro milímetros em Goiás.",
+  "fala": "Quinta-feira, quinze de outubro. No temporal de Sêo Paulo, rajada de oitenta e oito quilômetros por hora e cento e quatro milímetros em Goiás.",
   "ini": 0.0,
   "fim": 6.45,
   "palavras": [
@@ -46,7 +46,7 @@
     "f": 1.98
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 1.98,
     "f": 2.1
    },
@@ -114,7 +114,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na Brasilândia, zona norte de São Paulo, à tarde, os bombeiros atenderam dezessete chamados de enchente.",
+  "fala": "Na Brasilândia, zona norte de Sêo Paulo, à tarde, os bombeiros atenderam dezessete chamados de enchente.",
   "ini": 6.45,
   "fim": 12.13,
   "palavras": [
@@ -144,7 +144,7 @@
     "f": 8.54
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 8.54,
     "f": 8.64
    },
@@ -514,7 +514,7 @@
  },
  {
   "id": "f7",
-  "fala": "E hoje? Alerta laranja de tempestade em duas mil cento e sessenta e três cidades, vento até cem quilômetros por hora e granizo. Na Grande São Paulo, a chuva pode chegar a oitenta milímetros.",
+  "fala": "E hoje? Alerta laranja de tempestade em duas mil cento e sessenta e três cidades, vento até cem quilômetros por hora e granizo. Na Grande Sêo Paulo, a chuva pode chegar a oitenta milímetros.",
   "ini": 34.31,
   "fim": 44.17,
   "palavras": [
@@ -619,7 +619,7 @@
     "f": 41.9
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 41.9,
     "f": 42.06
    },
@@ -795,7 +795,7 @@
  },
  {
   "id": "f9",
-  "fala": "Volumes somados: os pluviômetros de São Paulo juntaram mais de dois mil e cem milímetros em um dia. No Brasil, mais de sete mil e oitocentos. Nas capitais, a previsão soma seiscentos e catorze em sete dias.",
+  "fala": "Volumes somados: os pluviômetros de Sêo Paulo juntaram mais de dois mil e cem milímetros em um dia. No Brasil, mais de sete mil e oitocentos. Nas capitais, a previsêo soma seiscentos e catorze em sete dias.",
   "ini": 52.07,
   "fim": 62.91,
   "palavras": [
@@ -825,7 +825,7 @@
     "f": 54.3
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 54.3,
     "f": 54.4
    },
@@ -925,7 +925,7 @@
     "f": 60.62
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 60.62,
     "f": 61.0
    },
@@ -958,7 +958,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 62.91,
   "fim": 65.61,
   "palavras": [
@@ -973,7 +973,7 @@
     "f": 63.5
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 63.5,
     "f": 63.88
    },

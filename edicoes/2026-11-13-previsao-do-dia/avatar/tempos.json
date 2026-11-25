@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Domingo, quatro mil duzentas e noventa e nove cidades em alerta de tempestade no país. É a previsão desta sexta, treze de novembro.",
+  "fala": "Domingo, quatro mil duzentas e noventa e nove cidades em alerta de tempestade no país. É a previsêo desta sexta, treze de novembro.",
   "ini": 0.0,
   "fim": 6.43,
   "palavras": [
@@ -66,7 +66,7 @@
     "f": 4.44
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 4.44,
     "f": 4.8
    },
@@ -202,7 +202,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, duas mil seiscentas e cinquenta e três cidades estão em alerta de tempestade, oitocentas e cinquenta e três em Minas, com risco de granizo.",
+  "fala": "Hoje, duas mil seiscentas e cinquenta e três cidades estêo em alerta de tempestade, oitocentas e cinquenta e três em Minas, com risco de granizo.",
   "ini": 11.11,
   "fim": 18.43,
   "palavras": [
@@ -227,7 +227,7 @@
     "f": 14.08
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 14.08,
     "f": 14.34
    },
@@ -607,12 +607,12 @@
  },
  {
   "id": "f8",
-  "fala": "Atenção para domingo: no Rio Grande do Sul, as pancadas começam já de manhã. À tarde, temporais no oeste do Sul.",
+  "fala": "Atençêo para domingo: no Rio Grande do Sul, as pancadas começam já de manhê. À tarde, temporais no oeste do Sul.",
   "ini": 40.05,
   "fim": 46.85,
   "palavras": [
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 40.54,
     "f": 41.02
    },
@@ -677,7 +677,7 @@
     "f": 44.1
    },
    {
-    "w": "manhã.",
+    "w": "manhê.",
     "t": 44.1,
     "f": 44.34
    },
@@ -843,7 +843,7 @@
  },
  {
   "id": "f10",
-  "fala": "O ciclone bomba na costa, que circula nas redes, não está na previsão. Os ciclones do dia vinte e do dia vinte e cinco devem ficar no oceano.",
+  "fala": "O ciclone bomba na costa, que circula nas redes, nêo está na previsêo. Os ciclones do dia vinte e do dia vinte e cinco devem ficar no oceano.",
   "ini": 55.29,
   "fim": 63.85,
   "palavras": [
@@ -893,7 +893,7 @@
     "f": 58.12
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 58.28,
     "f": 58.54
    },
@@ -908,7 +908,7 @@
     "f": 58.84
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 58.84,
     "f": 59.16
    },

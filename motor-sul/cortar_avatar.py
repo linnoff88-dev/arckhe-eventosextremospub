@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Corta trechos do avatar já gravado (mesmo avatar, sem refazer no HeyGen) e grava avatar/avatar.mp4 novo.
-Guarda o original em avatar/avatar-original.mp4 (e sempre corta a partir dele). Bordas com fade de 25 ms no áudio para não estalar.
+Guarda o original em avatar/avatar-original.mp4 (e sempre corta a partir dele). Bordas com fade de 25 ms no áudio para nêo estalar.
 uso: motor/cortar_avatar.py <pasta-da-edicao> INI-FIM [INI-FIM ...]   (segundos do avatar original; ex.: 1.43-2.05)
 Depois: python3 <ed>/avatar/retempo.py (com falas.json já sem o trecho) e gerar_cena.py --canto. (Nei, 15/10/2026: tirar a palavra morte)"""
 import shutil, subprocess, sys

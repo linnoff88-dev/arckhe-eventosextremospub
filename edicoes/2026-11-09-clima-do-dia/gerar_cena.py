@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 09/11/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 09/11/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
 e da chuva prevista de 10 a 16/11 na grade do Brasil (Open-Meteo, om/prev15_grade.json, gravado por
 coleta/previsao15d.py --dia 2026-11-09).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "GEADA EM NOVEMBRO / 0,8 °C / SERRA CATARINENSE"),
-serra catarinense com câmera inclinada (Morro da Igreja 0,8 °C), geada (foto do Codex, ilustração), São Joaquim e Florianópolis,
+serra catarinense com câmera inclinada (Morro da Igreja 0,8 °C), geada (foto do Codex, ilustraçêo), Sêo Joaquim e Florianópolis,
 ar frio e frente fria no litoral (IR do GOES-19, câmera inclinada), máximas de inverno no Sudeste, INMET tempestade hoje
-(1.273 cidades) e chuvas intensas no Norte, Nordeste até 40 °C, abaixo de zero amanhã na serra, Vale do Itajaí
-(rio 7,30 m em Rio do Sul, barragem de Ituporanga 109%: foto do Codex, ilustração), chuva volta ao Sul, colunas 3D da chuva
+(1.273 cidades) e chuvas intensas no Norte, Nordeste até 40 °C, abaixo de zero amanhê na serra, Vale do Itajaí
+(rio 7,30 m em Rio do Sul, barragem de Ituporanga 109%: foto do Codex, ilustraçêo), chuva volta ao Sul, colunas 3D da chuva
 prevista no centro do país até 16/11 (Open-Meteo) e chuva acima da média de 10 a 20/11.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
@@ -58,7 +58,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -69,11 +69,11 @@ LAR, AMA, VERM, AZUL, FRIO = [255, 140, 26], [250, 204, 21], [255, 42, 31], [60,
 # ---------------------------------------------------------------- câmera
 BR = {"lon": -53.0, "lat": -14.0, "zoom": 3.75}
 SERRA = {"lon": -49.6, "lat": -28.2, "zoom": 7.6}      # f1: Morro da Igreja (Urubici), câmera inclinada
-SC = {"lon": -49.4, "lat": -27.9, "zoom": 6.6}         # f2: São Joaquim e Florianópolis
+SC = {"lon": -49.4, "lat": -27.9, "zoom": 6.6}         # f2: Sêo Joaquim e Florianópolis
 FRENTE = {"lon": -48.5, "lat": -22.0, "zoom": 4.7}     # f3: ar frio no centro-sul, frente fria no litoral (IR)
-SE = {"lon": -45.0, "lat": -21.6, "zoom": 5.6}         # f4: São Paulo, Rio e BH
+SE = {"lon": -45.0, "lat": -21.6, "zoom": 5.6}         # f4: Sêo Paulo, Rio e BH
 NORTE = {"lon": -55.0, "lat": -10.5, "zoom": 4.0}      # f5: chuva no Norte e aviso de tempestade
-NE = {"lon": -39.0, "lat": -9.6, "zoom": 6.0}          # f6: sertão de PE, norte da BA
+NE = {"lon": -39.0, "lat": -9.6, "zoom": 6.0}          # f6: sertêo de PE, norte da BA
 FRIO2 = {"lon": -52.0, "lat": -27.2, "zoom": 5.5}      # f7: serra catarinense, sul do PR e campanha gaúcha
 VALE = {"lon": -49.6, "lat": -27.3, "zoom": 8.4}       # f8: Rio do Sul e Ituporanga
 SUL = {"lon": -51.0, "lat": -27.4, "zoom": 5.5}        # f9: chuva volta ao Sul
@@ -102,7 +102,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) na frente fria (f3)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 130]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -137,10 +137,10 @@ assert TOPO[1] == 136 and TOPO[0]["uf"] == "TO" and len(col) >= 30, (TOPO[0]["uf
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa, geada e barragem
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/geada.png", "ini": GEADA - .1, "fim": SJ - .1, "fade": .25, "selo": "ilustração"},
-         {"src": "capa-dia/barragem.png", "ini": BARR - .1, "fim": fim("f8") + .1, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/geada.png", "ini": GEADA - .1, "fim": SJ - .1, "fade": .25, "selo": "ilustraçêo"},
+         {"src": "capa-dia/barragem.png", "ini": BARR - .1, "fim": fim("f8") + .1, "fade": .25, "selo": "ilustraçêo"}]
 
-# ---------------------------------------------------------------- avisos do INMET (hoje 09/11 e amanhã 10/11)
+# ---------------------------------------------------------------- avisos do INMET (hoje 09/11 e amanhê 10/11)
 AV = json.loads((B / "inmet_avisos_ativos.json").read_text())
 aviso = {a["id"]: a for g in ("hoje", "futuro") for a in AV.get(g, [])}
 geo = lambda i: set(aviso[i]["geocodes"].split(","))
@@ -174,17 +174,17 @@ estados = [
 ]
 
 pinos = [
-    {"nome": "Morro da Igreja", "sub": "0,8 °C hoje de manhã · Urubici (SC)", "lon": -49.48, "lat": -28.12, "ini": em("f1", "Morro"), "fim": GEADA - .1, "h": 260},
-    {"nome": "São Joaquim", "sub": "1,8 °C e geada", "lon": -49.93, "lat": -28.29, "ini": SJ, "fim": ini("f3"), "h": 200},
+    {"nome": "Morro da Igreja", "sub": "0,8 °C hoje de manhê · Urubici (SC)", "lon": -49.48, "lat": -28.12, "ini": em("f1", "Morro"), "fim": GEADA - .1, "h": 260},
+    {"nome": "Sêo Joaquim", "sub": "1,8 °C e geada", "lon": -49.93, "lat": -28.29, "ini": SJ, "fim": ini("f3"), "h": 200},
     {"nome": "Florianópolis", "sub": "10 °C ao amanhecer", "lon": -48.55, "lat": -27.59, "ini": em("f2", "Florianópolis"), "fim": ini("f3"), "h": 340},
     {"nome": "frente fria", "sub": "no litoral, organiza a chuva", "lon": -40.5, "lat": -21.5, "ini": em("f3", "litoral"), "fim": ini("f4"), "h": 220},
-    {"nome": "São Paulo", "sub": "máxima de 18 °C", "lon": -46.63, "lat": -23.55, "ini": em("f4", "Paulo"), "fim": ini("f5"), "h": 160},
+    {"nome": "Sêo Paulo", "sub": "máxima de 18 °C", "lon": -46.63, "lat": -23.55, "ini": em("f4", "Paulo"), "fim": ini("f5"), "h": 160},
     {"nome": "Rio de Janeiro", "sub": "máxima de 22 °C", "lon": -43.2, "lat": -22.9, "ini": em("f4", "Rio"), "fim": ini("f5"), "h": 300},
     {"nome": "Belo Horizonte", "sub": "máxima de 23 °C", "lon": -43.94, "lat": -19.92, "ini": em("f4", "Horizonte"), "fim": ini("f5"), "h": 220},
     {"nome": "Acre e Rondônia", "sub": "pancadas fortes · INMET: chuvas intensas", "lon": -64.0, "lat": -10.5, "ini": em("f5", "pancadas"), "fim": ini("f6"), "h": 200},
-    {"nome": "sertão de Pernambuco", "sub": "até 40 °C", "lon": -38.3, "lat": -8.2, "ini": em("f6", "Pernambuco"), "fim": ini("f7"), "h": 260},
+    {"nome": "sertêo de Pernambuco", "sub": "até 40 °C", "lon": -38.3, "lat": -8.2, "ini": em("f6", "Pernambuco"), "fim": ini("f7"), "h": 260},
     {"nome": "norte da Bahia", "sub": "35 a 40 °C", "lon": -40.3, "lat": -10.2, "ini": em("f6", "Bahia"), "fim": ini("f7"), "h": 160},
-    {"nome": "serra catarinense", "sub": "abaixo de zero amanhã", "lon": -49.93, "lat": -28.29, "ini": em("f7", "zero"), "fim": ini("f8"), "h": 200},
+    {"nome": "serra catarinense", "sub": "abaixo de zero amanhê", "lon": -49.93, "lat": -28.29, "ini": em("f7", "zero"), "fim": ini("f8"), "h": 200},
     {"nome": "sul do Paraná", "sub": "geada isolada", "lon": -51.5, "lat": -25.9, "ini": em("f7", "Paraná"), "fim": ini("f8"), "h": 110},
     {"nome": "campanha gaúcha", "sub": "geada isolada", "lon": -55.0, "lat": -30.6, "ini": em("f7", "campanha"), "fim": ini("f8"), "h": 160},
     {"nome": "Rio do Sul", "sub": "rio Itajaí do Sul em 7,30 m", "lon": -49.64, "lat": -27.21, "ini": em("f8", "Rio", 1), "fim": BARR - .1, "h": 300},
@@ -213,7 +213,7 @@ paineis = [
      "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "SANTA CATARINA · 09/11",
      "itens": [{"t": GEADA, "txt": "❄️ geada na serra"},
-               {"t": SJ, "txt": "🥶 São Joaquim: 1,8 °C"},
+               {"t": SJ, "txt": "🥶 Sêo Joaquim: 1,8 °C"},
                {"t": em("f2", "Florianópolis"), "txt": "🌡️ Florianópolis: 10 °C"}],
      "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "POR QUE ESTÁ FRIO",
@@ -221,19 +221,19 @@ paineis = [
                {"t": em("f3", "litoral"), "txt": "🌀 frente fria no litoral"},
                {"t": em("f3", "centro"), "txt": "🌧️ chuva no centro e no norte"}],
      "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f4"), "fim": ini("f5"), "k": "MÁXIMA HOJE · SÃO PAULO",
-     "contador": conta(18, "f4", "18", "#96d2ff", "°C (PREVISÃO)", de=28),
+    {"ini": ini("f4"), "fim": ini("f5"), "k": "MÁXIMA HOJE · SêO PAULO",
+     "contador": conta(18, "f4", "18", "#96d2ff", "°C (PREVISêO)", de=28),
      "l": "Rio 22 °C · BH 23 °C · Vitória 24 °C", "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "INMET · TEMPESTADE HOJE",
      "contador": conta(1273, "f5", "1.273", "#ff8c1a", "CIDADES NO BRASIL"),
      "l": f"BA {POR_UF['BA']}, MG {POR_UF['MG']}, GO {POR_UF['GO']}, PI {POR_UF['PI']}, TO {POR_UF['TO']}", "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "NORDESTE · HOJE 09/11",
-     "contador": conta(40, "f6", "40", "#ff2a1f", "°C (PREVISÃO)", de=30),
-     "l": "sertão de PE, norte da BA, SE e AL", "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "AMANHÃ · TERÇA 10/11",
+     "contador": conta(40, "f6", "40", "#ff2a1f", "°C (PREVISêO)", de=30),
+     "l": "sertêo de PE, norte da BA, SE e AL", "borda": "rgba(255,42,31,.8)"},
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "AMANHê · TERÇA 10/11",
      "itens": [{"t": em("f7", "zero"), "txt": "🥶 serra de SC abaixo de 0 °C"},
                {"t": em("f7", "geada"), "txt": "❄️ geada no sul do PR e no RS"}],
-     "l": "previsão", "borda": "rgba(150,210,255,.8)"},
+     "l": "previsêo", "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f8"), "fim": P8B, "k": "RIO DO SUL · RIO ITAJAÍ DO SUL",
      "contador": conta(7.30, "f8", "7,30", "#5ec8ff", "METROS HOJE", dec=2, de=5.0),
      "l": "medido às 5h50 de 09/11", "borda": "rgba(94,200,255,.8)"},
@@ -243,7 +243,7 @@ paineis = [
     {"ini": ini("f9"), "fim": ini("f10"), "k": "SUL · PRÓXIMOS DIAS",
      "itens": [{"t": em("f9", "quinta"), "txt": "🌧️ chuva volta qui e sex"},
                {"t": em("f9", "fim"), "txt": "⛈️ Vale do Itajaí: mais chuva no fim de semana"}],
-     "l": "previsão", "borda": "rgba(60,150,255,.8)"},
+     "l": "previsêo", "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "CHUVA PREVISTA · 10 A 16/11",
      "contador": conta(136, "f10", "136", "#5ec8ff", "MM PREVISTOS"),
      "l": "colunas: soma prevista · Open-Meteo · 10 a 20/11 acima da média", "borda": "rgba(60,150,255,.8)"},
@@ -256,7 +256,7 @@ for a, b in zip(paineis, paineis[1:]):
 for a in paineis:
     if a.get("contador"):
         c = a["contador"]
-        if c["ini"] < a["ini"]:   # contador não pode começar antes do painel (barragem logo depois do rio)
+        if c["ini"] < a["ini"]:   # contador nêo pode começar antes do painel (barragem logo depois do rio)
             c["dur"] -= a["ini"] - c["ini"]; c["ini"] = a["ini"]
         assert c["dur"] > .3 and c["ini"] + c["dur"] <= a["fim"], ("contador fora do painel", a["k"])
 
@@ -264,14 +264,14 @@ cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f3"), "html": f"<b>{MET}</b> · temperaturas da manhã · foto da geada: ilustração"},
+    {"ini": CAPA, "fim": ini("f3"), "html": f"<b>{MET}</b> · temperaturas da manhê · foto da geada: ilustraçêo"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": f"<b>{MET}</b> · satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE}"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · previsão das máximas"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · previsêo das máximas"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>{MET}</b> · <b>INMET</b>, avisos de tempestade e chuvas intensas de 09/11"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · previsão"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsão"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · nível do rio e das barragens · foto da barragem: ilustração"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsão"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · previsêo"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsêo"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · nível do rio e das barragens · foto da barragem: ilustraçêo"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsêo"},
     {"ini": ini("f10"), "fim": DUR, "html": f"<b>{MET}</b> · <b>Open-Meteo</b>, chuva prevista somada de 10 a 16/11"},
 ]
 
@@ -306,5 +306,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"INMET tempestade {len(TEMP)} · chuvas intensas {len(INT)} · colunas {len(col)} (máx {TOPO[0]['uf']} {TOPO[1]} mm)")

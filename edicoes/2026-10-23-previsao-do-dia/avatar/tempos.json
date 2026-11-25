@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, sexta-feira, vinte e três de outubro. O oeste de Santa Catarina pode receber até trezentos e cinquenta milímetros de chuva até o fim de semana.",
+  "fala": "Previsêo do dia, sexta-feira, vinte e três de outubro. O oeste de Santa Catarina pode receber até trezentos e cinquenta milímetros de chuva até o fim de semana.",
   "ini": 0.0,
   "fim": 7.59,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.44
    },
@@ -134,7 +134,7 @@
  },
  {
   "id": "f2",
-  "fala": "O motivo: uma baixa pressão sobre a Argentina e o Paraguai, alimentada pela umidade da Amazônia.",
+  "fala": "O motivo: uma baixa pressêo sobre a Argentina e o Paraguai, alimentada pela umidade da Amazônia.",
   "ini": 7.59,
   "fim": 13.11,
   "palavras": [
@@ -159,7 +159,7 @@
     "f": 9.02
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 9.02,
     "f": 9.4
    },
@@ -222,7 +222,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, a previsão é de tempestades com raios e granizo no oeste catarinense, no sudoeste do Paraná e no noroeste gaúcho.",
+  "fala": "Hoje, a previsêo é de tempestades com raios e granizo no oeste catarinense, no sudoeste do Paraná e no noroeste gaúcho.",
   "ini": 13.11,
   "fim": 19.67,
   "palavras": [
@@ -237,7 +237,7 @@
     "f": 14.1
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 14.1,
     "f": 14.5
    },
@@ -413,7 +413,7 @@
  },
  {
   "id": "f5",
-  "fala": "Deve chover também no Rio de Janeiro, no Espírito Santo, em Minas e no leste de São Paulo.",
+  "fala": "Deve chover também no Rio de Janeiro, no Espírito Santo, em Minas e no leste de Sêo Paulo.",
   "ini": 24.49,
   "fim": 28.71,
   "palavras": [
@@ -498,7 +498,7 @@
     "f": 28.26
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 28.26,
     "f": 28.36
    },
@@ -511,12 +511,12 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, sábado, a baixa pressão passa devagar sobre o Sul, e a chuva deve ficar mais forte.",
+  "fala": "Amanhê, sábado, a baixa pressêo passa devagar sobre o Sul, e a chuva deve ficar mais forte.",
   "ini": 28.71,
   "fim": 33.33,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 28.66,
     "f": 29.32
    },
@@ -536,7 +536,7 @@
     "f": 30.32
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 30.32,
     "f": 30.62
    },
@@ -604,7 +604,7 @@
  },
  {
   "id": "f7",
-  "fala": "Para sábado, o alerta laranja já cobre novecentas e trinta e quatro cidades no Paraná, em Santa Catarina, em São Paulo e no Rio Grande do Sul.",
+  "fala": "Para sábado, o alerta laranja já cobre novecentas e trinta e quatro cidades no Paraná, em Santa Catarina, em Sêo Paulo e no Rio Grande do Sul.",
   "ini": 33.33,
   "fim": 40.69,
   "palavras": [
@@ -684,7 +684,7 @@
     "f": 39.24
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 39.24,
     "f": 39.4
    },
@@ -830,7 +830,7 @@
  },
  {
   "id": "f9",
-  "fala": "Há risco de alagamentos, enxurradas, deslizamentos de terra e enchentes. O Vale do Itajaí fica em atenção.",
+  "fala": "Há risco de alagamentos, enxurradas, deslizamentos de terra e enchentes. O Vale do Itajaí fica em atençêo.",
   "ini": 47.93,
   "fim": 53.95,
   "palavras": [
@@ -915,7 +915,7 @@
     "f": 53.64
    },
    {
-    "w": "atenção",
+    "w": "atençêo",
     "t": 53.64,
     "f": 53.9
    }

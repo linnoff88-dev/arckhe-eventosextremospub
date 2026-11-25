@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js do REEL 9:16 "Amazônia e o mundo" (versão curta do 16:9 em ../2026-10-12-amazonia-mundo) a partir de tempos.json e da base conferida (base.md).
+"""Monta cena.js do REEL 9:16 "Amazônia e o mundo" (versêo curta do 16:9 em ../2026-10-12-amazonia-mundo) a partir de tempos.json e da base conferida (base.md).
 Fundo: mundo (NASA Blue Marble) + Amazônia em cor real (VIIRS NOAA-20, 10/10/2026, fumaça visível) em C.imagens.
 Fogo: focos VIIRS de 01 a 11/10 (INPE) · contagens oficiais pelo satélite de referência (pesquisa/bruto/focos_resumo.txt).
 Render só mapa: GEO=geo-br.js motor/montar.sh <esta pasta>
@@ -46,7 +46,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -105,7 +105,7 @@ paineis = [
      "contador": {"de": 28.5, "ate": 18.0, "dec": 1, "ini": em("r4", "desceu"), "dur": 1.4, "cor": "#5ec8ff", "unid": "METROS"},
      "l": "julho: ~28,5 m (cheia) → hoje: abaixo de 18 m · recorde de seca: pouco acima de 12 m", "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("r5"), "fim": em("r5", "Comenta") - .05, "k": "O QUE VOCÊ FAZ",
-     "itens": [it("r5", "queima", "🚫🔥 não queima nada"), it("r5", "asma", "😷 proteja quem tem asma"), it("r5", "193", "📞 viu fogo? 193")],
+     "itens": [it("r5", "queima", "🚫🔥 nêo queima nada"), it("r5", "asma", "😷 proteja quem tem asma"), it("r5", "193", "📞 viu fogo? 193")],
      "borda": "rgba(255,42,31,.7)"},
 ]
 cta = {"ini": em("r5", "Comenta"), "fim": DUR, "a": "A FUMAÇA CHEGOU AÍ? COMENTA 👇", "b": "Fogo, fumaça e rio baixo na Amazônia."}
@@ -115,7 +115,7 @@ fontes = [
     {"ini": .5, "fim": ini("r2"), "html": "<b>INPE</b> Queimadas: satélite de referência, bioma Amazônia, 01 a 10/10 de 2024 e 2026 · 2024: pior ano desde 2007 · pontos VIIRS · imagem <b>NASA</b> NOAA-20, 10/10"},
     {"ini": ini("r2"), "fim": ini("r3"), "html": "<b>Copernicus</b> C3S, 12/10/2026 · <b>NOAA</b>/CPC, 08/10/2026: 83% de chance de El Niño histórico"},
     {"ini": ini("r3"), "fim": ini("r4"), "html": "IQAir 07/10 (via Band) · <b>Defesa Civil de Manaus</b> via Agência Brasil, 09/10 · <b>INPE</b>, Pará 01 a 10/10"},
-    {"ini": ini("r4"), "fim": ini("r5"), "html": "Porto de Manaus e <b>SGB</b>: ~28,5 m em 01/07, abaixo de 18 m em 12/10 · projeção até 31/10: 12,31 a 16,50 m · recorde de 2024: 12,11 a 12,26 m"},
+    {"ini": ini("r4"), "fim": ini("r5"), "html": "Porto de Manaus e <b>SGB</b>: ~28,5 m em 01/07, abaixo de 18 m em 12/10 · projeçêo até 31/10: 12,31 a 16,50 m · recorde de 2024: 12,11 a 12,26 m"},
     {"ini": ini("r5"), "fim": DUR, "html": "Bombeiros 193 · Defesa Civil 199"},
 ]
 
@@ -141,4 +141,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": imagens, "pontos": pontos, "rios": rios, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(fogo)} pontos de fogo")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(fogo)} pontos de fogo")

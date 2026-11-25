@@ -287,7 +287,7 @@
     "f": 16.72
    },
    {
-    "w": "Camacã,",
+    "w": "Camacê,",
     "t": 17.2,
     "f": 17.64
    },
@@ -393,7 +393,7 @@
  },
  {
   "id": "f5",
-  "fala": "No Norte e Nordeste, Teresina e Boa Vista marcaram trinta e oito graus. E o Maranhão liderou os focos de fogo.",
+  "fala": "No Norte e Nordeste, Teresina e Boa Vista marcaram trinta e oito graus. E o Maranhêo liderou os focos de fogo.",
   "ini": 24.81,
   "fim": 30.11,
   "palavras": [
@@ -463,7 +463,7 @@
     "f": 28.6
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 28.6,
     "f": 28.88
    },
@@ -569,7 +569,7 @@
  },
  {
   "id": "f7",
-  "fala": "E hoje? Alerta amarelo de tempestade em mil e cinquenta e oito cidades. Na quinta, já são duas mil setecentas e setenta e sete cidades.",
+  "fala": "E hoje? Alerta amarelo de tempestade em mil e cinquenta e oito cidades. Na quinta, já sêo duas mil setecentas e setenta e sete cidades.",
   "ini": 33.85,
   "fim": 40.93,
   "palavras": [
@@ -639,7 +639,7 @@
     "f": 38.78
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 38.78,
     "f": 38.96
    },
@@ -938,7 +938,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 59.11,
   "fim": 61.83,
   "palavras": [
@@ -953,7 +953,7 @@
     "f": 59.56
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 59.56,
     "f": 59.92
    },

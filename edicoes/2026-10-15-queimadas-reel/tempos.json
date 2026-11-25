@@ -372,7 +372,7 @@
  },
  {
   "id": "f3",
-  "fala": "O fogo mudou de lugar e subiu para o Pará. Só em outubro, o estado teve cinco mil quinhentos e quarenta e nove focos. Altamira e São Félix do Xingu lideram o ano.",
+  "fala": "O fogo mudou de lugar e subiu para o Pará. Só em outubro, o estado teve cinco mil quinhentos e quarenta e nove focos. Altamira e Sêo Félix do Xingu lideram o ano.",
   "ini": 26.896,
   "fim": 39.419,
   "palavras": [
@@ -507,7 +507,7 @@
     "f": 36.526
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 36.526,
     "f": 36.896
    },
@@ -545,7 +545,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Amazonas, trinta e seis municípios estão em emergência. E a fumaça levou o ar de Manaus ao nível péssimo.",
+  "fala": "No Amazonas, trinta e seis municípios estêo em emergência. E a fumaça levou o ar de Manaus ao nível péssimo.",
   "ini": 39.419,
   "fim": 47.126,
   "palavras": [
@@ -580,7 +580,7 @@
     "f": 41.641
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 41.641,
     "f": 42.011
    },
@@ -653,7 +653,7 @@
  },
  {
   "id": "f5",
-  "fala": "O El Niño seca o norte, mas a floresta úmida não pega fogo sozinha: esse fogo vem de ação humana. Viu fogo? Ligue cento e noventa e três.",
+  "fala": "O El Niño seca o norte, mas a floresta úmida nêo pega fogo sozinha: esse fogo vem de açêo humana. Viu fogo? Ligue cento e noventa e três.",
   "ini": 47.126,
   "fim": 57.796,
   "palavras": [
@@ -708,7 +708,7 @@
     "f": 50.83
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 50.83,
     "f": 51.2
    },
@@ -748,7 +748,7 @@
     "f": 53.793
    },
    {
-    "w": "ação",
+    "w": "açêo",
     "t": 53.793,
     "f": 54.163
    },
@@ -801,7 +801,7 @@
  },
  {
   "id": "f6",
-  "fala": "Me conta nos comentários: de que região, de que cidade você é? No ARCKHÉ AI você pode aprender sobre inteligência artificial.",
+  "fala": "Me conta nos comentários: de que regiêo, de que cidade você é? No ARCKHÉ AI você pode aprender sobre inteligência artificial.",
   "ini": 57.796,
   "fim": 65.504,
   "palavras": [
@@ -836,7 +836,7 @@
     "f": 60.019
    },
    {
-    "w": "região,",
+    "w": "regiêo,",
     "t": 60.019,
     "f": 60.389
    },

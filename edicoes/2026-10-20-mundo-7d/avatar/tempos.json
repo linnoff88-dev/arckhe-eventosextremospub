@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Vinte de outubro de dois mil e vinte e seis. Super tufão Champi com quase duzentos e noventa quilômetros por hora, seis vítimas na Espanha e oitenta na Tailândia.",
+  "fala": "Vinte de outubro de dois mil e vinte e seis. Super tufêo Champi com quase duzentos e noventa quilômetros por hora, seis vítimas na Espanha e oitenta na Tailândia.",
   "ini": 0.0,
   "fim": 8.89,
   "palavras": [
@@ -36,7 +36,7 @@
     "f": 3.14
    },
    {
-    "w": "-tufão",
+    "w": "-tufêo",
     "t": 3.14,
     "f": 3.58
    },
@@ -453,7 +453,7 @@
  },
  {
   "id": "f5",
-  "fala": "Na Tailândia, a enchente que começou em setembro já soma oitenta vítimas; na segunda, um milhão e oitocentas mil pessoas seguiam atingidas.",
+  "fala": "Na Tailândia, a enchente que começou em setembro já soma oitenta vítimas; na segunda, um milhêo e oitocentas mil pessoas seguiam atingidas.",
   "ini": 30.27,
   "fim": 37.85,
   "palavras": [
@@ -538,7 +538,7 @@
     "f": 36.14
    },
    {
-    "w": "milhão",
+    "w": "milhêo",
     "t": 36.14,
     "f": 36.46
    },
@@ -566,7 +566,7 @@
  },
  {
   "id": "f6",
-  "fala": "Na Indonésia, quatro brigadistas foram vítimas de um incêndio no parque do vulcão Bromo, na ilha de Java, na quinta-feira.",
+  "fala": "Na Indonésia, quatro brigadistas foram vítimas de um incêndio no parque do vulcêo Bromo, na ilha de Java, na quinta-feira.",
   "ini": 37.85,
   "fim": 44.57,
   "palavras": [
@@ -631,7 +631,7 @@
     "f": 42.12
    },
    {
-    "w": "vulcão",
+    "w": "vulcêo",
     "t": 42.12,
     "f": 42.42
    },
@@ -679,7 +679,7 @@
  },
  {
   "id": "f7",
-  "fala": "No México, o furacão Trudy chegou à categoria dois no domingo e nesta terça já tinha se desfeito.",
+  "fala": "No México, o furacêo Trudy chegou à categoria dois no domingo e nesta terça já tinha se desfeito.",
   "ini": 44.57,
   "fim": 50.31,
   "palavras": [
@@ -699,7 +699,7 @@
     "f": 45.74
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 45.74,
     "f": 46.08
    },
@@ -1018,7 +1018,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 66.81,
   "fim": 69.67,
   "palavras": [
@@ -1033,7 +1033,7 @@
     "f": 67.36
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 67.36,
     "f": 67.7
    },

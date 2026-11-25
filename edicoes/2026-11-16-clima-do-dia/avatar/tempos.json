@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Segunda-feira, dezesseis de novembro de dois mil e vinte e seis. São Paulo e Rio de Janeiro têm instabilidade hoje.",
+  "fala": "Segunda-feira, dezesseis de novembro de dois mil e vinte e seis. Sêo Paulo e Rio de Janeiro têm instabilidade hoje.",
   "ini": 0.0,
   "fim": 6.17,
   "palavras": [
@@ -41,7 +41,7 @@
     "f": 3.02
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 3.5,
     "f": 4.1
    },
@@ -89,7 +89,7 @@
  },
  {
   "id": "f2",
-  "fala": "A chuva é mal distribuída: pode cair numa cidade e faltar perto. No litoral sul, a circulação marítima favorece pancadas.",
+  "fala": "A chuva é mal distribuída: pode cair numa cidade e faltar perto. No litoral sul, a circulaçêo marítima favorece pancadas.",
   "ini": 6.17,
   "fim": 13.17,
   "palavras": [
@@ -174,7 +174,7 @@
     "f": 11.2
    },
    {
-    "w": "circulação",
+    "w": "circulaçêo",
     "t": 11.2,
     "f": 11.66
    },
@@ -320,7 +320,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Sul, hoje as pancadas são isoladas. Amanhã, aumentam à tarde e à noite, com risco pontual de granizo e vento.",
+  "fala": "No Sul, hoje as pancadas sêo isoladas. Amanhê, aumentam à tarde e à noite, com risco pontual de granizo e vento.",
   "ini": 21.29,
   "fim": 28.45,
   "palavras": [
@@ -350,7 +350,7 @@
     "f": 23.22
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 23.22,
     "f": 23.38
    },
@@ -360,7 +360,7 @@
     "f": 23.84
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 24.1,
     "f": 24.7
    },
@@ -433,7 +433,7 @@
  },
  {
   "id": "f5",
-  "fala": "Na terça-feira, a chuva deve alcançar Goiás, Tocantins, norte de Minas e o Nordeste, incluindo Maranhão, Piauí e Bahia.",
+  "fala": "Na terça-feira, a chuva deve alcançar Goiás, Tocantins, norte de Minas e o Nordeste, incluindo Maranhêo, Piauí e Bahia.",
   "ini": 28.45,
   "fim": 36.05,
   "palavras": [
@@ -518,7 +518,7 @@
     "f": 34.14
    },
    {
-    "w": "Maranhão,",
+    "w": "Maranhêo,",
     "t": 34.14,
     "f": 34.56
    },
@@ -541,7 +541,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Norte, a chuva segue irregular. Roraima, Amapá e centro-norte do Pará devem ter pouca chuva amanhã.",
+  "fala": "No Norte, a chuva segue irregular. Roraima, Amapá e centro-norte do Pará devem ter pouca chuva amanhê.",
   "ini": 36.05,
   "fim": 43.55,
   "palavras": [
@@ -631,7 +631,7 @@
     "f": 43.24
    },
    {
-    "w": "amanhã.",
+    "w": "amanhê.",
     "t": 43.24,
     "f": 43.5
    }
@@ -639,7 +639,7 @@
  },
  {
   "id": "f7",
-  "fala": "Na quarta-feira, as pancadas devem aumentar em São Paulo e Mato Grosso do Sul. Rio e Espírito Santo têm redução.",
+  "fala": "Na quarta-feira, as pancadas devem aumentar em Sêo Paulo e Mato Grosso do Sul. Rio e Espírito Santo têm reduçêo.",
   "ini": 43.55,
   "fim": 49.75,
   "palavras": [
@@ -684,7 +684,7 @@
     "f": 46.68
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 46.68,
     "f": 46.82
    },
@@ -744,7 +744,7 @@
     "f": 49.3
    },
    {
-    "w": "redução.",
+    "w": "reduçêo.",
     "t": 49.3,
     "f": 49.7
    }
@@ -752,12 +752,12 @@
  },
  {
   "id": "f8",
-  "fala": "Amanhã, as áreas mais frias do sul de Minas e das serras do Sul devem amanhecer entre dez e quinze graus.",
+  "fala": "Amanhê, as áreas mais frias do sul de Minas e das serras do Sul devem amanhecer entre dez e quinze graus.",
   "ini": 49.75,
   "fim": 55.97,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 50.04,
     "f": 50.56
    },

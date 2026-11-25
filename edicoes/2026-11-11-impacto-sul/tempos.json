@@ -207,7 +207,7 @@
  },
  {
   "id": "f3",
-  "fala": "Nas Missões, no Rio Grande do Sul, as pancadas caíram mais fortes durante a manhã.",
+  "fala": "Nas Missões, no Rio Grande do Sul, as pancadas caíram mais fortes durante a manhê.",
   "ini": 18.262,
   "fim": 24.444,
   "palavras": [
@@ -282,7 +282,7 @@
     "f": 23.543
    },
    {
-    "w": "manhã.",
+    "w": "manhê.",
     "t": 23.543,
     "f": 23.883
    }
@@ -290,7 +290,7 @@
  },
  {
   "id": "f4",
-  "fala": "O motivo é o ar quente que ficou sobre a região. Com calor e umidade, as nuvens de tempestade crescem ao longo do dia.",
+  "fala": "O motivo é o ar quente que ficou sobre a regiêo. Com calor e umidade, as nuvens de tempestade crescem ao longo do dia.",
   "ini": 24.444,
   "fim": 31.872,
   "palavras": [
@@ -345,7 +345,7 @@
     "f": 26.644
    },
    {
-    "w": "região.",
+    "w": "regiêo.",
     "t": 26.644,
     "f": 26.884
    },
@@ -418,12 +418,12 @@
  },
  {
   "id": "f5",
-  "fala": "Atenção esta noite: o INMET tem aviso de tempestade em quatrocentas e setenta cidades do Sul até quinta ao meio-dia.",
+  "fala": "Atençêo esta noite: o INMET tem aviso de tempestade em quatrocentas e setenta cidades do Sul até quinta ao meio-dia.",
   "ini": 31.872,
   "fim": 39.339,
   "palavras": [
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 31.872,
     "f": 32.372
    },
@@ -639,7 +639,7 @@
  },
  {
   "id": "f7",
-  "fala": "Se você está no oeste do Paraná, a quinta também pede atenção: o aviso segue em duzentas e oitenta e seis cidades paranaenses.",
+  "fala": "Se você está no oeste do Paraná, a quinta também pede atençêo: o aviso segue em duzentas e oitenta e seis cidades paranaenses.",
   "ini": 48.084,
   "fim": 58.218,
   "palavras": [
@@ -699,7 +699,7 @@
     "f": 51.344
    },
    {
-    "w": "atenção.",
+    "w": "atençêo.",
     "t": 51.344,
     "f": 51.564
    },
@@ -742,7 +742,7 @@
  },
  {
   "id": "f8",
-  "fala": "Em Curitiba, a previsão é de dezenove milímetros de chuva na quinta. No geral, os volumes não devem ser altos, mas a pancada isolada pode vir com raios e granizo.",
+  "fala": "Em Curitiba, a previsêo é de dezenove milímetros de chuva na quinta. No geral, os volumes nêo devem ser altos, mas a pancada isolada pode vir com raios e granizo.",
   "ini": 58.218,
   "fim": 70.726,
   "palavras": [
@@ -762,7 +762,7 @@
     "f": 59.518
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 59.518,
     "f": 60.138
    },
@@ -827,7 +827,7 @@
     "f": 64.038
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 64.038,
     "f": 64.318
    },

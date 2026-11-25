@@ -129,7 +129,7 @@
  },
  {
   "id": "f2",
-  "fala": "El Niño não é um menino. É o mar lá do Pacífico, do outro lado da América, que esquentou demais. Perto do Peru, a água tá cinco graus acima do normal.",
+  "fala": "El Niño nêo é um menino. É o mar lá do Pacífico, do outro lado da América, que esquentou demais. Perto do Peru, a água tá cinco graus acima do normal.",
   "ini": 8.555,
   "fim": 19.415,
   "palavras": [
@@ -149,7 +149,7 @@
     "f": 9.055
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 9.115,
     "f": 9.535
    },
@@ -586,7 +586,7 @@
  },
  {
   "id": "f6",
-  "fala": "E isso chega na roça: soja e café em risco, falta água pro gado no sertão, e o trigo do Sul sofre com tanta chuva.",
+  "fala": "E isso chega na roça: soja e café em risco, falta água pro gado no sertêo, e o trigo do Sul sofre com tanta chuva.",
   "ini": 38.422,
   "fim": 46.69,
   "palavras": [
@@ -671,7 +671,7 @@
     "f": 42.902
    },
    {
-    "w": "sertão",
+    "w": "sertêo",
     "t": 42.902,
     "f": 43.382
    },
@@ -724,7 +724,7 @@
  },
  {
   "id": "f7",
-  "fala": "E não passa amanhã. O pico deve vir até dezembro, e ele segue forte até março.",
+  "fala": "E nêo passa amanhê. O pico deve vir até dezembro, e ele segue forte até março.",
   "ini": 46.69,
   "fim": 52.354,
   "palavras": [
@@ -734,7 +734,7 @@
     "f": 46.849
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 46.849,
     "f": 46.97
    },
@@ -744,7 +744,7 @@
     "f": 47.25
    },
    {
-    "w": "amanhã.",
+    "w": "amanhê.",
     "t": 47.25,
     "f": 47.83
    },
@@ -812,7 +812,7 @@
  },
  {
   "id": "f8",
-  "fala": "O que fazer? Guarda água, não queima nada, e se tu mora perto de rio ou de morro, manda o teu CEP por mensagem de texto pro quarenta mil cento e noventa e nove e recebe o alerta da Defesa Civil.",
+  "fala": "O que fazer? Guarda água, nêo queima nada, e se tu mora perto de rio ou de morro, manda o teu CEP por mensagem de texto pro quarenta mil cento e noventa e nove e recebe o alerta da Defesa Civil.",
   "ini": 52.354,
   "fim": 65.507,
   "palavras": [
@@ -842,7 +842,7 @@
     "f": 54.034
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 54.294,
     "f": 54.594
    },
@@ -1000,7 +1000,7 @@
  },
  {
   "id": "f9",
-  "fala": "E aí, tu já tá sentindo? Mais calor, mais seca ou chuva demais? Comenta aqui de que cidade e de que região tu é.",
+  "fala": "E aí, tu já tá sentindo? Mais calor, mais seca ou chuva demais? Comenta aqui de que cidade e de que regiêo tu é.",
   "ini": 65.507,
   "fim": 73.513,
   "palavras": [
@@ -1110,7 +1110,7 @@
     "f": 72.247
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 72.247,
     "f": 72.627
    },

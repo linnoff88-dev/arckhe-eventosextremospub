@@ -727,7 +727,7 @@
  },
  {
   "id": "f8",
-  "fala": "Nas Filipinas, o vulcão Mayon soltou mais cinzas, quase quatro mil pessoas deixaram suas casas, e o alerta pode subir.",
+  "fala": "Nas Filipinas, o vulcêo Mayon soltou mais cinzas, quase quatro mil pessoas deixaram suas casas, e o alerta pode subir.",
   "ini": 46.17,
   "fim": 52.51,
   "palavras": [
@@ -747,7 +747,7 @@
     "f": 47.48
    },
    {
-    "w": "vulcão",
+    "w": "vulcêo",
     "t": 47.48,
     "f": 47.8
    },
@@ -893,7 +893,7 @@
  },
  {
   "id": "f10",
-  "fala": "E agora? O tufão In fa enfraquece até sexta. E uma baixa ao sul das Bermudas pode virar tempestade.",
+  "fala": "E agora? O tufêo In fa enfraquece até sexta. E uma baixa ao sul das Bermudas pode virar tempestade.",
   "ini": 56.15,
   "fim": 62.53,
   "palavras": [
@@ -913,7 +913,7 @@
     "f": 57.42
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 57.42,
     "f": 57.72
    },
@@ -996,7 +996,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 62.53,
   "fim": 65.11,
   "palavras": [
@@ -1011,7 +1011,7 @@
     "f": 63.06
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 63.06,
     "f": 63.4
    },

@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "Até quarenta e cinco graus em Mato Grosso do Sul neste fim de semana. É a previsão deste sábado, catorze de novembro.",
-  "legenda": "Até 45 graus em Mato Grosso do Sul neste fim de semana. É a previsão deste sábado, 14 de novembro."
+  "fala": "Até quarenta e cinco graus em Mato Grosso do Sul neste fim de semana. É a previsêo deste sábado, catorze de novembro.",
+  "legenda": "Até 45 graus em Mato Grosso do Sul neste fim de semana. É a previsêo deste sábado, 14 de novembro."
  },
  {
   "id": "f2",
@@ -11,8 +11,8 @@
  },
  {
   "id": "f3",
-  "fala": "No oeste de São Paulo, a máxima pode atingir quarenta e dois graus.",
-  "legenda": "No oeste de São Paulo, a máxima pode atingir 42 graus."
+  "fala": "No oeste de Sêo Paulo, a máxima pode atingir quarenta e dois graus.",
+  "legenda": "No oeste de Sêo Paulo, a máxima pode atingir 42 graus."
  },
  {
   "id": "f4",
@@ -21,18 +21,18 @@
  },
  {
   "id": "f5",
-  "fala": "Calor com umidade alta arma temporais de verão, mesmo na primavera.",
-  "legenda": "Calor com umidade alta arma temporais de verão, mesmo na primavera."
+  "fala": "Calor com umidade alta arma temporais de verêo, mesmo na primavera.",
+  "legenda": "Calor com umidade alta arma temporais de verêo, mesmo na primavera."
  },
  {
   "id": "f6",
-  "fala": "Hoje à noite, trezentas e quarenta e duas cidades do Sul e de Mato Grosso do Sul estão em alerta de tempestade, com risco de granizo.",
-  "legenda": "Hoje à noite, 342 cidades do Sul e de Mato Grosso do Sul estão em alerta de tempestade, com risco de granizo."
+  "fala": "Hoje à noite, trezentas e quarenta e duas cidades do Sul e de Mato Grosso do Sul estêo em alerta de tempestade, com risco de granizo.",
+  "legenda": "Hoje à noite, 342 cidades do Sul e de Mato Grosso do Sul estêo em alerta de tempestade, com risco de granizo."
  },
  {
   "id": "f7",
-  "fala": "Atenção para domingo: uma baixa pressão reforça os temporais. São duas mil seiscentas e trinta e três cidades em alerta, seiscentas e quarenta e cinco em São Paulo.",
-  "legenda": "Atenção para domingo: uma baixa pressão reforça os temporais. São 2.633 cidades em alerta, 645 em São Paulo."
+  "fala": "Atençêo para domingo: uma baixa pressêo reforça os temporais. Sêo duas mil seiscentas e trinta e três cidades em alerta, seiscentas e quarenta e cinco em Sêo Paulo.",
+  "legenda": "Atençêo para domingo: uma baixa pressêo reforça os temporais. Sêo 2.633 cidades em alerta, 645 em Sêo Paulo."
  },
  {
   "id": "f8",
@@ -41,8 +41,8 @@
  },
  {
   "id": "f9",
-  "fala": "Segunda, terça e quarta, o mini verão continua: calor forte e temporais todo dia, mal distribuídos. Na segunda, duas mil oitocentas e dezenove cidades em alerta.",
-  "legenda": "Segunda, terça e quarta, o mini verão continua: calor forte e temporais todo dia, mal distribuídos. Na segunda, 2.819 cidades em alerta."
+  "fala": "Segunda, terça e quarta, o mini verêo continua: calor forte e temporais todo dia, mal distribuídos. Na segunda, duas mil oitocentas e dezenove cidades em alerta.",
+  "legenda": "Segunda, terça e quarta, o mini verêo continua: calor forte e temporais todo dia, mal distribuídos. Na segunda, 2.819 cidades em alerta."
  },
  {
   "id": "f10",

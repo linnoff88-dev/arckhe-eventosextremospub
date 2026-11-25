@@ -134,7 +134,7 @@
  },
  {
   "id": "f2",
-  "fala": "No Paraná, Capitão Leônidas Marques teve cento e vinte e quatro milímetros em um dia. São Miguel do Iguaçu, quarenta e dois em três horas.",
+  "fala": "No Paraná, Capitêo Leônidas Marques teve cento e vinte e quatro milímetros em um dia. Sêo Miguel do Iguaçu, quarenta e dois em três horas.",
   "ini": 7.19,
   "fim": 14.49,
   "palavras": [
@@ -149,7 +149,7 @@
     "f": 8.0
    },
    {
-    "w": "capitão",
+    "w": "capitêo",
     "t": 8.02,
     "f": 8.56
    },
@@ -199,7 +199,7 @@
     "f": 11.64
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 11.86,
     "f": 12.18
    },
@@ -242,7 +242,7 @@
  },
  {
   "id": "f3",
-  "fala": "No Amazonas, o fogo não para. Ontem o satélite de referência contou mil cento e cinquenta e cinco focos no país. Quatrocentos e noventa e quatro só no Amazonas.",
+  "fala": "No Amazonas, o fogo nêo para. Ontem o satélite de referência contou mil cento e cinquenta e cinco focos no país. Quatrocentos e noventa e quatro só no Amazonas.",
   "ini": 14.49,
   "fim": 23.35,
   "palavras": [
@@ -267,7 +267,7 @@
     "f": 15.84
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 15.84,
     "f": 15.9
    },
@@ -433,7 +433,7 @@
  },
  {
   "id": "f5",
-  "fala": "Em Belém, hoje é Círio. E o INMET avisa: a sensação de calor pode chegar a quarenta graus.",
+  "fala": "Em Belém, hoje é Círio. E o INMET avisa: a sensaçêo de calor pode chegar a quarenta graus.",
   "ini": 28.35,
   "fim": 33.95,
   "palavras": [
@@ -488,7 +488,7 @@
     "f": 31.88
    },
    {
-    "w": "sensação",
+    "w": "sensaçêo",
     "t": 31.88,
     "f": 32.24
    },
@@ -649,12 +649,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã, feriado, o alerta laranja vai pro Sul: quatrocentas e quarenta e nove cidades. E hoje Teresina pode chegar a trinta e nove graus.",
+  "fala": "Amanhê, feriado, o alerta laranja vai pro Sul: quatrocentas e quarenta e nove cidades. E hoje Teresina pode chegar a trinta e nove graus.",
   "ini": 41.35,
   "fim": 48.01,
   "palavras": [
    {
-    "w": "Amanhã",
+    "w": "Amanhê",
     "t": 41.66,
     "f": 42.1
    },

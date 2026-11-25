@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 12/11/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 12/11/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md: calor e umidade com núcleos de chuva em SP, Goiânia e Brasília,
 chuva à tarde no Sul com risco de granizo e vento, mais de 100 mm ontem no Mato Grosso, chuva de Fortaleza a Recife e
-no sul da Bahia, frio no sábado (São Joaquim 5–7 °C, SP e BH 15 °C de mínima), chuva avançando no Nordeste no domingo,
+no sul da Bahia, frio no sábado (Sêo Joaquim 5–7 °C, SP e BH 15 °C de mínima), chuva avançando no Nordeste no domingo,
 15 dias com chuva acima da média no centro-sul e no Nordeste, nova massa de ar frio a partir do dia 20), dos avisos do
 INMET de hoje (tempestade em 2746 cidades: SP 645, MG 551, PR 399; acumulado de chuva na Bahia), da máxima de Teresina
 (Open-Meteo, previsao7d.json), do timelapse do GOES-19 (NASA GIBS) e da chuva prevista de 12 a 26/11 na grade do Brasil
@@ -10,9 +10,9 @@ INMET de hoje (tempestade em 2746 cidades: SP 645, MG 551, PR 399; acumulado de 
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "ALERTA DE / TEMPESTADE / HOJE / 2.746 CIDADES"), data grande,
-Brasil com os estados do aviso de tempestade (contador 2746), foto do granizo (Codex, ilustração) na palavra "granizo",
+Brasil com os estados do aviso de tempestade (contador 2746), foto do granizo (Codex, ilustraçêo) na palavra "granizo",
 IR do GOES-19 sobre SP/Goiânia/Brasília, SP 645 → total 2746, Sul inclinado (trovoada, granizo, vento), foto do toró
-(Codex, ilustração) no Mato Grosso, Nordeste (Fortaleza, Recife, sul da Bahia, Teresina 39 °C), serra catarinense e
+(Codex, ilustraçêo) no Mato Grosso, Nordeste (Fortaleza, Recife, sul da Bahia, Teresina 39 °C), serra catarinense e
 mínimas de sábado, colunas 3D da chuva prevista até 26/11 girando no Nordeste e depois no centro-sul, frio do dia 20.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
@@ -62,7 +62,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -99,9 +99,9 @@ BRL = {"lon": -51.0, "lat": -17.0, "zoom": 3.65}       # f1: Brasil com os estad
 NUC = {"lon": -48.5, "lat": -19.5, "zoom": 4.75}       # f2: núcleos de chuva (SP, Goiânia, Brasília) + IR
 SE = {"lon": -48.0, "lat": -21.5, "zoom": 4.5}         # f3: SP, MG, PR
 SUL = {"lon": -51.0, "lat": -27.0, "zoom": 5.3}        # f4: PR, SC, norte do RS (inclinada)
-MT = {"lon": -54.5, "lat": -12.5, "zoom": 4.9}         # f5: Mato Grosso, Tocantins, Maranhão
+MT = {"lon": -54.5, "lat": -12.5, "zoom": 4.9}         # f5: Mato Grosso, Tocantins, Maranhêo
 NE = {"lon": -40.5, "lat": -9.0, "zoom": 4.9}          # f6: Fortaleza a Recife, sul da Bahia, Teresina
-SERRA = {"lon": -49.9, "lat": -28.0, "zoom": 6.0}      # f7: São Joaquim
+SERRA = {"lon": -49.9, "lat": -28.0, "zoom": 6.0}      # f7: Sêo Joaquim
 SEF = {"lon": -46.5, "lat": -22.5, "zoom": 5.0}        # f7: mínimas de SP e BH
 NEC = {"lon": -42.0, "lat": -10.5, "zoom": 4.6}        # f8: colunas no Nordeste
 CSC = {"lon": -47.5, "lat": -18.0, "zoom": 4.2}        # f9: colunas no centro-sul
@@ -169,8 +169,8 @@ VGO = VUF("GO")
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa, granizo, toró
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/granizo.png", "ini": GRA, "fim": ini("f2") + .2, "fade": .25, "zoom": .05, "selo": "ilustração"},
-         {"src": "capa-dia/toro.png", "ini": TORO, "fim": TORO_F, "fade": .25, "zoom": .05, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": GRA, "fim": ini("f2") + .2, "fade": .25, "zoom": .05, "selo": "ilustraçêo"},
+         {"src": "capa-dia/toro.png", "ini": TORO, "fim": TORO_F, "fade": .25, "zoom": .05, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- estados
 estados = [
@@ -195,23 +195,23 @@ estados = [
 ]
 
 pinos = [
-    {"nome": "São Paulo", "sub": "núcleo de chuva", "lon": -46.63, "lat": -23.55, "ini": em("f2", "Paulo"), "fim": ini("f3"), "h": 200},
+    {"nome": "Sêo Paulo", "sub": "núcleo de chuva", "lon": -46.63, "lat": -23.55, "ini": em("f2", "Paulo"), "fim": ini("f3"), "h": 200},
     {"nome": "Goiânia", "sub": "núcleo de chuva", "lon": -49.25, "lat": -16.68, "ini": em("f2", "Goiânia"), "fim": ini("f3"), "h": 150},
     {"nome": "Brasília", "sub": "núcleo de chuva", "lon": -47.88, "lat": -15.79, "ini": em("f2", "Brasília"), "fim": ini("f3"), "h": 260},
-    {"nome": "São Paulo", "sub": f"{UF_H['SP']} cidades em alerta", "lon": -48.5, "lat": -22.3, "ini": em("f3", "Paulo"), "fim": ini("f4"), "h": 180},
+    {"nome": "Sêo Paulo", "sub": f"{UF_H['SP']} cidades em alerta", "lon": -48.5, "lat": -22.3, "ini": em("f3", "Paulo"), "fim": ini("f4"), "h": 180},
     {"nome": "Minas Gerais", "sub": f"{UF_H['MG']} cidades em alerta", "lon": -44.5, "lat": -18.5, "ini": em("f3", "Minas"), "fim": ini("f4"), "h": 220},
     {"nome": "Paraná", "sub": f"{UF_H['PR']} cidades em alerta", "lon": -51.6, "lat": -24.6, "ini": em("f3", "Paraná"), "fim": ini("f4"), "h": 150},
     {"nome": "Paraná e SC", "sub": "chuva à tarde", "lon": -50.5, "lat": -26.0, "ini": em("f4", "Paraná"), "fim": ini("f5"), "h": 200},
     {"nome": "Norte do RS", "sub": "trovoada, granizo e vento", "lon": -52.4, "lat": -28.3, "ini": em("f4", "gaúcho"), "fim": ini("f5"), "h": 150},
     {"nome": "Mato Grosso", "sub": "mais de 100 mm ontem", "lon": -55.5, "lat": -13.0, "ini": TORO_F, "fim": ini("f6"), "h": 200},
     {"nome": "Tocantins", "sub": "pancadas hoje", "lon": -48.3, "lat": -10.2, "ini": em("f5", "Tocantins"), "fim": ini("f6"), "h": 150},
-    {"nome": "Maranhão", "sub": "pancadas hoje", "lon": -45.3, "lat": -5.0, "ini": em("f5", "Maranhão"), "fim": ini("f6"), "h": 180},
+    {"nome": "Maranhêo", "sub": "pancadas hoje", "lon": -45.3, "lat": -5.0, "ini": em("f5", "Maranhêo"), "fim": ini("f6"), "h": 180},
     {"nome": "Fortaleza", "sub": "chuva hoje", "lon": -38.54, "lat": -3.73, "ini": em("f6", "Fortaleza"), "fim": ini("f7"), "h": 200},
     {"nome": "Recife", "sub": "chuva hoje", "lon": -34.88, "lat": -8.05, "ini": em("f6", "Recife"), "fim": ini("f7"), "h": 160},
     {"nome": "Sul da Bahia", "sub": f"INMET: acumulado de chuva em {UF_AC['BA']} cidades", "lon": -39.6, "lat": -14.8, "ini": em("f6", "Bahia"), "fim": ini("f7"), "h": 180},
     {"nome": "Teresina", "sub": f"máxima de {round(TPICO[0])} °C hoje", "lon": -42.80, "lat": -5.09, "ini": em("f6", "Teresina"), "fim": ini("f7"), "h": 240},
-    {"nome": "São Joaquim (SC)", "sub": "sábado: 5 a 7 °C", "lon": -49.93, "lat": -28.29, "ini": em("f7", "Joaquim"), "fim": em("f7", "Paulo"), "h": 200},
-    {"nome": "São Paulo", "sub": "sábado: mínima de 15 °C", "lon": -46.63, "lat": -23.55, "ini": em("f7", "Paulo"), "fim": ini("f8"), "h": 160},
+    {"nome": "Sêo Joaquim (SC)", "sub": "sábado: 5 a 7 °C", "lon": -49.93, "lat": -28.29, "ini": em("f7", "Joaquim"), "fim": em("f7", "Paulo"), "h": 200},
+    {"nome": "Sêo Paulo", "sub": "sábado: mínima de 15 °C", "lon": -46.63, "lat": -23.55, "ini": em("f7", "Paulo"), "fim": ini("f8"), "h": 160},
     {"nome": "Belo Horizonte", "sub": "sábado: mínima de 15 °C", "lon": -43.94, "lat": -19.92, "ini": em("f7", "Belo"), "fim": ini("f8"), "h": 200},
     {"nome": f"{NE_TOP[1]} mm até 26/11", "sub": f"soma prevista ({NE_TOP[0]['uf']}) · Open-Meteo", "lon": NE_TOP[0]["p"][0], "lat": NE_TOP[0]["p"][1],
      "ini": em("f8", "Nordeste"), "fim": ini("f9"), "h": 260},
@@ -235,11 +235,11 @@ paineis = [
      "l": "chuva, raios, vento e granizo", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "NÚCLEOS DE CHUVA",
      "itens": [{"t": em("f2", "calor"), "txt": "🌡️ calor + umidade"},
-               {"t": em("f2", "Paulo"), "txt": "⛈️ São Paulo"},
+               {"t": em("f2", "Paulo"), "txt": "⛈️ Sêo Paulo"},
                {"t": em("f2", "Goiânia"), "txt": "⛈️ Goiânia e Brasília"}],
      "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "INMET · TEMPESTADE HOJE",
-     "contador": conta(UF_H["SP"], "f3", "645", "#ff2a1f", "CIDADES EM SÃO PAULO"),
+     "contador": conta(UF_H["SP"], "f3", "645", "#ff2a1f", "CIDADES EM SêO PAULO"),
      "itens": [{"t": em("f3", "551"), "txt": f"⛈️ MG {UF_H['MG']} · PR {UF_H['PR']}"},
                {"t": em("f3", "399"), "txt": f"🇧🇷 TOTAL NO BRASIL: {len(TEMP):,}".replace(",", ".")}],
      "borda": "rgba(255,42,31,.8)"},
@@ -250,7 +250,7 @@ paineis = [
      "l": "PR, SC e norte do RS", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "MATO GROSSO · ONTEM",
      "contador": conta(100, "f5", "100", "#5ec8ff", "MM EM POUCO TEMPO"),
-     "itens": [{"t": em("f5", "Tocantins"), "txt": "🌧️ hoje: Tocantins e Maranhão"}],
+     "itens": [{"t": em("f5", "Tocantins"), "txt": "🌧️ hoje: Tocantins e Maranhêo"}],
      "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "NORDESTE · HOJE",
      "itens": [{"t": em("f6", "Fortaleza"), "txt": "🌧️ de Fortaleza a Recife"},
@@ -258,22 +258,22 @@ paineis = [
      "contador": conta(39, "f6", "39", "#ff2a1f", "°C EM TERESINA"),
      "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "SÁBADO · MÍNIMAS",
-     "itens": [{"t": em("f7", "Joaquim"), "txt": "❄️ São Joaquim 5 a 7 °C"},
-               {"t": em("f7", "Paulo"), "txt": "🥶 São Paulo 15 °C"},
+     "itens": [{"t": em("f7", "Joaquim"), "txt": "❄️ Sêo Joaquim 5 a 7 °C"},
+               {"t": em("f7", "Paulo"), "txt": "🥶 Sêo Paulo 15 °C"},
                {"t": em("f7", "Belo"), "txt": "🥶 Belo Horizonte 15 °C"}],
-     "l": "previsão", "borda": "rgba(150,210,255,.8)"},
+     "l": "previsêo", "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "DOMINGO · NORDESTE",
-     "itens": [{"t": em("f8", "Pernambuco"), "txt": "🌧️ sertão de PE e Paraíba"},
-               {"t": em("f8", "Bahia"), "txt": "🌧️ Bahia, Piauí e Maranhão"}],
+     "itens": [{"t": em("f8", "Pernambuco"), "txt": "🌧️ sertêo de PE e Paraíba"},
+               {"t": em("f8", "Bahia"), "txt": "🌧️ Bahia, Piauí e Maranhêo"}],
      "l": "colunas: chuva prevista somada até 26/11", "borda": "rgba(60,150,255,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "15 DIAS (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "15 DIAS (PREVISêO)",
      "itens": [{"t": em("f9", "acima"), "txt": "🌧️ acima da média: CO, SE, Sul e NE"},
                {"t": em("f9", "Amazônia"), "txt": "🟧 abaixo: Amazônia"}],
      "l": f"Open-Meteo: até {VTOPO} mm em {TOPO['uf']} · {VGO} mm em GO", "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "A PARTIR DE 20/11",
      "itens": [{"t": em("f10", "frio"), "txt": "❄️ nova massa de ar frio"},
                {"t": em("f10", "Sudeste"), "txt": "🥶 Sul e Sudeste"}],
-     "l": "previsão", "borda": "rgba(150,210,255,.8)"},
+     "l": "previsêo", "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
      "itens": [{"t": em("f11", "onde"), "txt": "📍 DE ONDE VOCÊ É?"}, {"t": em("f11", "tempo"), "txt": "🌦️ COMO ESTÁ AÍ?"}],
      "borda": "rgba(250,204,21,.8)"},
@@ -293,13 +293,13 @@ club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprend
 fontes = [
     {"ini": CAPA, "fim": HERO_F, "html": f"<b>{MET}</b> · <b>INMET</b>"},
     {"ini": HERO_F, "fim": GRA, "html": f"<b>INMET</b>, aviso de tempestade de 12/11 · <b>{MET}</b>"},
-    {"ini": GRA, "fim": ini("f2"), "html": f"<b>{MET}</b> · foto do granizo: ilustração"},
+    {"ini": GRA, "fim": ini("f2"), "html": f"<b>{MET}</b> · foto do granizo: ilustraçêo"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": f"<b>{MET}</b> · satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE}"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INMET</b>, aviso de tempestade de 12/11"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b>"},
-    {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>{MET}</b> · foto do temporal: ilustração"},
+    {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>{MET}</b> · foto do temporal: ilustraçêo"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · <b>INMET</b>, acumulado de chuva · <b>Open-Meteo</b>, máxima de Teresina"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsão"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · previsêo"},
     {"ini": ini("f8"), "fim": ini("f10"), "html": f"<b>{MET}</b> · <b>Open-Meteo</b>, chuva prevista somada de 12 a 26/11"},
     {"ini": ini("f10"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
@@ -335,6 +335,6 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"INMET tempestade hoje {len(TEMP)} (SP {UF_H['SP']} MG {UF_H['MG']} PR {UF_H['PR']}) · acumulado BA {UF_AC['BA']} · "
       f"colunas {len(col)} (topo {VTOPO} mm em {TOPO['uf']}) · NE {NE_TOP[1]} mm ({NE_TOP[0]['uf']}) · GO {VGO} mm · Teresina {TPICO[0]}")

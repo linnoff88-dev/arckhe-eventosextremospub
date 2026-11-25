@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Situação dos Eventos Extremos de 05/11/2026 (impactos de 04/11): dois tornados no oeste de SC (Chapecó ~10h30 e
+"""Situaçêo dos Eventos Extremos de 05/11/2026 (impactos de 04/11): dois tornados no oeste de SC (Chapecó ~10h30 e
 Xanxerê ~10h48), Maringá (PR) e o granizo na Grande Curitiba, balanço da Defesa Civil do PR, como nasce um tornado
 (3 ilustrações do Codex) e o alerta para sábado. Fatos e fontes: pesquisa/FATOS.md.
 Grava cena.js (motor/mapa.html) e clipes_tempo.json (onde entra cada clipe real; montar_clipes.sh põe por cima).
@@ -49,7 +49,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -130,11 +130,11 @@ SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint
        "ir": {"frames": [f"sat/web/ir{i:02d}.jpg" for i in IRQ], "tempos": [brt(TS[i]) for i in IRQ],
               "ini": CAPA, "fim": ONTEM + .3, "dur": ONTEM - CAPA + .3, "alfa": .9, "rotulo": "GOES-19 · 04/11, 10h às 14h"}}
 
-# ---------------------------------------------------------------- telas cheias: capa e "como nasce um tornado" (Codex, ilustração)
+# ---------------------------------------------------------------- telas cheias: capa e "como nasce um tornado" (Codex, ilustraçêo)
 telas = [{"src": "capa-dia/abertura-916.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/explica1.png", "ini": ini("f8") - .1, "fim": ini("f9") + .3, "fade": .3, "zoom": .06, "selo": "ilustração"},
-         {"src": "capa-dia/explica2.png", "ini": ini("f9"), "fim": ini("f10") + .3, "fade": .3, "zoom": .06, "selo": "ilustração"},
-         {"src": "capa-dia/explica3.png", "ini": ini("f10"), "fim": fim("f10") + .3, "fade": .3, "zoom": .06, "selo": "ilustração"}]
+         {"src": "capa-dia/explica1.png", "ini": ini("f8") - .1, "fim": ini("f9") + .3, "fade": .3, "zoom": .06, "selo": "ilustraçêo"},
+         {"src": "capa-dia/explica2.png", "ini": ini("f9"), "fim": ini("f10") + .3, "fade": .3, "zoom": .06, "selo": "ilustraçêo"},
+         {"src": "capa-dia/explica3.png", "ini": ini("f10"), "fim": fim("f10") + .3, "fade": .3, "zoom": .06, "selo": "ilustraçêo"}]
 
 estados = [
     {"id": "sc", "ini": CAPA + .5, "fim": ini("f6") + .3, "ufs": ["SC"], "cor": VERM, "alfa": .22},
@@ -157,7 +157,7 @@ def conta(ate, fid, palavra, cor, unid, dec=0, lead=LEAD, de=0, k=1):
     return {"de": de, "ate": ate, "dec": dec, "ini": em(fid, palavra, k) - lead, "dur": lead, "cor": cor, "unid": unid}
 hero = [{"ini": CAPA - .2, "fim": ONTEM - .1,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">SITUAÇÃO DOS EVENTOS EXTREMOS</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">SITUAÇêO DOS EVENTOS EXTREMOS</div>'
                  '<div class="t1" style="font-size:96px">2 TORNADOS</div>'
                  '<div class="t4" style="font-size:44px;line-height:1.35">em 18 minutos no oeste de SC</div>'}]
 P2 = em("f4", "2.478") - 1.1
@@ -178,7 +178,7 @@ paineis = [
     {"ini": P2, "fim": P3, "k": "CHAPECÓ · OCORRÊNCIAS",
      "contador": conta(2478, "f4", "2.478", "#ff8c1a", "CHAMADOS"), "l": "destelhamentos, árvores, rede elétrica", "borda": "rgba(255,140,26,.8)"},
     {"ini": P3, "fim": ini("f5"), "k": "CORPO DE BOMBEIROS (CBMSC)",
-     "contador": conta(400, "f4", "400", "#ff8c1a", "FAMÍLIAS ATENDIDAS (MAIS DE)"), "l": "lonas, remoção de árvores", "borda": "rgba(255,140,26,.8)"},
+     "contador": conta(400, "f4", "400", "#ff8c1a", "FAMÍLIAS ATENDIDAS (MAIS DE)"), "l": "lonas, remoçêo de árvores", "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f5"), "fim": X200, "k": "XANXERÊ · 2º TORNADO",
      "itens": [{"t": em("f5", "radar"), "txt": "📡 confirmado no radar"}, {"t": XAN, "txt": "🌪️ ~10h48 · 18 min depois"}], "borda": "rgba(255,42,31,.8)"},
     {"ini": X200, "fim": ini("f6"), "k": "XANXERÊ · DEFESA CIVIL",
@@ -191,7 +191,7 @@ paineis = [
      "contador": conta(2695, "f7", "2.695", "#ff8c1a", "CASAS DANIFICADAS"), "l": "7 destruídas · 284 desalojados", "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f8"), "fim": ini("f11"), "k": "COMO NASCE UM TORNADO",
      "itens": [{"t": em("f8", "quente"), "txt": "1️⃣ ar quente e úmido sobe"}, {"t": em("f9", "girar"), "txt": "2️⃣ o vento faz o ar girar"},
-               {"t": em("f10", "pé"), "txt": "3️⃣ o giro fica em pé"}, {"t": em("f10", "chão"), "txt": "🌪️ toca o chão: tornado"}],
+               {"t": em("f10", "pé"), "txt": "3️⃣ o giro fica em pé"}, {"t": em("f10", "chêo"), "txt": "🌪️ toca o chêo: tornado"}],
      "borda": "rgba(250,204,21,.8)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "SÁBADO 07/11 · ALERTA",
      "itens": [{"t": em("f11", "frente"), "txt": "❄️ nova frente fria"}, {"t": em("f11", "tempestade"), "txt": "⛈️ tempestade forte no Sul"}],
@@ -214,8 +214,8 @@ fontes = [
     {"ini": CAPA, "fim": ONTEM, "html": f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 04/11"},
     {"ini": ONTEM, "fim": ini("f6"), "html": SC_F + " · vídeos de 04/11"},
     {"ini": ini("f6"), "fim": ini("f8"), "html": "<b>Defesa Civil do PR</b> (SISDC, 18h de 04/11)"},
-    {"ini": ini("f8"), "fim": ini("f11"), "html": "como nasce um tornado: ilustração"},
-    {"ini": ini("f11"), "fim": DUR, "html": "<b>INMET</b> · previsão de 05/11/2026"},
+    {"ini": ini("f8"), "fim": ini("f11"), "html": "como nasce um tornado: ilustraçêo"},
+    {"ini": ini("f11"), "fim": DUR, "html": "<b>INMET</b> · previsêo de 05/11/2026"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -243,4 +243,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": [], "colunas": [], "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · {len(clipes)} clipes ({sum(c['fim'] - c['ini'] for c in clipes):.0f} s)")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · {len(clipes)} clipes ({sum(c['fim'] - c['ini'] for c in clipes):.0f} s)")

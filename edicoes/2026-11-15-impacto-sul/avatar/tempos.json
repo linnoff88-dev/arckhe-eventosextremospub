@@ -202,7 +202,7 @@
  },
  {
   "id": "f3",
-  "fala": "Em Santa Catarina, granizo cobriu o chão em Santo Amaro da Imperatriz. Lages também teve chuva intensa e gelo nesta tarde.",
+  "fala": "Em Santa Catarina, granizo cobriu o chêo em Santo Amaro da Imperatriz. Lages também teve chuva intensa e gelo nesta tarde.",
   "ini": 12.57,
   "fim": 19.21,
   "palavras": [
@@ -237,7 +237,7 @@
     "f": 14.96
    },
    {
-    "w": "chão",
+    "w": "chêo",
     "t": 14.96,
     "f": 15.18
    },
@@ -315,7 +315,7 @@
  },
  {
   "id": "f4",
-  "fala": "Em Jaraguá do Sul, a tempestade danificou a estrutura de um evento e deixou feridos. Atenção aos fios caídos.",
+  "fala": "Em Jaraguá do Sul, a tempestade danificou a estrutura de um evento e deixou feridos. Atençêo aos fios caídos.",
   "ini": 19.21,
   "fim": 25.81,
   "palavras": [
@@ -395,7 +395,7 @@
     "f": 24.06
    },
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 24.06,
     "f": 24.92
    },
@@ -418,7 +418,7 @@
  },
  {
   "id": "f5",
-  "fala": "No norte gaúcho e no Paraná, árvores já tinham caído no sábado. Essas imagens são de ontem.",
+  "fala": "No norte gaúcho e no Paraná, árvores já tinham caído no sábado. Essas imagens sêo de ontem.",
   "ini": 25.81,
   "fim": 31.97,
   "palavras": [
@@ -493,7 +493,7 @@
     "f": 30.96
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 30.96,
     "f": 31.36
    },
@@ -511,7 +511,7 @@
  },
  {
   "id": "f6",
-  "fala": "Calor e umidade alimentam as nuvens carregadas. A previsão mantém pancadas da tarde para a noite nos três estados.",
+  "fala": "Calor e umidade alimentam as nuvens carregadas. A previsêo mantém pancadas da tarde para a noite nos três estados.",
   "ini": 31.97,
   "fim": 39.35,
   "palavras": [
@@ -556,7 +556,7 @@
     "f": 35.64
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 35.64,
     "f": 36.12
    },
@@ -707,12 +707,12 @@
  },
  {
   "id": "f8",
-  "fala": "Amanhã, o aviso de vento costeiro abrange vinte e duas cidades do Rio Grande do Sul e dez catarinenses.",
+  "fala": "Amanhê, o aviso de vento costeiro abrange vinte e duas cidades do Rio Grande do Sul e dez catarinenses.",
   "ini": 45.35,
   "fim": 51.25,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 45.62,
     "f": 46.18
    },

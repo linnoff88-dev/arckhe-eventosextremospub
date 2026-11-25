@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Lista fontes sem esconder erros de consulta. Não baixa mídia nem usa API Data.
+"""Lista fontes sem esconder erros de consulta. Nêo baixa mídia nem usa API Data.
 
 Saída: id|aaaammdd|título. 0=lista consultada, 4=consulta inconclusiva.
-O JSON original e stderr ficam na pasta de diagnóstico da edição.
+O JSON original e stderr ficam na pasta de diagnóstico da ediçêo.
 """
 import argparse
 import datetime as dt
@@ -40,7 +40,7 @@ def run(args, log, timeout=120):
 def candidates(mode, data):
     entries = [e for e in data.get("entries", []) if e and e.get("availability") not in BLOCKED]
     if mode == "dia":
-        # O título do boletim traz a data do conteúdo; não usar data UTC de upload.
+        # O título do boletim traz a data do conteúdo; nêo usar data UTC de upload.
         import re
         for e in entries:
             title = e.get("title") or ""
@@ -86,7 +86,7 @@ def main():
         title = title.replace("|", " / ").replace("\n", " ")
         print(f"{vid}|{date}|{title}", flush=True)
         valid += 1
-    # Um canal sem boletim no recorte foi consultado; previsão sem datas é inconclusiva.
+    # Um canal sem boletim no recorte foi consultado; previsêo sem datas é inconclusiva.
     return 4 if unresolved or (a.modo == "previsao" and not valid) else 0
 
 

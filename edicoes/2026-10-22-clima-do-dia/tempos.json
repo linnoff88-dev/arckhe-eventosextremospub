@@ -124,7 +124,7 @@
  },
  {
   "id": "f2",
-  "fala": "A chuva com trovoada vem do Paraguai e da Argentina e cobre o Sul, São Paulo, o sul de Minas e o Rio.",
+  "fala": "A chuva com trovoada vem do Paraguai e da Argentina e cobre o Sul, Sêo Paulo, o sul de Minas e o Rio.",
   "ini": 9.823,
   "fim": 17.157,
   "palavras": [
@@ -199,7 +199,7 @@
     "f": 13.943
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 14.063,
     "f": 14.583
    },
@@ -247,7 +247,7 @@
  },
  {
   "id": "f3",
-  "fala": "O INMET tem aviso de tempestade hoje nas seiscentas e quarenta e cinco cidades de São Paulo, e em duas mil setecentas e sessenta e duas no país.",
+  "fala": "O INMET tem aviso de tempestade hoje nas seiscentas e quarenta e cinco cidades de Sêo Paulo, e em duas mil setecentas e sessenta e duas no país.",
   "ini": 17.157,
   "fim": 26.722,
   "palavras": [
@@ -307,7 +307,7 @@
     "f": 21.857
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 21.857,
     "f": 21.997
    },
@@ -840,7 +840,7 @@
  },
  {
   "id": "f9",
-  "fala": "No domingo, dia de eleição, pode chover forte na Grande São Paulo e no litoral paulista.",
+  "fala": "No domingo, dia de eleiçêo, pode chover forte na Grande Sêo Paulo e no litoral paulista.",
   "ini": 64.685,
   "fim": 70.759,
   "palavras": [
@@ -865,7 +865,7 @@
     "f": 66.065
    },
    {
-    "w": "eleição,",
+    "w": "eleiçêo,",
     "t": 66.065,
     "f": 66.505
    },
@@ -895,7 +895,7 @@
     "f": 68.305
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 68.305,
     "f": 68.545
    },
@@ -928,7 +928,7 @@
  },
  {
   "id": "f10",
-  "fala": "Depois esfria: na terça-feira, São Paulo pode amanhecer com onze graus, e pode gear na Serra Catarinense.",
+  "fala": "Depois esfria: na terça-feira, Sêo Paulo pode amanhecer com onze graus, e pode gear na Serra Catarinense.",
   "ini": 70.759,
   "fim": 78.942,
   "palavras": [
@@ -963,7 +963,7 @@
     "f": 72.779
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 72.799,
     "f": 73.339
    },

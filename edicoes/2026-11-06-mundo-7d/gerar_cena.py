@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -124,8 +124,8 @@ pinos = [
     P("Murray County", "carro arrastado · 1 vítima", *MURRAY, em("f4", "recorde"), ini("f5"), 120),
     P("Córsega · França", "enxurrada arrastou um carro", *CORSE, em("f5", "França"), ini("f6"), 200),
     P("Arrecife · Lanzarote", "barco a 150 km · 139 a bordo", *ARRECIFE, em("f6", "Canárias"), ini("f7"), 200),
-    P("Vulcão Mayon · Albay", "alerta 3 · 3.903 retirados", *MAYON, em("f7", "Mayon"), ini("f8"), 200),
-    P("Boston · Providence", "até 150 mm · previsão", *BOSTON, em("f8", "nordeste"), em("f8", "Equador"), 200),
+    P("Vulcêo Mayon · Albay", "alerta 3 · 3.903 retirados", *MAYON, em("f7", "Mayon"), ini("f8"), 200),
+    P("Boston · Providence", "até 150 mm · previsêo", *BOSTON, em("f8", "nordeste"), em("f8", "Equador"), 200),
     P("Costa do Equador", "alerta de chuva · Inamhi", *GUAYAQUIL, em("f8", "Equador"), ini("f9"), 200),
 ]
 
@@ -146,13 +146,13 @@ paineis = [
      "l": "Barco com 9 pescadores virou perto de Ongole", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f2", "2") - 1.0, "fim": ini("f3"), "k": "PESCADORES DE CHENNAI · BUSCAS",
      "contador": cont("f2", "2", 2, 0, "#ff8c1a", "DESAPARECIDOS"),
-     "l": "Busca com avião e mergulhadores (Guarda Costeira)", "borda": "rgba(255,140,26,.8)"},
+     "l": "Busca com aviêo e mergulhadores (Guarda Costeira)", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f3", "28") - 1.0, "fim": em("f3", "56") - 1.0, "k": "EQUADOR · SEXTA (6/11)",
      "contador": cont("f3", "28", 28, 0, "#3c96ff", "RIOS E ESTEIROS TRANSBORDADOS"),
      "l": "Guayas 12 · Esmeraldas 5 · Los Ríos 5 · Santa Elena 3 · Manabí 2 · El Oro 1", "borda": "rgba(60,150,255,.8)"},
     {"ini": em("f3", "56") - 1.0, "fim": ini("f4"), "k": "EQUADOR · CHUVAS DO EL NIÑO · DESDE AGOSTO",
      "contador": cont("f3", "56", 56323, 0, "#ff8c1a", "PESSOAS ATINGIDAS"),
-     "l": "12 vítimas (Secretaria de Gestão de Riscos, informe 71)", "borda": "rgba(255,140,26,.8)"},
+     "l": "12 vítimas (Secretaria de Gestêo de Riscos, informe 71)", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f4", "279") - 1.0, "fim": em("f4", "recorde") - .2, "k": "NORTE DA GEÓRGIA, EUA · QUARTA (4/11)",
      "contador": cont("f4", "279", 279, 0, "#5ec8ff", "MM EM UMA NOITE"),
      "l": "11 polegadas · chuva de 1 em 1.000 anos (NWS)", "borda": "rgba(94,200,255,.8)"},
@@ -173,34 +173,34 @@ paineis = [
                it("f6", "barco", "🚤 barco com 139 migrantes")], "borda": "rgba(60,150,255,.8)"},
     {"ini": em("f6", "7") - 1.0, "fim": ini("f7"), "k": "RUMO ÀS CANÁRIAS · A 150 KM DE ARRECIFE",
      "contador": cont("f6", "7", 7, 0, "#ff2a1f", "VÍTIMAS NO BARCO"),
-     "l": "Resgate chegou na manhã de segunda (Al Jazeera)", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f7", "Mayon") - .2, "fim": em("f7", "4") - 1.0, "k": "VULCÃO MAYON · FILIPINAS",
+     "l": "Resgate chegou na manhê de segunda (Al Jazeera)", "borda": "rgba(255,42,31,.8)"},
+    {"ini": em("f7", "Mayon") - .2, "fim": em("f7", "4") - 1.0, "k": "VULCêO MAYON · FILIPINAS",
      "itens": [it("f7", "alerta", "🌋 alerta 3 de 5"),
                it("f7", "3", "📈 17 tremores em 24 horas (Phivolcs)")], "borda": "rgba(255,90,20,.8)"},
-    {"ini": em("f7", "4") - 1.0, "fim": ini("f8"), "k": "VULCÃO MAYON · ALBAY",
+    {"ini": em("f7", "4") - 1.0, "fim": ini("f8"), "k": "VULCêO MAYON · ALBAY",
      "contador": cont("f7", "4", 3903, 0, "#ff8c1a", "PESSOAS RETIRADAS"),
      "l": "1.083 famílias fora da zona de perigo", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f8", "150") - 1.0, "fim": em("f8", "Equador") - .2, "k": "E AGORA? · NORDESTE DOS EUA · PREVISÃO",
+    {"ini": em("f8", "150") - 1.0, "fim": em("f8", "Equador") - .2, "k": "E AGORA? · NORDESTE DOS EUA · PREVISêO",
      "contador": cont("f8", "150", 150, 0, "#5ec8ff", "MM EM ALGUNS PONTOS"),
      "l": "Sul da Nova Inglaterra · risco 2 de 4 de enxurrada", "borda": "rgba(94,200,255,.8)"},
     {"ini": em("f8", "Equador") - .2, "fim": ini("f9"), "k": "E AGORA? · EQUADOR",
      "itens": [it("f8", "Equador", "🌧️ Inamhi: alerta de chuva forte na costa"),
                it("f8", "alerta", "🌊 28 rios ainda fora do leito")], "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f9", "regiêo", "🗺️ Sua regiêo?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "The News Minute · The Hindu · CNN/<b>NWS</b> · SNGR · capa: ilustração · mapa: <b>NASA</b>"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "The News Minute · The Hindu · CNN/<b>NWS</b> · SNGR · capa: ilustraçêo · mapa: <b>NASA</b>"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "The News Minute e The Hindu, 6/11/2026 · imagem: <b>NASA</b> GIBS, 2/11"},
-    {"ini": ini("f3"), "fim": ini("f4"), "html": "Secretaria de Gestão de Riscos via Teleamazonas, 6/11, e Infobae, 5/11/2026"},
+    {"ini": ini("f3"), "fim": ini("f4"), "html": "Secretaria de Gestêo de Riscos via Teleamazonas, 6/11, e Infobae, 5/11/2026"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "CNN com <b>NWS</b>, 5 e 6/11 · GEMA via CBS Atlanta, 6/11/2026"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Ministério do Interior da França via Reuters/Times of India, 6/11/2026"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "Al Jazeera, 2/11/2026"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Phivolcs via BusinessWorld, 5/11 · APSEMO via Daily Tribune, 3/11"},
-    {"ini": ini("f8"), "fim": DUR, "html": "CNN, 6/11 · Inamhi via Ecuavisa, 6/11/2026 · previsão, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "CNN, 6/11 · Inamhi via Ecuavisa, 6/11/2026 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -229,4 +229,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

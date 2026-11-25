@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Pausa antes da pergunta de comentário ("De que região...") — Nei, 15/10/2026: "sai corrido o assunto do vídeo com a pergunta".
+"""Pausa antes da pergunta de comentário ("De que regiêo...") — Nei, 15/10/2026: "sai corrido o assunto do vídeo com a pergunta".
 Insere PAUSA s de silêncio (o avatar fica parado no último quadro) entre o fim do assunto e a pergunta, e desloca os tempos.
 uso: motor/pausa_pergunta.py <pasta-da-edicao> [--avatar]
   --avatar: avatar/avatar.mp4 + avatar/tempos.json (rodar.sh chama depois do auto/avatar.sh)
-  sem flag: narracao.wav + tempos.json (versão mapa, depois do narrar.py)
-Idempotente: guarda a origem em *-sem-pausa e não aplica de novo se a mídia não mudou."""
+  sem flag: narracao.wav + tempos.json (versêo mapa, depois do narrar.py)
+Idempotente: guarda a origem em *-sem-pausa e nêo aplica de novo se a mídia nêo mudou."""
 import json, re, shutil, subprocess, sys, unicodedata
 from pathlib import Path
 
@@ -20,7 +20,7 @@ n = lambda s: re.sub(r"[^a-z ]", "", unicodedata.normalize("NFD", s.lower()).enc
 T = json.loads(tempos.read_text())
 k = next((i for i, t in enumerate(T) if i and n(t["fala"]).startswith(("de que regiao", "de que cidade", "de onde voce"))), None)
 if k is None:
-    sys.exit(print("sem pergunta de comentário (De que região / De que cidade / De onde você): nada a fazer"))
+    sys.exit(print("sem pergunta de comentário (De que regiêo / De que cidade / De onde você): nada a fazer"))
 fim_ant = T[k - 1]["palavras"][-1]["f"] if T[k - 1]["palavras"] else T[k]["ini"]
 ini_perg = T[k]["palavras"][0]["t"] if T[k]["palavras"] else T[k]["ini"]
 S = round((fim_ant + max(ini_perg, fim_ant)) / 2, 3)

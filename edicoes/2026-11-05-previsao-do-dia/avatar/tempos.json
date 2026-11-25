@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Duas mil quinhentas e noventa e cinco cidades em alerta de tempestade no sábado. É a previsão desta quinta-feira, cinco de novembro.",
+  "fala": "Duas mil quinhentas e noventa e cinco cidades em alerta de tempestade no sábado. É a previsêo desta quinta-feira, cinco de novembro.",
   "ini": 0.0,
   "fim": 6.07,
   "palavras": [
@@ -61,7 +61,7 @@
     "f": 4.2
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 4.2,
     "f": 4.56
    },
@@ -295,7 +295,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Paraná, ainda pode ter temporal localizado nesta manhã. Depois, a máxima deve chegar perto de trinta graus.",
+  "fala": "No Paraná, ainda pode ter temporal localizado nesta manhê. Depois, a máxima deve chegar perto de trinta graus.",
   "ini": 17.47,
   "fim": 24.07,
   "palavras": [
@@ -340,7 +340,7 @@
     "f": 20.68
    },
    {
-    "w": "manhã.",
+    "w": "manhê.",
     "t": 20.68,
     "f": 21.0
    },
@@ -393,7 +393,7 @@
  },
  {
   "id": "f5",
-  "fala": "Hoje, o aviso de tempestade do INMET pega duas mil trezentas e oito cidades, a maioria em Minas, São Paulo e Paraná.",
+  "fala": "Hoje, o aviso de tempestade do INMET pega duas mil trezentas e oito cidades, a maioria em Minas, Sêo Paulo e Paraná.",
   "ini": 24.07,
   "fim": 31.13,
   "palavras": [
@@ -473,7 +473,7 @@
     "f": 29.78
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 29.8,
     "f": 30.12
    },
@@ -496,7 +496,7 @@
  },
  {
   "id": "f6",
-  "fala": "Na sexta, o dia deve ser quente e abafado no Paraná. Em São Paulo, as pancadas chegam de manhã.",
+  "fala": "Na sexta, o dia deve ser quente e abafado no Paraná. Em Sêo Paulo, as pancadas chegam de manhê.",
   "ini": 31.13,
   "fim": 36.97,
   "palavras": [
@@ -561,7 +561,7 @@
     "f": 35.0
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 35.0,
     "f": 35.18
    },
@@ -591,7 +591,7 @@
     "f": 36.66
    },
    {
-    "w": "manhã.",
+    "w": "manhê.",
     "t": 36.66,
     "f": 36.92
    }
@@ -825,7 +825,7 @@
  },
  {
   "id": "f9",
-  "fala": "As duzentas e noventa e cinco cidades de Santa Catarina estão no aviso de sábado. No domingo, a temperatura cai em duas mil e sessenta cidades.",
+  "fala": "As duzentas e noventa e cinco cidades de Santa Catarina estêo no aviso de sábado. No domingo, a temperatura cai em duas mil e sessenta cidades.",
   "ini": 48.29,
   "fim": 55.25,
   "palavras": [
@@ -860,7 +860,7 @@
     "f": 50.9
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 50.9,
     "f": 51.36
    },

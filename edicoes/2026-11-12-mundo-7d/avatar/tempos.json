@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Doze de novembro de dois mil e vinte e seis. A tempestade Charles chegou à França. Em Gaza, um bebê vítima do frio. E no Vietnã, mais de mil e oitocentas casas alagadas.",
+  "fala": "Doze de novembro de dois mil e vinte e seis. A tempestade Charles chegou à França. Em Gaza, um bebê vítima do frio. E no Vietnê, mais de mil e oitocentas casas alagadas.",
   "ini": 0.0,
   "fim": 8.77,
   "palavras": [
@@ -106,7 +106,7 @@
     "f": 6.36
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 6.36,
     "f": 6.74
    },
@@ -380,7 +380,7 @@
  },
  {
   "id": "f4",
-  "fala": "No Irã, os temporais desde sexta deixaram quatro vítimas e cento e noventa vilarejos isolados.",
+  "fala": "No Irê, os temporais desde sexta deixaram quatro vítimas e cento e noventa vilarejos isolados.",
   "ini": 23.69,
   "fim": 28.85,
   "palavras": [
@@ -390,7 +390,7 @@
     "f": 24.24
    },
    {
-    "w": "Irã,",
+    "w": "Irê,",
     "t": 24.24,
     "f": 24.48
    },
@@ -797,7 +797,7 @@
  },
  {
   "id": "f8",
-  "fala": "No Vietnã, em Gia Lai, mais de mil e oitocentas casas alagadas ou isoladas, e nesta quinta quase dezessete mil alunos em casa.",
+  "fala": "No Vietnê, em Gia Lai, mais de mil e oitocentas casas alagadas ou isoladas, e nesta quinta quase dezessete mil alunos em casa.",
   "ini": 51.91,
   "fim": 58.05,
   "palavras": [
@@ -807,7 +807,7 @@
     "f": 52.16
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 52.16,
     "f": 52.5
    },
@@ -1023,7 +1023,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 66.63,
   "fim": 69.41,
   "palavras": [
@@ -1038,7 +1038,7 @@
     "f": 67.16
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 67.16,
     "f": 67.56
    },

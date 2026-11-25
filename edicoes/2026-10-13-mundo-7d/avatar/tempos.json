@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Treze de outubro de dois mil e vinte e seis. Setenta e um na Tailândia, terremoto de sete vírgula sete no Panamá e um furacão que não vai embora.",
+  "fala": "Treze de outubro de dois mil e vinte e seis. Setenta e um na Tailândia, terremoto de sete vírgula sete no Panamá e um furacêo que nêo vai embora.",
   "ini": 0.0,
   "fim": 7.35,
   "palavras": [
@@ -86,7 +86,7 @@
     "f": 6.3
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 6.3,
     "f": 6.68
    },
@@ -96,7 +96,7 @@
     "f": 6.76
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 6.76,
     "f": 6.88
    },
@@ -114,7 +114,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na Tailândia, a enchente começou em setembro e, na segunda, o governo contou setenta e um. Nesta terça, quase dois milhões e meio de pessoas ainda estão atingidas, inclusive em Bangkok.",
+  "fala": "Na Tailândia, a enchente começou em setembro e, na segunda, o governo contou setenta e um. Nesta terça, quase dois milhões e meio de pessoas ainda estêo atingidas, inclusive em Bangkok.",
   "ini": 7.35,
   "fim": 16.83,
   "palavras": [
@@ -234,7 +234,7 @@
     "f": 15.22
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 15.22,
     "f": 15.46
    },
@@ -262,7 +262,7 @@
  },
  {
   "id": "f3",
-  "fala": "O furacão Isaias entrou na Flórida na sexta à noite, com rajadas de cento e oitenta e oito quilômetros por hora. Cerca de novecentos mil clientes sem luz.",
+  "fala": "O furacêo Isaias entrou na Flórida na sexta à noite, com rajadas de cento e oitenta e oito quilômetros por hora. Cerca de novecentos mil clientes sem luz.",
   "ini": 16.83,
   "fim": 24.27,
   "palavras": [
@@ -272,7 +272,7 @@
     "f": 17.38
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 17.38,
     "f": 17.86
    },
@@ -503,7 +503,7 @@
  },
  {
   "id": "f5",
-  "fala": "No México, o furacão Simon chegou à categoria quatro no fim de semana, com duzentos e vinte quilômetros por hora, colado à costa de Jalisco. E nesta terça ainda é furacão.",
+  "fala": "No México, o furacêo Simon chegou à categoria quatro no fim de semana, com duzentos e vinte quilômetros por hora, colado à costa de Jalisco. E nesta terça ainda é furacêo.",
   "ini": 31.39,
   "fim": 40.57,
   "palavras": [
@@ -523,7 +523,7 @@
     "f": 32.62
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 32.62,
     "f": 32.96
    },
@@ -648,7 +648,7 @@
     "f": 40.12
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 40.12,
     "f": 40.52
    }
@@ -857,7 +857,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? O Simon ameaça a costa do México até quinta. E a tempestade Trudy, nascida hoje, deve virar furacão forte até sexta, prevê o centro de furacões americano.",
+  "fala": "E agora? O Simon ameaça a costa do México até quinta. E a tempestade Trudy, nascida hoje, deve virar furacêo forte até sexta, prevê o centro de furacões americano.",
   "ini": 52.67,
   "fim": 61.79,
   "palavras": [
@@ -957,7 +957,7 @@
     "f": 58.64
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 58.64,
     "f": 59.04
    },
@@ -1010,7 +1010,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 61.79,
   "fim": 64.51,
   "palavras": [
@@ -1025,7 +1025,7 @@
     "f": 62.28
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 62.28,
     "f": 62.64
    },

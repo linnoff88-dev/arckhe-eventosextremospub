@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Portão visual do Impacto Sul (Nei, 13/11/2026: "o original tinha vídeos melhores que você não colocou",
+"""Portêo visual do Impacto Sul (Nei, 13/11/2026: "o original tinha vídeos melhores que você nêo colocou",
 "neste vídeo a imagem vale mais do que qualquer coisa", "tem de verificar").
 
-Uso: python3 conferir_visual.py <pasta-da-edição>   (depois do gerar_cena.py; lê cena.js e cenas/inventario.json)
+Uso: python3 conferir_visual.py <pasta-da-ediçêo>   (depois do gerar_cena.py; lê cena.js e cenas/inventario.json)
 
 Reprova (sai 1) quando:
   1. a filmagem/foto real (telas de cenas/ e capa-dia/) cobre menos de MIN_REAL do vídeo;
-  2. falta cenas/inventario.json, ou algum vídeo de fonte/vN não foi inventariado;
-  3. alguma cena do inventário com nota >= 4 não entrou no vídeo (campo "usado" vazio ou ausente do cena.js);
+  2. falta cenas/inventario.json, ou algum vídeo de fonte/vN nêo foi inventariado;
+  3. alguma cena do inventário com nota >= 4 nêo entrou no vídeo (campo "usado" vazio ou ausente do cena.js);
   4. um trecho de mapa/satélite em tela cheia passa de MAX_MAPA_SEG.
 """
 import json, os, sys
@@ -77,7 +77,7 @@ else:
     vistos = {i.get("video") for i in inv}
     for v in fontes:
         if v not in vistos:
-            erros.append(f"fonte/{v} não aparece no inventário (olhe os quadros dele também)")
+            erros.append(f"fonte/{v} nêo aparece no inventário (olhe os quadros dele também)")
     fortes = [i for i in inv if float(i.get("nota", 0)) >= 4]
     print(f"inventário: {len(inv)} cenas, {len(fortes)} fortes (nota >= 4)")
     for i in fortes:

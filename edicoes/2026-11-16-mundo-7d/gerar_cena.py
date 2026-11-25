@@ -42,7 +42,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -61,52 +61,52 @@ LOCAIS = {
     "nordeste": {"lon": -73, "lat": 43, "zoom": 2.8},
 }
 camera=[K(0,MUNDO),K(CAPA,LOCAIS["eua"]),K(em("f1","Gaza")-.7,LOCAIS["eua"]),K(em("f1","Gaza")+.5,LOCAIS["gaza"])]
-eventos=[("f2","eua","Estados Unidos","seca · dados 10/11, publicação 12/11"),
+eventos=[("f2","eua","Estados Unidos","seca · dados 10/11, publicaçêo 12/11"),
          ("f3","gaza","Faixa de Gaza","estimativa · chuvas desde 6/11"),
          ("f4","somalia","Jowhar · Somália","alagamentos ativos em 11/11"),
-         ("f5","madeira","Chão do Areeiro · Portugal","recorde nacional diário · 10–11/11"),
+         ("f5","madeira","Chêo do Areeiro · Portugal","recorde nacional diário · 10–11/11"),
          ("f6","weipa","Weipa Aero · Austrália","recorde de novembro · 027045")]
 SAT={"base":"../2026-10-12-mundo-clima/sat/web/mundo.jpg","bbox":[-180,-60,180,75],"tint":[200,200,200]}
-telas=[{"src":"imgs/capa.png","ini":0,"fim":CAPA,"fade":.25,"zoom":.035,"selo":"ILUSTRAÇÃO"}]
+telas=[{"src":"imgs/capa.png","ini":0,"fim":CAPA,"fade":.25,"zoom":.035,"selo":"ILUSTRAÇêO"}]
 pinos=[]
 for fid,local,nome,sub in eventos:
     a,b=ini(fid),fim(fid)
     camera += [K(a+.7,LOCAIS[local]),K(b-.25,LOCAIS[local])]
-    telas.append({"src":f"imgs/{local}.png","ini":a+1.6,"fim":b-.3,"fade":.3,"zoom":.035,"selo":"ILUSTRAÇÃO"})
+    telas.append({"src":f"imgs/{local}.png","ini":a+1.6,"fim":b-.3,"fade":.3,"zoom":.035,"selo":"ILUSTRAÇêO"})
     pinos.append({"nome":nome,"sub":sub,"lon":LOCAIS[local]["lon"],"lat":LOCAIS[local]["lat"],"ini":a+.15,"fim":a+1.55,"h":90})
 camera += [K(ini("f7")+.7,MUNDO),K(ini("f8")+.7,LOCAIS["nordeste"]),K(fim("f8")-.2,LOCAIS["nordeste"]),K(ini("f9")+.8,MUNDO),K(DUR,{**MUNDO,"lon":10,"zoom":1.4})]
 camera.sort(key=lambda x:x["t"])
 assert max(x["zoom"] for x in camera)<=3.2
-pinos.append({"nome":"Nordeste dos Estados Unidos","sub":"PREVISÃO · 18–21/11","lon":-73,"lat":43,"ini":ini("f8")+.8,"fim":fim("f8"),"h":85})
+pinos.append({"nome":"Nordeste dos Estados Unidos","sub":"PREVISêO · 18–21/11","lon":-73,"lat":43,"ini":ini("f8")+.8,"fim":fim("f8"),"h":85})
 imagens=[]
 pontos=[]
 hero=[{"ini":0,"fim":em("f1","Gaza")-.3,"html":
-       '<div class="dt">16/11/2026</div><div class="t1">SECA NOS EUA</div><div class="t2">84,6 MILHÕES</div><div class="t4">pessoas afetadas nas áreas em seca<br>balanço da semana · NOAA/NIDIS, 12/11<br><span style="font:800 22px Inter;letter-spacing:1px">ILUSTRAÇÃO</span></div>'}]
+       '<div class="dt">16/11/2026</div><div class="t1">SECA NOS EUA</div><div class="t2">84,6 MILHÕES</div><div class="t4">pessoas afetadas nas áreas em seca<br>balanço da semana · NOAA/NIDIS, 12/11<br><span style="font:800 22px Inter;letter-spacing:1px">ILUSTRAÇêO</span></div>'}]
 cont=lambda fid,pal,ate,dec,cor,unid: {"de":0,"ate":ate,"dec":dec,"ini":em(fid,pal)-1.,"dur":1.,"cor":cor,"unid":unid}
 it=lambda fid,pal,txt:{"t":em(fid,pal),"txt":txt}
 paineis=[
- {"ini":em("f1","Gaza")-.3,"fim":fim("f1"),"k":"GAZA · ESTIMATIVA · OCHA, 13/11","contador":cont("f1","226",226,0,"#5ec8ff","MIL PESSOAS POSSIVELMENTE ATINGIDAS"),"l":"Alertas até 9/11 · não é balanço fechado"},
+ {"ini":em("f1","Gaza")-.3,"fim":fim("f1"),"k":"GAZA · ESTIMATIVA · OCHA, 13/11","contador":cont("f1","226",226,0,"#5ec8ff","MIL PESSOAS POSSIVELMENTE ATINGIDAS"),"l":"Alertas até 9/11 · nêo é balanço fechado"},
  {"ini":ini("f2"),"fim":fim("f2"),"k":"ESTADOS UNIDOS · SECA EM ANDAMENTO","contador":cont("f2","41,7",41.7,1,"#ff8c1a","% DA ÁREA DOS EUA CONTÍGUOS"),"l":"NOAA/NIDIS · publicado 12/11 · dados 10/11"},
  {"ini":ini("f3"),"fim":fim("f3"),"k":"GAZA · CHUVAS DESDE 6/11","contador":cont("f3","226",226,0,"#5ec8ff","MIL PESSOAS · ESTIMATIVA"),"l":"Possivelmente atingidas · alertas até 9/11 · OCHA, 13/11"},
  {"ini":ini("f4"),"fim":fim("f4"),"k":"SOMÁLIA · BALANÇO DE OUTUBRO","contador":cont("f4","170",170,0,"#5ec8ff","MIL ATINGIDOS · QUASE"),"l":"OCHA, 12/11 · Jowhar ainda alagada: FAO, 11/11"},
  {"ini":ini("f5"),"fim":fim("f5"),"k":"MADEIRA · 10–11/11 · IPMA","contador":cont("f5","502,7",502.7,1,"#5ec8ff","MM DIÁRIOS · RECORDE NACIONAL"),"l":"Anterior: 497,5 mm em 6/6/2023 · mesmo posto · provisório"},
- {"ini":ini("f6"),"fim":fim("f6"),"k":"WEIPA AERO · TERÇA, 10/11","contador":cont("f6","39,9",39.9,1,"#ff8c1a","°C · RECORDE DE NOVEMBRO"),"l":"Anterior ao episódio: 39,6 °C em 2024 · estação 027045"},
+ {"ini":ini("f6"),"fim":fim("f6"),"k":"WEIPA AERO · TERÇA, 10/11","contador":cont("f6","39,9",39.9,1,"#ff8c1a","°C · RECORDE DE NOVEMBRO"),"l":"Anterior ao episódio: 39,6 °C em 2024 · estaçêo 027045"},
  {"ini":ini("f7"),"fim":fim("f7"),"k":"CADA BALANÇO TEM SEU PERÍODO","itens":[it("f7","períodos","EUA: dado 10/11, divulgado 12/11"),it("f7","totais","Gaza: estimativa de 6–9/11<br>Somália: acumulado de outubro")]},
- {"ini":ini("f8"),"fim":fim("f8"),"k":"E AGORA? · PREVISÃO NOAA/CPC","itens":[it("f8","chuva","Chuva abaixo da média"),it("f8","Nordeste","Nordeste dos Estados Unidos"),it("f8","quarta","18–21/11 · quarta a sábado")],"l":"Projeção de 11/11 · publicada em 12/11 · não é observação"},
- {"ini":ini("f9"),"fim":fim("f9"),"k":"COMENTA AQUI","itens":[it("f9","região","De que região você é?"),it("f9","cidade","E de que cidade?")]}
+ {"ini":ini("f8"),"fim":fim("f8"),"k":"E AGORA? · PREVISêO NOAA/CPC","itens":[it("f8","chuva","Chuva abaixo da média"),it("f8","Nordeste","Nordeste dos Estados Unidos"),it("f8","quarta","18–21/11 · quarta a sábado")],"l":"Projeçêo de 11/11 · publicada em 12/11 · nêo é observaçêo"},
+ {"ini":ini("f9"),"fim":fim("f9"),"k":"COMENTA AQUI","itens":[it("f9","regiêo","De que regiêo você é?"),it("f9","cidade","E de que cidade?")]}
 ]
 cta={"ini":ini("f10"),"fim":DUR,"a":"APRENDA IA","b":"ARCKHÉ AI"}
 club={"ini":em("f10","ARCKHÉ"),"fim":DUR,"a":"ARCKHÉ AI","b":"APRENDA IA · DE GRAÇA"}
 fontes=[
  {"ini":0,"fim":fim("f1"),"html":"NOAA/NIDIS, 12/11 · OCHA, 13/11 · Gaza: estimativa"},
- {"ini":ini("f2"),"fim":fim("f2"),"html":"NOAA/NIDIS · Drought.gov · dados 10/11/2026 · publicação 12/11"},
+ {"ini":ini("f2"),"fim":fim("f2"),"html":"NOAA/NIDIS · Drought.gov · dados 10/11/2026 · publicaçêo 12/11"},
  {"ini":ini("f3"),"fim":fim("f3"),"html":"OCHA OPT · relatório 13/11/2026 · estimativa, alertas até 9/11"},
  {"ini":ini("f4"),"fim":fim("f4"),"html":"OCHA ROSEA, 12/11 · FAO-SWALIM/SODMA, 11/11/2026"},
- {"ini":ini("f5"),"fim":fim("f5"),"html":"IPMA · Chão do Areeiro · 09 UTC 10/11 a 09 UTC 11/11/2026"},
+ {"ini":ini("f5"),"fim":fim("f5"),"html":"IPMA · Chêo do Areeiro · 09 UTC 10/11 a 09 UTC 11/11/2026"},
  {"ini":ini("f6"),"fim":fim("f6"),"html":"BOM · observações 10/11/2026 · arquivo 19/11/2024 · ABC 14/11"},
  {"ini":ini("f7"),"fim":fim("f7"),"html":"Períodos: NOAA/NIDIS · OCHA OPT/ROSEA · pesquisa/noticias.md"},
- {"ini":ini("f8"),"fim":fim("f8"),"html":"NOAA/CPC via Drought.gov/outlooks · publicado 12/11 · previsão"},
- {"ini":ini("f9"),"fim":DUR,"html":"ARCKHÉ · ARCKHÉ AI · mapa: NASA Blue Marble · imagens: ilustração"},
+ {"ini":ini("f8"),"fim":fim("f8"),"html":"NOAA/CPC via Drought.gov/outlooks · publicado 12/11 · previsêo"},
+ {"ini":ini("f9"),"fim":DUR,"html":"ARCKHÉ · ARCKHÉ AI · mapa: NASA Blue Marble · imagens: ilustraçêo"},
 ]
 AM="#FACC15"
 CORES={"vitimas":"#ff8c1a","recorde":"#5ec8ff","atingidas":"#5ec8ff","atingidos":"#5ec8ff","calor":"#ff8c1a","chuvas":"#5ec8ff","estimativa":"#ff8c1a","possivelmente":"#ff8c1a"}

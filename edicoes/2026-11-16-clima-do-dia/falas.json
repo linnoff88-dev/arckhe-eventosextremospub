@@ -1,13 +1,13 @@
 [
   {
     "id": "f1",
-    "fala": "Segunda-feira, dezesseis de novembro de dois mil e vinte e seis. São Paulo e Rio de Janeiro têm instabilidade hoje.",
-    "legenda": "Segunda-feira, 16 de novembro de 2026. São Paulo e Rio de Janeiro têm instabilidade hoje."
+    "fala": "Segunda-feira, dezesseis de novembro de dois mil e vinte e seis. Sêo Paulo e Rio de Janeiro têm instabilidade hoje.",
+    "legenda": "Segunda-feira, 16 de novembro de 2026. Sêo Paulo e Rio de Janeiro têm instabilidade hoje."
   },
   {
     "id": "f2",
-    "fala": "A chuva é mal distribuída: pode cair numa cidade e faltar perto. No litoral sul, a circulação marítima favorece pancadas.",
-    "legenda": "A chuva é mal distribuída: pode cair numa cidade e faltar perto. No litoral sul, a circulação marítima favorece pancadas."
+    "fala": "A chuva é mal distribuída: pode cair numa cidade e faltar perto. No litoral sul, a circulaçêo marítima favorece pancadas.",
+    "legenda": "A chuva é mal distribuída: pode cair numa cidade e faltar perto. No litoral sul, a circulaçêo marítima favorece pancadas."
   },
   {
     "id": "f3",
@@ -16,28 +16,28 @@
   },
   {
     "id": "f4",
-    "fala": "No Sul, hoje as pancadas são isoladas. Amanhã, aumentam à tarde e à noite, com risco pontual de granizo e vento.",
-    "legenda": "No Sul, hoje as pancadas são isoladas. Amanhã, aumentam à tarde e à noite, com risco pontual de granizo e vento."
+    "fala": "No Sul, hoje as pancadas sêo isoladas. Amanhê, aumentam à tarde e à noite, com risco pontual de granizo e vento.",
+    "legenda": "No Sul, hoje as pancadas sêo isoladas. Amanhê, aumentam à tarde e à noite, com risco pontual de granizo e vento."
   },
   {
     "id": "f5",
-    "fala": "Na terça-feira, a chuva deve alcançar Goiás, Tocantins, norte de Minas e o Nordeste, incluindo Maranhão, Piauí e Bahia.",
-    "legenda": "Na terça-feira, a chuva deve alcançar Goiás, Tocantins, norte de Minas e o Nordeste, incluindo Maranhão, Piauí e Bahia."
+    "fala": "Na terça-feira, a chuva deve alcançar Goiás, Tocantins, norte de Minas e o Nordeste, incluindo Maranhêo, Piauí e Bahia.",
+    "legenda": "Na terça-feira, a chuva deve alcançar Goiás, Tocantins, norte de Minas e o Nordeste, incluindo Maranhêo, Piauí e Bahia."
   },
   {
     "id": "f6",
-    "fala": "No Norte, a chuva segue irregular. Roraima, Amapá e centro-norte do Pará devem ter pouca chuva amanhã.",
-    "legenda": "No Norte, a chuva segue irregular. Roraima, Amapá e centro-norte do Pará devem ter pouca chuva amanhã."
+    "fala": "No Norte, a chuva segue irregular. Roraima, Amapá e centro-norte do Pará devem ter pouca chuva amanhê.",
+    "legenda": "No Norte, a chuva segue irregular. Roraima, Amapá e centro-norte do Pará devem ter pouca chuva amanhê."
   },
   {
     "id": "f7",
-    "fala": "Na quarta-feira, as pancadas devem aumentar em São Paulo e Mato Grosso do Sul. Rio e Espírito Santo têm redução.",
-    "legenda": "Na quarta-feira, as pancadas devem aumentar em São Paulo e Mato Grosso do Sul. Rio e Espírito Santo têm redução."
+    "fala": "Na quarta-feira, as pancadas devem aumentar em Sêo Paulo e Mato Grosso do Sul. Rio e Espírito Santo têm reduçêo.",
+    "legenda": "Na quarta-feira, as pancadas devem aumentar em Sêo Paulo e Mato Grosso do Sul. Rio e Espírito Santo têm reduçêo."
   },
   {
     "id": "f8",
-    "fala": "Amanhã, as áreas mais frias do sul de Minas e das serras do Sul devem amanhecer entre dez e quinze graus.",
-    "legenda": "Amanhã, as áreas mais frias do sul de Minas e das serras do Sul devem amanhecer entre 10 e 15 graus."
+    "fala": "Amanhê, as áreas mais frias do sul de Minas e das serras do Sul devem amanhecer entre dez e quinze graus.",
+    "legenda": "Amanhê, as áreas mais frias do sul de Minas e das serras do Sul devem amanhecer entre 10 e 15 graus."
   },
   {
     "id": "f9",

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 06/11/2026 a partir de tempos.json (palavras da narração),
-do timelapse do GOES-19 (NASA GIBS), dos focos do INPE, dos pluviômetros do CEMADEN, dos METAR da NOAA, dos avisos do INMET e da previsão Open-Meteo (pesquisa/).
+"""Monta cena.js do "Brasil em 24 horas" de 06/11/2026 a partir de tempos.json (palavras da narraçêo),
+do timelapse do GOES-19 (NASA GIBS), dos focos do INPE, dos pluviômetros do CEMADEN, dos METAR da NOAA, dos avisos do INMET e da previsêo Open-Meteo (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import csv, difflib, json, re, sys, unicodedata
@@ -47,14 +47,14 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
 fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 CAPA = 2.2  # quadro 0 = capa cheia do Codex (impacto) até aqui (Nei, 15/10/2026)
-telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustração"}] if (AQUI / "capa-dia/abertura.png").exists() else []
+telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustraçêo"}] if (AQUI / "capa-dia/abertura.png").exists() else []
 if not telas:
     CAPA = 0
 LAR, AMA, VERM, AZC, AZU = [255, 140, 26], [250, 204, 21], [255, 42, 31], [150, 210, 255], [60, 150, 255]
@@ -66,7 +66,7 @@ RSN = {"lon": -52.1, "lat": -28.3, "zoom": 6.7}      # norte gaúcho: Passo Fund
 TOR = {"lon": -52.48, "lat": -27.05, "zoom": 7.3}    # tornado: Erval Grande, Itatiba do Sul, Barra do Rio Azul
 BHC = {"lon": -43.98, "lat": -19.35, "zoom": 7.2}    # Grande BH: BH e Confins
 CHV = {"lon": -49.4, "lat": -21.2, "zoom": 5.4}      # Brumadinho (MG) e Dourados (MS)
-FOG = {"lon": -42.5, "lat": -6.5, "zoom": 5.0}       # fogo: Maranhão e Nordeste
+FOG = {"lon": -42.5, "lat": -6.5, "zoom": 5.0}       # fogo: Maranhêo e Nordeste
 NE = {"lon": -38.5, "lat": -7.0, "zoom": 5.4}        # laranja de ar seco: Nordeste
 AMR = {"lon": -47.0, "lat": -20.0, "zoom": 4.9}      # amarelo de tempestade: MG, SP, PR, GO
 PREV = {"lon": -51.0, "lat": -16.0, "zoom": 3.9}     # próximos 7 dias (gráfico em cima)
@@ -96,7 +96,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
 assert TS[0].startswith("2026-11-05T08") and TS[-1].startswith("2026-11-06T08"), (TS[0], TS[-1])
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -113,7 +113,7 @@ SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint
               "ini": -1.0, "fim": ini("f2") + .3, "dur": fim("f1") - .4, "alfa": .9, "rotulo": "GOES-19 · últimas 24 h"}}
 
 # ---------------------------------------------------------------- INPE: focos de 5/11 (grade dos VIIRS no mapa; contagem no AQUA, satélite de referência)
-# o CSV de 6/11 é parcial (sem AQUA): não usado
+# o CSV de 6/11 é parcial (sem AQUA): nêo usado
 grade, ref, ref_uf = {}, 0, {}
 with open(B / "inpe_focos_diario_br_20261105.csv", encoding="utf-8") as f:
     for r in csv.DictReader(f):
@@ -126,10 +126,10 @@ with open(B / "inpe_focos_diario_br_20261105.csv", encoding="utf-8") as f:
             ref += 1
             uf = r["estado"].strip().upper()
             ref_uf[uf] = ref_uf.get(uf, 0) + 1
-assert (ref, ref_uf["MARANHÃO"]) == (580, 100), (ref, ref_uf["MARANHÃO"])     # "580 focos", "100 no Maranhão"
+assert (ref, ref_uf["MARANHêO"]) == (580, 100), (ref, ref_uf["MARANHêO"])     # "580 focos", "100 no Maranhêo"
 RKF = sorted(ref_uf.items(), key=lambda x: -x[1])[:5]
-assert [u for u, _ in RKF] == ["MARANHÃO", "CEARÁ", "BAHIA", "MATO GROSSO", "PIAUÍ"], RKF
-SIGLA = {"MARANHÃO": "MA", "CEARÁ": "CE", "BAHIA": "BA", "MATO GROSSO": "MT", "PIAUÍ": "PI"}
+assert [u for u, _ in RKF] == ["MARANHêO", "CEARÁ", "BAHIA", "MATO GROSSO", "PIAUÍ"], RKF
+SIGLA = {"MARANHêO": "MA", "CEARÁ": "CE", "BAHIA": "BA", "MATO GROSSO": "MT", "PIAUÍ": "PI"}
 fogo = sorted(grade.values(), key=lambda p: -p[1] + p[0] * .01)
 fogo = [{"p": p, "i": i} for i, p in enumerate(fogo)]
 pontos = [{"id": "fogo", "ini": ini("f7"), "fim": ini("f8") + .3, "dados": fogo, "dur": 2.0, "raio": 2.4, "cor": [255, 90, 20]}]
@@ -201,7 +201,7 @@ assert SOMA["MG"]["soma_mm"] == 7059.7
 RAJ = json.loads((B / "resumo.json").read_text())["noaa_metar"]["rajada_kmh_top"][0]
 assert RAJ[0] == 81 and RAJ[1] == "SBCF" and "G44KT" in RAJ[4], RAJ               # 44 kt = 81 km/h, a maior do país
 
-# ---------------------------------------------------------------- previsão 7 dias (Open-Meteo, 27 capitais)
+# ---------------------------------------------------------------- previsêo 7 dias (Open-Meteo, 27 capitais)
 P7 = json.loads((B / "previsao7d.json").read_text())
 assert P7["dias"][0] == "2026-11-06" and len(P7["dias"]) == 7
 ROTD = [DIAS[datetime.strptime(d, "%Y-%m-%d").weekday()] for d in P7["dias"]]
@@ -218,7 +218,7 @@ assert max(P7["soma_7d_por_regiao_mm"], key=P7["soma_7d_por_regiao_mm"].get) == 
 
 pinos = [
     {"nome": "Sarandi (RS)", "sub": "1 vítima · arrastado pela correnteza", "lon": -52.92, "lat": -27.94, "ini": em("f2", "Rio"), "fim": ini("f3"), "h": 60},
-    {"nome": "Cacique Doble (RS)", "sub": "1 vítima · relação com a chuva em apuração", "lon": -51.66, "lat": -27.77, "ini": em("f2", "Rio") + .4, "fim": ini("f3"), "h": 150},
+    {"nome": "Cacique Doble (RS)", "sub": "1 vítima · relaçêo com a chuva em apuraçêo", "lon": -51.66, "lat": -27.77, "ini": em("f2", "Rio") + .4, "fim": ini("f3"), "h": 150},
     {"nome": "Passo Fundo (RS)", "sub": "1.035 casas danificadas", "lon": -52.41, "lat": -28.26, "ini": em("f3", "estragos"), "fim": ini("f4"), "h": 60},
     {"nome": "Nova Prata (RS)", "sub": "15 feridos · 2,7 mil casas", "lon": -51.61, "lat": -28.78, "ini": em("f3", "casas"), "fim": ini("f4"), "h": 40},
     {"nome": "Itatiba do Sul (RS)", "sub": "tornado confirmado", "lon": -52.45, "lat": -27.38, "ini": em("f4", "tornado"), "fim": ini("f5"), "h": 60},
@@ -248,7 +248,7 @@ paineis = [
      "l": "MetSul, com a Defesa Civil do RS (balanço de 5/11, 8h13)", "borda": "rgba(255,140,26,.85)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "TORNADO CONFIRMADO · NORTE GAÚCHO",
      "itens": [{"t": em("f4", "tornado"), "txt": "🌪️ Erval Grande · Itatiba do Sul · Barra do Rio Azul"},
-               {"t": em("f4", "gaúchas"), "txt": "Áreas rurais, manhã de quarta (4/11)"}],
+               {"t": em("f4", "gaúchas"), "txt": "Áreas rurais, manhê de quarta (4/11)"}],
      "l": "MetSul, com a Defesa Civil do RS (5/11)", "borda": "rgba(255,42,31,.85)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "GRANDE BH · TEMPORAL DE QUINTA (5/11)",
      "contador": {"de": 0, "ate": 26900, "dec": 0, "ini": em("f5", "26.900") - 1.0, "dur": 1.0, "cor": "#ff8c1a", "unid": "IMÓVEIS SEM LUZ EM BH"},
@@ -261,7 +261,7 @@ paineis = [
                {"t": em("f6", "80"), "txt": "Contagem (MG): 53,7 mm"}],
      "l": "CEMADEN, leituras até 6/11 05h", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "FOGO · QUINTA, 5/11",
-     "contador": {"de": 0, "ate": ref, "dec": 0, "ini": em("f7", "580") - 1.0, "dur": 1.0, "cor": "#ff5a14", "unid": f"FOCOS NO BRASIL · MARANHÃO: {ref_uf['MARANHÃO']}"},
+     "contador": {"de": 0, "ate": ref, "dec": 0, "ini": em("f7", "580") - 1.0, "dur": 1.0, "cor": "#ff5a14", "unid": f"FOCOS NO BRASIL · MARANHêO: {ref_uf['MARANHêO']}"},
      "ranking": {"itens": [{"nome": SIGLA[u], "v": v} for u, v in RKF], "cor": "#ff5a14", "unid": "focos", "ini": em("f7", "quinta") - .6, "dur": 1.0},
      "l": "pontos no mapa: focos dos satélites VIIRS · contagem no satélite de referência AQUA (INPE)", "borda": "rgba(255,90,20,.8)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "HOJE · ALERTA LARANJA DE AR SECO",
@@ -273,14 +273,14 @@ paineis = [
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 1, "ini": ini("f9") + .3, "dur": 1.6,
                  "linha": {"nome": "máx. °C (média)", "cor": "#ff2a1f", "v": tmax}},
      "itens": [{"t": em("f9", "Domingo"), "txt": "❄️ Domingo (8/11): queda de 3 a 5 °C em 2.060 cidades (INMET)"}],
-     "l": "previsão Open-Meteo · quinta (12/11) 167 mm somados · Norte 200,7 mm na semana", "borda": "rgba(251,146,60,.7)"},
+     "l": "previsêo Open-Meteo · quinta (12/11) 167 mm somados · Norte 200,7 mm na semana", "borda": "rgba(251,146,60,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "VOLUMES SOMADOS · 24 H",
      "contador": {"de": 0, "ate": int(BRASIL), "dec": 0, "ini": em("f10", "12.700") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": f"MM · {NEST:,} PLUVIÔMETROS EM {NUF} ESTADOS".replace(",", ".")},
      "ranking": {"itens": [{"nome": u, "v": int(v)} for u, v in RK], "cor": "#5ec8ff", "unid": "mm", "ini": em("f10", "milímetros") + .1, "dur": 1.2},
      "itens": [{"t": em("f10", "760"), "txt": "7 dias nas capitais: 764,8 mm previstos"}],
-     "l": "soma dos pluviômetros, não chuva média · MG soma muito por ter muitos pluviômetros", "borda": "rgba(60,150,255,.7)"},
+     "l": "soma dos pluviômetros, nêo chuva média · MG soma muito por ter muitos pluviômetros", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f11", "região"), "txt": "🗺️ Sua região?"}, {"t": em("f11", "cidade"), "txt": "📍 Sua cidade?"}],
+     "itens": [{"t": em("f11", "regiêo"), "txt": "🗺️ Sua regiêo?"}, {"t": em("f11", "cidade"), "txt": "📍 Sua cidade?"}],
      "borda": "rgba(250,204,21,.8)"},
 ]
 
@@ -296,8 +296,8 @@ fontes = [
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>CEMADEN</b>: pluviômetros, chuva em 24 h até 6/11"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>INPE</b>: focos de 5/11 no AQUA tarde, satélite de referência"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>INMET</b>: laranja de baixa umidade (341 municípios) e amarelo de tempestade (1.568) de 6/11 · é aviso, pode mudar"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": "Previsão <b>Open-Meteo</b> (6/11 a 12/11) nas 27 capitais · frio: aviso do <b>INMET</b> para 8/11 · é previsão, pode mudar"},
-    {"ini": ini("f10"), "fim": DUR, "html": f"<b>CEMADEN</b>: soma das leituras de 24 h ({NEST:,} pluviômetros)".replace(",", ".") + f" · previsão <b>Open-Meteo</b>: 764,8 mm somados nas capitais em 7 dias"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": "Previsêo <b>Open-Meteo</b> (6/11 a 12/11) nas 27 capitais · frio: aviso do <b>INMET</b> para 8/11 · é previsêo, pode mudar"},
+    {"ini": ini("f10"), "fim": DUR, "html": f"<b>CEMADEN</b>: soma das leituras de 24 h ({NEST:,} pluviômetros)".replace(",", ".") + f" · previsêo <b>Open-Meteo</b>: 764,8 mm somados nas capitais em 7 dias"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -332,5 +332,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · "
-      f"amarelo {AMR_N} · seco {SECO_N} · fogo {len(fogo)} · 7 dias {ROTD} · capa {'sim' if telas else 'não'}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · "
+      f"amarelo {AMR_N} · seco {SECO_N} · fogo {len(fogo)} · 7 dias {ROTD} · capa {'sim' if telas else 'nêo'}")

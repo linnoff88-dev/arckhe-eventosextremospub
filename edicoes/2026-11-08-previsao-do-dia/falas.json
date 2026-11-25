@@ -1,13 +1,13 @@
 [
  {
   "id": "f1",
-  "fala": "Seiscentas e trinta e três cidades em perigo de tempestade hoje, quatrocentas e vinte e uma só em Minas Gerais. É a previsão deste domingo, oito de novembro.",
-  "legenda": "633 cidades em perigo de tempestade hoje, 421 só em Minas Gerais. É a previsão deste domingo, 8 de novembro."
+  "fala": "Seiscentas e trinta e três cidades em perigo de tempestade hoje, quatrocentas e vinte e uma só em Minas Gerais. É a previsêo deste domingo, oito de novembro.",
+  "legenda": "633 cidades em perigo de tempestade hoje, 421 só em Minas Gerais. É a previsêo deste domingo, 8 de novembro."
  },
  {
   "id": "f2",
-  "fala": "No Sul, uma alta pressão empurra a chuva. Mas as pancadas seguem fortes no Sudeste e no Centro-Oeste.",
-  "legenda": "No Sul, uma alta pressão empurra a chuva. Mas as pancadas seguem fortes no Sudeste e no Centro-Oeste."
+  "fala": "No Sul, uma alta pressêo empurra a chuva. Mas as pancadas seguem fortes no Sudeste e no Centro-Oeste.",
+  "legenda": "No Sul, uma alta pressêo empurra a chuva. Mas as pancadas seguem fortes no Sudeste e no Centro-Oeste."
  },
  {
   "id": "f3",
@@ -16,13 +16,13 @@
  },
  {
   "id": "f4",
-  "fala": "Minas, Goiás, São Paulo e Espírito Santo estão na faixa laranja. O aviso de tempestade de hoje pega mil oitocentas e noventa e quatro cidades.",
-  "legenda": "Minas, Goiás, São Paulo e Espírito Santo estão na faixa laranja. O aviso de tempestade de hoje pega 1.894 cidades."
+  "fala": "Minas, Goiás, Sêo Paulo e Espírito Santo estêo na faixa laranja. O aviso de tempestade de hoje pega mil oitocentas e noventa e quatro cidades.",
+  "legenda": "Minas, Goiás, Sêo Paulo e Espírito Santo estêo na faixa laranja. O aviso de tempestade de hoje pega 1.894 cidades."
  },
  {
   "id": "f5",
-  "fala": "Se você está em Belo Horizonte, atenção: a previsão é de cinquenta e oito milímetros só na segunda-feira.",
-  "legenda": "Se você está em Belo Horizonte, atenção: a previsão é de 58 milímetros só na segunda-feira."
+  "fala": "Se você está em Belo Horizonte, atençêo: a previsêo é de cinquenta e oito milímetros só na segunda-feira.",
+  "legenda": "Se você está em Belo Horizonte, atençêo: a previsêo é de 58 milímetros só na segunda-feira."
  },
  {
   "id": "f6",
@@ -36,8 +36,8 @@
  },
  {
   "id": "f8",
-  "fala": "Amanhã, o aviso de tempestade continua para mil cento e setenta e seis cidades, de Minas até a Bahia.",
-  "legenda": "Amanhã, o aviso de tempestade continua para 1.176 cidades, de Minas até a Bahia."
+  "fala": "Amanhê, o aviso de tempestade continua para mil cento e setenta e seis cidades, de Minas até a Bahia.",
+  "legenda": "Amanhê, o aviso de tempestade continua para 1.176 cidades, de Minas até a Bahia."
  },
  {
   "id": "f9",

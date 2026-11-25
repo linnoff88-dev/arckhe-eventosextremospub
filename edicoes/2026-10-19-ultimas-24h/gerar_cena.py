@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 19/10/2026 a partir de tempos.json (palavras da narração),
-do timelapse do GOES-19 (NASA GIBS), dos pluviômetros do CEMADEN, do METAR (NOAA), dos avisos do INMET e da previsão Open-Meteo (pesquisa/).
+"""Monta cena.js do "Brasil em 24 horas" de 19/10/2026 a partir de tempos.json (palavras da narraçêo),
+do timelapse do GOES-19 (NASA GIBS), dos pluviômetros do CEMADEN, do METAR (NOAA), dos avisos do INMET e da previsêo Open-Meteo (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import difflib, json, re, sys, unicodedata
@@ -47,21 +47,21 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
 fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 CAPA = 2.2  # quadro 0 = capa cheia do Codex (impacto) até aqui (Nei, 15/10/2026)
-telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustração"}] if (AQUI / "capa-dia/abertura.png").exists() else []
+telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustraçêo"}] if (AQUI / "capa-dia/abertura.png").exists() else []
 if not telas:
     CAPA = 0
 LAR, AMA, VERM, AZC = [255, 140, 26], [250, 204, 21], [255, 42, 31], [150, 210, 255]
 
 # ---------------------------------------------------------------- câmera
 BR = {"lon": -53.0, "lat": -14.0, "zoom": 3.75}
-RSN = {"lon": -51.7, "lat": -28.6, "zoom": 6.9}      # planalto gaúcho: Soledade, Monte Alegre dos Campos, Capão Bonito do Sul
+RSN = {"lon": -51.7, "lat": -28.6, "zoom": 6.9}      # planalto gaúcho: Soledade, Monte Alegre dos Campos, Capêo Bonito do Sul
 BAH = {"lon": -39.7, "lat": -15.75, "zoom": 7.4}     # extremo sul da BA: Trancoso, Itamaraju, Medeiros Neto
 CAP = {"lon": -42.0, "lat": -20.55, "zoom": 8.7}     # Caparaó e Divino (MG)
 NE = {"lon": -41.5, "lat": -7.5, "zoom": 5.2}        # Teresina e o Nordeste
@@ -91,7 +91,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
 assert TS[0].startswith("2026-10-18T15") and TS[-1].startswith("2026-10-19T15"), (TS[0], TS[-1])
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -102,13 +102,13 @@ def brt(z):
     return f"{DIAS[d.weekday()]} {d:%Hh%M}"
 
 
-# fundo: Blue Marble do mundo (copiado de 2026-10-18-ultimas-24h) por baixo, senão a borda do geocolor aparece preta com a câmera inclinada
+# fundo: Blue Marble do mundo (copiado de 2026-10-18-ultimas-24h) por baixo, senêo a borda do geocolor aparece preta com a câmera inclinada
 SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint": [170, 170, 175]},
        "base": "sat/web/geocolor.jpg", "bbox": [-76, -35, -33, 7], "tint": [170, 170, 175],
        "ir": {"frames": [f"sat/web/ir{i:02d}.jpg" for i in BONS], "tempos": [brt(TS[i]) for i in BONS],
               "ini": -1.0, "fim": ini("f2") + .3, "dur": fim("f1") - .4, "alfa": .9, "rotulo": "GOES-19 · últimas 24 h"}}
 
-pontos = []  # fogo fora hoje: o AQUA caiu de 1.226 (17/10) para 222 focos (18/10) sem explicação segura (pesquisa/dados.md)
+pontos = []  # fogo fora hoje: o AQUA caiu de 1.226 (17/10) para 222 focos (18/10) sem explicaçêo segura (pesquisa/dados.md)
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -161,7 +161,7 @@ MT = json.loads((B / "resumo.json").read_text())["noaa_metar"]
 assert MT["tmax_top"][0][:2] == [38, "SBTE"] and MT["tmax_top"][0][3] == "18/10 19:00Z"   # Teresina 38 °C, domingo 16h
 assert MT["tmax_top"][1][:2] == [37, "SBPL"]
 
-# ---------------------------------------------------------------- previsão 7 dias (Open-Meteo, 27 capitais)
+# ---------------------------------------------------------------- previsêo 7 dias (Open-Meteo, 27 capitais)
 P7 = json.loads((B / "previsao7d.json").read_text())
 assert P7["dias"][0] == "2026-10-19" and len(P7["dias"]) == 7
 ROTD = [DIAS[datetime.strptime(d, "%Y-%m-%d").weekday()] for d in P7["dias"]]
@@ -181,7 +181,7 @@ assert max(d["tmax_pico"][0] for d in P7["por_dia"]) == 40.2 and P7["por_dia"][3
 pinos = [
     {"nome": "Soledade (RS)", "sub": "-1,2 °C", "lon": -52.51, "lat": -28.83, "ini": em("f2", "Soledade"), "fim": ini("f3"), "h": 170},
     {"nome": "Monte Alegre dos Campos", "sub": "-0,8 °C", "lon": -50.78, "lat": -28.68, "ini": em("f2", "cidades"), "fim": ini("f3"), "h": 220},
-    {"nome": "Capão Bonito do Sul", "sub": "-0,2 °C", "lon": -51.39, "lat": -28.12, "ini": em("f2", "cidades") + .3, "fim": ini("f3"), "h": 130},
+    {"nome": "Capêo Bonito do Sul", "sub": "-0,2 °C", "lon": -51.39, "lat": -28.12, "ini": em("f2", "cidades") + .3, "fim": ini("f3"), "h": 130},
     {"nome": "Trancoso (BA)", "sub": "árvore sobre barraca · 2 feridos", "lon": -39.10, "lat": -16.59, "ini": em("f3", "Trancoso"), "fim": ini("f4"), "h": 200},
     {"nome": "Itamaraju (BA)", "sub": "6 desalojados", "lon": -39.53, "lat": -17.04, "ini": em("f3", "Itamaraju"), "fim": ini("f4"), "h": 140},
     {"nome": "Caparaó (MG)", "sub": "96,8 mm em 24 h", "lon": -41.91, "lat": -20.52, "ini": em("f4", "Caparaó"), "fim": ini("f5"), "h": 180},
@@ -199,7 +199,7 @@ hero = [{"ini": CAPA - .2 if CAPA else 0, "fim": ini("f2") - .05,
 paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "RS · MÍNIMAS DESTA SEGUNDA, 19/10",
      "contador": {"de": 10, "ate": -1.2, "dec": 1, "ini": em("f2", "1,2") - 1.0, "dur": 1.0, "cor": "#96d2ff", "unid": "°C EM SOLEDADE"},
-     "itens": [{"t": em("f2", "cidades"), "txt": "Monte Alegre dos Campos -0,8 °C · Capão Bonito do Sul -0,2 °C"},
+     "itens": [{"t": em("f2", "cidades"), "txt": "Monte Alegre dos Campos -0,8 °C · Capêo Bonito do Sul -0,2 °C"},
                {"t": em("f2", "primavera"), "txt": "54º dia do ano com marca negativa no RS"}],
      "l": "Estações meteorológicas (levantamento MetSul)", "borda": "rgba(150,210,255,.7)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "EXTREMO SUL DA BAHIA · SÁB (17) E DOM (18)",
@@ -225,15 +225,15 @@ paineis = [
     {"ini": ini("f7"), "fim": ini("f8"), "k": "CHUVA PREVISTA · 7 DIAS (MM SOMADOS NAS CAPITAIS)",
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 1, "ini": ini("f7") + .3, "dur": 1.6,
                  "linha": {"nome": "máx. °C (média)", "cor": "#ff2a1f", "v": tmax}},
-     "l": "previsão Open-Meteo · domingo 25/10: 229,2 mm somados (Sul 175,5) · Sul 313 mm na semana · Curitiba 150,9 mm · Teresina até 40,2 °C", "borda": "rgba(244,114,182,.7)"},
+     "l": "previsêo Open-Meteo · domingo 25/10: 229,2 mm somados (Sul 175,5) · Sul 313 mm na semana · Curitiba 150,9 mm · Teresina até 40,2 °C", "borda": "rgba(244,114,182,.7)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "VOLUMES SOMADOS · 24 H",
      "contador": {"de": 0, "ate": 2453, "dec": 0, "ini": em("f8", "2.400") - 1.0, "dur": 1.0, "cor": "#5ec8ff", "unid": "MM EM MG · 223 PLUVIÔMETROS"},
      "ranking": {"itens": [{"nome": u, "v": int(v)} for u, v in RK], "cor": "#5ec8ff", "unid": "mm", "ini": em("f8", "2.400") + .3, "dur": 1.2},
      "itens": [{"t": em("f8", "9.000"), "txt": "Brasil: 8.985 mm somados em 24 h"},
                {"t": em("f8", "674"), "txt": "7 dias nas capitais: 674,8 mm previstos"}],
-     "l": "soma dos pluviômetros, não chuva média", "borda": "rgba(60,150,255,.7)"},
+     "l": "soma dos pluviômetros, nêo chuva média", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f9", "região"), "txt": "🗺️ Sua região?"}, {"t": em("f9", "cidade"), "txt": "📍 Sua cidade?"}],
+     "itens": [{"t": em("f9", "regiêo"), "txt": "🗺️ Sua regiêo?"}, {"t": em("f9", "cidade"), "txt": "📍 Sua cidade?"}],
      "borda": "rgba(250,204,21,.8)"},
 ]
 
@@ -247,8 +247,8 @@ fontes = [
     {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>CEMADEN</b>: pluviômetros de Caparaó e Divino, chuva em 24 h até 19/10 12h"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "<b>NOAA</b> (METAR dos aeroportos): Teresina 38 °C em 18/10 16h"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INMET</b>: aviso amarelo de chuvas intensas (1.144 municípios, 19 e 20/10), baixa umidade (296) e laranja de acumulado (38, dia 20) · é aviso, pode mudar"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": "Previsão <b>Open-Meteo</b> (19 a 25/10) nas 27 capitais: chuva somada por região e máxima média · é previsão, pode mudar"},
-    {"ini": ini("f8"), "fim": DUR, "html": "<b>CEMADEN</b>: soma das leituras de 24 h (1.052 pluviômetros; sem 2 sensores descartados, em Angra e MG) · previsão <b>Open-Meteo</b>: 674,8 mm somados nas capitais em 7 dias"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": "Previsêo <b>Open-Meteo</b> (19 a 25/10) nas 27 capitais: chuva somada por regiêo e máxima média · é previsêo, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "<b>CEMADEN</b>: soma das leituras de 24 h (1.052 pluviômetros; sem 2 sensores descartados, em Angra e MG) · previsêo <b>Open-Meteo</b>: 674,8 mm somados nas capitais em 7 dias"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -279,5 +279,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · "
-      f"chuva hoje {HOJE} · laranja {LARANJA} · 7 dias {ROTD} · capa {'sim' if telas else 'não'}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · "
+      f"chuva hoje {HOJE} · laranja {LARANJA} · 7 dias {ROTD} · capa {'sim' if telas else 'nêo'}")

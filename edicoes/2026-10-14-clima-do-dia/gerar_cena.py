@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 14/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 14/10/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS)
 e dos avisos do INMET (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png), colunas 3D da chuva medida em 7 dias nas estações do boletim,
-infravermelho do GOES-19 na chuva de hoje, alerta laranja de SP e o total do Brasil, fotos de granizo e geada (ilustração).
+infravermelho do GOES-19 na chuva de hoje, alerta laranja de SP e o total do Brasil, fotos de granizo e geada (ilustraçêo).
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import difflib, json, re, sys, unicodedata
@@ -53,7 +53,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -66,7 +66,7 @@ BR = {"lon": -53.0, "lat": -14.0, "zoom": 3.75}
 OESTE = {"lon": -53.4, "lat": -26.2, "zoom": 6.0}    # f1/f2: colunas 3D no sudoeste do PR e oeste de SC
 MSSP = {"lon": -51.8, "lat": -22.6, "zoom": 4.9}     # f3: do MS para o oeste de SP e o norte do PR
 PRRIB = {"lon": -49.8, "lat": -24.4, "zoom": 5.7}    # f4: centro-norte do PR e Vale do Ribeira
-SPE = {"lon": -48.6, "lat": -22.3, "zoom": 5.3}      # f5: estado de São Paulo
+SPE = {"lon": -48.6, "lat": -22.3, "zoom": 5.3}      # f5: estado de Sêo Paulo
 BRA = {"lon": -50.0, "lat": -17.5, "zoom": 3.95}     # f5: o Brasil do alerta
 GSP = {"lon": -47.0, "lat": -23.9, "zoom": 6.6}      # f6: Grande SP, Baixada Santista, Vale do Ribeira
 NE = {"lon": -41.5, "lat": -8.0, "zoom": 4.6}        # f7: Nordeste seco, Piauí
@@ -94,7 +94,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) na chuva de hoje (f3)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -122,8 +122,8 @@ colunas = [{"id": "chuva7d", "ini": CAP - .2, "fim": ini("f3") + .5, "dados": co
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa, granizo e geada
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/granizo.png", "ini": em("f6", "risco") - .1, "fim": ini("f7") + .3, "fade": .25, "selo": "ilustração"},
-         {"src": "capa-dia/geada.png", "ini": em("f8", "geada") - .1, "fim": ini("f9") + .6, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": em("f6", "risco") - .1, "fim": ini("f7") + .3, "fade": .25, "selo": "ilustraçêo"},
+         {"src": "capa-dia/geada.png", "ini": em("f8", "geada") - .1, "fim": ini("f9") + .6, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -156,9 +156,9 @@ pinos = [
     {"nome": "Campo Erê (SC)", "sub": "330 mm em 7 dias", "lon": -53.08, "lat": -26.40, "ini": em("f2", "330") - .2, "fim": ini("f3"), "h": 230},
     {"nome": "Centro-norte do PR", "sub": "40 a 80 mm hoje", "lon": -51.68, "lat": -24.25, "ini": em("f4", "centro-norte"), "fim": ini("f5"), "h": 170},
     {"nome": "Vale do Ribeira", "sub": "40 a 80 mm hoje", "lon": -47.84, "lat": -24.49, "ini": em("f4", "Ribeira"), "fim": ini("f5"), "h": 200},
-    {"nome": "Grande São Paulo", "sub": "chuva forte amanhã", "lon": -46.63, "lat": -23.55, "ini": em("f6", "Grande"), "fim": em("f6", "risco"), "h": 200},
-    {"nome": "Baixada Santista", "sub": "chuva forte amanhã", "lon": -46.33, "lat": -23.96, "ini": em("f6", "Baixada"), "fim": em("f6", "risco"), "h": 150},
-    {"nome": "Vale do Ribeira", "sub": "atenção amanhã", "lon": -47.84, "lat": -24.49, "ini": em("f6", "Ribeira"), "fim": em("f6", "risco"), "h": 110},
+    {"nome": "Grande Sêo Paulo", "sub": "chuva forte amanhê", "lon": -46.63, "lat": -23.55, "ini": em("f6", "Grande"), "fim": em("f6", "risco"), "h": 200},
+    {"nome": "Baixada Santista", "sub": "chuva forte amanhê", "lon": -46.33, "lat": -23.96, "ini": em("f6", "Baixada"), "fim": em("f6", "risco"), "h": 150},
+    {"nome": "Vale do Ribeira", "sub": "atençêo amanhê", "lon": -47.84, "lat": -24.49, "ini": em("f6", "Ribeira"), "fim": em("f6", "risco"), "h": 110},
     {"nome": "Piauí", "sub": "perto de 40 °C", "lon": -42.80, "lat": -5.09, "ini": em("f7", "Piauí"), "fim": ini("f8"), "h": 170},
     {"nome": "Serra Catarinense", "sub": "geada, perto de 0 °C no domingo", "lon": -49.93, "lat": -28.29, "ini": em("f8", "sábado"), "fim": em("f8", "geada"), "h": 170},
     {"nome": "Alto da serra (SC)", "sub": "pode ficar negativo na segunda", "lon": -49.93, "lat": -28.29, "ini": em("f9", "negativo") - .2, "fim": em("f9", "frio") + .3, "h": 170},
@@ -188,7 +188,7 @@ paineis = [
      "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE · CHUVA COM TROVOADA",
      "itens": [{"t": em("f3", "Mato"), "txt": "⛈️ Mato Grosso do Sul"},
-               {"t": em("f3", "oeste"), "txt": "➡️ oeste de São Paulo"},
+               {"t": em("f3", "oeste"), "txt": "➡️ oeste de Sêo Paulo"},
                {"t": em("f3", "norte"), "txt": "➡️ norte do Paraná"}],
      "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "HOJE · CENTRO-NORTE DO PR E VALE DO RIBEIRA",
@@ -200,20 +200,20 @@ paineis = [
     {"ini": BRASIL, "fim": ini("f6"), "k": "BRASIL INTEIRO · HOJE",
      "contador": {"de": 645, "ate": 1662, "dec": 0, "ini": D_BR, "dur": max(.4, em("f5", "1.662") - D_BR), "cor": "#ff8c1a", "unid": "CIDADES NO BRASIL"},
      "l": "MG 406 · PR 328 · RJ 92 · MS 79 · MT 56 · chuva, vento e granizo", "borda": "rgba(255,140,26,.7)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "AMANHÃ · QUINTA, 15/10 (PREVISÃO)",
-     "itens": [{"t": em("f6", "Grande"), "txt": "🌧️ chuva forte na Grande São Paulo"},
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "AMANHê · QUINTA, 15/10 (PREVISêO)",
+     "itens": [{"t": em("f6", "Grande"), "txt": "🌧️ chuva forte na Grande Sêo Paulo"},
                {"t": em("f6", "Baixada"), "txt": "🌊 Baixada Santista e Vale do Ribeira"},
                {"t": em("f6", "granizo"), "txt": "⛈️ risco de granizo e vento"}],
      "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "NORDESTE SECO · CALOR NO PIAUÍ",
      "contador": conta(40, "f7", "40", "#ff2a1f", "°C"),
      "l": "perto de 40 °C · Teresina: 39,5 °C previstos hoje (Open-Meteo)", "borda": "rgba(255,42,31,.7)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "FRIO NO SUL · SÁBADO (PREVISÃO)",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "FRIO NO SUL · SÁBADO (PREVISêO)",
      "contador": conta(5, "f8", "5", "#96d2ff", "°C", de=15, lead=em("f8", "5") - ini("f8") - .2),   # a temperatura cai durante a fala até o 5
      "l": "de 5 a 7 °C · domingo: geada e perto de 0 °C na Serra Catarinense", "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "SEGUNDA · AR FRIO (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "SEGUNDA · AR FRIO (PREVISêO)",
      "itens": [{"t": em("f9", "negativo"), "txt": "❄️ abaixo de zero no alto da serra (SC)"},
-               {"t": em("f9", "Paulo"), "txt": "🌬️ ar frio em São Paulo"},
+               {"t": em("f9", "Paulo"), "txt": "🌬️ ar frio em Sêo Paulo"},
                {"t": em("f9", "Goiânia"), "txt": "🌬️ até Goiânia e Brasília"}],
      "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
@@ -236,9 +236,9 @@ fontes = [
     {"ini": ini("f3"), "fim": ini("f4"), "html": f"Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>{MET}</b>"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b>"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "<b>INMET</b>, aviso laranja de tempestade para 14/10 (1.662 municípios): 30 a 60 mm/h, vento de 60 a 100 km/h e granizo"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · foto do granizo: ilustração"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · foto do granizo: ilustraçêo"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · Teresina: <b>Open-Meteo</b>, máxima prevista para 14/10"},
-    {"ini": ini("f8"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsão de temperatura até 20/10 · foto da geada: ilustração"},
+    {"ini": ini("f8"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsêo de temperatura até 20/10 · foto da geada: ilustraçêo"},
     {"ini": ini("f10"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
 
@@ -270,5 +270,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"tempestade hoje {HOJE}")

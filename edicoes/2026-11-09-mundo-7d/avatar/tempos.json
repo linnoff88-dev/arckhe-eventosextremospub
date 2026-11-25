@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Nove de novembro de dois mil e vinte e seis. Em Gaza, uma duna desabou sobre barracas: cinco vítimas. No Iraque, mais de trezentas pessoas resgatadas. E o Vietnã espera mais de setecentos milímetros de chuva.",
+  "fala": "Nove de novembro de dois mil e vinte e seis. Em Gaza, uma duna desabou sobre barracas: cinco vítimas. No Iraque, mais de trezentas pessoas resgatadas. E o Vietnê espera mais de setecentos milímetros de chuva.",
   "ini": 0.0,
   "fim": 11.53,
   "palavras": [
@@ -121,7 +121,7 @@
     "f": 8.76
    },
    {
-    "w": "Vietnã",
+    "w": "Vietnê",
     "t": 8.76,
     "f": 9.12
    },
@@ -503,7 +503,7 @@
  },
  {
   "id": "f5",
-  "fala": "No Irã, os temporais desde sexta deixaram quatro vítimas e onze feridos; cento e noventa vilarejos ficaram isolados.",
+  "fala": "No Irê, os temporais desde sexta deixaram quatro vítimas e onze feridos; cento e noventa vilarejos ficaram isolados.",
   "ini": 34.31,
   "fim": 40.69,
   "palavras": [
@@ -513,7 +513,7 @@
     "f": 34.76
    },
    {
-    "w": "Irã,",
+    "w": "Irê,",
     "t": 34.76,
     "f": 34.96
    },
@@ -694,7 +694,7 @@
  },
  {
   "id": "f7",
-  "fala": "No Japão, no domingo, um terremoto de cinco vírgula sete em Shizuoka feriu mais de vinte pessoas.",
+  "fala": "No Japêo, no domingo, um terremoto de cinco vírgula sete em Shizuoka feriu mais de vinte pessoas.",
   "ini": 47.75,
   "fim": 53.39,
   "palavras": [
@@ -704,7 +704,7 @@
     "f": 48.24
    },
    {
-    "w": "Japão,",
+    "w": "Japêo,",
     "t": 48.24,
     "f": 48.68
    },
@@ -870,7 +870,7 @@
  },
  {
   "id": "f9",
-  "fala": "E agora? No centro do Vietnã, estão previstos mais de setecentos milímetros em alguns pontos até quarta, quando a tempestade Charles chega a Portugal e Espanha, com rajadas de cento e vinte quilômetros por hora.",
+  "fala": "E agora? No centro do Vietnê, estêo previstos mais de setecentos milímetros em alguns pontos até quarta, quando a tempestade Charles chega a Portugal e Espanha, com rajadas de cento e vinte quilômetros por hora.",
   "ini": 60.13,
   "fim": 72.33,
   "palavras": [
@@ -900,12 +900,12 @@
     "f": 61.66
    },
    {
-    "w": "Vietnã,",
+    "w": "Vietnê,",
     "t": 61.66,
     "f": 62.04
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 62.08,
     "f": 62.44
    },
@@ -1043,7 +1043,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 72.33,
   "fim": 75.21,
   "palavras": [
@@ -1058,7 +1058,7 @@
     "f": 72.98
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 72.98,
     "f": 73.32
    },

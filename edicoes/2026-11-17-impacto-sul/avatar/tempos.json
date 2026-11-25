@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Tempestade ameaça duzentas e noventa e quatro cidades do Paraná amanhã. Impacto Sul, terça, dezessete de novembro.",
+  "fala": "Tempestade ameaça duzentas e noventa e quatro cidades do Paraná amanhê. Impacto Sul, terça, dezessete de novembro.",
   "ini": 0.0,
   "fim": 6.39,
   "palavras": [
@@ -36,7 +36,7 @@
     "f": 3.06
    },
    {
-    "w": "amanhã.",
+    "w": "amanhê.",
     "t": 3.06,
     "f": 3.58
    },
@@ -187,7 +187,7 @@
  },
  {
   "id": "f3",
-  "fala": "Pela manhã, nuvens prateleira escureceram as Missões gaúchas. Houve chuva forte e rajadas entre Santo Ângelo, Santa Rosa e Santo Augusto.",
+  "fala": "Pela manhê, nuvens prateleira escureceram as Missões gaúchas. Houve chuva forte e rajadas entre Santo Ângelo, Santa Rosa e Santo Augusto.",
   "ini": 14.91,
   "fim": 23.69,
   "palavras": [
@@ -197,7 +197,7 @@
     "f": 15.36
    },
    {
-    "w": "manhã,",
+    "w": "manhê,",
     "t": 15.36,
     "f": 15.72
    },
@@ -413,7 +413,7 @@
  },
  {
   "id": "f5",
-  "fala": "Nesta noite, a instabilidade deve cruzar o Paraná. Amanhã, duzentas e noventa e quatro cidades ficam sob aviso laranja por risco de granizo.",
+  "fala": "Nesta noite, a instabilidade deve cruzar o Paraná. Amanhê, duzentas e noventa e quatro cidades ficam sob aviso laranja por risco de granizo.",
   "ini": 31.65,
   "fim": 40.87,
   "palavras": [
@@ -458,7 +458,7 @@
     "f": 34.9
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 35.22,
     "f": 35.88
    },
@@ -516,7 +516,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Rio Grande do Sul, quatrocentas e sessenta e oito cidades têm aviso laranja amanhã. A chuva pode atingir cem milímetros no dia.",
+  "fala": "No Rio Grande do Sul, quatrocentas e sessenta e oito cidades têm aviso laranja amanhê. A chuva pode atingir cem milímetros no dia.",
   "ini": 40.87,
   "fim": 48.53,
   "palavras": [
@@ -571,7 +571,7 @@
     "f": 45.48
    },
    {
-    "w": "amanhã.",
+    "w": "amanhê.",
     "t": 45.48,
     "f": 46.08
    },
@@ -619,7 +619,7 @@
  },
  {
   "id": "f7",
-  "fala": "Em Santa Catarina, duzentas e setenta e sete cidades estão nesse aviso. O oeste recebeu instabilidade hoje; novas chuvas podem voltar amanhã.",
+  "fala": "Em Santa Catarina, duzentas e setenta e sete cidades estêo nesse aviso. O oeste recebeu instabilidade hoje; novas chuvas podem voltar amanhê.",
   "ini": 48.53,
   "fim": 55.45,
   "palavras": [
@@ -649,7 +649,7 @@
     "f": 51.62
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 51.62,
     "f": 52.14
    },
@@ -692,7 +692,7 @@
  },
  {
   "id": "f8",
-  "fala": "Quarta concentra o risco: mil e trinta e nove cidades do Sul em laranja. A previsão inclui vento de até cem quilômetros por hora.",
+  "fala": "Quarta concentra o risco: mil e trinta e nove cidades do Sul em laranja. A previsêo inclui vento de até cem quilômetros por hora.",
   "ini": 55.45,
   "fim": 65.29,
   "palavras": [
@@ -702,7 +702,7 @@
     "f": 61.96
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 61.96,
     "f": 62.44
    },
@@ -750,7 +750,7 @@
  },
  {
   "id": "f9",
-  "fala": "Evite árvores e fios caídos. Não atravesse ruas alagadas.",
+  "fala": "Evite árvores e fios caídos. Nêo atravesse ruas alagadas.",
   "ini": 65.29,
   "fim": 69.97,
   "palavras": [
@@ -780,7 +780,7 @@
     "f": 67.18
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 67.18,
     "f": 67.6
    },

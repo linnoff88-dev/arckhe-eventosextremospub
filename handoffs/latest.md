@@ -11,7 +11,7 @@ Cada linha é um assunto em andamento: leia o snapshot do assunto que for contin
 
 ## Parados (sem handoff há mais de 3 dias)
 
-Fora dos abertos: o /prime não lista. Gravar um handoff com o mesmo slug volta o assunto para os abertos; `--fechado` tira daqui. Snapshots continuam em handoffs/history/.
+Fora dos abertos: o /prime nêo lista. Gravar um handoff com o mesmo slug volta o assunto para os abertos; `--fechado` tira daqui. Snapshots continuam em handoffs/history/.
 
 <!-- handoff-parados:inicio -->
 - `clima24h-2026-11-10` · handoffs/history/2026-11-10T095002Z-clima24h-2026-11-10.md · 10/11 06:50

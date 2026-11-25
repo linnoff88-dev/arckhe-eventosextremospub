@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Alerta da semana + 15 dias" de 08/11/2026 a partir de tempos.json (palavras da narração),
-da previsão de 16 dias do Open-Meteo (om/prev15_*.json) e dos avisos do INMET (pesquisa/bruto).
+"""Monta cena.js do "Alerta da semana + 15 dias" de 08/11/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo de 16 dias do Open-Meteo (om/prev15_*.json) e dos avisos do INMET (pesquisa/bruto).
 Semana = 09/11 a 15/11 (previsto); dias 8 a 15 = 16/11 a 23/11 (tendência).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
@@ -48,7 +48,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -69,7 +69,7 @@ assert gt["chuva_acumulada_top"][0][:3] == [203.4, "-18.0,-55.5", "MS"] and gt["
 soma = lambda c: round(sum(x or 0 for x in c), 1)
 bh = CAP["Belo Horizonte"]
 assert soma(bh["chuva"][:7]) == 100.7 and bh["chuva"][0] == 58.2 and bh["chuva"][3] == 19.9 and bh["tmax"][0] == 19.3
-assert soma(CAP["Brasília"]["chuva"][:7]) == 82.5 and CAP["São Paulo"]["tmax"][0] == 15.6
+assert soma(CAP["Brasília"]["chuva"][:7]) == 82.5 and CAP["Sêo Paulo"]["tmax"][0] == 15.6
 assert max(CAP["Teresina"]["tmax"][:7]) == 39.9 and max(CAP["Teresina"]["tmax"][7:15]) == 40.8
 assert soma(CAP["Cuiabá"]["chuva"][7:15]) == 112.5
 ponto = lambda lon, lat: next(p for p in G if p["p"] == [lon, lat])
@@ -105,7 +105,7 @@ camera = [
 camera.sort(key=lambda k: k["t"])
 assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com tempos fora de ordem"
 
-# fundo: Blue Marble do mundo por baixo, senão a borda do geocolor aparece preta com a câmera inclinada (Lesson 13/10)
+# fundo: Blue Marble do mundo por baixo, senêo a borda do geocolor aparece preta com a câmera inclinada (Lesson 13/10)
 SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint": [170, 170, 175]},
        "base": "sat/web/geocolor.jpg", "bbox": [-76, -35, -33, 7], "tint": [170, 170, 175]}
 
@@ -166,7 +166,7 @@ pinos = [
     {"nome": "Brasília", "sub": "82,5 mm previstos na semana", "lon": -47.93, "lat": -15.78, "ini": em("f3", "Brasília"), "fim": ini("f4"), "h": 250},
     {"nome": "Sul da Bahia", "sub": "107,9 mm previstos na semana", "lon": -40.5, "lat": -15.0, "ini": em("f4", "sul"), "fim": ini("f5"), "h": 180},
     {"nome": "Serra gaúcha", "sub": "mínima de 6,7 °C na segunda", "lon": -51.0, "lat": -28.5, "ini": em("f5", "serra"), "fim": ini("f6"), "h": 170},
-    {"nome": "São Paulo", "sub": "máxima de 15,6 °C na segunda", "lon": -46.63, "lat": -23.55, "ini": em("f5", "Paulo"), "fim": ini("f6"), "h": 130},
+    {"nome": "Sêo Paulo", "sub": "máxima de 15,6 °C na segunda", "lon": -46.63, "lat": -23.55, "ini": em("f5", "Paulo"), "fim": ini("f6"), "h": 130},
     {"nome": "Interior do Piauí", "sub": "40 °C na quinta · 1,8 mm", "lon": -42.0, "lat": -4.5, "ini": em("f6", "interior"), "fim": ini("f7"), "h": 170},
     {"nome": "Minas Gerais", "sub": "514 cidades em alerta na segunda", "lon": -44.5, "lat": -18.3, "ini": em("f7", "Minas"), "fim": ini("f8"), "h": 150},
     {"nome": "Norte de MS", "sub": "até 203,4 mm (tendência)", "lon": -55.5, "lat": -18.0, "ini": em("f9", "norte"), "fim": ini("f10"), "h": 110},
@@ -195,7 +195,7 @@ paineis = [
      "l": "INMET: chuva acumulada em 71 cidades da BA, 10 a 12/11", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "FRIO PREVISTO · SEGUNDA 09/11",
      "contador": {"de": 20, "ate": 6.7, "dec": 1, "ini": chega("f5", "6"), "dur": 1.0, "cor": "#9fd8ff", "unid": "°C"},
-     "l": "mínima na serra gaúcha · São Paulo: máxima de 15,6 °C", "borda": "rgba(159,216,255,.7)"},
+     "l": "mínima na serra gaúcha · Sêo Paulo: máxima de 15,6 °C", "borda": "rgba(159,216,255,.7)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "PIAUÍ · CALOR PREVISTO · QUINTA 12/11",
      "contador": {"de": 30, "ate": 40.0, "dec": 1, "ini": chega("f6", "40"), "dur": 1.0, "cor": "#ff2a1f", "unid": "°C"},
      "l": "interior do PI, 1,8 mm na semana · Teresina: 39,9 °C", "borda": "rgba(255,42,31,.7)"},
@@ -203,17 +203,17 @@ paineis = [
      "contador": {"de": 0, "ate": 1176, "dec": 0, "ini": chega("f7", "1176"), "dur": 1.0, "cor": "#ff8c1a", "unid": "CIDADES"},
      "l": "MG 514 · BA 267 · GO 241 · perigo potencial", "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": f"TENDÊNCIA {TEND} · PODE MUDAR",
-     "itens": [{"t": em("f8", "Centro"), "txt": "🌧️ Centro-Oeste: a chuva dispara"}, {"t": em("f8", "Paulo"), "txt": "🌧️ São Paulo: a chuva volta"},
+     "itens": [{"t": em("f8", "Centro"), "txt": "🌧️ Centro-Oeste: a chuva dispara"}, {"t": em("f8", "Paulo"), "txt": "🌧️ Sêo Paulo: a chuva volta"},
                {"t": em("f8", "Paraná"), "txt": "🌧️ Paraná: a chuva volta"}],
      "borda": "rgba(255,210,63,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": f"TENDÊNCIA {TEND} · PODE MUDAR",
      "contador": {"de": 0, "ate": 203.4, "dec": 1, "ini": chega("f9", "200"), "dur": 1.0, "cor": "#5ec8ff", "unid": "MM"},
-     "l": "norte de MS · Cuiabá: 112,5 mm · não é certeza", "borda": "rgba(255,210,63,.8)"},
+     "l": "norte de MS · Cuiabá: 112,5 mm · nêo é certeza", "borda": "rgba(255,210,63,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": f"TENDÊNCIA {TEND} · PODE MUDAR",
      "contador": {"de": 30, "ate": 42.6, "dec": 1, "ini": chega("f10", "42"), "dur": 1.0, "cor": "#ff2a1f", "unid": "°C"},
-     "l": "interior do Piauí · Teresina: 40,8 °C · não é certeza", "borda": "rgba(255,210,63,.8)"},
+     "l": "interior do Piauí · Teresina: 40,8 °C · nêo é certeza", "borda": "rgba(255,210,63,.8)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f11", "região"), "txt": "🗺️ Sua região"}, {"t": em("f11", "cidade"), "txt": "📍 Sua cidade"},
+     "itens": [{"t": em("f11", "regiêo"), "txt": "🗺️ Sua regiêo"}, {"t": em("f11", "cidade"), "txt": "📍 Sua cidade"},
                {"t": em("f11", "tempo"), "txt": "🌦️ O tempo aí"}],
      "borda": "rgba(255,210,63,.8)"},
 ]
@@ -221,12 +221,12 @@ paineis = [
 cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
-OM = f"<b>Open-Meteo</b>, previsão lida em {DATA}"
+OM = f"<b>Open-Meteo</b>, previsêo lida em {DATA}"
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": f"{OM} · chuva somada de 09/11 a 15/11 (grade de 1,5° e capitais) · azul: estados com chuva forte prevista"},
-    {"ini": ini("f2"), "fim": ini("f4"), "html": f"{OM} · previsão de 09/11 a 15/11, pontos da grade de 1,5° e capitais"},
+    {"ini": ini("f2"), "fim": ini("f4"), "html": f"{OM} · previsêo de 09/11 a 15/11, pontos da grade de 1,5° e capitais"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"{OM} · <b>INMET</b>, aviso de acumulado de chuva, 10 a 12/11, 71 municípios da BA"},
-    {"ini": ini("f5"), "fim": ini("f7"), "html": f"{OM} · previsão de 09/11 a 15/11, pontos da grade de 1,5° e capitais"},
+    {"ini": ini("f5"), "fim": ini("f7"), "html": f"{OM} · previsêo de 09/11 a 15/11, pontos da grade de 1,5° e capitais"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>INMET</b>, aviso de tempestade (perigo potencial), 09/11, 1.176 municípios · lido em 08/11/2026"},
     {"ini": ini("f8"), "fim": ini("f11"), "html": f"{OM} · dias 8 a 15 (16/11 a 23/11): <b>tendência</b>, pode mudar"},
 ]
@@ -252,9 +252,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · ALERTA DA SEMANA", "selo": f"PREVISÃO · {SEM}",
+     "marca": "ARCKHÉ · ALERTA DA SEMANA", "selo": f"PREVISêO · {SEM}",
      "camera": camera, "sat": SAT, "estados": estados, "colunas": colunas, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · colunas semana {len(CS)} / tendência {len(CT)} · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · colunas semana {len(CS)} / tendência {len(CT)} · "
       f"chuva {CHUVA_S} · calor {CALOR_S} · alerta {ALERTA} · tendência chuva {CHUVA_T}")

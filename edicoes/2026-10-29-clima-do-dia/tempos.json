@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Quinta-feira, vinte e nove de outubro. Um núcleo forte de chuva no Maranhão pode dar cinquenta milímetros hoje, em poucas horas.",
+  "fala": "Quinta-feira, vinte e nove de outubro. Um núcleo forte de chuva no Maranhêo pode dar cinquenta milímetros hoje, em poucas horas.",
   "ini": 0.0,
   "fim": 9.056,
   "palavras": [
@@ -61,7 +61,7 @@
     "f": 4.12
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 4.12,
     "f": 4.52
    },
@@ -227,7 +227,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, as pancadas pegam Goiás, Brasília, o Triângulo Mineiro, o sul de Minas, o nordeste de São Paulo e o Rio.",
+  "fala": "Hoje, as pancadas pegam Goiás, Brasília, o Triângulo Mineiro, o sul de Minas, o nordeste de Sêo Paulo e o Rio.",
   "ini": 17.877,
   "fim": 25.23,
   "palavras": [
@@ -312,7 +312,7 @@
     "f": 23.717
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 23.717,
     "f": 23.837
    },
@@ -443,7 +443,7 @@
  },
  {
   "id": "f5",
-  "fala": "Na sexta, primeiro dia do feriadão, pode chover forte em Belo Horizonte, no Triângulo e na Grande Rio.",
+  "fala": "Na sexta, primeiro dia do feriadêo, pode chover forte em Belo Horizonte, no Triângulo e na Grande Rio.",
   "ini": 31.34,
   "fim": 38.468,
   "palavras": [
@@ -473,7 +473,7 @@
     "f": 33.36
    },
    {
-    "w": "feriadão,",
+    "w": "feriadêo,",
     "t": 33.36,
     "f": 33.98
    },
@@ -810,7 +810,7 @@
  },
  {
   "id": "f9",
-  "fala": "Até segunda, dia de Finados, a chuva soma muito entre Goiás, Minas, São Paulo, Rio e Espírito Santo.",
+  "fala": "Até segunda, dia de Finados, a chuva soma muito entre Goiás, Minas, Sêo Paulo, Rio e Espírito Santo.",
   "ini": 59.472,
   "fim": 67.434,
   "palavras": [
@@ -875,7 +875,7 @@
     "f": 64.732
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 64.732,
     "f": 65.072
    },

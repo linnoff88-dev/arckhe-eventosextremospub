@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Dezoito de outubro de dois mil e vinte e seis. Super tufão Champi em Guam, alerta vermelho de chuva na Espanha e setenta e uma vítimas na Tailândia.",
+  "fala": "Dezoito de outubro de dois mil e vinte e seis. Super tufêo Champi em Guam, alerta vermelho de chuva na Espanha e setenta e uma vítimas na Tailândia.",
   "ini": 0.0,
   "fim": 7.55,
   "palavras": [
@@ -36,7 +36,7 @@
     "f": 2.56
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 2.56,
     "f": 3.04
    },
@@ -330,7 +330,7 @@
  },
  {
   "id": "f4",
-  "fala": "Na Espanha, a tempestade Adam deixou uma vítima perto de Barcelona no sábado. Neste domingo, Valência, Alicante e Ibiza estão em alerta vermelho.",
+  "fala": "Na Espanha, a tempestade Adam deixou uma vítima perto de Barcelona no sábado. Neste domingo, Valência, Alicante e Ibiza estêo em alerta vermelho.",
   "ini": 19.69,
   "fim": 28.13,
   "palavras": [
@@ -430,7 +430,7 @@
     "f": 26.66
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 26.66,
     "f": 27.18
    },
@@ -453,7 +453,7 @@
  },
  {
   "id": "f5",
-  "fala": "O Champi passou ao sul de Guam neste fim de semana e virou super tufão: duzentos e quarenta quilômetros por hora. Os Estados Unidos decretaram emergência.",
+  "fala": "O Champi passou ao sul de Guam neste fim de semana e virou super tufêo: duzentos e quarenta quilômetros por hora. Os Estados Unidos decretaram emergência.",
   "ini": 28.13,
   "fim": 35.93,
   "palavras": [
@@ -533,7 +533,7 @@
     "f": 31.44
    },
    {
-    "w": "Tufão,",
+    "w": "Tufêo,",
     "t": 31.44,
     "f": 31.84
    },
@@ -586,7 +586,7 @@
  },
  {
   "id": "f6",
-  "fala": "No México, o furacão Trudy, categoria dois, castigou a costa de Colima e Jalisco neste domingo e agora se afasta.",
+  "fala": "No México, o furacêo Trudy, categoria dois, castigou a costa de Colima e Jalisco neste domingo e agora se afasta.",
   "ini": 35.93,
   "fim": 42.35,
   "palavras": [
@@ -606,7 +606,7 @@
     "f": 37.08
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 37.08,
     "f": 37.46
    },
@@ -1028,7 +1028,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 64.17,
   "fim": 67.15,
   "palavras": [
@@ -1043,7 +1043,7 @@
     "f": 64.68
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 64.68,
     "f": 65.06
    },

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Do chat ao agente 9:16 (18/10/2026): espera o avatar do Nei (estúdio HeyGen, unidade dochat-avatar) e as imagens do Codex,
-# monta com layout canto, mede o volume e manda ao bot v3. NÃO publica no YouTube (Nei: "me mande no v3").
+# monta com layout canto, mede o volume e manda ao bot v3. NêO publica no YouTube (Nei: "me mande no v3").
 # uso: systemd-run --user --unit=dochat-manda bash <este arquivo>   · estado em AVATAR-STATUS.txt
 set -uo pipefail
 export PATH="$HOME/.npm-global/bin:$PATH"
@@ -20,8 +20,8 @@ I=$(ffmpeg -nostats -i "$E/video-avatar.mp4" -af ebur128 -f null - 2>&1 | grep -
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$E/video-avatar.mp4" | cut -d. -f1)
 log "video-avatar.mp4 pronto (${D}s, ${I} LUFS)"
 V="$E/video-avatar.mp4"; [ "$(stat -c%s "$V")" -lt 48000000 ] || { V="$E/video-avatar-bot.mp4"; ffmpeg -v error -y -i "$E/video-avatar.mp4" -c:v libx264 -crf 27 -maxrate 3M -bufsize 6M -c:a copy -movflags +faststart "$V"; }
-[ "${SEM_BOT:-}" = 1 ] && { log "SEM_BOT: não enviado"; exit 0; }
+[ "${SEM_BOT:-}" = 1 ] && { log "SEM_BOT: nêo enviado"; exit 0; }
 rm -f "$V.envio-v3.json"
-node "$BOT" "$V" "Do chat ao agente · reel 9:16 no motor do eventosextremospub · eventos.inema.pro/do-chat-ao-agente · ${D}s · com avatar · NÃO publicado" >> "$E/avatar.log" 2>&1 \
+node "$BOT" "$V" "Do chat ao agente · reel 9:16 no motor do eventosextremospub · eventos.inema.pro/do-chat-ao-agente · ${D}s · com avatar · NêO publicado" >> "$E/avatar.log" 2>&1 \
   && log "bot v3 msg $(python3 -c "import json;print(json.load(open('$V.envio-v3.json'))['message_id'])")" || log "FALHOU bot v3"
 log "fim"

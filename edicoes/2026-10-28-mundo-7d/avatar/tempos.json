@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Vinte e oito de outubro de dois mil e vinte e seis. O ciclone Arnab chegou à Índia e deixou vítimas. No Pacífico, um supertufão passa dos duzentos e quarenta quilômetros por hora.",
+  "fala": "Vinte e oito de outubro de dois mil e vinte e seis. O ciclone Arnab chegou à Índia e deixou vítimas. No Pacífico, um supertufêo passa dos duzentos e quarenta quilômetros por hora.",
   "ini": 0.0,
   "fim": 8.67,
   "palavras": [
@@ -91,7 +91,7 @@
     "f": 5.92
    },
    {
-    "w": "supertufão",
+    "w": "supertufêo",
     "t": 5.92,
     "f": 6.44
    },
@@ -129,7 +129,7 @@
  },
  {
   "id": "f2",
-  "fala": "Em Andhra Pradesh, na Índia, o Arnab tocou a costa nesta quarta de manhã e deixou pelo menos três vítimas.",
+  "fala": "Em Andhra Pradesh, na Índia, o Arnab tocou a costa nesta quarta de manhê e deixou pelo menos três vítimas.",
   "ini": 8.67,
   "fim": 14.53,
   "palavras": [
@@ -199,7 +199,7 @@
     "f": 12.72
    },
    {
-    "w": "manhã",
+    "w": "manhê",
     "t": 12.72,
     "f": 13.0
    },
@@ -516,7 +516,7 @@
  },
  {
   "id": "f6",
-  "fala": "Em Taiwan, o Champi, o tufão mais forte do ano, deixou uma vítima e seiscentos e dezesseis feridos.",
+  "fala": "Em Taiwan, o Champi, o tufêo mais forte do ano, deixou uma vítima e seiscentos e dezesseis feridos.",
   "ini": 30.99,
   "fim": 35.51,
   "palavras": [
@@ -546,7 +546,7 @@
     "f": 32.22
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 32.22,
     "f": 32.38
    },
@@ -765,7 +765,7 @@
  },
  {
   "id": "f9",
-  "fala": "E agora? O supertufão In fa, com mais de duzentos e quarenta quilômetros por hora, deve passar perto das Marianas do Norte na sexta.",
+  "fala": "E agora? O supertufêo In fa, com mais de duzentos e quarenta quilômetros por hora, deve passar perto das Marianas do Norte na sexta.",
   "ini": 45.99,
   "fim": 52.95,
   "palavras": [
@@ -785,7 +785,7 @@
     "f": 47.0
    },
    {
-    "w": "supertufão",
+    "w": "supertufêo",
     "t": 47.0,
     "f": 47.6
    },
@@ -996,7 +996,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 59.49,
   "fim": 62.31,
   "palavras": [
@@ -1011,7 +1011,7 @@
     "f": 59.96
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 59.96,
     "f": 60.34
    },

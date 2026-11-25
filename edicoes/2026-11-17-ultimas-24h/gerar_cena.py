@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 17/11/2026 a partir de tempos.json (palavras da narração),
-do timelapse do GOES-19 (NASA GIBS), dos focos do INPE, dos pluviômetros do CEMADEN, dos avisos do INMET e da previsão Open-Meteo (pesquisa/).
+"""Monta cena.js do "Brasil em 24 horas" de 17/11/2026 a partir de tempos.json (palavras da narraçêo),
+do timelapse do GOES-19 (NASA GIBS), dos focos do INPE, dos pluviômetros do CEMADEN, dos avisos do INMET e da previsêo Open-Meteo (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import csv, difflib, json, re, sys, unicodedata
@@ -47,21 +47,21 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
 fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 CAPA = 2.2  # quadro 0 = capa cheia do Codex (impacto) até aqui (Nei, 15/10/2026)
-telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustração"}] if (AQUI / "capa-dia/abertura.png").exists() else []
+telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05, "selo": "ilustraçêo"}] if (AQUI / "capa-dia/abertura.png").exists() else []
 if not telas:
     CAPA = 0
 LAR, AMA, VERM, AZC, AZU = [255, 140, 26], [250, 204, 21], [255, 42, 31], [150, 210, 255], [60, 150, 255]
 
 
 
-# Câmeras: posições amplas para evitar ampliação excessiva da textura do satélite.
+# Câmeras: posições amplas para evitar ampliaçêo excessiva da textura do satélite.
 BR = dict(lon=-53,lat=-14,zoom=5.55)
 LOCAIS = {
  'f2': ('Candiba (BA)', '134,4 mm em 24 h', -42.87,-14.41,'BA',134.4,'134,4',1),
@@ -105,8 +105,8 @@ with open(B/'inpe_focos_diario_br_20261116.csv') as f:
    ref+=1;u=r['estado'].strip().upper();ref_uf[u]=ref_uf.get(u,0)+1
 assert ref==317 and ref_uf['PARÁ']==158
 RKF=sorted(ref_uf.items(),key=lambda x:-x[1])[:3]
-assert RKF==[('PARÁ',158),('MARANHÃO',79),('AMAZONAS',28)]
-SIGLA={'PARÁ':'PA','AMAZONAS':'AM','MARANHÃO':'MA'}
+assert RKF==[('PARÁ',158),('MARANHêO',79),('AMAZONAS',28)]
+SIGLA={'PARÁ':'PA','AMAZONAS':'AM','MARANHêO':'MA'}
 fogo=[{'p':p,'i':i} for i,p in enumerate(grade.values())]
 pontos=[{'id':'fogo','ini':ini('f6'),'fim':ini('f7'),'dados':fogo,'dur':2,'raio':2.4,'cor':[255,90,20]}]
 UF={'11':'RO','12':'AC','13':'AM','14':'RR','15':'PA','16':'AP','17':'TO','21':'MA','22':'PI','23':'CE','24':'RN','25':'PB','26':'PE','27':'AL','28':'SE','29':'BA','31':'MG','32':'ES','33':'RJ','35':'SP','41':'PR','42':'SC','43':'RS','50':'MS','51':'MT','52':'GO','53':'DF'}
@@ -132,7 +132,7 @@ assert est('PA','RIO MARIA','POSTO ESTRATÉGIA SAÚDE DA FAMÍLIA NOEMIA GOMES D
 assert est('PR','MEDIANEIRA','G2-411580402A')['acc24hr']==56.4
 assert est('GO','NIQUELÂNDIA','Belo Horizonte')['acc24hr']==39
 RES=json.loads((B/'resumo.json').read_text())['cemaden']
-# Corte estrito: o feed também contém relógios adiantados; não entram na edição.
+# Corte estrito: o feed também contém relógios adiantados; nêo entram na ediçêo.
 LIM=datetime.fromisoformat(json.loads((B/'resumo.json').read_text())['janela_utc'][1])
 from datetime import timezone
 SOMA={}
@@ -151,7 +151,7 @@ VALID=json.loads((AQUI/'pesquisa/soma-validada.json').read_text())
 assert VALID['total']==BRASIL and VALID['estacoes']==NEST
 RK=sorted(((u,d['soma_mm']) for u,d in SOMA.items()),key=lambda x:-x[1])[:3]
 assert [u for u,v in RK]==['MG','BA','RJ']
-# Previsão: somas das 27 capitais, jamais lâmina média de país ou região.
+# Previsêo: somas das 27 capitais, jamais lâmina média de país ou regiêo.
 P7=json.loads((B/'previsao7d.json').read_text())
 assert P7['dias'][0]=='2026-11-17' and len(P7['dias'])==7
 ROTD=[DIAS[datetime.strptime(d,'%Y-%m-%d').weekday()] for d in P7['dias']]
@@ -176,15 +176,15 @@ for fid,a in LOCAIS.items():
  j=int(fid[1:]);estados.append({'id':fid,'ini':ini(fid),'fim':ini(f'f{j+1}'),'ufs':[a[4]],'cor':AZU,'alfa':.25})
  pinos.append({'nome':a[0],'sub':a[1],'lon':a[2],'lat':a[3],'ini':ini(fid)+.3,'fim':ini(f'f{j+1}'),'h':50})
 estados += [{'id':'fogo','ini':ini('f6'),'fim':ini('f7'),'ufs':['PA'],'cor':LAR,'alfa':.3},
- {'id':'hoje','ini':ini('f8'),'fim':em('f8','Amanhã'),'ufs':sorted({UF[c[:2]] for c in TEMP}),'cor':LAR,'alfa':.3},
- {'id':'amanha','ini':em('f8','Amanhã'),'fim':ini('f9'),'ufs':sorted({UF[c[:2]] for c in AM}),'cor':LAR,'alfa':.3}]
+ {'id':'hoje','ini':ini('f8'),'fim':em('f8','Amanhê'),'ufs':sorted({UF[c[:2]] for c in TEMP}),'cor':LAR,'alfa':.3},
+ {'id':'amanha','ini':em('f8','Amanhê'),'fim':ini('f9'),'ufs':sorted({UF[c[:2]] for c in AM}),'cor':LAR,'alfa':.3}]
 hero=[{'ini':0,'fim':ini('f2')-.05,'html':f'<div style="font:400 122px/1 \'Archivo Black\';letter-spacing:-3px;margin-bottom:12px">{DATA}</div><div class="dt">CLIMA 24 H</div><div class="t2" style="font-size:125px">134,4 MM</div><div class="t4">Candiba (BA) em 24 h</div><div class="t4" style="font-size:38px">127,2 mm em Cristália (MG)<br>126,2 mm em Rio Maria (PA)</div>'}]
 paineis=[]
 for fid,a in LOCAIS.items():
  j=int(fid[1:]);paineis.append({'ini':ini(fid),'fim':ini(f'f{j+1}'),'k':f'CHUVA MEDIDA · {a[0]}',
  'contador':{'de':0,'ate':a[5],'dec':a[7],'ini':em(fid,a[6])-1,'dur':1,'cor':'#5ec8ff','unid':'MM'},
  'itens':[{'t':ini(fid)+.3,'txt':a[1]}],
- 'l':{'f2':'CEMADEN · Candiba · 17/11 05h00', 'f3':'CEMADEN · 17/11 05h10 · outro sensor: 127 mm', 'f4':'CEMADEN · Rio Maria · 17/11 05h30', 'f5':'CEMADEN · Medianeira · 17/11 05h10', 'f7':'CEMADEN · estação Belo Horizonte · 17/11 04h50'}[fid],
+ 'l':{'f2':'CEMADEN · Candiba · 17/11 05h00', 'f3':'CEMADEN · 17/11 05h10 · outro sensor: 127 mm', 'f4':'CEMADEN · Rio Maria · 17/11 05h30', 'f5':'CEMADEN · Medianeira · 17/11 05h10', 'f7':'CEMADEN · estaçêo Belo Horizonte · 17/11 04h50'}[fid],
  'borda':'rgba(60,150,255,.8)'})
 paineis += [
  {'ini':ini('f6'),'fim':ini('f7'),'k':'FOCOS · SEGUNDA, 16/11 · BRASIL',
@@ -193,19 +193,19 @@ paineis += [
   'l':'INPE · AQUA, satélite de referência · mapa: VIIRS'},
  {'ini':ini('f8'),'fim':ini('f9'),'k':'HOJE · TEMPESTADE · LARANJA',
   'contador':{'de':0,'ate':TEMP_N,'ini':em('f8','569')-1,'dur':1,'cor':'#fb923c','unid':'CIDADES'},
-  'itens':[{'t':ini('f8')+.2,'txt':'Previstos: 60–100 km/h · granizo'}, {'t':em('f8','Amanhã'),'txt':'Amanhã: 658 cidades do Sul em laranja'}],
-  'l':'INMET · 56430 hoje · 56433 amanhã · até 23h59'},
+  'itens':[{'t':ini('f8')+.2,'txt':'Previstos: 60–100 km/h · granizo'}, {'t':em('f8','Amanhê'),'txt':'Amanhê: 658 cidades do Sul em laranja'}],
+  'l':'INMET · 56430 hoje · 56433 amanhê · até 23h59'},
  {'ini':ini('f9'),'fim':ini('f10'),'k':'CHUVA PREVISTA · 7 DIAS · CAPITAIS',
   'grafico':{'rotulos':ROTD,'series':series,'marcar':[],'marcar_x':list(range(7)),'previsto_a_partir':0,'ini':ini('f9')+.3,'dur':1.6,'linha':{'nome':'máx. °C (média)<style>.graf circle+text{display:none}</style>','cor':'#ff2a1f','v':tmax}},
   'itens':[{'t':em('f9','hoje'),'txt':'Hoje: 153,0 mm somados nas capitais'},{'t':em('f9','Teresina'),'txt':'Teresina: até 40,2 °C na sexta'}],
-  'l':'Open-Meteo · N: 189,3 mm nas capitais em 7 dias · soma, não média regional'},
+  'l':'Open-Meteo · N: 189,3 mm nas capitais em 7 dias · soma, nêo média regional'},
  {'ini':ini('f10'),'fim':ini('f11'),'k':'VOLUMES SOMADOS · 24 H',
-  'contador':{'de':0,'ate':int(BRASIL),'ini':em('f10','28')-1,'dur':1,'cor':'#5ec8ff','unid':'MM·ESTAÇÃO'},
+  'contador':{'de':0,'ate':int(BRASIL),'ini':em('f10','28')-1,'dur':1,'cor':'#5ec8ff','unid':'MM·ESTAÇêO'},
   'ranking':{'itens':[{'nome':u,'v':int(v)} for u,v in RK],'cor':'#5ec8ff','unid':'mm','ini':ini('f10')+.2,'dur':1},
   'itens':[{'t':em('f10','734,6')-1,'txt':'7 dias: 734,6 mm previstos nas capitais'}],
-  'l':f'CEMADEN · {NEST} sensores · soma dos pluviômetros · leituras válidas até 05h30 · não é lâmina de área · Open-Meteo'},
+  'l':f'CEMADEN · {NEST} sensores · soma dos pluviômetros · leituras válidas até 05h30 · nêo é lâmina de área · Open-Meteo'},
  {'ini':ini('f11'),'fim':ini('f12'),'k':'COMENTA AQUI',
-  'itens':[{'t':em('f11','região'),'txt':'Sua região?'},{'t':em('f11','cidade'),'txt':'Sua cidade?'}]}
+  'itens':[{'t':em('f11','regiêo'),'txt':'Sua regiêo?'},{'t':em('f11','cidade'),'txt':'Sua cidade?'}]}
 ]
 # Layout canto: fonte completa permanece em C.fontes, abaixo do avatar.
 if CANTO:
@@ -213,7 +213,7 @@ if CANTO:
   if p['ini']==ini('f8'):
    p['k']='HOJE · TEMPESTADE · LARANJA'
    p['itens'][0]['txt']='60–100 km/h · granizo'
-   p['itens'][1]['txt']='Amanhã: 658 cidades do Sul'
+   p['itens'][1]['txt']='Amanhê: 658 cidades do Sul'
    p['l']='INMET · hoje até 23h59'
   if p['ini']==ini('f9'):
    p['k']='CHUVA PREVISTA · 7 DIAS'
@@ -221,7 +221,7 @@ if CANTO:
    p['itens'][1]['txt']='Teresina: até 40,2 °C'
    p['l']='Open-Meteo · soma nas capitais · N: 189,3 mm'
   if p['ini']==ini('f10'):
-   p['contador']['unid']='MM·ESTAÇÃO'
+   p['contador']['unid']='MM·ESTAÇêO'
    p['itens'][0]['txt']='7 dias: 734,6 mm'
    p['l']='Soma dos pluviômetros'
 paineis.sort(key=lambda p:p['ini'])
@@ -232,11 +232,11 @@ for j in range(2,9):
  fid=f'f{j}'
  txt='CEMADEN · acumulados dos pluviômetros · horários em Brasília'
  if j==6:txt='INPE · 16/11 UTC completo · contagem AQUA de referência · pontos VIIRS'
- if j==8:txt='INMET · avisos 56430 (hoje), 56432/56433 (amanhã) · pode mudar'
+ if j==8:txt='INMET · avisos 56430 (hoje), 56432/56433 (amanhê) · pode mudar'
  fontes.append({'ini':ini(fid),'fim':ini(f'f{j+1}'),'html':txt})
-fontes += [{'ini':ini('f9'),'fim':ini('f10'),'html':'Previsão <b>Open-Meteo</b> · 17 a 23/11 · 27 capitais · mm somados, não média do Brasil'},
- {'ini':ini('f10'),'fim':ini('f11'),'html':'<b>CEMADEN</b>: 28.620,34 mm·estação em 24 h · <b>Open-Meteo</b>: 734,6 mm somados em 7 dias nas capitais'},
- {'ini':ini('f11'),'fim':DUR,'html':'CLIMA 24 H · edição 17/11/2026 · ARCKHÉ AI'}]
+fontes += [{'ini':ini('f9'),'fim':ini('f10'),'html':'Previsêo <b>Open-Meteo</b> · 17 a 23/11 · 27 capitais · mm somados, nêo média do Brasil'},
+ {'ini':ini('f10'),'fim':ini('f11'),'html':'<b>CEMADEN</b>: 28.620,34 mm·estaçêo em 24 h · <b>Open-Meteo</b>: 734,6 mm somados em 7 dias nas capitais'},
+ {'ini':ini('f11'),'fim':DUR,'html':'CLIMA 24 H · ediçêo 17/11/2026 · ARCKHÉ AI'}]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
 AM = "#FACC15"
@@ -271,5 +271,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_t
      "camera": camera, "sat": SAT, "telas": telas, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · "
-      f"laranja {TEMP_N} · fogo {len(fogo)} · 7 dias {ROTD} · capa {'sim' if telas else 'não'}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · "
+      f"laranja {TEMP_N} · fogo {len(fogo)} · 7 dias {ROTD} · capa {'sim' if telas else 'nêo'}")

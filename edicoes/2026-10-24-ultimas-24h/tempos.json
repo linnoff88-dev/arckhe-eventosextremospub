@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Sábado, vinte e quatro de outubro. Alerta vermelho de tempestade hoje em trezentas e vinte e cinco cidades do Sul, e Barracão, no Paraná, com mais de cem milímetros.",
+  "fala": "Sábado, vinte e quatro de outubro. Alerta vermelho de tempestade hoje em trezentas e vinte e cinco cidades do Sul, e Barracêo, no Paraná, com mais de cem milímetros.",
   "ini": 0.0,
   "fim": 12.909,
   "palavras": [
@@ -81,7 +81,7 @@
     "f": 8.9
    },
    {
-    "w": "Barracão,",
+    "w": "Barracêo,",
     "t": 8.9,
     "f": 9.52
    },
@@ -124,7 +124,7 @@
  },
  {
   "id": "f2",
-  "fala": "No sudoeste do Paraná, Barracão marcou cento e três milímetros, vinte e cinco numa só hora.",
+  "fala": "No sudoeste do Paraná, Barracêo marcou cento e três milímetros, vinte e cinco numa só hora.",
   "ini": 12.909,
   "fim": 19.287,
   "palavras": [
@@ -149,7 +149,7 @@
     "f": 14.269
    },
    {
-    "w": "Barracão",
+    "w": "Barracêo",
     "t": 14.309,
     "f": 15.209
    },
@@ -559,12 +559,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã, domingo de eleição, São Paulo não deve passar dos vinte e um graus.",
+  "fala": "Amanhê, domingo de eleiçêo, Sêo Paulo nêo deve passar dos vinte e um graus.",
   "ini": 49.048,
   "fim": 54.876,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 49.048,
     "f": 49.608
    },
@@ -579,12 +579,12 @@
     "f": 50.528
    },
    {
-    "w": "eleição,",
+    "w": "eleiçêo,",
     "t": 50.528,
     "f": 50.928
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 51.028,
     "f": 51.368
    },
@@ -594,7 +594,7 @@
     "f": 51.828
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 51.828,
     "f": 52.228
    },
@@ -918,7 +918,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 80.706,
   "fim": 84.212,
   "palavras": [
@@ -933,7 +933,7 @@
     "f": 80.966
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 80.966,
     "f": 81.446
    },

@@ -89,7 +89,7 @@
  },
  {
   "id": "f2",
-  "fala": "O calor e a umidade formam pancadas isoladas: num canto cai um toró forte, e no outro não chove nada.",
+  "fala": "O calor e a umidade formam pancadas isoladas: num canto cai um toró forte, e no outro nêo chove nada.",
   "ini": 5.97,
   "fim": 12.27,
   "palavras": [
@@ -179,7 +179,7 @@
     "f": 11.46
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 11.46,
     "f": 11.74
    },
@@ -197,7 +197,7 @@
  },
  {
   "id": "f3",
-  "fala": "Minas tem oitocentas e cinquenta e três cidades em alerta, e São Paulo seiscentas e quarenta e cinco cidades.",
+  "fala": "Minas tem oitocentas e cinquenta e três cidades em alerta, e Sêo Paulo seiscentas e quarenta e cinco cidades.",
   "ini": 12.27,
   "fim": 17.83,
   "palavras": [
@@ -237,7 +237,7 @@
     "f": 15.66
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 15.66,
     "f": 15.82
    },
@@ -584,7 +584,7 @@
  },
  {
   "id": "f7",
-  "fala": "No domingo, o alerta de tempestade sobe para quatro mil duzentas e noventa e nove cidades, com pancadão no Rio e em São Paulo.",
+  "fala": "No domingo, o alerta de tempestade sobe para quatro mil duzentas e noventa e nove cidades, com pancadêo no Rio e em Sêo Paulo.",
   "ini": 36.51,
   "fim": 43.21,
   "palavras": [
@@ -649,7 +649,7 @@
     "f": 41.48
    },
    {
-    "w": "pancadão",
+    "w": "pancadêo",
     "t": 41.48,
     "f": 41.96
    },
@@ -674,7 +674,7 @@
     "f": 42.68
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 42.68,
     "f": 42.84
    },
@@ -687,7 +687,7 @@
  },
  {
   "id": "f8",
-  "fala": "E a chuva deve voltar ao sertão do Nordeste: Maranhão, Piauí, Pernambuco, Paraíba e norte da Bahia.",
+  "fala": "E a chuva deve voltar ao sertêo do Nordeste: Maranhêo, Piauí, Pernambuco, Paraíba e norte da Bahia.",
   "ini": 43.21,
   "fim": 49.81,
   "palavras": [
@@ -722,7 +722,7 @@
     "f": 44.54
    },
    {
-    "w": "sertão",
+    "w": "sertêo",
     "t": 44.54,
     "f": 44.88
    },
@@ -737,7 +737,7 @@
     "f": 45.36
    },
    {
-    "w": "Maranhão,",
+    "w": "Maranhêo,",
     "t": 45.5,
     "f": 46.2
    },
@@ -780,7 +780,7 @@
  },
  {
   "id": "f9",
-  "fala": "Nos próximos quinze dias, a previsão é de chuva acima da média em quase todo o país. Só a Amazônia fica abaixo.",
+  "fala": "Nos próximos quinze dias, a previsêo é de chuva acima da média em quase todo o país. Só a Amazônia fica abaixo.",
   "ini": 49.81,
   "fim": 55.95,
   "palavras": [
@@ -810,7 +810,7 @@
     "f": 51.5
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 51.5,
     "f": 51.88
    },
@@ -898,7 +898,7 @@
  },
  {
   "id": "f10",
-  "fala": "E depois do dia vinte, o ar frio deve voltar ao Sul e a São Paulo.",
+  "fala": "E depois do dia vinte, o ar frio deve voltar ao Sul e a Sêo Paulo.",
   "ini": 55.95,
   "fim": 60.07,
   "palavras": [
@@ -973,7 +973,7 @@
     "f": 58.6
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 58.6,
     "f": 58.74
    },

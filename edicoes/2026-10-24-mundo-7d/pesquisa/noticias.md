@@ -6,12 +6,12 @@ Regra (Nei, 15/10/2026): no ar e no yt.txt, "vítimas", nunca a palavra proibida
 Brutos em bruto/ (RSS do Google News gn_*.xml, RSS diretos rss_*.xml de BBC, Guardian, Al Jazeera e Japan Times, GDACS, USGS, NHC, HTML das matérias). Scripts: baixa.py, titulos.py, texto.py.
 
 ## 1. Champi em Taiwan (quinta 22 a sábado 24/10): MUDOU, feridos 350 → 616. ABRE o vídeo
-- Taipei Times, edição de 25/10 (escrita em 24/10), Central Emergency Operations Center (CEOC): "Tropical Storm Champi left **one person dead, injured 616**"; dados das 17h de sábado; a vítima, um homem levado pelas ondas numa praia de Liouciou (Pingtung), na quinta; "Most injuries were minor"; **mais de 340.000 casas sem luz** durante a tempestade (22 mil ainda sem luz à noite); **Yilan: 650 mm** de quinta até 16h de sábado (maior do país), Taoyuan e Hsinchu acima de 500 mm, Taipei 469,5 mm; **4.960 pessoas retiradas** por risco de deslizamento; 9.027 registros de danos (3.287 árvores caídas). CWA retirou o alerta terrestre às 14h30 de sábado; às 17h o Champi estava a 320 km a nordeste de Taipei, ventos de 101 km/h, rajadas de 126 km/h, rumo ao sul do Japão.
+- Taipei Times, ediçêo de 25/10 (escrita em 24/10), Central Emergency Operations Center (CEOC): "Tropical Storm Champi left **one person dead, injured 616**"; dados das 17h de sábado; a vítima, um homem levado pelas ondas numa praia de Liouciou (Pingtung), na quinta; "Most injuries were minor"; **mais de 340.000 casas sem luz** durante a tempestade (22 mil ainda sem luz à noite); **Yilan: 650 mm** de quinta até 16h de sábado (maior do país), Taoyuan e Hsinchu acima de 500 mm, Taipei 469,5 mm; **4.960 pessoas retiradas** por risco de deslizamento; 9.027 registros de danos (3.287 árvores caídas). CWA retirou o alerta terrestre às 14h30 de sábado; às 17h o Champi estava a 320 km a nordeste de Taipei, ventos de 101 km/h, rajadas de 126 km/h, rumo ao sul do Japêo.
   https://www.taipeitimes.com/News/front/archives/2026/10/25/2003866564 (bruto/tt_64.html)
 - Focus Taiwan (CNA), 24/10: "Champi leaves 1 dead, 616 injured as storm moves away from Taiwan". https://focustaiwan.tw/society/202610240017 (bruto/ft_0017.html); rebaixado a tempestade tropical: https://focustaiwan.tw/society/202610240009
-- Reuters via Guardian, 24/10 02h UTC (número da manhã): 1 vítima, 527 feridos (bombeiros); "headed north toward the Chinese coast before eventually moving into southern Japan". https://www.theguardian.com/world/2026/oct/24/typhoon-champi-kills-one-and-injures-more-than-500-in-taiwan-as-it-heads-to-china (bruto/gu_champi.html)
+- Reuters via Guardian, 24/10 02h UTC (número da manhê): 1 vítima, 527 feridos (bombeiros); "headed north toward the Chinese coast before eventually moving into southern Japan". https://www.theguardian.com/world/2026/oct/24/typhoon-champi-kills-one-and-injures-more-than-500-in-taiwan-as-it-heads-to-china (bruto/gu_champi.html)
 - Manchetes (bruto/gn_Champi_Taiwan_injured.xml, gn_Typhoon_Champi.xml): Reuters "Typhoon Champi sweeps past Taiwan, leaving 1 dead, 500 injured"; Al Jazeera "Typhoon Champi hits Taiwan, killing one and injuring hundreds"; AFP "Tropical Storm Champi nears China after battering Taiwan, Japan".
-- FORA: "62.400 retirados em Xangai" (SCMP, fora da lista); 500/527 eram números da manhã, uso o 616 do CEOC (17h).
+- FORA: "62.400 retirados em Xangai" (SCMP, fora da lista); 500/527 eram números da manhê, uso o 616 do CEOC (17h).
 - Imagem: NASA GIBS, VIIRS NOAA-20 cor verdadeira, 24/10/2026 → sat/champi24_VIIRS_NOAA20.jpg (bbox 114–132 L, 18–34 N; centro perto de 123,3 L 26,8 N, a nordeste de Taiwan, coerente com "320 km a nordeste de Taipei" da CWA).
 - Uso: "Em Taiwan, de quinta a sábado, o Champi deixou uma vítima e seiscentos e dezesseis feridos; mais de trezentas e quarenta mil casas ficaram sem luz, e Yilan somou seiscentos e cinquenta milímetros de chuva".
 
@@ -41,18 +41,18 @@ Brutos em bruto/ (RSS do Google News gn_*.xml, RSS diretos rss_*.xml de BBC, Gua
 - Vítimas fora (64 do DDPM × 82 do Bangkok Post divergem pela janela de contagem).
 
 ## 7. E agora (previsões oficiais)
-- Champi: CWA via Taipei Times 25/10: rumo ao sul do Japão; Reuters via Guardian 24/10: vira para a costa da China e depois para o sul do Japão.
-- Furacão Vance: NOAA/NHC, **aviso 14, 24/10 15h CST**: ventos de **150 km/h** (90 mph), enfraquecendo, a 540 km de Acapulco; "A Tropical Storm Watch may be required for portions of the southwestern coast of Mexico tonight or on Sunday"; chuva até quinta de 4 a 6 polegadas, **isolado até ~10 polegadas (~254 mm)** em Colima e no oeste de Michoacán e Jalisco, "life-threatening flooding and mudslides". https://www.nhc.noaa.gov/text/MIATCPEP2.shtml (bruto/nhc_vance_tcp.html)
+- Champi: CWA via Taipei Times 25/10: rumo ao sul do Japêo; Reuters via Guardian 24/10: vira para a costa da China e depois para o sul do Japêo.
+- Furacêo Vance: NOAA/NHC, **aviso 14, 24/10 15h CST**: ventos de **150 km/h** (90 mph), enfraquecendo, a 540 km de Acapulco; "A Tropical Storm Watch may be required for portions of the southwestern coast of Mexico tonight or on Sunday"; chuva até quinta de 4 a 6 polegadas, **isolado até ~10 polegadas (~254 mm)** em Colima e no oeste de Michoacán e Jalisco, "life-threatening flooding and mudslides". https://www.nhc.noaa.gov/text/MIATCPEP2.shtml (bruto/nhc_vance_tcp.html)
 - Boelo: alerta laranja até domingo (acima).
 
 ## Fora do vídeo de hoje
 - Vanuatu: USGS M 6,9 em 24/10 02h31 UTC, alerta verde, no mar (Reuters falou em 7,2 preliminar); sem danos relatados.
-- Ciclone "Arnab" na Baía de Bengala (previsão para 28/10): só jornais indianos, fora da lista; sem aviso do IMD lido.
+- Ciclone "Arnab" na Baía de Bengala (previsêo para 28/10): só jornais indianos, fora da lista; sem aviso do IMD lido.
 - Deslizamentos em Nilgiris (Tamil Nadu, Índia), 1 vítima: fontes indianas fora da lista.
-- Irã (Salmas/Urmia), Argentina (Anadolu): fontes fora da lista.
-- Calor na Europa: estudo de 50 mil vítimas no VERÃO = balanço da estação, não evento da semana.
-- Canadá/Wainwright: causa não é do tempo. Brasil: nada entre os mais graves da semana.
+- Irê (Salmas/Urmia), Argentina (Anadolu): fontes fora da lista.
+- Calor na Europa: estudo de 50 mil vítimas no VERêO = balanço da estaçêo, nêo evento da semana.
+- Canadá/Wainwright: causa nêo é do tempo. Brasil: nada entre os mais graves da semana.
 - Itens antigos que o RSS trouxe com data errada (incêndios de Spokane de agosto, Bavi de julho): descartados.
 
 ## Buscas / fontes que falharam
-- Reuters, AP bloqueiam robô; links do Google News não resolvem fora do navegador. WebSearch devolveu notícias antigas (julho/agosto) para Bavi e Washington. Usei RSS diretos (BBC, Guardian) e Taipei Times/Focus Taiwan.
+- Reuters, AP bloqueiam robô; links do Google News nêo resolvem fora do navegador. WebSearch devolveu notícias antigas (julho/agosto) para Bavi e Washington. Usei RSS diretos (BBC, Guardian) e Taipei Times/Focus Taiwan.

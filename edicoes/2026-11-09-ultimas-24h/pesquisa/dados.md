@@ -6,16 +6,16 @@ Falha: INMET estações (apitempo sem token, 25 pedidos 204). Resto ok.
 - Maiores acumulados de 24 h (leituras 09/11 08h10 UTC):
   - Governador Valadares (MG) Morro do Querosene **110,0 mm** (134,8 em 96 h); Sir 90,4 (vizinha confirma).
   - Tumiritinga (MG) G2-316950503A **106,6 mm** (129,8 em 96 h).
-  - Petrópolis (RJ): Morin **92,76**, São Sebastião 89,6, Independência2 85,74, LNCC-Geo 2 81,8 (várias estações coerentes).
-  - Guajará-Mirim (RO) 80,6; São Pedro do Suaçuí (MG) 73,4; Cananéia (SP) 71,78.
-  - Pinhais (PR) 59,58 com acc24 = acc72 = acc96: não citado (fica na soma, valor pequeno).
+  - Petrópolis (RJ): Morin **92,76**, Sêo Sebastiêo 89,6, Independência2 85,74, LNCC-Geo 2 81,8 (várias estações coerentes).
+  - Guajará-Mirim (RO) 80,6; Sêo Pedro do Suaçuí (MG) 73,4; Cananéia (SP) 71,78.
+  - Pinhais (PR) 59,58 com acc24 = acc72 = acc96: nêo citado (fica na soma, valor pequeno).
 - 24 estações ≥ 50 mm, 2 ≥ 100 mm.
-- Soma dos pluviômetros (soma_mm_estacoes): **11.711,9 mm** em 1.642 estações com leitura recente, 23 UFs ("mais de 11 mil"). É SOMA de leituras, não chuva média.
+- Soma dos pluviômetros (soma_mm_estacoes): **11.711,9 mm** em 1.642 estações com leitura recente, 23 UFs ("mais de 11 mil"). É SOMA de leituras, nêo chuva média.
 - Por UF: MG 3.130,1 · SP 2.756,8 · RJ 2.522,0 · ES 667,8 · AC 446,8.
 
 ## INPE focos
-- CSV de 08/11 (dia completo): AQUA_M-T (satélite de referência) **652** focos; **Maranhão 268**, Pará 87, Ceará 64, Piauí 48, Bahia 44. Todos os satélites: 18.019 (Pará 10.778).
-- CSV de 09/11 parcial (sem AQUA): não usado.
+- CSV de 08/11 (dia completo): AQUA_M-T (satélite de referência) **652** focos; **Maranhêo 268**, Pará 87, Ceará 64, Piauí 48, Bahia 44. Todos os satélites: 18.019 (Pará 10.778).
+- CSV de 09/11 parcial (sem AQUA): nêo usado.
 
 ## NOAA METAR (107 aeroportos, 2.162 observações)
 - Mínima: **10 °C em Curitiba** (SBCT, 09/11 08h UTC = 05h); 12 °C em Porto Alegre/Canoas, Foz do Iguaçu, Florianópolis; 13 °C em Congonhas (SP).
@@ -29,11 +29,11 @@ Falha: INMET estações (apitempo sem token, 25 pedidos 204). Resto ok.
 - 10 a 12/11: 56354 Acumulado de Chuva amarelo em 71 (BA).
 
 ## Open-Meteo 7 dias (previsao7d.json, 27 capitais, 9 a 15/11)
-- Soma 7 dias: **772,7 mm**. Por região: N 249,3 · CO 197,8 · NE 143,1 · SE 140,6 · S 41,9.
+- Soma 7 dias: **772,7 mm**. Por regiêo: N 249,3 · CO 197,8 · NE 143,1 · SE 140,6 · S 41,9.
 - Dia mais chuvoso: **quarta 11/11, 143,9 mm** somados.
 - Pico de máxima: **Teresina 39,6 °C na sexta 13/11**.
 - Capitais que mais acumulam: Palmas 92,2 · Goiânia 72,3 · Brasília 70,8 · Vitória 67,0.
-- Hoje 9/11 (openmeteo_capitais_3d): mínimas Curitiba 10,3 · Porto Alegre 12,6 · Florianópolis 12,9 · São Paulo 13,1.
+- Hoje 9/11 (openmeteo_capitais_3d): mínimas Curitiba 10,3 · Porto Alegre 12,6 · Florianópolis 12,9 · Sêo Paulo 13,1.
 
 ## Satélite
-- GOES-19 IR via NASA GIBS, 08/11 08:00Z → 09/11 (ir_tempos.json); geocolor; mundo.jpg copiado da edição de 08/11 (Blue Marble, estático).
+- GOES-19 IR via NASA GIBS, 08/11 08:00Z → 09/11 (ir_tempos.json); geocolor; mundo.jpg copiado da ediçêo de 08/11 (Blue Marble, estático).

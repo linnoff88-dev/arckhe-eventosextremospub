@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Vinte e três de outubro de dois mil e vinte e seis. O tufão Champi atinge Taiwan com trezentos e cinquenta feridos, e a tempestade Austen deixa quase trezentas mil casas sem luz na França.",
+  "fala": "Vinte e três de outubro de dois mil e vinte e seis. O tufêo Champi atinge Taiwan com trezentos e cinquenta feridos, e a tempestade Austen deixa quase trezentas mil casas sem luz na França.",
   "ini": 0.0,
   "fim": 13.405,
   "palavras": [
@@ -36,7 +36,7 @@
     "f": 2.94
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 2.94,
     "f": 3.36
    },
@@ -646,7 +646,7 @@
  },
  {
   "id": "f6",
-  "fala": "Na Tailândia, a enchente desde setembro ainda atinge mais de um milhão e cem mil pessoas, em dezesseis províncias e em Bangkok.",
+  "fala": "Na Tailândia, a enchente desde setembro ainda atinge mais de um milhêo e cem mil pessoas, em dezesseis províncias e em Bangkok.",
   "ini": 58.839,
   "fim": 67.99,
   "palavras": [
@@ -706,7 +706,7 @@
     "f": 62.819
    },
    {
-    "w": "milhão",
+    "w": "milhêo",
     "t": 62.819,
     "f": 63.179
    },
@@ -764,7 +764,7 @@
  },
  {
   "id": "f7",
-  "fala": "E agora? O Champi segue para o sul do Japão neste sábado, com até novecentos milímetros de chuva somada nas montanhas do norte de Taiwan.",
+  "fala": "E agora? O Champi segue para o sul do Japêo neste sábado, com até novecentos milímetros de chuva somada nas montanhas do norte de Taiwan.",
   "ini": 67.99,
   "fim": 77.667,
   "palavras": [
@@ -814,7 +814,7 @@
     "f": 70.41
    },
    {
-    "w": "Japão",
+    "w": "Japêo",
     "t": 70.41,
     "f": 70.77
    },
@@ -897,7 +897,7 @@
  },
  {
   "id": "f8",
-  "fala": "No Pacífico, o Vance pode virar grande furacão nesta noite, e o México deve ter ondas perigosas no fim de semana.",
+  "fala": "No Pacífico, o Vance pode virar grande furacêo nesta noite, e o México deve ter ondas perigosas no fim de semana.",
   "ini": 77.667,
   "fim": 85.547,
   "palavras": [
@@ -937,7 +937,7 @@
     "f": 80.067
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 80.067,
     "f": 80.627
    },
@@ -1010,7 +1010,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 85.547,
   "fim": 89.633,
   "palavras": [
@@ -1025,7 +1025,7 @@
     "f": 85.827
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 85.827,
     "f": 86.347
    },

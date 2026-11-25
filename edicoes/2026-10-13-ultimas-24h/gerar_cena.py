@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Brasil em 24 horas" de 13/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Brasil em 24 horas" de 13/10/2026 a partir de tempos.json (palavras da narraçêo),
 do timelapse do GOES-19 (NASA GIBS), dos pluviômetros do CEMADEN, do METAR (NOAA), dos focos do INPE e dos avisos do INMET (pesquisa/).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -62,7 +62,7 @@ PRU = {"lon": -51.4, "lat": -22.3, "zoom": 6.6}     # Presidente Prudente
 PA = {"lon": -53.5, "lat": -6.5, "zoom": 5.0}       # Pará (fogo)
 NOR = {"lon": -47.5, "lat": -6.0, "zoom": 4.75}     # Itaituba, Teresina, Juazeiro do Norte
 SUL = {"lon": -51.2, "lat": -26.4, "zoom": 5.3}     # alerta laranja de hoje (PR, SC)
-BRL = {"lon": -49.5, "lat": -16.0, "zoom": 4.65}     # amanhã: PR ao RJ + ar seco no Nordeste
+BRL = {"lon": -49.5, "lat": -16.0, "zoom": 4.65}     # amanhê: PR ao RJ + ar seco no Nordeste
 K = lambda t, r, pitch=0, bearing=0: {"t": t, **r, "pitch": pitch, "bearing": bearing}
 camera = [
     K(0, BR), K(fim("f1") - .3, {**BR, "zoom": 3.85}, 10, 0),
@@ -81,7 +81,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) na abertura
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -141,7 +141,7 @@ pinos = [
     {"nome": "Itaituba", "sub": "39 °C", "lon": -55.98, "lat": -4.28, "ini": em("f5", "Itaituba"), "fim": ini("f6"), "h": 170},
     {"nome": "Teresina", "sub": "39 °C", "lon": -42.8, "lat": -5.09, "ini": em("f5", "Teresina"), "fim": ini("f6"), "h": 170},
     {"nome": "Juazeiro do Norte", "sub": "umidade 16%", "lon": -39.32, "lat": -7.21, "ini": em("f5", "Juazeiro"), "fim": ini("f6"), "h": 140},
-    {"nome": "Curitiba", "sub": "até 54 mm hoje (previsão)", "lon": -49.27, "lat": -25.43, "ini": em("f6", "Curitiba"), "fim": ini("f7"), "h": 170},
+    {"nome": "Curitiba", "sub": "até 54 mm hoje (previsêo)", "lon": -49.27, "lat": -25.43, "ini": em("f6", "Curitiba"), "fim": ini("f7"), "h": 170},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -167,12 +167,12 @@ paineis = [
     {"ini": ini("f6"), "fim": ini("f7"), "k": "HOJE · ALERTA LARANJA DE TEMPESTADE",
      "contador": {"de": 0, "ate": 591, "dec": 0, "ini": em("f6", "591"), "dur": 1.2, "cor": "#ff8c1a", "unid": "CIDADES"},
      "l": "PR 319 · SC 213 · RS 44 · SP 12 · MS 3 — vento de 60 a 100 km/h e granizo", "borda": "rgba(255,140,26,.7)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "AMANHÃ, 14/10",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "AMANHê, 14/10",
      "itens": [{"t": em("f7", "687"), "txt": "⛈️ laranja em 687 cidades: PR · SP · MG · MS · RJ"},
                {"t": em("f7", "1.012"), "txt": "🏜️ ar seco em 1.012 cidades, a maioria no Nordeste"}],
      "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f8", "região"), "txt": "🗺️ Sua região?"}, {"t": em("f8", "cidade"), "txt": "📍 Sua cidade?"}],
+     "itens": [{"t": em("f8", "regiêo"), "txt": "🗺️ Sua regiêo?"}, {"t": em("f8", "cidade"), "txt": "📍 Sua cidade?"}],
      "borda": "rgba(250,204,21,.8)"},
 ]
 
@@ -181,11 +181,11 @@ club = {"ini": em("f9", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda
 
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 12/10 05h a 13/10 05h · chuva: <b>CEMADEN</b> · vento: METAR (<b>NOAA</b>) · focos: <b>INPE</b>, 12/10"},
-    {"ini": ini("f2"), "fim": ini("f3"), "html": "Pluviômetros do <b>CEMADEN</b>, 24 h até 13/10 05h: Foz do Iguaçu (São Miguel) 104,4 mm · Medianeira 100,2 mm · Cascavel (Centro) 91,2 mm"},
+    {"ini": ini("f2"), "fim": ini("f3"), "html": "Pluviômetros do <b>CEMADEN</b>, 24 h até 13/10 05h: Foz do Iguaçu (Sêo Miguel) 104,4 mm · Medianeira 100,2 mm · Cascavel (Centro) 91,2 mm"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "METAR do aeroporto de Presidente Prudente (<b>NOAA</b>), 13/10 01h: rajada de 42 nós (77,8 km/h), trovoada forte"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INPE</b> Programa Queimadas, 12/10 · contagem pelo satélite de referência (AQUA) · pontos = VIIRS · foco não é igual a incêndio"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INPE</b> Programa Queimadas, 12/10 · contagem pelo satélite de referência (AQUA) · pontos = VIIRS · foco nêo é igual a incêndio"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "METAR dos aeroportos de Teresina, Itaituba e Juazeiro do Norte (<b>NOAA</b>), 12/10 · umidade calculada (36 °C, orvalho 6 °C)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INMET</b>, aviso laranja de tempestade para 13/10 (591 municípios) · Curitiba: previsão <b>Open-Meteo</b> para 13/10"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INMET</b>, aviso laranja de tempestade para 13/10 (591 municípios) · Curitiba: previsêo <b>Open-Meteo</b> para 13/10"},
     {"ini": ini("f7"), "fim": DUR, "html": "<b>INMET</b>: aviso laranja de tempestade para 14/10 (687 municípios) · aviso amarelo de baixa umidade até 14/10 (1.012 municípios)"},
 ]
 
@@ -215,5 +215,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "estados": estados, "pontos": pontos, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · {len(fogo)} pontos de fogo · "
-      f"tempestade hoje {HOJE} · amanhã {AMANHA} · seco {SECO}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros · {len(fogo)} pontos de fogo · "
+      f"tempestade hoje {HOJE} · amanhê {AMANHA} · seco {SECO}")

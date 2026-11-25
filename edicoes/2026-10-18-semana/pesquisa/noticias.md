@@ -1,8 +1,8 @@
-# Notícias — previsão da semana 19–25/10/2026 (busca em 18/10/2026)
+# Notícias — previsêo da semana 19–25/10/2026 (busca em 18/10/2026)
 
-A busca (WebSearch) não achou boletins publicados para a semana de 19 a 25/10 ainda (domingo à tarde); MetSul/Climatempo costumam publicar segunda/terça. Nada de notícia entra no vídeo; os números são Open-Meteo + INMET.
+A busca (WebSearch) nêo achou boletins publicados para a semana de 19 a 25/10 ainda (domingo à tarde); MetSul/Climatempo costumam publicar segunda/terça. Nada de notícia entra no vídeo; os números sêo Open-Meteo + INMET.
 
-Contexto (não vai ao ar):
+Contexto (nêo vai ao ar):
 | fato | fonte | URL | data |
 |---|---|---|---|
 | Outubro com chuva acima da média no Sul, mais excesso em PR e SC; El Niño considerado muito forte | Climatempo | https://www.climatempo.com.br/noticia/primavera/clima-no-brasil-em-outubro-de-2026 | out/2026 |

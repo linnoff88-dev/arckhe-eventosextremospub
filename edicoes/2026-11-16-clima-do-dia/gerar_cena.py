@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clima do DIA 16/11/2026. Boletim como fonte da previsão; --canto usa tempos do avatar."""
+"""Clima do DIA 16/11/2026. Boletim como fonte da previsêo; --canto usa tempos do avatar."""
 import os
 import difflib, json, re, sys, unicodedata
 from collections import Counter
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -55,7 +55,7 @@ fim = lambda fid: FALA[fid]["fim"]
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 LAR, AMA, VERM, AZUL, FRIO = [255, 140, 26], [250, 204, 21], [255, 42, 31], [60, 150, 255], [150, 210, 255]
 
-# Avisos de risco, independentes da previsão do boletim.
+# Avisos de risco, independentes da previsêo do boletim.
 AV = json.loads((B / "inmet_avisos_ativos.json").read_text())
 aviso = {a["id"]: a for g in ("hoje", "futuro") for a in AV.get(g, [])}
 UFCOD = {"11":"RO","12":"AC","13":"AM","14":"RR","15":"PA","16":"AP","17":"TO","21":"MA","22":"PI","23":"CE","24":"RN","25":"PB","26":"PE","27":"AL","28":"SE","29":"BA","31":"MG","32":"ES","33":"RJ","35":"SP","41":"PR","42":"SC","43":"RS","50":"MS","51":"MT","52":"GO","53":"DF"}
@@ -89,7 +89,7 @@ def brt(z):
 SAT={'fundo':{'src':'sat/web/mundo.jpg','bbox':[-180,-60,180,75],'tint':[170,170,175]},'base':'sat/web/geocolor.png','bbox':[-76,-35,-33,7],'tint':[170,170,175],
 'ir':{'frames':[f'sat/web/ir{i:02d}.png' for i in BONS],'tempos':[brt(TS[i]) for i in BONS],'ini':ini('f2'),'fim':ini('f3'),'dur':fim('f2')-ini('f2'),'alfa':.9,'rotulo':'GOES-19 · observado · últimas 24 h'}}
 GRA=em('f4','granizo')
-telas=[{'src':'capa-dia/abertura.png','ini':0,'fim':2,'fade':0,'zoom':.03}, {'src':'capa-dia/granizo.png','ini':GRA,'fim':fim('f4'),'fade':.15,'zoom':.04,'selo':'ilustração'}]
+telas=[{'src':'capa-dia/abertura.png','ini':0,'fim':2,'fade':0,'zoom':.03}, {'src':'capa-dia/granizo.png','ini':GRA,'fim':fim('f4'),'fade':.15,'zoom':.04,'selo':'ilustraçêo'}]
 imagens=[]; colunas=[]; hero=[]
 estados=[]
 def estado(id, fid, us, cor):
@@ -108,29 +108,29 @@ def pin(fid,palavra,nome,sub,lon,lat):
 pin('f1','instabilidade','Sudeste','pancadas hoje',-45,-22)
 pin('f5','Bahia','Bahia','terça: pancadas previstas',-42,-13)
 pin('f6','Roraima','Roraima','terça: pouca chuva',-61,2.8)
-pin('f7','aumentar','São Paulo','quarta: pancadas aumentam',-49,-23)
+pin('f7','aumentar','Sêo Paulo','quarta: pancadas aumentam',-49,-23)
 pin('f8','serras','Áreas altas do Sul','terça: mínima de 10 a 15 °C',-50,-28)
 pin('f9','40','Piauí','sábado: pode superar 40 °C',-42,-7)
 paineis=[]
-def painel(fid,k,linhas,l='previsão · '+MET):
+def painel(fid,k,linhas,l='previsêo · '+MET):
     paineis.append(dict(ini=max(2,ini(fid)),fim=fim(fid),k=k,itens=[dict(t=em(fid,pal),txt=txt) for pal,txt in linhas],l=l,borda='rgba(60,150,255,.8)'))
-painel('f1','HOJE · 16/11/2026',[('instabilidade','SÃO PAULO E RIO · INSTABILIDADE')], 'INMET · risco de tempestade nas áreas pintadas')
-painel('f2','CHUVA IRREGULAR',[('distribuída','pancadas mal distribuídas'),('marítima','litoral sul: circulação marítima')], 'GOES-19 observado · '+brt(TS[BONS[0]])+' a '+brt(TS[BONS[-1]]))
+painel('f1','HOJE · 16/11/2026',[('instabilidade','SêO PAULO E RIO · INSTABILIDADE')], 'INMET · risco de tempestade nas áreas pintadas')
+painel('f2','CHUVA IRREGULAR',[('distribuída','pancadas mal distribuídas'),('marítima','litoral sul: circulaçêo marítima')], 'GOES-19 observado · '+brt(TS[BONS[0]])+' a '+brt(TS[BONS[-1]]))
 painel('f3','HOJE · BRASIL',[('Sudeste','Sudeste com pancadas')])
 num=em('f3','33'); paineis[-1]['contador']=dict(de=28,ate=33,ini=num-1,dur=1,dec=0,cor='#ff8c1a',unid='°C · MÁXIMAS DE 28 A 33')
-painel('f4','SUL · HOJE → AMANHÃ',[('isoladas','hoje: pancadas isoladas'),('Amanhã','terça: tarde e noite')], 'Meteorologia · 16/11/2026 · INMET 17/11')
+painel('f4','SUL · HOJE → AMANHê',[('isoladas','hoje: pancadas isoladas'),('Amanhê','terça: tarde e noite')], 'Meteorologia · 16/11/2026 · INMET 17/11')
 paineis[-1]['fim']=GRA
 painel('f5','TERÇA · CHUVA PREVISTA',[('Goiás','GOIÁS · TOCANTINS · NORTE MG'),('Nordeste','NORDESTE · MA / PI / BA')])
 painel('f6','NORTE · TERÇA',[('irregular','CHUVA IRREGULAR'),('pouca','RR · AP · CENTRO-NORTE PA')])
-painel('f7','QUARTA · MUDANÇA',[('aumentar','MAIS PANCADAS: SP E MS'),('redução','REDUÇÃO: RJ E ES')])
+painel('f7','QUARTA · MUDANÇA',[('aumentar','MAIS PANCADAS: SP E MS'),('reduçêo','REDUÇêO: RJ E ES')])
 painel('f8','TERÇA · AMANHECER',[('frias','ÁREAS MAIS FRIAS'),('15','10 A 15 °C · SUL MG E SERRAS')])
-painel('f9','SÁBADO · PREVISÃO',[('Piauí','PIAUÍ · CALOR ONDE CHOVE MENOS')])
+painel('f9','SÁBADO · PREVISêO',[('Piauí','PIAUÍ · CALOR ONDE CHOVE MENOS')])
 num=em('f9','40'); paineis[-1]['contador']=dict(de=30,ate=40,ini=num-1,dur=1,dec=0,cor='#ff2a1f',unid='°C · PODE PASSAR DESTE VALOR')
 painel('f10','PRÓXIMA SEMANA · TENDÊNCIA',[('queda','QUEDA DA TEMPERATURA NO SUL')])
 painel('f11','COMENTA AQUI',[('onde','DE ONDE VOCÊ É?'),('tempo','COMO ESTÁ AÍ?')],MET)
 cta={'ini':ini('f12'),'fim':DUR,'a':'APRENDA IA','b':'ARCKHÉ AI'}
 club={'ini':em('f12','ARCKHÉ'),'fim':DUR,'a':'ARCKHÉ AI','b':'aprenda sobre inteligência artificial'}
-fontes=[dict(ini=2,fim=ini('f2'),html=MET+' · INMET 16/11'),dict(ini=ini('f2'),fim=ini('f3'),html=MET+' · NOAA/GOES-19 via NASA GIBS'),dict(ini=ini('f3'),fim=ini('f4'),html=MET),dict(ini=ini('f4'),fim=GRA,html=MET+' · INMET 17/11'),dict(ini=GRA,fim=fim('f4'),html=MET+' · risco pontual previsto · ilustração'),dict(ini=ini('f5'),fim=DUR,html=MET)]
+fontes=[dict(ini=2,fim=ini('f2'),html=MET+' · INMET 16/11'),dict(ini=ini('f2'),fim=ini('f3'),html=MET+' · NOAA/GOES-19 via NASA GIBS'),dict(ini=ini('f3'),fim=ini('f4'),html=MET),dict(ini=ini('f4'),fim=GRA,html=MET+' · INMET 17/11'),dict(ini=GRA,fim=fim('f4'),html=MET+' · risco pontual previsto · ilustraçêo'),dict(ini=ini('f5'),fim=DUR,html=MET)]
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
 AM = "#FACC15"
 CORES = {"chuva": "#5ec8ff", "chove": "#5ec8ff", "umidade": "#5ec8ff", "pancadas": "#5ec8ff", "pancadao": "#5ec8ff", "toro": "#5ec8ff",
@@ -159,4 +159,4 @@ for a, b in zip(legenda, legenda[1:]):
 C = {'layout':'canto' if CANTO else 'avatar' if AVATAR else 'cheio','padding_baixo':640 if CANTO else 820,'padding_topo':520,'duracao':DUR,
 'marca':'ARCKHÉ · CLIMA DO DIA','selo':'16/11 · INMET · NOAA', 'camera':camera,'sat':SAT,'imagens':imagens,'colunas':colunas,'telas':telas,'estados':estados,'pinos':pinos,'hero':hero,'paineis':paineis,'cta':cta,'club':club,'fontes':fontes,'legenda':legenda}
 (AQUI/'cena.js').write_text('window.CENA='+json.dumps(C,ensure_ascii=False)+';')
-print(f'cena.js ok · {DUR}s · {len(BONS)} quadros IR · avisos hoje {len(HOJE)} / amanhã {len(AMANHA)}')
+print(f'cena.js ok · {DUR}s · {len(BONS)} quadros IR · avisos hoje {len(HOJE)} / amanhê {len(AMANHA)}')

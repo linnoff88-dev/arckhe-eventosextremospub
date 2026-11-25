@@ -1,8 +1,8 @@
 [
   {
     "id": "f1",
-    "fala": "Tempestade ameaça duzentas e noventa e quatro cidades do Paraná amanhã. Impacto Sul, terça, dezessete de novembro.",
-    "legenda": "Tempestade ameaça 294 cidades do Paraná amanhã. Impacto Sul, terça, 17 de novembro."
+    "fala": "Tempestade ameaça duzentas e noventa e quatro cidades do Paraná amanhê. Impacto Sul, terça, dezessete de novembro.",
+    "legenda": "Tempestade ameaça 294 cidades do Paraná amanhê. Impacto Sul, terça, 17 de novembro."
   },
   {
     "id": "f2",
@@ -11,8 +11,8 @@
   },
   {
     "id": "f3",
-    "fala": "Pela manhã, nuvens prateleira escureceram as Missões gaúchas. Houve chuva forte e rajadas entre Santo Ângelo, Santa Rosa e Santo Augusto.",
-    "legenda": "Pela manhã, nuvens prateleira escureceram as Missões gaúchas. Houve chuva forte e rajadas entre Santo Ângelo, Santa Rosa e Santo Augusto."
+    "fala": "Pela manhê, nuvens prateleira escureceram as Missões gaúchas. Houve chuva forte e rajadas entre Santo Ângelo, Santa Rosa e Santo Augusto.",
+    "legenda": "Pela manhê, nuvens prateleira escureceram as Missões gaúchas. Houve chuva forte e rajadas entre Santo Ângelo, Santa Rosa e Santo Augusto."
   },
   {
     "id": "f4",
@@ -21,28 +21,28 @@
   },
   {
     "id": "f5",
-    "fala": "Nesta noite, a instabilidade deve cruzar o Paraná. Amanhã, duzentas e noventa e quatro cidades ficam sob aviso laranja por risco de granizo.",
-    "legenda": "Nesta noite, a instabilidade deve cruzar o Paraná. Amanhã, 294 cidades ficam sob aviso laranja por risco de granizo."
+    "fala": "Nesta noite, a instabilidade deve cruzar o Paraná. Amanhê, duzentas e noventa e quatro cidades ficam sob aviso laranja por risco de granizo.",
+    "legenda": "Nesta noite, a instabilidade deve cruzar o Paraná. Amanhê, 294 cidades ficam sob aviso laranja por risco de granizo."
   },
   {
     "id": "f6",
-    "fala": "No Rio Grande do Sul, quatrocentas e sessenta e oito cidades têm aviso laranja amanhã. A chuva pode atingir cem milímetros no dia.",
-    "legenda": "No Rio Grande do Sul, 468 cidades têm aviso laranja amanhã. A chuva pode atingir 100 milímetros no dia."
+    "fala": "No Rio Grande do Sul, quatrocentas e sessenta e oito cidades têm aviso laranja amanhê. A chuva pode atingir cem milímetros no dia.",
+    "legenda": "No Rio Grande do Sul, 468 cidades têm aviso laranja amanhê. A chuva pode atingir 100 milímetros no dia."
   },
   {
     "id": "f7",
-    "fala": "Em Santa Catarina, duzentas e setenta e sete cidades estão nesse aviso. O oeste recebeu instabilidade hoje; novas chuvas podem voltar amanhã.",
-    "legenda": "Em Santa Catarina, 277 cidades estão nesse aviso. O oeste recebeu instabilidade hoje; novas chuvas podem voltar amanhã."
+    "fala": "Em Santa Catarina, duzentas e setenta e sete cidades estêo nesse aviso. O oeste recebeu instabilidade hoje; novas chuvas podem voltar amanhê.",
+    "legenda": "Em Santa Catarina, 277 cidades estêo nesse aviso. O oeste recebeu instabilidade hoje; novas chuvas podem voltar amanhê."
   },
   {
     "id": "f8",
-    "fala": "Quarta concentra o risco: mil e trinta e nove cidades do Sul em laranja. A previsão inclui vento de até cem quilômetros por hora.",
-    "legenda": "Quarta concentra o risco: 1.039 cidades do Sul em laranja. A previsão inclui vento de até 100 quilômetros por hora."
+    "fala": "Quarta concentra o risco: mil e trinta e nove cidades do Sul em laranja. A previsêo inclui vento de até cem quilômetros por hora.",
+    "legenda": "Quarta concentra o risco: 1.039 cidades do Sul em laranja. A previsêo inclui vento de até 100 quilômetros por hora."
   },
   {
     "id": "f9",
-    "fala": "Evite árvores e fios caídos. Não atravesse ruas alagadas.",
-    "legenda": "Evite árvores e fios caídos. Não atravesse ruas alagadas."
+    "fala": "Evite árvores e fios caídos. Nêo atravesse ruas alagadas.",
+    "legenda": "Evite árvores e fios caídos. Nêo atravesse ruas alagadas."
   },
   {
     "id": "f10",

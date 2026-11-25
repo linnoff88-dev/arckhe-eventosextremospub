@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -127,7 +127,7 @@ pinos = [
     P("Ijok · Selangor", "2.999 num só abrigo", *IJOK, em("f6", "Selangor"), ini("f7"), 160),
     P("Teluk Intan · Perak", "270 em abrigos", *TELUK, em("f6", "Perak"), ini("f7"), 260),
     P("Córsega · França", "enxurrada arrastou um carro", *CORSE, em("f7", "França"), ini("f8"), 200),
-    P("Da Nang", "chuva torrencial · previsão", *DANANG, em("f8", "Vietnã"), ini("f9"), 220),
+    P("Da Nang", "chuva torrencial · previsêo", *DANANG, em("f8", "Vietnê"), ini("f9"), 220),
     P("Quang Ngai", "até 700 mm em pontos", *QNGAI, em("f8", "torrencial"), ini("f9"), 130),
 ]
 
@@ -152,7 +152,7 @@ paineis = [
     {"ini": em("f3", "57") - 1.0, "fim": em("f3", "12") - 1.0, "k": "EQUADOR · CHUVAS DO EL NIÑO · DESDE AGOSTO",
      "contador": cont("f3", "57", 56798, 0, "#ff8c1a", "PESSOAS ATINGIDAS"),
      "l": "12.925 casas afetadas · 42 destruídas", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f3", "12") - 1.0, "fim": em("f3", "28") - 1.0, "k": "EQUADOR · GESTÃO DE RISCOS",
+    {"ini": em("f3", "12") - 1.0, "fim": em("f3", "28") - 1.0, "k": "EQUADOR · GESTêO DE RISCOS",
      "contador": cont("f3", "12", 12, 0, "#ff2a1f", "VÍTIMAS"),
      "l": "Balanço com corte às 7h de sexta (6/11)", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f3", "28") - 1.0, "fim": ini("f4"), "k": "EQUADOR · SEXTA (6/11)",
@@ -175,31 +175,31 @@ paineis = [
      "l": "Mais de 100 · 1 vítima (CNN)", "borda": "rgba(94,200,255,.8)"},
     {"ini": em("f6", "4.068") - 1.0, "fim": ini("f7"), "k": "MALÁSIA · SÁBADO (7/11)",
      "contador": cont("f6", "4.068", 4068, 0, "#ff8c1a", "PESSOAS EM ABRIGOS"),
-     "l": "Selangor 3.798 · Perak 270 · de manhã eram 1.404", "borda": "rgba(255,140,26,.8)"},
+     "l": "Selangor 3.798 · Perak 270 · de manhê eram 1.404", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f7", "enxurrada") - .2, "fim": em("f7", "2") - 1.0, "k": "CÓRSEGA, FRANÇA",
      "itens": [it("f7", "enxurrada", "🌊 enxurrada depois de chuva forte"),
                it("f7", "carro", "🚗 carro arrastado pela água")], "borda": "rgba(60,150,255,.8)"},
     {"ini": em("f7", "2") - 1.0, "fim": ini("f8"), "k": "CÓRSEGA · MINISTÉRIO DO INTERIOR",
      "contador": cont("f7", "2", 2, 0, "#ff2a1f", "VÍTIMAS"),
      "l": "Anunciadas na sexta (6/11)", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f8", "700") - 1.0, "fim": ini("f9"), "k": "E AGORA? · CENTRO DO VIETNÃ · PREVISÃO",
+    {"ini": em("f8", "700") - 1.0, "fim": ini("f9"), "k": "E AGORA? · CENTRO DO VIETNê · PREVISêO",
      "contador": cont("f8", "700", 700, 0, "#5ec8ff", "MM EM ALGUNS PONTOS"),
      "l": "Da noite de domingo (8/11) até quarta (11/11)", "borda": "rgba(94,200,255,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f9", "região", "🗺️ Sua região?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f9", "regiêo", "🗺️ Sua regiêo?"), it("f9", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Reuters · Bernama · The News Minute · Guarda Costeira da Índia · capa: ilustração · mapa: <b>NASA</b>"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Reuters · Bernama · The News Minute · Guarda Costeira da Índia · capa: ilustraçêo · mapa: <b>NASA</b>"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "The News Minute, 6/11 · Guarda Costeira via ETV Bharat, 7/11/2026 · imagem: <b>NASA</b> GIBS, 2/11"},
-    {"ini": ini("f3"), "fim": ini("f4"), "html": "Secretaria de Gestão de Riscos do Equador via Extra.ec, 6/11/2026"},
+    {"ini": ini("f3"), "fim": ini("f4"), "html": "Secretaria de Gestêo de Riscos do Equador via Extra.ec, 6/11/2026"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Gabinete de mídia do governo de Gaza e defesa civil, via Reuters, 7/11/2026"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "CNN com <b>NWS</b> Atlanta, 5 a 7/11/2026"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "Bernama, com o portal InfoBencana (JKM), 7/11/2026"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Ministério do Interior da França via Reuters/Times of India, 6/11/2026"},
-    {"ini": ini("f8"), "fim": DUR, "html": "Centro Nacional de Previsão do Vietnã via DTiNews, 7/11/2026 · previsão, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "Centro Nacional de Previsêo do Vietnê via DTiNews, 7/11/2026 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -228,4 +228,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

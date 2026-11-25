@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Três milhões de pessoas atingidas pela água na Tailândia. Oitocentos e trinta e dois milímetros de chuva em dois dias no Japão. Um furacão que ganhou cento e setenta e sete quilômetros por hora de vento em um só dia. Tudo isso nas últimas semanas. Neste vídeo eu mostro, no mapa, o que o clima fez no mundo, e o que liga uma coisa na outra.",
+  "fala": "Três milhões de pessoas atingidas pela água na Tailândia. Oitocentos e trinta e dois milímetros de chuva em dois dias no Japêo. Um furacêo que ganhou cento e setenta e sete quilômetros por hora de vento em um só dia. Tudo isso nas últimas semanas. Neste vídeo eu mostro, no mapa, o que o clima fez no mundo, e o que liga uma coisa na outra.",
   "ini": 0.0,
   "fim": 25.133,
   "palavras": [
@@ -91,7 +91,7 @@
     "f": 9.54
    },
    {
-    "w": "Japão.",
+    "w": "Japêo.",
     "t": 9.54,
     "f": 9.94
    },
@@ -101,7 +101,7 @@
     "f": 12.26
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 12.26,
     "f": 12.78
    },
@@ -755,7 +755,7 @@
  },
  {
   "id": "f4",
-  "fala": "Na Tailândia, a chuva não para desde dezesseis de setembro. São quarenta e quatro mortos e três milhões e cem mil pessoas atingidas em vinte e uma províncias e em Bangkok, a capital. Mais de um milhão de casas.",
+  "fala": "Na Tailândia, a chuva nêo para desde dezesseis de setembro. Sêo quarenta e quatro mortos e três milhões e cem mil pessoas atingidas em vinte e uma províncias e em Bangkok, a capital. Mais de um milhêo de casas.",
   "ini": 63.345,
   "fim": 79.452,
   "palavras": [
@@ -780,7 +780,7 @@
     "f": 64.965
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 64.965,
     "f": 65.085
    },
@@ -810,7 +810,7 @@
     "f": 66.985
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 68.605,
     "f": 68.925
    },
@@ -920,7 +920,7 @@
     "f": 78.105
    },
    {
-    "w": "milhão",
+    "w": "milhêo",
     "t": 78.105,
     "f": 78.445
    },
@@ -938,7 +938,7 @@
  },
  {
   "id": "f5",
-  "fala": "No Japão, o tufão Dujuan passou pela costa leste. Na ilha de Oshima, choveu oitocentos e trinta e dois milímetros em quarenta e oito horas, o maior volume desde mil novecentos e noventa e um. Sete mortos, e um milhão e novecentas mil pessoas com ordem de deixar a casa.",
+  "fala": "No Japêo, o tufêo Dujuan passou pela costa leste. Na ilha de Oshima, choveu oitocentos e trinta e dois milímetros em quarenta e oito horas, o maior volume desde mil novecentos e noventa e um. Sete mortos, e um milhêo e novecentas mil pessoas com ordem de deixar a casa.",
   "ini": 79.452,
   "fim": 99.819,
   "palavras": [
@@ -948,7 +948,7 @@
     "f": 79.632
    },
    {
-    "w": "Japão,",
+    "w": "Japêo,",
     "t": 79.632,
     "f": 80.112
    },
@@ -958,7 +958,7 @@
     "f": 80.592
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 80.592,
     "f": 81.052
    },
@@ -1088,7 +1088,7 @@
     "f": 95.452
    },
    {
-    "w": "milhão",
+    "w": "milhêo",
     "t": 95.452,
     "f": 95.912
    },
@@ -1146,7 +1146,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Pacífico, perto do México, o furacão Polo virou categoria cinco, a máxima. Ganhou cento e setenta e sete quilômetros por hora de vento em vinte e quatro horas e passou de duzentos e cinquenta. Por sorte, ficou no mar.",
+  "fala": "No Pacífico, perto do México, o furacêo Polo virou categoria cinco, a máxima. Ganhou cento e setenta e sete quilômetros por hora de vento em vinte e quatro horas e passou de duzentos e cinquenta. Por sorte, ficou no mar.",
   "ini": 99.819,
   "fim": 115.717,
   "palavras": [
@@ -1181,7 +1181,7 @@
     "f": 101.939
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 101.939,
     "f": 102.419
    },
@@ -1492,7 +1492,7 @@
  },
  {
   "id": "f8",
-  "fala": "E do outro lado, no Golfo do México, o furacão Isaias entrou na Flórida. Pelo menos quatro mortos e mais de novecentos mil clientes sem luz entre a Flórida, o Alabama e a Geórgia.",
+  "fala": "E do outro lado, no Golfo do México, o furacêo Isaias entrou na Flórida. Pelo menos quatro mortos e mais de novecentos mil clientes sem luz entre a Flórida, o Alabama e a Geórgia.",
   "ini": 130.462,
   "fim": 143.989,
   "palavras": [
@@ -1542,7 +1542,7 @@
     "f": 133.042
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 133.042,
     "f": 133.582
    },
@@ -1670,7 +1670,7 @@
  },
  {
   "id": "f9",
-  "fala": "Na Califórnia, outubro começou com quarenta e um graus e sete décimos em Santa Ana, recorde para o dia. Na Europa, a França teve o verão mais quente desde mil e novecentos. E na Espanha, numa cidade pequena, caíram cento e quarenta e dois milímetros em duas horas e meia: uma senhora de cento e dois anos morreu dentro de casa.",
+  "fala": "Na Califórnia, outubro começou com quarenta e um graus e sete décimos em Santa Ana, recorde para o dia. Na Europa, a França teve o verêo mais quente desde mil e novecentos. E na Espanha, numa cidade pequena, caíram cento e quarenta e dois milímetros em duas horas e meia: uma senhora de cento e dois anos morreu dentro de casa.",
   "ini": 143.989,
   "fim": 165.867,
   "palavras": [
@@ -1790,7 +1790,7 @@
     "f": 152.409
    },
    {
-    "w": "verão",
+    "w": "verêo",
     "t": 152.409,
     "f": 152.729
    },
@@ -2156,7 +2156,7 @@
  },
  {
   "id": "f11",
-  "fala": "E o que liga tudo isso? A física é simples. Para cada grau a mais, o ar consegue segurar uns sete por cento mais água. Então, quando chove, chove mais forte. E mar mais quente alimenta furacão, que cresce mais rápido. O El Niño mexe onde a chuva cai: seca num lugar, enchente no outro.",
+  "fala": "E o que liga tudo isso? A física é simples. Para cada grau a mais, o ar consegue segurar uns sete por cento mais água. Entêo, quando chove, chove mais forte. E mar mais quente alimenta furacêo, que cresce mais rápido. O El Niño mexe onde a chuva cai: seca num lugar, enchente no outro.",
   "ini": 184.766,
   "fim": 205.828,
   "palavras": [
@@ -2281,7 +2281,7 @@
     "f": 191.726
    },
    {
-    "w": "Então,",
+    "w": "Entêo,",
     "t": 192.786,
     "f": 193.306
    },
@@ -2336,7 +2336,7 @@
     "f": 197.246
    },
    {
-    "w": "furacão,",
+    "w": "furacêo,",
     "t": 197.246,
     "f": 197.806
    },
@@ -2677,7 +2677,7 @@
  },
  {
   "id": "f13",
-  "fala": "Comenta aqui: qual desses eventos te assustou mais? E manda este vídeo para quem ainda acha que o clima não mudou.",
+  "fala": "Comenta aqui: qual desses eventos te assustou mais? E manda este vídeo para quem ainda acha que o clima nêo mudou.",
   "ini": 224.046,
   "fim": 230.809,
   "palavras": [
@@ -2777,7 +2777,7 @@
     "f": 229.766
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 229.766,
     "f": 229.886
    },

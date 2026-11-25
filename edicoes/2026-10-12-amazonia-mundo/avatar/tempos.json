@@ -705,7 +705,7 @@
  },
  {
   "id": "f4",
-  "fala": "E os extremos já aparecem. Nos Estados Unidos, o furacão Isaias matou pelo menos quatro pessoas e deixou quase meio milhão de casas sem luz. No México, o furacão Simon fez suspender aulas em vinte e dois municípios. Na Califórnia, o calor bateu recorde em outubro, quase quarenta e dois graus. E a Europa termina o verão seca.",
+  "fala": "E os extremos já aparecem. Nos Estados Unidos, o furacêo Isaias matou pelo menos quatro pessoas e deixou quase meio milhêo de casas sem luz. No México, o furacêo Simon fez suspender aulas em vinte e dois municípios. Na Califórnia, o calor bateu recorde em outubro, quase quarenta e dois graus. E a Europa termina o verêo seca.",
   "ini": 42.59,
   "fim": 60.97,
   "palavras": [
@@ -755,7 +755,7 @@
     "f": 45.54
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 45.54,
     "f": 45.92
    },
@@ -810,7 +810,7 @@
     "f": 49.24
    },
    {
-    "w": "milhão",
+    "w": "milhêo",
     "t": 49.24,
     "f": 49.56
    },
@@ -850,7 +850,7 @@
     "f": 51.82
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 51.82,
     "f": 52.18
    },
@@ -970,7 +970,7 @@
     "f": 60.38
    },
    {
-    "w": "verão",
+    "w": "verêo",
     "t": 60.38,
     "f": 60.6
    },
@@ -1449,7 +1449,7 @@
  },
  {
   "id": "f7",
-  "fala": "Mas calma. No ano todo, o fogo ainda é um terço do de dois mil e vinte e quatro. O problema é a direção: setembro e outubro estão subindo rápido, e o pico da seca ainda não chegou.",
+  "fala": "Mas calma. No ano todo, o fogo ainda é um terço do de dois mil e vinte e quatro. O problema é a direçêo: setembro e outubro estêo subindo rápido, e o pico da seca ainda nêo chegou.",
   "ini": 88.73,
   "fim": 98.57,
   "palavras": [
@@ -1544,7 +1544,7 @@
     "f": 94.3
    },
    {
-    "w": "direção.",
+    "w": "direçêo.",
     "t": 94.3,
     "f": 94.64
    },
@@ -1564,7 +1564,7 @@
     "f": 95.94
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 95.94,
     "f": 96.16
    },
@@ -1609,7 +1609,7 @@
     "f": 98.14
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 98.14,
     "f": 98.32
    },
@@ -2296,7 +2296,7 @@
  },
  {
   "id": "f11",
-  "fala": "Repara: o mesmo ano teve enchente e seca. Em janeiro, o Rio Acre passou da cota de inundação em Rio Branco. Em julho, Manaus estava na cota de enchente. Agora é fogo e rio baixando. É o clima indo de um extremo ao outro, no mesmo ano.",
+  "fala": "Repara: o mesmo ano teve enchente e seca. Em janeiro, o Rio Acre passou da cota de inundaçêo em Rio Branco. Em julho, Manaus estava na cota de enchente. Agora é fogo e rio baixando. É o clima indo de um extremo ao outro, no mesmo ano.",
   "ini": 137.53,
   "fim": 149.71,
   "palavras": [
@@ -2386,7 +2386,7 @@
     "f": 142.38
    },
    {
-    "w": "inundação",
+    "w": "inundaçêo",
     "t": 142.38,
     "f": 142.8
    },
@@ -2539,7 +2539,7 @@
  },
  {
   "id": "f12",
-  "fala": "E o que isso tem a ver com você, mesmo longe da Amazônia? A fumaça viaja milhares de quilômetros. Rio baixo encarece o frete, e as empresas de navegação já falam em taxa de seca. E é a floresta que manda umidade, os rios voadores, para a chuva do Centro-Sul.",
+  "fala": "E o que isso tem a ver com você, mesmo longe da Amazônia? A fumaça viaja milhares de quilômetros. Rio baixo encarece o frete, e as empresas de navegaçêo já falam em taxa de seca. E é a floresta que manda umidade, os rios voadores, para a chuva do Centro-Sul.",
   "ini": 149.71,
   "fim": 163.11,
   "palavras": [
@@ -2684,7 +2684,7 @@
     "f": 157.14
    },
    {
-    "w": "navegação",
+    "w": "navegaçêo",
     "t": 157.14,
     "f": 157.64
    },
@@ -2807,7 +2807,7 @@
  },
  {
   "id": "f13",
-  "fala": "O que você faz? Não queima lixo nem mato. Em dia de fumaça, fecha a janela e usa máscara boa, a PFF2. Cuida de criança, de idoso e de quem tem asma. E se vir fogo, liga cento e noventa e três.",
+  "fala": "O que você faz? Nêo queima lixo nem mato. Em dia de fumaça, fecha a janela e usa máscara boa, a PFF2. Cuida de criança, de idoso e de quem tem asma. E se vir fogo, liga cento e noventa e três.",
   "ini": 163.11,
   "fim": 176.07,
   "palavras": [
@@ -2832,7 +2832,7 @@
     "f": 164.06
    },
    {
-    "w": "Não",
+    "w": "Nêo",
     "t": 164.3,
     "f": 164.68
    },

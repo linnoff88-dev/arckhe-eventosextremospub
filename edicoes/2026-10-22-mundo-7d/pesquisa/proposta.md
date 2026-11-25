@@ -9,7 +9,7 @@ Ordem:
 4. f5: Tailândia: 82 vítimas desde setembro (Bangkok Post); rio Tha Chin fora da calha (DDPM 22/10). Em andamento.
 5. f6: Canadá/Wainwright, sábado: 4 militares vítimas, 39 feridos (BBC, AP). Sem mudança, curto.
 6. f7: E agora? Champi a até 80 km de Taiwan entre sexta e sábado; 600–900 mm nas montanhas do norte (CWA).
-7. f8: E agora? Austen: alerta laranja de vento no oeste da França na sexta (Météo-France via BBC); Vance pode virar grande furacão no fim de semana perto do México (NOAA/NHC aviso 6).
+7. f8: E agora? Austen: alerta laranja de vento no oeste da França na sexta (Météo-France via BBC); Vance pode virar grande furacêo no fim de semana perto do México (NOAA/NHC aviso 6).
 8. f9: pergunta; f10: CTA ARCKHÉ AI.
 
 Fora: Espanha (número diverge: BBC 3 × Euronews 5), Indonésia/Bromo (sem novidade), Nepal–Tibete (agosto), Istambul (fonte fora da lista), Josephine (pós-tropical, longe da costa), matérias antigas do RSS (ABC/DW, ver noticias.md), Brasil (nada entre os mais graves).

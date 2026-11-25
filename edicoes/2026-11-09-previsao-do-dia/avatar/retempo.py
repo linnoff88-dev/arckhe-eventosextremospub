@@ -9,9 +9,9 @@ import cardshorts as cs
 
 
 def _tapa_buracos(wav, pal, tdir, buraco=3.0):
-    """O Whisper às vezes pula um trecho inteiro com fala (gitbombando 01/11/2026: 29 s; previsão 05/11/2026: 7 s com a
+    """O Whisper às vezes pula um trecho inteiro com fala (gitbombando 01/11/2026: 29 s; previsêo 05/11/2026: 7 s com a
     pergunta f11). Buraco > `buraco` s entre palavras (ou no fim): retranscreve SÓ o buraco e encaixa as palavras no lugar.
-    (Retranscrever do buraco até o fim não basta: na previsão 05/11 o Whisper pulou o mesmo trecho de novo.)"""
+    (Retranscrever do buraco até o fim nêo basta: na previsêo 05/11 o Whisper pulou o mesmo trecho de novo.)"""
     Path(tdir).mkdir(parents=True, exist_ok=True)
     feitos = set()
     for _ in range(10):
@@ -63,7 +63,7 @@ tempos = []
 for k, f in enumerate(falas):
     ps = [p for p, d in zip(pal, dono) if d == k]
     if not ps:
-        sys.exit(f"fala {f['id']} não achada na transcrição")
+        sys.exit(f"fala {f['id']} nêo achada na transcriçêo")
     tempos.append({"id": f["id"], "fala": f["fala"], "ini": 0, "fim": 0,
                    "palavras": [{"w": p["word"].strip(), "t": round(p["start"], 3), "f": round(p["end"], 3)} for p in ps]})
 for k, t in enumerate(tempos):
@@ -72,6 +72,6 @@ for k, t in enumerate(tempos):
     t["fim"] = round(tempos[k + 1]["ini"], 3) if k + 1 < len(tempos) else round(cs.dur(wav), 3)
 (AQUI / "tempos.json").write_text(json.dumps(tempos, ensure_ascii=False, indent=1))
 ouvido = " ".join(p["word"].strip() for p in pal)
-print(f"duração {cs.dur(wav):.1f} s · semelhança {difflib.SequenceMatcher(None, [w for w,_ in esp], [w for w,_ in ouv]).ratio():.0%}")
+print(f"duraçêo {cs.dur(wav):.1f} s · semelhança {difflib.SequenceMatcher(None, [w for w,_ in esp], [w for w,_ in ouv]).ratio():.0%}")
 for t in tempos:
     print(t["id"], t["ini"], "→", t["fim"], " ".join(p["w"] for p in t["palavras"])[:90])

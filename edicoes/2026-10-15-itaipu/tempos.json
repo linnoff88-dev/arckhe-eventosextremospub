@@ -1123,7 +1123,7 @@
  },
  {
   "id": "f5",
-  "fala": "Rio abaixo, Presidente Franco, Encarnación, Posadas e a usina de Yacyretá ficaram fora da conta. O estudo também não calcula vítimas nem o tempo de chegada da onda. E não seria uma parede de cento e noventa e seis metros: o vale é encaixado, a água corre funda e rápida, sem se espalhar tanto para os lados.",
+  "fala": "Rio abaixo, Presidente Franco, Encarnación, Posadas e a usina de Yacyretá ficaram fora da conta. O estudo também nêo calcula vítimas nem o tempo de chegada da onda. E nêo seria uma parede de cento e noventa e seis metros: o vale é encaixado, a água corre funda e rápida, sem se espalhar tanto para os lados.",
   "ini": 81.941,
   "fim": 103.352,
   "palavras": [
@@ -1218,7 +1218,7 @@
     "f": 88.607
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 88.607,
     "f": 88.978
    },
@@ -1273,7 +1273,7 @@
     "f": 92.681
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 92.681,
     "f": 93.052
    },
@@ -1416,12 +1416,12 @@
  },
  {
   "id": "f6",
-  "fala": "Então, qual é o risco? Muito baixo, mas não é zero. Os pontos fracos de qualquer barragem são cheia extrema, erosão interna, problema na fundação, terremoto ou várias falhas ao mesmo tempo. Itaipu tem instrumentos e inspeção o tempo todo, e a revisão de dois mil e vinte e dois classificou a barragem como normal.",
+  "fala": "Entêo, qual é o risco? Muito baixo, mas nêo é zero. Os pontos fracos de qualquer barragem sêo cheia extrema, erosêo interna, problema na fundaçêo, terremoto ou várias falhas ao mesmo tempo. Itaipu tem instrumentos e inspeçêo o tempo todo, e a revisêo de dois mil e vinte e dois classificou a barragem como normal.",
   "ini": 103.352,
   "fim": 124.022,
   "palavras": [
    {
-    "w": "Então,",
+    "w": "Entêo,",
     "t": 103.352,
     "f": 103.722
    },
@@ -1461,7 +1461,7 @@
     "f": 106.315
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 106.315,
     "f": 106.685
    },
@@ -1506,7 +1506,7 @@
     "f": 109.648
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 109.648,
     "f": 110.019
    },
@@ -1521,7 +1521,7 @@
     "f": 110.759
    },
    {
-    "w": "erosão",
+    "w": "erosêo",
     "t": 110.759,
     "f": 111.13
    },
@@ -1541,7 +1541,7 @@
     "f": 112.241
    },
    {
-    "w": "fundação,",
+    "w": "fundaçêo,",
     "t": 112.241,
     "f": 112.611
    },
@@ -1601,7 +1601,7 @@
     "f": 116.685
    },
    {
-    "w": "inspeção",
+    "w": "inspeçêo",
     "t": 116.685,
     "f": 117.056
    },
@@ -1631,7 +1631,7 @@
     "f": 118.907
    },
    {
-    "w": "revisão",
+    "w": "revisêo",
     "t": 118.907,
     "f": 119.278
    },
@@ -1699,7 +1699,7 @@
  },
  {
   "id": "f7",
-  "fala": "Agora, o que o estudo de dois mil e vinte e quatro não tinha: a chuva deste ano. De primeiro de setembro a catorze de outubro, a bacia do Paraná e do Iguaçu, acima de Itaipu, recebeu em média duzentos e noventa e nove milímetros. No mesmo período de dois mil e vinte e quatro, foram cento e onze. Quase três vezes mais. Em Cascavel, quatrocentos e quarenta e sete milímetros.",
+  "fala": "Agora, o que o estudo de dois mil e vinte e quatro nêo tinha: a chuva deste ano. De primeiro de setembro a catorze de outubro, a bacia do Paraná e do Iguaçu, acima de Itaipu, recebeu em média duzentos e noventa e nove milímetros. No mesmo período de dois mil e vinte e quatro, foram cento e onze. Quase três vezes mais. Em Cascavel, quatrocentos e quarenta e sete milímetros.",
   "ini": 124.022,
   "fim": 150.619,
   "palavras": [
@@ -1764,7 +1764,7 @@
     "f": 128.467
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 128.467,
     "f": 128.837
    },
@@ -2425,7 +2425,7 @@
  },
  {
   "id": "f9",
-  "fala": "E a previsão? A Itaipu prevê uma trégua: tempo seco na sexta e o Paraná começando a cair no sábado. Mas é curta. Os modelos mostram a chuva voltando a partir do dia vinte e um, com mais cento e trinta e oito milímetros em média até o dia trinta, e até trezentos e noventa em alguns pontos. Isso ainda é tendência e pode mudar.",
+  "fala": "E a previsêo? A Itaipu prevê uma trégua: tempo seco na sexta e o Paraná começando a cair no sábado. Mas é curta. Os modelos mostram a chuva voltando a partir do dia vinte e um, com mais cento e trinta e oito milímetros em média até o dia trinta, e até trezentos e noventa em alguns pontos. Isso ainda é tendência e pode mudar.",
   "ini": 177.215,
   "fim": 201.589,
   "palavras": [
@@ -2440,7 +2440,7 @@
     "f": 177.956
    },
    {
-    "w": "previsão?",
+    "w": "previsêo?",
     "t": 177.956,
     "f": 178.326
    },
@@ -3106,7 +3106,7 @@
  },
  {
   "id": "f11",
-  "fala": "Se você mora na beira do Paraná ou do Iguaçu, acompanhe os avisos da Defesa Civil, cadastre o seu CEP no quarenta, cento e noventa e nove, e saiba para onde ir se a água subir. Me conta nos comentários: de que região você é? De que cidade? No ARCKHÉ AI você pode aprender sobre inteligência artificial.",
+  "fala": "Se você mora na beira do Paraná ou do Iguaçu, acompanhe os avisos da Defesa Civil, cadastre o seu CEP no quarenta, cento e noventa e nove, e saiba para onde ir se a água subir. Me conta nos comentários: de que regiêo você é? De que cidade? No ARCKHÉ AI você pode aprender sobre inteligência artificial.",
   "ini": 227.074,
   "fim": 248.115,
   "palavras": [
@@ -3321,7 +3321,7 @@
     "f": 242.63
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 242.63,
     "f": 243.0
    },

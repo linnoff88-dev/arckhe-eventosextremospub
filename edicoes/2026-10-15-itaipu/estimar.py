@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prévia sem narração: tempos.json ESTIMADO (2,7 palavras/s, pausa de 0,3 s entre falas) a partir de falas.json.
+"""Prévia sem narraçêo: tempos.json ESTIMADO (2,7 palavras/s, pausa de 0,3 s entre falas) a partir de falas.json.
 O vídeo final usa avatar/tempos.json (retempo.py, fala real do avatar)."""
 import json
 from pathlib import Path

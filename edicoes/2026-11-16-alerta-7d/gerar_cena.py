@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Alerta da semana" de 16/11/2026 (segunda) a partir de tempos.json (palavras da narração),
-da previsão do Open-Meteo (om/prev15_*.json, só os 7 dias de 17/11 a 23/11) e dos avisos do INMET (pesquisa/bruto).
+"""Monta cena.js do "Alerta da semana" de 16/11/2026 (segunda) a partir de tempos.json (palavras da narraçêo),
+da previsêo do Open-Meteo (om/prev15_*.json, só os 7 dias de 17/11 a 23/11) e dos avisos do INMET (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import difflib, json, re, sys, unicodedata
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -56,7 +56,7 @@ chega = lambda fid, palavra: round(em(fid, palavra) - 1.0, 3)  # contador chega 
 DUR = round(fim(T[-1]["id"]) + 1.6, 2)
 AMAR, AZUL, VERM, LARANJA = [255, 210, 63], [60, 150, 255], [255, 42, 31], [255, 140, 26]
 
-# Dados desta edição: janela exclusiva 17–23/11.
+# Dados desta ediçêo: janela exclusiva 17–23/11.
 R = json.loads((AQUI/'om/prev15_resumo.json').read_text())
 G = json.loads((AQUI/'om/prev15_grade.json').read_text())['pts']
 gs = R['grade']['semana']; pu = gs['por_uf']
@@ -95,7 +95,7 @@ camera.append(K(DUR,*views[-1]));camera.sort(key=lambda x:x['t'])
 assert all(a['t']<b['t'] for a,b in zip(camera,camera[1:]))
 SAT={'fundo':{'src':'sat/web/mundo.jpg','bbox':[-180,-60,180,75],'tint':[170,170,175]},'base':'sat/web/geocolor.jpg','bbox':[-76,-35,-33,7],'tint':[170,170,175]}
 estados=[{'id':'sul0','ini':-1,'fim':ini('f3'),'ufs':['RS','SC','PR'],'cor':VERM,'alfa':.7}]
-# A seleção é baseada em por_uf; as UFs indicam áreas, não cobertura uniforme.
+# A seleçêo é baseada em por_uf; as UFs indicam áreas, nêo cobertura uniforme.
 for fid,ufs,cor in [('f3',['MG'],AZUL),('f4',['GO'],AZUL),('f5',['RS'],AZUL),('f6',['SC'],AMAR),('f7',['PI','PA'],VERM)]:
  assert all(uf in pu for uf in ufs)
  estados.append({'id':fid,'ini':ini(fid),'fim':fim(fid),'ufs':ufs,'cor':cor,'alfa':.65})
@@ -115,24 +115,24 @@ def painel(fid,k,valor,unid,palavra,l,cor='#5ec8ff',ate=None):
 paineis=[
  painel('f2','INMET · PERIGO · QUARTA 18/11',658,'CIDADES EM ALERTA','aviso','RS 369 · SC 171 · PR 118','#ff8c1a'),
  painel('f3',f'NORTE DE MINAS · PREVISTO {SEM}',142.3,'MM EM 7 DIAS','142','Chuva de terça 17 a segunda 23/11'),
- painel('f4','NORTE DE GOIÁS · PREVISTO TER 17/11',54.4,'MM NA TERÇA','54','Previsão por ponto da grade'),
+ painel('f4','NORTE DE GOIÁS · PREVISTO TER 17/11',54.4,'MM NA TERÇA','54','Previsêo por ponto da grade'),
  painel('f5','NOROESTE DO RS · PREVISTO SEX 20/11',90.1,'MM NA SEXTA','90','115,8 mm previstos de 17 a 23/11'),
  painel('f6','OESTE DE SC · PREVISTO SEX 20/11',67.3,'KM/H','67','Rajada prevista pelo Open-Meteo','#ffd23f'),
  painel('f7','NORTE DO PI · PREVISTO SEG 23/11',40.7,'°C','40','Calor aumenta até segunda 23/11','#ff5147',para),
- {'ini':para,'fim':fim('f7'),'k':'OESTE DO PA · PREVISTO QUA 18/11','contador':{'de':0,'ate':38.8,'dec':1,'ini':chega('f7','38'),'dur':1,'cor':'#ff5147','unid':'°C'},'l':'Hidrate-se e evite exposição ao sol forte'},
- {'ini':ini('f8'),'fim':fim('f8'),'k':'SE PREPARE','itens':[{'t':em('f8','água'),'txt':'Beba água'},{'t':em('f8','alagada'),'txt':'Não atravesse rua alagada'},{'t':em('f8','árvores'),'txt':'Fique longe de árvores'}]},
+ {'ini':para,'fim':fim('f7'),'k':'OESTE DO PA · PREVISTO QUA 18/11','contador':{'de':0,'ate':38.8,'dec':1,'ini':chega('f7','38'),'dur':1,'cor':'#ff5147','unid':'°C'},'l':'Hidrate-se e evite exposiçêo ao sol forte'},
+ {'ini':ini('f8'),'fim':fim('f8'),'k':'SE PREPARE','itens':[{'t':em('f8','água'),'txt':'Beba água'},{'t':em('f8','alagada'),'txt':'Nêo atravesse rua alagada'},{'t':em('f8','árvores'),'txt':'Fique longe de árvores'}]},
  {'ini':ini('f9'),'fim':fim('f9'),'k':'COMENTA AQUI','itens':[{'t':ini('f9'),'txt':'De que cidade você é?'},{'t':em('f9','tempo'),'txt':'Como está o tempo aí?'}]}
 ]
-# O primeiro painel usa valor já apresentado: não anima desde zero.
+# O primeiro painel usa valor já apresentado: nêo anima desde zero.
 paineis[0]['contador']['de']=658
 cta={'ini':ini('f10'),'fim':DUR,'a':'APRENDA IA','b':'ARCKHÉ AI'}
 club={'ini':em('f10','ARCKHÉ'),'fim':DUR,'a':'ARCKHÉ AI','b':'aprenda sobre inteligência artificial'}
-OM=f'<b>Open-Meteo</b>, previsão lida em {DATA}'
+OM=f'<b>Open-Meteo</b>, previsêo lida em {DATA}'
 fontes=[{'ini':-1,'fim':ini('f3'),'html':f'<b>INMET</b> · aviso 56433 · válido qua 18/11 · lido em {DATA} · áreas das UFs'},
  {'ini':ini('f3'),'fim':ini('f5'),'html':f'{OM} · 17 a 23/11 · grade 1,5° · valores locais'},
  {'ini':ini('f5'),'fim':ini('f6'),'html':f'{OM} · MetSul 15/11 · risco até sexta'},
  {'ini':ini('f6'),'fim':ini('f8'),'html':f'{OM} · 17 a 23/11 · valores locais'},
- {'ini':ini('f8'),'fim':ini('f9'),'html':'<b>INMET</b> · orientações de proteção nos avisos'}]
+ {'ini':ini('f8'),'fim':ini('f9'),'html':'<b>INMET</b> · orientações de proteçêo nos avisos'}]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
 CORES = {"chuva": "#5ec8ff", "milimetros": "#5ec8ff", "alagada": "#5ec8ff", "rajadas": "#ffd23f", "atingir": "#ffd23f",

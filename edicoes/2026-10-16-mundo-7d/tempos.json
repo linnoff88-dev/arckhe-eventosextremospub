@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Dezesseis de outubro de dois mil e vinte e seis. Quatro vítimas na pior enchente de Istambul em oitenta anos, furacão Trudy no México e alerta de tufão em Guam.",
+  "fala": "Dezesseis de outubro de dois mil e vinte e seis. Quatro vítimas na pior enchente de Istambul em oitenta anos, furacêo Trudy no México e alerta de tufêo em Guam.",
   "ini": 0.0,
   "fim": 11.225,
   "palavras": [
@@ -81,7 +81,7 @@
     "f": 6.36
    },
    {
-    "w": "Furacão",
+    "w": "Furacêo",
     "t": 7.28,
     "f": 7.96
    },
@@ -116,7 +116,7 @@
     "f": 9.84
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 9.84,
     "f": 10.28
    },
@@ -679,7 +679,7 @@
  },
  {
   "id": "f7",
-  "fala": "Há alerta de furacão em Colima e Jalisco. Ele deve passar perto da costa no sábado à noite, com até trezentos e oitenta milímetros de chuva.",
+  "fala": "Há alerta de furacêo em Colima e Jalisco. Ele deve passar perto da costa no sábado à noite, com até trezentos e oitenta milímetros de chuva.",
   "ini": 55.621,
   "fim": 65.026,
   "palavras": [
@@ -699,7 +699,7 @@
     "f": 56.241
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 56.241,
     "f": 56.761
    },
@@ -807,7 +807,7 @@
  },
  {
   "id": "f8",
-  "fala": "Em Guam e Rota, no Pacífico, há alerta de tufão. A tempestade Champi pode trazer de trezentos a quinhentos milímetros a Guam no domingo e na segunda.",
+  "fala": "Em Guam e Rota, no Pacífico, há alerta de tufêo. A tempestade Champi pode trazer de trezentos a quinhentos milímetros a Guam no domingo e na segunda.",
   "ini": 65.026,
   "fim": 77.11,
   "palavras": [
@@ -857,7 +857,7 @@
     "f": 68.226
    },
    {
-    "w": "tufão.",
+    "w": "tufêo.",
     "t": 68.226,
     "f": 68.606
    },
@@ -1033,7 +1033,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 83.618,
   "fim": 87.542,
   "palavras": [
@@ -1048,7 +1048,7 @@
     "f": 83.918
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 83.918,
     "f": 84.338
    },

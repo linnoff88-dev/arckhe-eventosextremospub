@@ -119,7 +119,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na Tailândia, o balanço de domingo mantém cinco províncias inundadas, incluindo Ayutthaya. São enchentes que começaram em setembro.",
+  "fala": "Na Tailândia, o balanço de domingo mantém cinco províncias inundadas, incluindo Ayutthaya. Sêo enchentes que começaram em setembro.",
   "ini": 11.69,
   "fim": 19.09,
   "palavras": [
@@ -184,7 +184,7 @@
     "f": 16.88
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 16.88,
     "f": 17.4
    },
@@ -217,7 +217,7 @@
  },
  {
   "id": "f3",
-  "fala": "Nos Estados Unidos, balanço de quinta aponta oitenta e quatro vírgula seis milhões de pessoas nas áreas em seca. Não significa pessoas desabrigadas.",
+  "fala": "Nos Estados Unidos, balanço de quinta aponta oitenta e quatro vírgula seis milhões de pessoas nas áreas em seca. Nêo significa pessoas desabrigadas.",
   "ini": 19.09,
   "fim": 27.61,
   "palavras": [
@@ -302,7 +302,7 @@
     "f": 25.38
    },
    {
-    "w": "Não",
+    "w": "Nêo",
     "t": 25.38,
     "f": 25.96
    },
@@ -619,12 +619,12 @@
  },
  {
   "id": "f7",
-  "fala": "São balanços de períodos diferentes, sem somar desastres.",
+  "fala": "Sêo balanços de períodos diferentes, sem somar desastres.",
   "ini": 53.95,
   "fim": 57.47,
   "palavras": [
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 54.0,
     "f": 54.76
    },
@@ -770,7 +770,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 65.11,
   "fim": 68.13,
   "palavras": [
@@ -785,7 +785,7 @@
     "f": 65.88
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 65.88,
     "f": 66.3
    },

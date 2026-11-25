@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Monta cena.js da "Previsão do dia" de 12/11/2026 a partir de tempos.json (palavras da narração),
-da previsão do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
-e da previsão Open-Meteo das capitais (pesquisa/bruto).
+"""Monta cena.js da "Previsêo do dia" de 12/11/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
+e da previsêo Open-Meteo das capitais (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, "SEXTA: 794 CIDADES DE MINAS EM ALERTA DE TEMPESTADE"),
-IR de 24 h no Sul (baixa pressão fraca, sem ciclone, pancadas mal distribuídas), aviso de tempestade de hoje (2.746, SP 645)
-com granizo (ilustração), pancadas tarde/noite no SE e manhã no CO, aviso de sexta (2.343, MG 794), calor em Teresina
-(40 °C no sábado), fim de semana de sol e calorão, gráfico do Sul (domingo 15 = maior risco de temporal) e colunas 3D
+IR de 24 h no Sul (baixa pressêo fraca, sem ciclone, pancadas mal distribuídas), aviso de tempestade de hoje (2.746, SP 645)
+com granizo (ilustraçêo), pancadas tarde/noite no SE e manhê no CO, aviso de sexta (2.343, MG 794), calor em Teresina
+(40 °C no sábado), fim de semana de sol e calorêo, gráfico do Sul (domingo 15 = maior risco de temporal) e colunas 3D
 da chuva prevista em 7 dias nas capitais (Cuiabá 119 mm).
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
@@ -18,7 +18,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "12/11/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 
@@ -70,10 +70,10 @@ LAR, AMA, VERM, AZUL, FRIO = [255, 140, 26], [250, 204, 21], [255, 42, 31], [60,
 # ---------------------------------------------------------------- câmera
 BR = {"lon": -50.0, "lat": -16.0, "zoom": 3.9}
 MG = {"lon": -44.6, "lat": -18.6, "zoom": 5.2}        # f1 e f6: Minas, 794 cidades em alerta na sexta
-SUL2 = {"lon": -52.0, "lat": -28.0, "zoom": 5.2}      # f2: baixa pressão fraca, Sul quente e abafado
+SUL2 = {"lon": -52.0, "lat": -28.0, "zoom": 5.2}      # f2: baixa pressêo fraca, Sul quente e abafado
 SC = {"lon": -51.0, "lat": -26.8, "zoom": 5.5}        # f3: temporal isolado SC, norte gaúcho, PR
 CON = {"lon": -49.0, "lat": -17.0, "zoom": 4.2}       # f4: 2.746 cidades hoje, SP 645, granizo
-SECO = {"lon": -49.5, "lat": -17.5, "zoom": 4.6}      # f5: SP e MG tarde/noite; MT, GO, sudeste da BA de manhã
+SECO = {"lon": -49.5, "lat": -17.5, "zoom": 4.6}      # f5: SP e MG tarde/noite; MT, GO, sudeste da BA de manhê
 TER = {"lon": -43.3, "lat": -6.5, "zoom": 5.1}        # f7: Teresina 40 °C no sábado (lon -41 mostrava a borda leste)
 FDS = {"lon": -51.0, "lat": -25.5, "zoom": 4.7}       # f8: sol no Sul, SP e MS
 SUL3 = {"lon": -51.5, "lat": -25.8, "zoom": 5.1}      # f9: domingo 15 (centro ao norte: o Sul desce, o pino sai de baixo do gráfico)
@@ -101,7 +101,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) (f1–f3)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 130]
 assert len(BONS) >= 36, BONS
@@ -121,7 +121,7 @@ SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint
               "ini": CAPA - .3, "fim": IRF, "dur": IRF - CAPA, "alfa": .9, "rotulo": "GOES-19 · últimas 24 h"}}
 IR_DE, IR_ATE = brt(TS[BONS[0]]), brt(TS[BONS[-1]])
 
-# ---------------------------------------------------------------- previsão Open-Meteo nas capitais (7 dias)
+# ---------------------------------------------------------------- previsêo Open-Meteo nas capitais (7 dias)
 OMC = json.loads((B / "openmeteo_capitais_3d.json").read_text())
 CAPS = {"Cuiabá": (-15.64, -56.1), "Goiânia": (-16.7, -49.26), "Palmas": (-10.16, -48.32), "Brasília": (-15.78, -47.89),
         "Belo Horizonte": (-19.92, -43.94), "Porto Velho": (-8.75, -63.93), "Campo Grande": (-20.49, -54.65)}
@@ -165,7 +165,7 @@ rios = []
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa, granizo
 assert GFIM - GRAN > .8, (GRAN, GFIM)
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .02},
-         {"src": "capa-dia/granizo.png", "ini": GRAN, "fim": GFIM, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": GRAN, "fim": GFIM, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -197,14 +197,14 @@ estados = [
 ]
 
 pinos = [
-    {"nome": "Sul, hoje", "sub": "quente e abafado, acima de 30 °C (previsão)", "lon": -52.5, "lat": -28.8, "ini": em("f2", "quente"), "fim": ini("f3"), "h": 150},
-    {"nome": "Santa Catarina e Paraná", "sub": "temporal isolado à tarde (previsão)", "lon": -50.5, "lat": -26.6, "ini": em("f3", "temporal"), "fim": ini("f4"), "h": 160},
-    {"nome": "São Paulo, hoje", "sub": "645 cidades em alerta de tempestade (INMET)", "lon": -48.5, "lat": -22.3, "ini": em("f4", "645"), "fim": GRAN, "h": 180},
-    {"nome": "Mato Grosso e Goiás", "sub": "pancadas já pela manhã (previsão)", "lon": -52.5, "lat": -15.0, "ini": em("f5", "manhã"), "fim": ini("f6"), "h": 150},
+    {"nome": "Sul, hoje", "sub": "quente e abafado, acima de 30 °C (previsêo)", "lon": -52.5, "lat": -28.8, "ini": em("f2", "quente"), "fim": ini("f3"), "h": 150},
+    {"nome": "Santa Catarina e Paraná", "sub": "temporal isolado à tarde (previsêo)", "lon": -50.5, "lat": -26.6, "ini": em("f3", "temporal"), "fim": ini("f4"), "h": 160},
+    {"nome": "Sêo Paulo, hoje", "sub": "645 cidades em alerta de tempestade (INMET)", "lon": -48.5, "lat": -22.3, "ini": em("f4", "645"), "fim": GRAN, "h": 180},
+    {"nome": "Mato Grosso e Goiás", "sub": "pancadas já pela manhê (previsêo)", "lon": -52.5, "lat": -15.0, "ini": em("f5", "manhê"), "fim": ini("f6"), "h": 150},
     {"nome": "Minas Gerais, sexta", "sub": "794 cidades em alerta de tempestade (INMET)", "lon": -44.6, "lat": -18.6, "ini": em("f6", "794"), "fim": ini("f7"), "h": 170},
-    {"nome": "Teresina", "sub": f"máxima {TE_TX[0]} °C hoje → {TE_TX[2]} °C sábado (previsão)", "lon": -42.8, "lat": -5.09, "ini": em("f7", "Teresina"), "fim": ini("f8"), "h": 160},
-    {"nome": "Sul, domingo 15", "sub": "maior risco de temporal (previsão)", "lon": -52.5, "lat": -29.2, "ini": em("f9", "temporal"), "fim": ini("f10"), "h": 90},
-    {"nome": "Cuiabá", "sub": f"{SOMA7['Cuiabá']} mm em 7 dias (previsão)", "lon": -56.1, "lat": -15.6, "ini": em("f10", "Cuiabá"), "fim": ini("f11"), "h": 280},
+    {"nome": "Teresina", "sub": f"máxima {TE_TX[0]} °C hoje → {TE_TX[2]} °C sábado (previsêo)", "lon": -42.8, "lat": -5.09, "ini": em("f7", "Teresina"), "fim": ini("f8"), "h": 160},
+    {"nome": "Sul, domingo 15", "sub": "maior risco de temporal (previsêo)", "lon": -52.5, "lat": -29.2, "ini": em("f9", "temporal"), "fim": ini("f10"), "h": 90},
+    {"nome": "Cuiabá", "sub": f"{SOMA7['Cuiabá']} mm em 7 dias (previsêo)", "lon": -56.1, "lat": -15.6, "ini": em("f10", "Cuiabá"), "fim": ini("f11"), "h": 280},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -222,32 +222,32 @@ GD = max(ini("f9") + 1.0, em("f9", "domingo"))   # "domingo" é a 3ª palavra: o
 GS = em("f9", "Sul")
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,   # a data grande e o fato da capa ficam toda a f1
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISÃO DO DIA</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISêO DO DIA</div>'
                  '<div class="t1" style="font-size:76px;color:#FACC15">794 CIDADES</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">de Minas em alerta de tempestade amanhã, sexta (INMET)</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">de Minas em alerta de tempestade amanhê, sexta (INMET)</div>'}]
 paineis = [
-    {"ini": ini("f2"), "fim": ini("f3"), "k": "HOJE, 12/11 · PREVISÃO",
-     "itens": [{"t": em("f2", "ciclone"), "txt": "🌀 Sem ciclone: baixa pressão fraca"}, {"t": em("f2", "quente"), "txt": "🌡️ Sul quente e abafado, acima de 30 °C"}],
+    {"ini": ini("f2"), "fim": ini("f3"), "k": "HOJE, 12/11 · PREVISêO",
+     "itens": [{"t": em("f2", "ciclone"), "txt": "🌀 Sem ciclone: baixa pressêo fraca"}, {"t": em("f2", "quente"), "txt": "🌡️ Sul quente e abafado, acima de 30 °C"}],
      "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE À TARDE · PREVISÃO",
+    {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE À TARDE · PREVISêO",
      "itens": [{"t": em("f3", "pancadas"), "txt": "🌦️ Pancadas mal distribuídas"}, {"t": em("f3", "temporal"), "txt": "⛈️ Temporal isolado: SC, norte do RS e PR"}],
      "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f4"), "fim": GRAN - .05, "k": "HOJE, 12/11 · ALERTA DE TEMPESTADE",
      "contador": conta(2746, "f4", "2.746", "#ff8c1a", "CIDADES"),
      "l": "SP 645 · MG 551 · PR 399 · GO 246 · SC 213 · granizo e vento de 40 a 60 km/h (INMET)", "borda": "rgba(255,140,26,.85)"},
-    {"ini": GFIM, "fim": ini("f6"), "k": "HOJE · ONDE CHOVE (PREVISÃO)",
-     "itens": [{"t": max(GFIM, em("f5", "tarde")), "txt": "🌇 SP e MG: tarde e noite"}, {"t": em("f5", "manhã"), "txt": "🌅 MT, GO e sudeste da BA: já de manhã"}],
+    {"ini": GFIM, "fim": ini("f6"), "k": "HOJE · ONDE CHOVE (PREVISêO)",
+     "itens": [{"t": max(GFIM, em("f5", "tarde")), "txt": "🌇 SP e MG: tarde e noite"}, {"t": em("f5", "manhê"), "txt": "🌅 MT, GO e sudeste da BA: já de manhê"}],
      "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "SEXTA, 13/11 · ALERTA DE TEMPESTADE",
      "contador": conta(794, "f6", "794", "#ff8c1a", "CIDADES EM MINAS"),
      "l": "2.343 cidades no país · SP 645 · GO 246 · MT 141 · TO 103 · RJ 92 (INMET)", "borda": "rgba(255,140,26,.85)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "PIAUÍ · CALOR (PREVISÃO)",
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "PIAUÍ · CALOR (PREVISêO)",
      "contador": conta(TE_TX[2], "f7", "40", "#ff2a1f", "°C"),
      "l": f"Teresina: {TE_TX[0]} °C hoje → {TE_TX[2]} °C no sábado (Open-Meteo)", "borda": "rgba(255,42,31,.85)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "FIM DE SEMANA · PREVISÃO",
-     "itens": [{"t": em("f8", "sol"), "txt": "☀️ Sol no Sul, em SP e no MS"}, {"t": em("f8", "calorão"), "txt": "🌡️ Calorão acima de 30 °C"}],
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "FIM DE SEMANA · PREVISêO",
+     "itens": [{"t": em("f8", "sol"), "txt": "☀️ Sol no Sul, em SP e no MS"}, {"t": em("f8", "calorêo"), "txt": "🌡️ Calorêo acima de 30 °C"}],
      "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "SUL · PRÓXIMOS 7 DIAS (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "SUL · PRÓXIMOS 7 DIAS (PREVISêO)",
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 0, "ini": GD - 1.0, "dur": GS - GD + 1.0,
                  "linha": {"nome": "Máxima em Porto Alegre", "cor": "#ff8c1a", "v": PA_TX, "unid": "°C"}},
      "l": "domingo, 15/11: maior risco de temporal · chuva em mm somados nas capitais do Sul (Open-Meteo)", "borda": "rgba(255,42,31,.8)"},
@@ -276,7 +276,7 @@ GOES = f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de 
 fontes = [
     {"ini": CAPA, "fim": ini("f2"), "html": "<b>INMET</b>, aviso de tempestade 13/11 (2.343 municípios, MG 794)"},
     {"ini": ini("f2"), "fim": ini("f4"), "html": f"<b>{MET}</b> · {GOES}"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de tempestade 12/11 (2.746 municípios) · foto do granizo: ilustração"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de tempestade 12/11 (2.746 municípios) · foto do granizo: ilustraçêo"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>{MET}</b>"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INMET</b>, aviso de tempestade 13/11 (2.343 municípios)"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": f"{OM}, 12/11 a 18/11"},
@@ -312,9 +312,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
+     "marca": "ARCKHÉ · PREVISêO DO DIA", "selo": DATA[:5] + " · INMET · NOAA · Open-Meteo",
      "camera": camera, "sat": SAT, "imagens": [], "colunas": colunas, "rios": rios, "telas": telas, "estados": estados, "pinos": pinos,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"hoje {HOJE} · sexta {SEXTA} · 7d {SOMA7} · Teresina {TE_TX} · Sul {SULV}")

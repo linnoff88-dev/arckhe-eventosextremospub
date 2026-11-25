@@ -212,7 +212,7 @@
  },
  {
   "id": "f3",
-  "fala": "Em Campo Grande, a tempestade trouxe rajada de setenta quilômetros por hora. Ribeirão Preto, sessenta e oito.",
+  "fala": "Em Campo Grande, a tempestade trouxe rajada de setenta quilômetros por hora. Ribeirêo Preto, sessenta e oito.",
   "ini": 14.49,
   "fim": 20.21,
   "palavras": [
@@ -277,7 +277,7 @@
     "f": 18.58
    },
    {
-    "w": "Ribeirão",
+    "w": "Ribeirêo",
     "t": 18.88,
     "f": 19.38
    },
@@ -554,7 +554,7 @@
  },
  {
   "id": "f7",
-  "fala": "Bahia e Minas: noventa e seis cidades em laranja de ar seco. Amanhã, amarelo de tempestade em duas mil e setenta e quatro cidades.",
+  "fala": "Bahia e Minas: noventa e seis cidades em laranja de ar seco. Amanhê, amarelo de tempestade em duas mil e setenta e quatro cidades.",
   "ini": 36.27,
   "fim": 43.87,
   "palavras": [
@@ -609,7 +609,7 @@
     "f": 40.08
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 40.4,
     "f": 40.96
    },
@@ -790,7 +790,7 @@
  },
  {
   "id": "f9",
-  "fala": "Volumes somados: os pluviômetros no Paraná juntaram mais de quatro mil e trezentos milímetros em um dia. Nas capitais, a previsão soma quinhentos e trinta e nove em sete dias.",
+  "fala": "Volumes somados: os pluviômetros no Paraná juntaram mais de quatro mil e trezentos milímetros em um dia. Nas capitais, a previsêo soma quinhentos e trinta e nove em sete dias.",
   "ini": 52.33,
   "fim": 62.47,
   "palavras": [
@@ -890,7 +890,7 @@
     "f": 59.94
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 59.94,
     "f": 60.34
    },
@@ -923,7 +923,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 62.47,
   "fim": 65.25,
   "palavras": [
@@ -938,7 +938,7 @@
     "f": 63.08
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 63.08,
     "f": 63.44
    },

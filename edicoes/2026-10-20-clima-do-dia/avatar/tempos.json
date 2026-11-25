@@ -543,7 +543,7 @@
  },
  {
   "id": "f5",
-  "fala": "Até três de dezembro, a previsão passa de quinhentos milímetros em Chapecó, quase quinhentos em Caçador e até quatrocentos e cinquenta milímetros no norte gaúcho.",
+  "fala": "Até três de dezembro, a previsêo passa de quinhentos milímetros em Chapecó, quase quinhentos em Caçador e até quatrocentos e cinquenta milímetros no norte gaúcho.",
   "ini": 25.51,
   "fim": 33.77,
   "palavras": [
@@ -573,7 +573,7 @@
     "f": 27.06
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 27.06,
     "f": 27.42
    },
@@ -872,7 +872,7 @@
  },
  {
   "id": "f8",
-  "fala": "No centro-sul, a temperatura fica abaixo da média até dezembro, sem onda de calor de Mato Grosso e São Paulo para baixo.",
+  "fala": "No centro-sul, a temperatura fica abaixo da média até dezembro, sem onda de calor de Mato Grosso e Sêo Paulo para baixo.",
   "ini": 44.31,
   "fim": 50.11,
   "palavras": [
@@ -972,7 +972,7 @@
     "f": 49.24
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 49.24,
     "f": 49.38
    },
@@ -1093,7 +1093,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+  "fala": "De que regiêo você está assistindo? E como está o tempo aí agora? Comenta aqui.",
   "ini": 55.89,
   "fim": 59.61,
   "palavras": [
@@ -1108,7 +1108,7 @@
     "f": 56.5
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 56.5,
     "f": 56.82
    },

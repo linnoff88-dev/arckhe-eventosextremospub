@@ -154,7 +154,7 @@
  },
  {
   "id": "f2",
-  "fala": "Foi em Tenente Portela e na região, no extremo noroeste do Rio Grande do Sul. Os rios viraram enxurrada.",
+  "fala": "Foi em Tenente Portela e na regiêo, no extremo noroeste do Rio Grande do Sul. Os rios viraram enxurrada.",
   "ini": 8.47,
   "fim": 13.73,
   "palavras": [
@@ -189,7 +189,7 @@
     "f": 10.06
    },
    {
-    "w": "região,",
+    "w": "regiêo,",
     "t": 10.06,
     "f": 10.36
    },
@@ -526,12 +526,12 @@
  },
  {
   "id": "f6",
-  "fala": "Atenção: no sábado a tempestade volta. O INMET tem aviso para novecentas e quarenta e nove cidades do Sul, quatrocentas e noventa e sete só no Rio Grande do Sul.",
+  "fala": "Atençêo: no sábado a tempestade volta. O INMET tem aviso para novecentas e quarenta e nove cidades do Sul, quatrocentas e noventa e sete só no Rio Grande do Sul.",
   "ini": 28.99,
   "fim": 37.19,
   "palavras": [
    {
-    "w": "Atenção,",
+    "w": "Atençêo,",
     "t": 28.94,
     "f": 29.68
    },
@@ -644,7 +644,7 @@
  },
  {
   "id": "f7",
-  "fala": "A previsão é de até cinquenta milímetros por dia, vento de até sessenta quilômetros por hora e granizo.",
+  "fala": "A previsêo é de até cinquenta milímetros por dia, vento de até sessenta quilômetros por hora e granizo.",
   "ini": 37.19,
   "fim": 42.13,
   "palavras": [
@@ -654,7 +654,7 @@
     "f": 37.56
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 37.56,
     "f": 38.02
    },

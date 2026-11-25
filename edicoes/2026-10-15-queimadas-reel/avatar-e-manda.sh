@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Queimadas 9:16 3D (15/10/2026): espera o avatar do Nei (estúdio HeyGen, unidade queimadas-reel-avatar), monta o reel
-# com layout canto, mede o volume e manda o arquivo ao bot v3. NÃO publica no YouTube (Nei: "faça primeiro ... e me manda").
+# com layout canto, mede o volume e manda o arquivo ao bot v3. NêO publica no YouTube (Nei: "faça primeiro ... e me manda").
 # uso: systemd-run --user --unit=queimadas-reel-manda bash <este arquivo>   · estado em AVATAR-STATUS.txt
 set -uo pipefail
 export PATH="$HOME/.npm-global/bin:$PATH"
@@ -23,6 +23,6 @@ D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$E/video-avatar.
 log "video-avatar.mp4 pronto (${D}s, ${I} LUFS)"
 V="$E/video-avatar.mp4"; [ "$(stat -c%s "$V")" -lt 48000000 ] || { V="$E/video-avatar-bot.mp4"; ffmpeg -v error -y -i "$E/video-avatar.mp4" -c:v libx264 -crf 27 -maxrate 3M -bufsize 6M -c:a copy -movflags +faststart "$V"; }
 rm -f "$V.envio-v3.json"
-node "$BOT" "$V" "Queimadas na Amazônia · 9:16 com mapa 3D (colunas de fogo + satélite realista) · ${D}s · com avatar · NÃO publicado, para aprovação" >> "$E/avatar.log" 2>&1 \
+node "$BOT" "$V" "Queimadas na Amazônia · 9:16 com mapa 3D (colunas de fogo + satélite realista) · ${D}s · com avatar · NêO publicado, para aprovaçêo" >> "$E/avatar.log" 2>&1 \
   && log "bot v3 msg $(python3 -c "import json;print(json.load(open('$V.envio-v3.json'))['message_id'])")" || log "FALHOU bot v3"
 log "fim"

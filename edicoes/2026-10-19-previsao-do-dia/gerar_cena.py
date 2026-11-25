@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Monta cena.js da "Previsão do dia" de 19/10/2026 a partir de tempos.json (palavras da narração),
-da previsão do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
-e da previsão Open-Meteo das capitais (pesquisa/bruto).
+"""Monta cena.js da "Previsêo do dia" de 19/10/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
+e da previsêo Open-Meteo das capitais (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png), infravermelho do GOES-19 sobre o Sul (ar frio e seco),
-gráfico da chuva prevista no Sul em 7 dias, alertas do INMET (chuvas intensas hoje, geada amanhã, tempestade na quinta),
-colunas 3D da chuva prevista no domingo nas capitais, foto da enchente (ilustração) no rio Iguaçu.
+gráfico da chuva prevista no Sul em 7 dias, alertas do INMET (chuvas intensas hoje, geada amanhê, tempestade na quinta),
+colunas 3D da chuva prevista no domingo nas capitais, foto da enchente (ilustraçêo) no rio Iguaçu.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import difflib, json, re, sys, unicodedata
@@ -16,7 +16,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 DATA = "19/10/2026"
 MET = "Meteorologia · " + DATA
-OM = "<b>Open-Meteo</b>, previsão nas capitais"
+OM = "<b>Open-Meteo</b>, previsêo nas capitais"
 CANTO = "--canto" in sys.argv
 AVATAR = "--avatar" in sys.argv or CANTO
 T = json.loads((AQUI / (os.environ.get("TEMPOS") or ("avatar/tempos.json" if AVATAR else "tempos.json"))).read_text())
@@ -55,7 +55,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -98,7 +98,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) sobre o Sul (f1–f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -115,14 +115,14 @@ SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint
               "ini": CAPA - .3, "fim": ini("f3") + .3, "dur": ini("f3") - CAPA + .3, "alfa": .9, "rotulo": "GOES-19 · últimas 24 h"}}
 IR_DE, IR_ATE = brt(TS[BONS[0]]), brt(TS[BONS[-1]])
 
-# ---------------------------------------------------------------- previsão Open-Meteo nas capitais (pesquisa/bruto/resumo.json)
+# ---------------------------------------------------------------- previsêo Open-Meteo nas capitais (pesquisa/bruto/resumo.json)
 OMC = json.loads((B / "resumo.json").read_text())["openmeteo_capitais"]["linhas"]
 chuva = lambda cap, dia: next(l["chuva"] for l in OMC if l["cap"] == cap and l["dia"] == dia)
 DOM = "2026-10-25"
 assert chuva("Curitiba", DOM) == 98.7 and round(chuva("Florianópolis", DOM)) == 40 and round(chuva("Porto Alegre", DOM)) == 36
 
 # colunas 3D: chuva PREVISTA no domingo, 25/10, nas capitais do Sul e vizinhas (altura = mm)
-CAPS = [("Curitiba", -49.27, -25.43), ("Florianópolis", -48.55, -27.60), ("Porto Alegre", -51.23, -30.03), ("São Paulo", -46.63, -23.55),
+CAPS = [("Curitiba", -49.27, -25.43), ("Florianópolis", -48.55, -27.60), ("Porto Alegre", -51.23, -30.03), ("Sêo Paulo", -46.63, -23.55),
         ("Campo Grande", -54.65, -20.47), ("Rio de Janeiro", -43.20, -22.91)]
 cor_mm = lambda mm: [150, 215, 255] if mm < 10 else [60, 150, 255] if mm < 50 else [120, 90, 255]
 col = [{"id": i, "p": [lon, lat], "v": chuva(c, DOM), "cor": cor_mm(chuva(c, DOM))} for i, (c, lon, lat) in enumerate(CAPS)]
@@ -135,12 +135,12 @@ assert P7["dias"][0] == "2026-10-19" and len(P7["dias"]) == 7
 ROTD = [DIAS[datetime.strptime(d, "%Y-%m-%d").weekday()] for d in P7["dias"]]
 assert ROTD == ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"], ROTD
 SULV = [d["por_regiao_mm"]["S"] for d in P7["por_dia"]]
-assert SULV[0] < 1 and SULV[1] < 1 and round(SULV[-1]) == 176   # seco hoje e amanhã; a chuva sobe até domingo (175,5 mm somados)
+assert SULV[0] < 1 and SULV[1] < 1 and round(SULV[-1]) == 176   # seco hoje e amanhê; a chuva sobe até domingo (175,5 mm somados)
 series = [{"nome": "Sul", "cor": "#5ec8ff", "v": SULV}]
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa e enchente
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/enchente.png", "ini": ENCH - .1, "fim": fim("f9") - .1, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/enchente.png", "ini": ENCH - .1, "fim": fim("f9") - .1, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -178,7 +178,7 @@ pinos = [
     {"nome": "Oeste de SC e sudoeste do PR", "sub": "até 28 °C · terça à tarde", "lon": -52.62, "lat": -26.6, "ini": em("f6", "oeste"), "fim": ini("f7"), "h": 200},
     {"nome": "Curitiba", "sub": "98,7 mm previstos no domingo", "lon": -49.27, "lat": -25.43, "ini": CURI, "fim": ini("f9"), "h": 330},
     {"nome": "Pato Branco", "sub": "chuva forte · fim de semana", "lon": -52.67, "lat": -26.23, "ini": em("f9", "Pato"), "fim": ENCH, "h": 300},
-    {"nome": "Francisco Beltrão", "sub": "chuva forte · fim de semana", "lon": -53.06, "lat": -26.08, "ini": em("f9", "Francisco"), "fim": ENCH, "h": 130},
+    {"nome": "Francisco Beltrêo", "sub": "chuva forte · fim de semana", "lon": -53.06, "lat": -26.08, "ini": em("f9", "Francisco"), "fim": ENCH, "h": 130},
     {"nome": "Oeste catarinense", "sub": "até 200 mm até 31/10", "lon": -52.62, "lat": -27.10, "ini": em("f10", "oeste"), "fim": ini("f11"), "h": 200},
     {"nome": "Noroeste gaúcho", "sub": "chuva forte · fim de semana", "lon": -54.2, "lat": -28.0, "ini": em("f10", "noroeste"), "fim": ini("f11"), "h": 170},
 ]
@@ -187,26 +187,26 @@ pinos = [
 # contador chega ao número QUANDO a palavra é dita: começa LEAD s antes e termina no início da palavra (em tempos.json e avatar/tempos.json)
 LEAD = 1.0
 conta = lambda ate, fid, palavra, cor, unid, dec=0, lead=LEAD, de=0: {"de": de, "ate": ate, "dec": dec, "ini": em(fid, palavra) - lead, "dur": lead, "cor": cor, "unid": unid}
-lead_de = lambda fid, palavra: min(LEAD, em(fid, palavra) - ini(fid) - .05)   # o contador não começa antes do painel
+lead_de = lambda fid, palavra: min(LEAD, em(fid, palavra) - ini(fid) - .05)   # o contador nêo começa antes do painel
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,   # a data grande e o número da capa ficam toda a f1
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISÃO DO DIA</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISêO DO DIA</div>'
                  '<div class="t1" style="font-size:92px;color:#5ec8ff">ATÉ 300 MM</div>'
                  '<div class="t4" style="font-size:44px;line-height:1.35">de chuva no Paraná até 31/10 · estimativa</div>'}]
 paineis = [
     {"ini": ini("f2"), "fim": ini("f3"), "k": "POR QUE · SUL · CHUVA PREVISTA EM 7 DIAS",
      "grafico": {"rotulos": ROTD, "series": series, "previsto_a_partir": 0, "ini": ini("f2") + .3, "dur": 1.6},
-     "l": "ar frio e seco perde força · baixa pressão a partir de quarta · mm somados nas capitais do Sul", "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE, 19/10 · SUL (PREVISÃO)",
+     "l": "ar frio e seco perde força · baixa pressêo a partir de quarta · mm somados nas capitais do Sul", "borda": "rgba(60,150,255,.7)"},
+    {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE, 19/10 · SUL (PREVISêO)",
      "contador": conta(20, "f3", "20", "#96d2ff", "°C DE MÁXIMA", de=5, lead=lead_de("f3", "20")),
-     "l": "tempo seco · frio de manhã · garoa no litoral gaúcho", "borda": "rgba(150,210,255,.8)"},
+     "l": "tempo seco · frio de manhê · garoa no litoral gaúcho", "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "HOJE · CHUVAS INTENSAS",
      "contador": conta(1144, "f4", "1144", "#facc15", "CIDADES EM ALERTA"),
      "l": "BA 382 · TO 139 · PI 127 · MG 114 · alerta amarelo (INMET)", "borda": "rgba(250,204,21,.8)"},
-    {"ini": ini("f5"), "fim": ini("f6"), "k": "TERÇA, 20/10 · GEADA (PREVISÃO)",
+    {"ini": ini("f5"), "fim": ini("f6"), "k": "TERÇA, 20/10 · GEADA (PREVISêO)",
      "contador": conta(59, "f5", "59", "#96d2ff", "CIDADES EM ALERTA"),
      "l": "SC 56 · RS 2 · PR 1 · até 9 h (INMET)", "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "TERÇA À TARDE (PREVISÃO)",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "TERÇA À TARDE (PREVISêO)",
      "contador": conta(28, "f6", "28", "#ff8c1a", "°C DE MÁXIMA", de=8),
      "l": "oeste de SC e sudoeste do PR · mínima perto de 8 °C cedo", "borda": "rgba(255,140,26,.7)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "QUINTA, 22/10 · TEMPESTADE",
@@ -215,11 +215,11 @@ paineis = [
     {"ini": ini("f8"), "fim": ini("f9"), "k": "DOMINGO, 25/10 · CHUVA PREVISTA",
      "contador": conta(98.7, "f8", "100", "#5ec8ff", "MM EM CURITIBA", dec=1),
      "l": "Florianópolis 40 · Porto Alegre 36 · coluna = mm previstos", "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f9"), "fim": ENCH - .1, "k": "SUDOESTE DO PR · FIM DE SEMANA (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ENCH - .1, "k": "SUDOESTE DO PR · FIM DE SEMANA (PREVISêO)",
      "itens": [{"t": em("f9", "Pato"), "txt": "📍 Pato Branco"},
-               {"t": em("f9", "Francisco"), "txt": "📍 Francisco Beltrão"}],
+               {"t": em("f9", "Francisco"), "txt": "📍 Francisco Beltrêo"}],
      "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f10"), "fim": ini("f11"), "k": "ATÉ 31/10 · OESTE DE SC (PREVISÃO)",
+    {"ini": ini("f10"), "fim": ini("f11"), "k": "ATÉ 31/10 · OESTE DE SC (PREVISêO)",
      "contador": conta(200, "f10", "200", "#5ec8ff", "MM", de=0),
      "l": "oeste catarinense e noroeste gaúcho · estimativa de modelo", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
@@ -246,7 +246,7 @@ fontes = [
     {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b>"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso amarelo de tempestade para 22/10 (2.745 municípios)"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>{MET}</b> · {OM} para 25/10 · altura da coluna = milímetros previstos"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · foto da enchente: ilustração"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · foto da enchente: ilustraçêo"},
     {"ini": ini("f10"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
 
@@ -274,9 +274,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · PREVISÃO DO DIA", "selo": DATA[:5] + " · INMET · NOAA",
+     "marca": "ARCKHÉ · PREVISêO DO DIA", "selo": DATA[:5] + " · INMET · NOAA",
      "camera": camera, "sat": SAT, "imagens": [], "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"chuvas hoje {CHUVA} · geada {GEADA} · tempestade qui {TEMP} · 7 dias {ROTD} · Sul {SULV}")

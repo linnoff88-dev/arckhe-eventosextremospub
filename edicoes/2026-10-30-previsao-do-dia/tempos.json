@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, sexta-feira, trinta de outubro. O oeste do Sul pode somar até trezentos milímetros de chuva até a metade de novembro.",
+  "fala": "Previsêo do dia, sexta-feira, trinta de outubro. O oeste do Sul pode somar até trezentos milímetros de chuva até a metade de novembro.",
   "ini": 0.0,
   "fim": 9.623,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.58
    },
@@ -129,7 +129,7 @@
  },
  {
   "id": "f2",
-  "fala": "Uma baixa pressão fraca já deixou noventa e sete milímetros em Bocaina do Sul e oitenta e cinco em Bom Retiro, na Serra Catarinense.",
+  "fala": "Uma baixa pressêo fraca já deixou noventa e sete milímetros em Bocaina do Sul e oitenta e cinco em Bom Retiro, na Serra Catarinense.",
   "ini": 9.623,
   "fim": 18.969,
   "palavras": [
@@ -144,7 +144,7 @@
     "f": 10.223
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 10.223,
     "f": 10.563
    },
@@ -237,7 +237,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, a chuva deve ficar em Santa Catarina e no norte gaúcho; no Paraná e em São Paulo, pancadas à tarde.",
+  "fala": "Hoje, a chuva deve ficar em Santa Catarina e no norte gaúcho; no Paraná e em Sêo Paulo, pancadas à tarde.",
   "ini": 18.969,
   "fim": 26.432,
   "palavras": [
@@ -322,7 +322,7 @@
     "f": 24.069
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 24.069,
     "f": 24.269
    },
@@ -576,7 +576,7 @@
  },
  {
   "id": "f6",
-  "fala": "No feriado de Finados, uma baixa pressão sobre o Paraguai pode trazer temporais ao Mato Grosso do Sul e ao oeste do Paraná.",
+  "fala": "No feriado de Finados, uma baixa pressêo sobre o Paraguai pode trazer temporais ao Mato Grosso do Sul e ao oeste do Paraná.",
   "ini": 45.161,
   "fim": 54.747,
   "palavras": [
@@ -611,7 +611,7 @@
     "f": 48.421
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 48.421,
     "f": 48.881
    },
@@ -782,7 +782,7 @@
  },
  {
   "id": "f8",
-  "fala": "Terça e quarta são os dias de alerta: uma nova frente fria pode trazer granizo, chuva intensa e vendaval ao oeste do Sul.",
+  "fala": "Terça e quarta sêo os dias de alerta: uma nova frente fria pode trazer granizo, chuva intensa e vendaval ao oeste do Sul.",
   "ini": 63.497,
   "fim": 73.589,
   "palavras": [
@@ -802,7 +802,7 @@
     "f": 64.737
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 64.737,
     "f": 64.977
    },

@@ -654,7 +654,7 @@
  },
  {
   "id": "f7",
-  "fala": "Na Tailândia, a enchente desde setembro ainda atinge mais de um milhão e cem mil pessoas.",
+  "fala": "Na Tailândia, a enchente desde setembro ainda atinge mais de um milhêo e cem mil pessoas.",
   "ini": 41.91,
   "fim": 46.23,
   "palavras": [
@@ -714,7 +714,7 @@
     "f": 45.12
    },
    {
-    "w": "milhão",
+    "w": "milhêo",
     "t": 45.12,
     "f": 45.4
    },
@@ -742,7 +742,7 @@
  },
  {
   "id": "f8",
-  "fala": "E agora? O Champi, mais fraco, segue rumo ao Japão, e a Escócia pode ter tempo ruim de novo nos próximos dias.",
+  "fala": "E agora? O Champi, mais fraco, segue rumo ao Japêo, e a Escócia pode ter tempo ruim de novo nos próximos dias.",
   "ini": 46.23,
   "fim": 52.07,
   "palavras": [
@@ -792,7 +792,7 @@
     "f": 49.1
    },
    {
-    "w": "Japão",
+    "w": "Japêo",
     "t": 49.1,
     "f": 49.48
    },
@@ -968,7 +968,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 60.35,
   "fim": 63.37,
   "palavras": [
@@ -983,7 +983,7 @@
     "f": 60.98
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 60.98,
     "f": 61.36
    },

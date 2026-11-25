@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Mapa (modo avatar) + avatar do HeyGen na faixa 1080x608 em y=1110 (formato 9:16 do explicavideos) + trilha.
-# Voz do HeyGen chega ~-26 dB: loudnorm a -14 LUFS (padrão de short) antes de mixar (09/10/2026).
+# Voz do HeyGen chega ~-26 dB: loudnorm a -14 LUFS (padrêo de short) antes de mixar (09/10/2026).
 # uso: motor/compor_avatar.sh <pasta-da-edicao> [saida.mp4]   (precisa de <edicao>/avatar/avatar.mp4 e cena.js gerado com --avatar)
 set -euo pipefail
 AQUI="$(cd "$(dirname "$0")" && pwd)"

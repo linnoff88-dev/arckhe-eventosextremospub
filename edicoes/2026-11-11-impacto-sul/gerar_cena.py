@@ -6,9 +6,9 @@
   - ONDE = MAPA: noroeste gaúcho / oeste catarinense / Missões (satélite IR), Sul (470), oeste do Paraná, Curitiba
     → mapa PARADO nele, pino com o nome, estado pintado, >= 3 s desde a palavra do lugar;
   - O QUÊ: modelo de chuva e radar do dia (micro clipes limpos: sem data, legenda ou rosto do outro perfil) e
-    ilustrações do Codex (tempestade sobre o oeste catarinense, temporal na lavoura, pancada na cidade) com selo "ilustração";
-  - o céu nublado do dia não entra (não mostra o fenômeno);
-  - DURAÇÃO: nenhuma cena < 2,5 s; mapa >= 3 s.
+    ilustrações do Codex (tempestade sobre o oeste catarinense, temporal na lavoura, pancada na cidade) com selo "ilustraçêo";
+  - o céu nublado do dia nêo entra (nêo mostra o fenômeno);
+  - DURAÇêO: nenhuma cena < 2,5 s; mapa >= 3 s.
 Fontes: fonte do dia (Meteorologia · 11/11/2026), INMET (avisos 56378, 56381), GOES-19 IR (NASA GIBS), Open-Meteo (Curitiba).
 Com avatar: gerar_cena.py --canto (avatar/tempos.json); depois GEO=geo-br.js LAYOUT=canto motor-sul/compor_avatar.sh <esta pasta>
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
@@ -58,7 +58,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -102,7 +102,7 @@ def encher(a, b, itens):
         if sobra > .01 and i not in fotos:
             mais = min(sobra, cap(itens[i]) - durs[i]); durs[i] += mais; sobra -= mais
     if sobra > .01:
-        assert fotos, ("não cabe", itens, round(L, 2))
+        assert fotos, ("nêo cabe", itens, round(L, 2))
         for i in fotos:
             durs[i] += sobra / len(fotos)
     out, x0 = [], a
@@ -114,7 +114,7 @@ def encher(a, b, itens):
     return out
 
 
-ILU = "ilustração"
+ILU = "ilustraçêo"
 BASE, TROVOADA, PANCADA = (("foto", "capa-dia/base.png", ILU), ("foto", "capa-dia/trovoada.png", ILU),
                            ("foto", "capa-dia/pancada.png", ILU))
 clamp = lambda x, lo, hi: max(lo, min(hi, x))
@@ -175,10 +175,10 @@ telas += encher(IR1, C0, ["clip-02", TROVOADA, "clip-01"])                      
 # mapa C (Sul, 470)
 telas += encher(C1, D0, ["clip-03", PANCADA, TROVOADA])                          # "50 mm, vento de 60 km/h, granizo"
 # mapa D (oeste do Paraná) → mapa E (Curitiba)
-telas += encher(E1, J0, ["clip-04", PANCADA])                                    # "volumes não altos, mas pancada isolada"
+telas += encher(E1, J0, ["clip-04", PANCADA])                                    # "volumes nêo altos, mas pancada isolada"
 telas += encher(J0, K0, ["clip-02", BASE])                                       # pergunta
 telas += encher(K0, DUR, ["clip-03", BASE])                                            # CTA (o vídeo acaba com o avatar)
-assert telas[0]["ini"] == 0   # vis() não faz fade-in quando ini <= 0 (quadro 0 cheio)
+assert telas[0]["ini"] == 0   # vis() nêo faz fade-in quando ini <= 0 (quadro 0 cheio)
 
 # ---------------------------------------------------------------- portões das 3 regras (3c)
 mapas = [("IR noroeste/Missões", IR0, IR1, em("f2", "noroeste")), ("C Sul", C0, C1, em("f5", "470")),
@@ -188,8 +188,8 @@ for m in telas:
 for nome, a, b, palavra in mapas:
     assert b - a >= MIN_MAPA - .01, ("mapa curto", nome, round(b - a, 2))
     assert a <= palavra + .25, ("mapa entra depois da palavra do lugar", nome, round(a - palavra, 2))
-# lugares ditos (f1 "catarinenses"/"impacto no Sul" ficam na capa: é o gancho escrito; f4 "região" e f9 "cidade do Sul"
-# não são lugar do fato)
+# lugares ditos (f1 "catarinenses"/"impacto no Sul" ficam na capa: é o gancho escrito; f4 "regiêo" e f9 "cidade do Sul"
+# nêo sêo lugar do fato)
 fim_mapa = lambda t: max(b for _, a, b, _ in mapas if a - .01 <= t + .25 and t < b)
 LUGARES = [("f2", "noroeste"), ("f2", "Santa"), ("f3", "Missões"), ("f3", "Rio"), ("f5", "Sul"),
            ("f7", "oeste"), ("f7", "Paraná"), ("f8", "Curitiba")]
@@ -205,7 +205,7 @@ for a, b in zip(cortes, cortes[1:] + [FIM_VIDEO]):
     assert b - a >= MIN_CENA - .01, ("trecho curto (pisca)", round(a, 2), round(b, 2))
 ocup = sorted([(m["ini"], m["fim"]) for m in telas] + [(a, b) for _, a, b, _ in mapas])
 for (a, b), (c, d) in zip(ocup, ocup[1:]):
-    assert abs(b - c) < .02, ("buraco/sobreposição na linha do tempo", round(b, 2), round(c, 2))
+    assert abs(b - c) < .02, ("buraco/sobreposiçêo na linha do tempo", round(b, 2), round(c, 2))
 assert abs(ocup[-1][1] - DUR) < .02
 
 # ---------------------------------------------------------------- números dos brutos
@@ -240,12 +240,12 @@ pino = lambda nome, sub, lon, lat, a, b, h=120: {"nome": nome, "sub": sub, "lon"
 pinos = [
     pino("Noroeste gaúcho", "a chuva voltou hoje cedo", -54.0, -27.9, IR0, IR1, 90),
     pino("Oeste catarinense", "nuvens carregadas", -52.6, -26.9, em("f2", "Santa") - .3, IR1, 130),
-    pino("Missões", "pancadas mais fortes de manhã", -54.3, -28.3, em("f3", "Missões") - .3, IR1, 60),
+    pino("Missões", "pancadas mais fortes de manhê", -54.3, -28.3, em("f3", "Missões") - .3, IR1, 60),
     pino("Santa Catarina", f"{TATE_UF['SC']} cidades em aviso", -50.6, -27.3, C0, C1, 90),
     pino("Paraná", f"{TATE_UF['PR']} cidades em aviso", -51.6, -24.9, C0, C1, 70),
     pino("Rio Grande do Sul", f"{TATE_UF['RS']} cidades em aviso", -51.0, -29.2, C0, C1, 70),
     pino("Oeste do Paraná", f"{len(TQUI)} cidades do PR · tempestade quinta", -53.46, -24.95, D0, D1, 110),
-    pino("Curitiba", f"{round(CWB['precipitation_sum'][1])} mm na quinta (previsão)", -49.27, -25.43, E0, E1, 110),
+    pino("Curitiba", f"{round(CWB['precipitation_sum'][1])} mm na quinta (previsêo)", -49.27, -25.43, E0, E1, 110),
 ]
 for p in pinos:   # pino que nasce até 0,3 s antes do mapa entra junto com o mapa
     for _, a, b, _ in mapas:
@@ -260,14 +260,14 @@ def conta(ate, fid, palavra, cor, unid, dec=0, lead=LEAD, de=0, k=1):
     return {"de": de, "ate": ate, "dec": dec, "ini": em(fid, palavra, k) - lead, "dur": lead, "cor": cor, "unid": unid}
 
 
-hero = []   # a manchete e a data estão escritas na capa (quadro 0)
+hero = []   # a manchete e a data estêo escritas na capa (quadro 0)
 paineis = [
     {"ini": CAPA, "fim": ini("f2"), "k": "⚠️ INMET · ATÉ QUINTA 12/11 · SC",
      "itens": [{"t": CAPA, "txt": f"⛈️ tempestade em {TATE_UF['SC']} cidades"}], "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "HOJE · QUARTA 11/11 · SUL",
      "itens": [{"t": em("f2", "chuva"), "txt": "🌧️ a chuva voltou cedo"}, {"t": em("f2", "noroeste"), "txt": "📍 noroeste do RS"},
                {"t": em("f2", "Santa"), "txt": "📍 oeste de SC"}], "borda": "rgba(60,150,255,.8)"},
-    {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE DE MANHÃ · MISSÕES (RS)",
+    {"ini": ini("f3"), "fim": ini("f4"), "k": "HOJE DE MANHê · MISSÕES (RS)",
      "itens": [{"t": em("f3", "pancadas"), "txt": "⛈️ pancadas mais fortes"}], "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "POR QUÊ",
      "itens": [{"t": em("f4", "quente"), "txt": "🌡️ ar quente sobre o Sul"}, {"t": em("f4", "umidade"), "txt": "💧 calor + umidade"},
@@ -281,7 +281,7 @@ paineis = [
     {"ini": ini("f7"), "fim": ini("f8"), "k": "INMET · TEMPESTADE · QUINTA 12/11",
      "contador": conta(len(TQUI), "f7", "286", "#FACC15", "CIDADES DO PARANÁ"),
      "l": "aviso para quinta inteira · perigo potencial", "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "CURITIBA (PREVISÃO)",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "CURITIBA (PREVISêO)",
      "contador": conta(round(CWB["precipitation_sum"][1]), "f8", "19", "#5ec8ff", "MM DE CHUVA NA QUINTA"),
      "l": "Open-Meteo · quinta 12/11", "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
@@ -299,12 +299,12 @@ cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "<b>INMET</b>, aviso de tempestade até 12/11 · ilustração"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "<b>INMET</b>, aviso de tempestade até 12/11 · ilustraçêo"},
     {"ini": ini("f2"), "fim": IR0, "html": f"<b>{MET}</b>"},
     {"ini": IR0, "fim": ini("f4"), "html": f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>{MET}</b>"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · ilustração"},
-    {"ini": ini("f5"), "fim": ini("f8"), "html": "<b>INMET</b>, avisos de tempestade (11 e 12/11) · ilustração"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>Open-Meteo</b>, previsão para Curitiba · <b>{MET}</b>"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · ilustraçêo"},
+    {"ini": ini("f5"), "fim": ini("f8"), "html": "<b>INMET</b>, avisos de tempestade (11 e 12/11) · ilustraçêo"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": f"<b>Open-Meteo</b>, previsêo para Curitiba · <b>{MET}</b>"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -338,8 +338,8 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
 real = sum(m["fim"] - m["ini"] for m in telas)
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · "
-      f"cena real/ilustração {real / DUR:.0%} · mapa {sum(b - a for _, a, b, _ in mapas) / DUR:.0%} · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · "
+      f"cena real/ilustraçêo {real / DUR:.0%} · mapa {sum(b - a for _, a, b, _ in mapas) / DUR:.0%} · "
       f"cortes {len(cortes)} · menor trecho {min(b - a for a, b in zip(cortes, cortes[1:] + [FIM_VIDEO])):.2f} s")
 for nome, a, b, _ in mapas:
     print(f"  mapa {nome}: {a:.2f}–{b:.2f} ({b - a:.2f} s)")

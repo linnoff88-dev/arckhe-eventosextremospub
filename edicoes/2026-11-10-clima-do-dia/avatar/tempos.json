@@ -408,7 +408,7 @@
  },
  {
   "id": "f5",
-  "fala": "Até vinte de novembro, chove bem no Centro-Oeste: a previsão soma até cento e sessenta e três milímetros em Mato Grosso.",
+  "fala": "Até vinte de novembro, chove bem no Centro-Oeste: a previsêo soma até cento e sessenta e três milímetros em Mato Grosso.",
   "ini": 23.87,
   "fim": 30.45,
   "palavras": [
@@ -463,7 +463,7 @@
     "f": 27.28
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 27.28,
     "f": 27.7
    },
@@ -614,7 +614,7 @@
  },
  {
   "id": "f7",
-  "fala": "Preocupa a Amazônia: no Pará, a previsão soma só quatro milímetros em dez dias.",
+  "fala": "Preocupa a Amazônia: no Pará, a previsêo soma só quatro milímetros em dez dias.",
   "ini": 35.47,
   "fim": 39.95,
   "palavras": [
@@ -649,7 +649,7 @@
     "f": 37.78
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 37.78,
     "f": 38.12
    },
@@ -863,7 +863,7 @@
  },
  {
   "id": "f10",
-  "fala": "Frio, falta de sol e solo encharcado atrapalham a soja, o milho e o feijão.",
+  "fala": "Frio, falta de sol e solo encharcado atrapalham a soja, o milho e o feijêo.",
   "ini": 48.87,
   "fim": 53.85,
   "palavras": [
@@ -938,7 +938,7 @@
     "f": 52.5
    },
    {
-    "w": "feijão.",
+    "w": "feijêo.",
     "t": 52.5,
     "f": 52.8
    }

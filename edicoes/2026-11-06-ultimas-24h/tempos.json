@@ -599,7 +599,7 @@
  },
  {
   "id": "f7",
-  "fala": "No fogo, o satélite de referência contou quinhentos e oitenta focos na quinta, cem no Maranhão.",
+  "fala": "No fogo, o satélite de referência contou quinhentos e oitenta focos na quinta, cem no Maranhêo.",
   "ini": 50.611,
   "fim": 56.247,
   "palavras": [
@@ -669,7 +669,7 @@
     "f": 55.371
    },
    {
-    "w": "Maranhão.",
+    "w": "Maranhêo.",
     "t": 55.371,
     "f": 55.711
    }
@@ -1071,7 +1071,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 93.444,
   "fim": 97.538,
   "palavras": [
@@ -1086,7 +1086,7 @@
     "f": 93.744
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 93.744,
     "f": 94.284
    },

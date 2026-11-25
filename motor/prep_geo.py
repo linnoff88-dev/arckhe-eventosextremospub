@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera geo.js (window.GEO) com municípios de uma região, estados, países vizinhos e rios,
+"""Gera geo.js (window.GEO) com municípios de uma regiêo, estados, países vizinhos e rios,
 simplificados para caber leve no navegador.
 uso: motor/prep_geo.py                      → Sul (PR/SC/RS) em motor/geo.js
      motor/prep_geo.py --regiao nne         → Norte + Nordeste em motor/geo-nne.js

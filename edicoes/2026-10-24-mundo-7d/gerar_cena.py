@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -115,8 +115,8 @@ pinos = [
     P("Bangkok · Tailândia", "16 províncias e Bangkok atingidas", 100.5, 13.75, em("f7", "Tailândia"), ini("f8"), 240),
     P("Champi", "mais fraco · sábado 17h (CWA)", *CH, em("f8", "Champi"), ini("f9"), 80),
     P("Costa da China", "rota prevista", 121.9, 30.0, em("f8", "China"), ini("f9"), 250),
-    P("Sul do Japão", "rota prevista", 130.7, 32.2, em("f8", "Japão"), ini("f9"), 150),
-    P("Furacão Vance", "150 km/h · aviso 14 da NOAA", *VA, em("f9", "Vance"), ini("f10"), 170),
+    P("Sul do Japêo", "rota prevista", 130.7, 32.2, em("f8", "Japêo"), ini("f9"), 150),
+    P("Furacêo Vance", "150 km/h · aviso 14 da NOAA", *VA, em("f9", "Vance"), ini("f10"), 170),
     P("Colima e Jalisco · México", "até 250 mm de chuva até quinta", -103.9, 19.6, em("f9", "Colima"), ini("f10"), 120),
 ]
 
@@ -137,7 +137,7 @@ paineis = [
      "l": "16 vítimas · 339 casas desabaram perto de Nagqu · magnitude 7,0 (USGS)", "borda": "rgba(255,42,31,.8)"},
     {"ini": em("f4", "120") - 1.0, "fim": ini("f5"), "k": "TEMPESTADE BOELO · REINO UNIDO · SÁBADO (24/10)",
      "contador": cont("f4", "120", 120, 0, "#5ec8ff", "KM/H EM RAJADAS"),
-     "l": "South Uist, Escócia · alerta laranja do Met Office até domingo · previsão de até 129 km/h", "borda": "rgba(94,200,255,.7)"},
+     "l": "South Uist, Escócia · alerta laranja do Met Office até domingo · previsêo de até 129 km/h", "borda": "rgba(94,200,255,.7)"},
     {"ini": em("f5", "300") - 1.0, "fim": ini("f6"), "k": "TEMPESTADE AUSTEN · FRANÇA · SEXTA (23/10)",
      "contador": cont("f5", "300", 300, 0, "#5ec8ff", "MIL CASAS SEM LUZ"),
      "l": "Bretanha e Normandia · trens suspensos na Normandia (Enedis, Reuters)", "borda": "rgba(94,200,255,.7)"},
@@ -145,32 +145,32 @@ paineis = [
      "contador": cont("f6", "4", 4, 0, "#ff2a1f", "VÍTIMAS (PELO MENOS)"),
      "l": "Bouches-du-Rhône e Córsega · enchentes desde terça (BBC)", "borda": "rgba(94,200,255,.7)"},
     {"ini": em("f7", "1,1") - 1.0, "fim": ini("f8"), "k": "TAILÂNDIA · ENCHENTE DESDE SETEMBRO",
-     "contador": cont("f7", "1,1", 1.1, 1, "#5ec8ff", "MILHÃO DE PESSOAS ATINGIDAS"),
+     "contador": cont("f7", "1,1", 1.1, 1, "#5ec8ff", "MILHêO DE PESSOAS ATINGIDAS"),
      "l": "1.131.401 pessoas em 16 províncias e Bangkok (DDPM, 23/10)", "borda": "rgba(94,200,255,.7)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "E AGORA? · CHAMPI · PREVISÃO",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "E AGORA? · CHAMPI · PREVISêO",
      "itens": [it("f8", "fraco", "🌀 mais fraco: ventos de 101 km/h (CWA, sábado 17h)"),
                it("f8", "China", "🧭 vira para a costa da China"),
-               it("f8", "Japão", "🗾 depois, sul do Japão · previsão, pode mudar")], "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "E AGORA? · FURACÃO VANCE · NOAA",
+               it("f8", "Japêo", "🗾 depois, sul do Japêo · previsêo, pode mudar")], "borda": "rgba(255,140,26,.8)"},
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "E AGORA? · FURACêO VANCE · NOAA",
      "itens": [it("f9", "Vance", "🌀 150 km/h · enfraquecendo"),
                it("f9", "250", "🌧️ até 250 mm em Colima, Michoacán e Jalisco"),
-               it("f9", "quinta", "⚠️ risco de enchentes e deslizamentos · previsão")], "borda": "rgba(94,200,255,.7)"},
+               it("f9", "quinta", "⚠️ risco de enchentes e deslizamentos · previsêo")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f10", "região", "🗺️ Sua região?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f10", "regiêo", "🗺️ Sua regiêo?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Taiwan: CEOC via Taipei Times, 24/10 · Reino Unido: Met Office via BBC, 24/10 · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Taiwan: CEOC via Taipei Times, 24/10 · Reino Unido: Met Office via BBC, 24/10 · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "CEOC e CWA via Taipei Times · CNA (Focus Taiwan), 24/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 24/10"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Reuters, 23/10/2026 · AP via The Guardian · <b>USGS</b> (magnitude 7,0)"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Met Office via BBC e The Guardian, 24/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS SNPP, 24/10"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Enedis e governo francês via Reuters, 23/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS SNPP, 23/10"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "BBC, 22/10/2026"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "DDPM via Nation Thailand, 23/10/2026 · imagem: VIIRS NOAA-20"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": "CWA de Taiwan via Taipei Times · Reuters, 24/10/2026 · previsão, pode mudar"},
-    {"ini": ini("f9"), "fim": DUR, "html": "<b>NOAA</b>/NHC, aviso 14 do Vance, 24/10/2026 · previsão, pode mudar"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": "CWA de Taiwan via Taipei Times · Reuters, 24/10/2026 · previsêo, pode mudar"},
+    {"ini": ini("f9"), "fim": DUR, "html": "<b>NOAA</b>/NHC, aviso 14 do Vance, 24/10/2026 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -198,4 +198,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

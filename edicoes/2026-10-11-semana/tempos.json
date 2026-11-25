@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Domingo, onze de outubro. Previsão da semana: até cento e sessenta e cinco milímetros de chuva no sul de Santa Catarina. E quarenta e um graus no Piauí. A sua cidade está no caminho?",
+  "fala": "Domingo, onze de outubro. Previsêo da semana: até cento e sessenta e cinco milímetros de chuva no sul de Santa Catarina. E quarenta e um graus no Piauí. A sua cidade está no caminho?",
   "ini": 0.0,
   "fim": 13.269,
   "palavras": [
@@ -26,7 +26,7 @@
     "f": 2.04
    },
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 2.38,
     "f": 2.98
    },

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 20/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 20/10/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS),
 dos avisos do INMET e da chuva prevista para 7 dias (Open-Meteo, pesquisa/bruto/previsao7d.json).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, El Niño mais forte já registrado), anomalia real da temperatura
 do mar (GHRSST MUR via NASA GIBS, 18/10/2026) no Pacífico e na Bacia do Prata, infravermelho do GOES-19 no Sul encharcado,
-colunas 3D da chuva prevista até 3/12 (Chapecó, Caçador, norte gaúcho), seca irregular no centro-norte, frio no centro-sul, foto da geada (ilustração).
+colunas 3D da chuva prevista até 3/12 (Chapecó, Caçador, norte gaúcho), seca irregular no centro-norte, frio no centro-sul, foto da geada (ilustraçêo).
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import difflib, json, re, sys, unicodedata
@@ -54,7 +54,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -95,7 +95,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) no Sul encharcado (f4)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -129,7 +129,7 @@ colunas = [{"id": "chuva3d", "ini": ini("f5") + .2, "fim": ini("f6") + .2, "dado
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa e geada
 GEAR = em("f9", "gear")
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/geada.png", "ini": GEAR - .1, "fim": ini("f10") + .3, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/geada.png", "ini": GEAR - .1, "fim": ini("f10") + .3, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- estados
 SECO_UF = ["MT", "TO", "PA", "GO", "MA", "PI", "BA"]
@@ -154,7 +154,7 @@ pinos = [
     *[{"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": em("f5", pal), "fim": ini("f6"), "h": 120}
       for (nome, lon, lat, _, sub), pal in zip(CHUVA3D, ["Chapecó", "Caçador", "gaúcho"])],
     {"nome": "Matopiba", "sub": "chuva irregular", "lon": -46.0, "lat": -9.5, "ini": em("f6", "Matopiba"), "fim": ini("f7"), "h": 160},
-    {"nome": "Serra Catarinense", "sub": "geada possível (previsão)", "lon": -49.93, "lat": -28.29, "ini": em("f9", "gear"), "fim": ini("f10"), "h": 200},
+    {"nome": "Serra Catarinense", "sub": "geada possível (previsêo)", "lon": -49.93, "lat": -28.29, "ini": em("f9", "gear"), "fim": ini("f10"), "h": 200},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -175,7 +175,7 @@ paineis = [
      "l": "Niño 1+2 · o mais forte já registrado", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "CENTRO DO PACÍFICO · NIÑO 3.4",
      "contador": conta(2.8, "f2", "2,8", "#ff2a1f", "°C ACIMA DA MÉDIA", dec=1),
-     "l": "forte até o inverno de 2027 (previsão)", "borda": "rgba(255,42,31,.8)"},
+     "l": "forte até o inverno de 2027 (previsêo)", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f3"), "fim": ini("f4"), "k": "POR QUE ESFRIA NO SUL",
      "itens": [{"t": em("f3", "fria"), "txt": "🌊 água fria na Bacia do Prata"},
                {"t": em("f3", "entrada"), "txt": "🌬️ o ar frio entra no Sul"}],
@@ -184,7 +184,7 @@ paineis = [
      "itens": [{"t": em("f4", "excesso"), "txt": "🌧️ excesso de chuva"},
                {"t": em("f4", "Paraná"), "txt": "💧 Paraná encharcado em outubro"}],
      "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f5"), "fim": ini("f6"), "k": "CHUVA ATÉ 3/12 (PREVISÃO)",
+    {"ini": ini("f5"), "fim": ini("f6"), "k": "CHUVA ATÉ 3/12 (PREVISêO)",
      "contador": conta(500, "f5", "500", "#5ec8ff", "MM EM CHAPECÓ (SC)"),
      "l": "Caçador quase 500 mm · norte do RS até 450 mm", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "CHUVA ABAIXO DA MÉDIA",
@@ -200,12 +200,12 @@ paineis = [
      "itens": [{"t": em("f8", "abaixo"), "txt": "🧊 temperatura abaixo da média"},
                {"t": em("f8", "onda"), "txt": "🚫 sem onda de calor de MT e SP para baixo"}],
      "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "PRÓXIMAS SEMANAS (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "PRÓXIMAS SEMANAS (PREVISêO)",
      "itens": [{"t": em("f9", "gear"), "txt": "❄️ geada na semana que vem e em novembro"},
                {"t": em("f9", "severo"), "txt": "⛈️ tempo severo nas mudanças"}],
      "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f10", "região"), "txt": "📍 DE ONDE VOCÊ É?"}, {"t": em("f10", "tempo"), "txt": "🌦️ COMO ESTÁ AÍ?"}],
+     "itens": [{"t": em("f10", "regiêo"), "txt": "📍 DE ONDE VOCÊ É?"}, {"t": em("f10", "tempo"), "txt": "🌦️ COMO ESTÁ AÍ?"}],
      "borda": "rgba(250,204,21,.8)"},
 ]
 for a, b in zip(paineis, paineis[1:]):
@@ -222,8 +222,8 @@ fontes = [
     {"ini": CAPA, "fim": ini("f3"), "html": f"<b>{MET}</b> · anomalia da temperatura do mar em 18/10: GHRSST MUR via <b>NASA</b> GIBS"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": f"<b>{MET}</b> · anomalia do mar em 18/10: GHRSST MUR via <b>NASA</b> GIBS"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>{MET}</b>"},
-    {"ini": ini("f5"), "fim": ini("f9"), "html": f"<b>{MET}</b> · previsão"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsão · foto da geada: ilustração"},
+    {"ini": ini("f5"), "fim": ini("f9"), "html": f"<b>{MET}</b> · previsêo"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsêo · foto da geada: ilustraçêo"},
     {"ini": ini("f10"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
 
@@ -253,5 +253,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"anomalia do mar {ANOM_DIA} · colunas {[(c[0], c[3]) for c in CHUVA3D]}")

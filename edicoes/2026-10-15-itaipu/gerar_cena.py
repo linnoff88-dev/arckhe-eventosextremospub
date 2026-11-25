@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Monta cena.js de "E se Itaipu rompesse?" (16:9 largo com avatar, 15/10/2026) a partir de tempos.json.
 Estudo: Levis & Palú (UFPR), ABRHidro 2024 — cenário hipotético (cheia de 10 mil anos + 6 de 14 comportas falhando).
-Chuva: Open-Meteo (pesquisa/bruto/grade.json, grade 0,5°): 01/09–14/10 de 2026 × 2024 e previsão 15–30/10.
-Fatos de outubro: Itaipu via Oeste Agora (13/10) e O Presente (14/10); Cataratas via Estadão (12/10). Ver pesquisa/web.md.
+Chuva: Open-Meteo (pesquisa/bruto/grade.json, grade 0,5°): 01/09–14/10 de 2026 × 2024 e previsêo 15–30/10.
+Fatos de outubro: Itaipu via Oeste Agora (13/10) e O Presente (14/10); Cataratas via Estadêo (12/10). Ver pesquisa/web.md.
 Prévia: python3 estimar.py && python3 gerar_cena.py · com avatar: gerar_cena.py --avatar e LAYOUT=largo motor/compor_avatar.sh"""
 import difflib, json, os, re, sys, unicodedata
 from pathlib import Path
@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -119,7 +119,7 @@ pinos = [
     P("Ciudad del Este", "áreas baixas em alerta", -54.635, -25.505, em("f8", "Ciudad"), fim("f8"), 140),
 ]
 
-TELA = lambda src, a, b, selo="ilustração": {"src": f"capa/{src}", "ini": a, "fim": b, "fade": .5 if a > 0 else .3, "zoom": .06, "selo": selo}
+TELA = lambda src, a, b, selo="ilustraçêo": {"src": f"capa/{src}", "ini": a, "fim": b, "fade": .5 if a > 0 else .3, "zoom": .06, "selo": selo}
 telas = [
     {"src": "capa/abertura.png", "ini": -1.0, "fim": em("f1", "terça") - .1, "fade": .4, "zoom": .05},
     TELA("vertedouro.png", em("f1", "terça") - .1, em("f1", "pergunta") - .1),
@@ -178,25 +178,25 @@ paineis = [
                            {"nome": "Puerto Iguazú · AR", "v": 153}],
                  "cor": "#ff8c1a", "cor_top": "#ff2a1f", "unid": " ha", "ini": chega("f4", "578"), "dur": 2.6},
      "l": "39,54 km² no trecho até Puerto Iguazú (fora a calha do rio)", "borda": B_RED},
-    {"ini": ini("f5"), "fim": ini("f6") - .05, "k": "O QUE O ESTUDO NÃO CALCULOU",
+    {"ini": ini("f5"), "fim": ini("f6") - .05, "k": "O QUE O ESTUDO NêO CALCULOU",
      "itens": [it("f5", "Encarnación", "🏙️ cidades rio abaixo"), it("f5", "Yacyretá", "⚡ a usina de Yacyretá"),
                it("f5", "vítimas", "👥 vítimas"), it("f5", "chegada", "⏱️ tempo de chegada da onda"),
                it("f5", "encaixado", "⛰️ vale encaixado: água funda e rápida")], "borda": B_YEL},
-    {"ini": ini("f6"), "fim": ini("f7") - .25, "k": "ONDE ESTÃO OS RISCOS",
-     "itens": [it("f6", "cheia", "🌊 cheia extrema"), it("f6", "erosão", "🕳️ erosão interna"),
-               it("f6", "fundação", "🪨 fundação"), it("f6", "terremoto", "🌐 terremoto"),
-               it("f6", "várias", "⚠️ falhas ao mesmo tempo"), it("f6", "normal", "✅ revisão 2022: condição normal")],
-     "l": "risco muito baixo, não é zero · sem nota numérica pública", "borda": B_ORG},
+    {"ini": ini("f6"), "fim": ini("f7") - .25, "k": "ONDE ESTêO OS RISCOS",
+     "itens": [it("f6", "cheia", "🌊 cheia extrema"), it("f6", "erosêo", "🕳️ erosêo interna"),
+               it("f6", "fundaçêo", "🪨 fundaçêo"), it("f6", "terremoto", "🌐 terremoto"),
+               it("f6", "várias", "⚠️ falhas ao mesmo tempo"), it("f6", "normal", "✅ revisêo 2022: condiçêo normal")],
+     "l": "risco muito baixo, nêo é zero · sem nota numérica pública", "borda": B_ORG},
     {"ini": ini("f7") + FOTO, "fim": ini("f8") - .25, "k": "CHUVA DE 01/09 A 14/10 · 2024 × 2026 · MM",
      "grafico": g_cmp, "l": f"bacia: {mb(c26)} mm em 2026 × {mb(c24)} mm em 2024 · {mb(c26) / mb(c24):.1f}×".replace(".", ","), "borda": B_BLU},
-    {"ini": ini("f8"), "fim": em("f8", "segura") - .25, "k": "CATARATAS DO IGUAÇU · VAZÃO",
+    {"ini": ini("f8"), "fim": em("f8", "segura") - .25, "k": "CATARATAS DO IGUAÇU · VAZêO",
      "contador": {"de": 1500, "ate": 11800, "dec": 0, "ini": chega("f8", "11.800"), "dur": 1.0, "cor": "#ff2a1f", "unid": "m³/s"},
      "l": "12/10/2026, o maior do ano · média: 1.500 m³/s · passarela fechada", "borda": B_RED},
     {"ini": em("f8", "segura"), "fim": ini("f9") - .05, "k": "RIO PARANÁ NA TRÍPLICE FRONTEIRA",
      "itens": [it("f8", "segura", "🔀 Iguaçu cheio segura o Paraná"), it("f8", "121", "📈 cota passou de 121 m (14/10)"),
                it("f8", "alerta", "⚠️ áreas baixas em alerta")], "borda": B_RED},
     {"ini": ini("f9"), "fim": ini("f10") - .25, "k": "CHUVA NA BACIA, DIA A DIA · OUTUBRO 2026",
-     "grafico": g_dia, "l": "hachurado = previsão · 17 a 20/10 trégua · 22 a 30/10: +138 mm em média (tendência)", "borda": B_BLU},
+     "grafico": g_dia, "l": "hachurado = previsêo · 17 a 20/10 trégua · 22 a 30/10: +138 mm em média (tendência)", "borda": B_BLU},
     {"ini": ini("f10"), "fim": em("f10", "escala") - .25, "k": "EL NIÑO OUT–DEZ 2026",
      "contador": {"de": 0, "ate": 98, "dec": 0, "ini": chega("f10", "98%"), "dur": .9, "cor": "#ff2a1f", "unid": "%"},
      "l": "chance de El Niño muito forte (NOAA) · chuva acima da média no Sul (Inmet/Inpe)", "borda": B_RED},
@@ -209,22 +209,22 @@ paineis = [
      "itens": [it("f11", "avisos", "📢 avisos da Defesa Civil"), it("f11", "40199", "📱 CEP por SMS no 40199"),
                it("f11", "ir", "🧭 saiba para onde ir")], "borda": B_RED},
     {"ini": em("f11", "conta"), "fim": em("f11", "ARCKHÉ AI") - .05, "k": "COMENTA AQUI 👇",
-     "itens": [it("f11", "região", "🗺️ de que região você é?"), it("f11", "cidade", "🏙️ de que cidade?")], "borda": B_YEL},
+     "itens": [it("f11", "regiêo", "🗺️ de que regiêo você é?"), it("f11", "cidade", "🏙️ de que cidade?")], "borda": B_YEL},
 ]
 
 cta = {"ini": em("f11", "ARCKHÉ AI"), "fim": DUR, "a": "MANDA PRA QUEM MORA NA BEIRA DO PARANÁ",
        "b": "Itaipu: estudo hipotético + chuva de 2026 quase 3× a de 2024."}
 club = {"ini": em("f11", "ARCKHÉ AI"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
-ESTUDO = "<b>Levis &amp; Palú (UFPR)</b>, Simulação de Ruptura Hipotética da UHE Itaipu, ABRHidro 2024 · cenário acadêmico, não é mapa de evacuação"
+ESTUDO = "<b>Levis &amp; Palú (UFPR)</b>, Simulaçêo de Ruptura Hipotética da UHE Itaipu, ABRHidro 2024 · cenário acadêmico, nêo é mapa de evacuaçêo"
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "<b>Itaipu</b> via Oeste Agora (13/10/2026): 2ª calha aberta, 11,3 mil m³/s · vertedouro aberto desde 30/09 (Correio do Lago/G1)"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "<b>Itaipu Binacional</b> · mapa: NASA Blue Marble, Natural Earth"},
     {"ini": ini("f3"), "fim": ini("f6"), "html": ESTUDO},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": "Estudo de cenário, out/2026 · revisão de segurança de 2022: condição global normal"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": "Estudo de cenário, out/2026 · revisêo de segurança de 2022: condiçêo global normal"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>Open-Meteo</b> (reanálise), média da grade de 0,5° na bacia do Paraná/Iguaçu acima de Itaipu · satélite: <b>NASA GIBS</b> GOES-19, 14/10/2026"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": "Cataratas: Estadão (12/10/2026) · rio Paraná: Itaipu via O Presente (14/10/2026)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": "<b>Open-Meteo</b> previsão de 16 dias (lida em 15/10) · trégua: Comissão de Cheias da Itaipu via O Presente · dias 8–16 = tendência"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": "Cataratas: Estadêo (12/10/2026) · rio Paraná: Itaipu via O Presente (14/10/2026)"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": "<b>Open-Meteo</b> previsêo de 16 dias (lida em 15/10) · trégua: Comissêo de Cheias da Itaipu via O Presente · dias 8–16 = tendência"},
     {"ini": ini("f10"), "fim": ini("f11"), "html": "<b>NOAA</b>/CPC e Inpe via Revista Cultivar (20/09/2026) · " + ESTUDO},
     {"ini": ini("f11"), "fim": DUR, "html": "Defesa Civil 199 · alerta por SMS: CEP para 40199"},
 ]
@@ -254,4 +254,4 @@ C = {"layout": "largo", "padding_dir": 640, "coluna": not AVATAR and not os.envi
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "rios": rios, "pontos": [], "pinos": pinos, "telas": telas,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · comparação {CMP}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · comparaçêo {CMP}")

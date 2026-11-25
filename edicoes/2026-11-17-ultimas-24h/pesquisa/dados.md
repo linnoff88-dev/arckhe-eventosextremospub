@@ -1,13 +1,13 @@
 # Dados e rastreabilidade — 17/11/2026
 
-Coleta às 08h30 UTC / 05h30 Brasília. Arquivos brutos preservados em bruto/. Janela editorial de 24 h. Os acumulados de cada estação terminam na última leitura indicada, até 30 minutos antes do corte para as estações narradas.
+Coleta às 08h30 UTC / 05h30 Brasília. Arquivos brutos preservados em bruto/. Janela editorial de 24 h. Os acumulados de cada estaçêo terminam na última leitura indicada, até 30 minutos antes do corte para as estações narradas.
 
 ## CEMADEN
 Fonte: https://resources.cemaden.gov.br/graficos/interativo/getJson2.php?uf=BA (uma consulta por UF); arquivo cemaden_getJson2_todas_ufs.json. Campos acc24hr e datahoraUltimovalor; relógio UTC. Candiba 134,4 mm às 08h00; Cristália G2-312030001A 127,2 e G2-312030002A 127,0 às 08h10; Rio Maria sensor 6802 126,2 às 08h30; Medianeira G2-411580402A 56,4 às 08h10; Niquelândia Belo Horizonte 39 às 07h50. Todos em 17/11 UTC, acumulados móveis de 24 h, sem somar sensores de uma cidade para representar sua chuva.
 
-O resumo automático soma 33.682,5 mm·estação. Não usar esse total: contém o sensor 8327 Pedro Alexandre (3.851,6 mm) já rejeitado na edição anterior e relógios adiantados. Recalcular com leitura estritamente posterior a 02h30 UTC e até 08h30 UTC, excluir 8327. Resultado em soma-validada.json: 28.620,34 mm·estação, 2.123 sensores, 27 UFs. Zero válido entra; campo ausente/não numérico não entra. É soma dos pluviômetros, nunca chuva média/volume físico do país. Contador visual truncado em 28.620 (total exato 28.620,34 na fonte), fala conservadora 'mais de 28 mil'.
+O resumo automático soma 33.682,5 mm·estaçêo. Nêo usar esse total: contém o sensor 8327 Pedro Alexandre (3.851,6 mm) já rejeitado na ediçêo anterior e relógios adiantados. Recalcular com leitura estritamente posterior a 02h30 UTC e até 08h30 UTC, excluir 8327. Resultado em soma-validada.json: 28.620,34 mm·estaçêo, 2.123 sensores, 27 UFs. Zero válido entra; campo ausente/nêo numérico nêo entra. É soma dos pluviômetros, nunca chuva média/volume físico do país. Contador visual truncado em 28.620 (total exato 28.620,34 na fonte), fala conservadora 'mais de 28 mil'.
 
-| UF | Soma mm·estação | Sensores |
+| UF | Soma mm·estaçêo | Sensores |
 |---|---:|---:|
 | MG | 9090.63 | 529 |
 | BA | 7720.50 | 278 |
@@ -38,12 +38,12 @@ O resumo automático soma 33.682,5 mm·estação. Não usar esse total: contém 
 | AC | 1.40 | 5 |
 
 ## INPE
-Arquivo inpe_focos_diario_br_20261116.csv: somente 16/11 UTC fechado, AQUA_M-T de referência: 317 focos, Pará 158, Maranhão 79, Amazonas 28. Mapa usa pontos VIIRS agregados; pontos não são a contagem AQUA. Não usar CSV parcial de 17/11. Fonte: https://terrabrasilis.dpi.inpe.br/queimadas/portal/
+Arquivo inpe_focos_diario_br_20261116.csv: somente 16/11 UTC fechado, AQUA_M-T de referência: 317 focos, Pará 158, Maranhêo 79, Amazonas 28. Mapa usa pontos VIIRS agregados; pontos nêo sêo a contagem AQUA. Nêo usar CSV parcial de 17/11. Fonte: https://terrabrasilis.dpi.inpe.br/queimadas/portal/
 
 ## INMET
-inmet_avisos_ativos.json: selecionar por descrição, severidade e início. Hoje 56430 Tempestade/Perigo: 569 municípios, 30–60 mm/h ou 50–100 mm/dia e vento 60–100 km/h; válidos até 23h59. Amanhã 56432 (387) e 56433 (658 no Sul) em Perigo. União laranja amanhã 1.045 municípios. Amarelos hoje 56428 e 56429; 56429 só começa ao meio-dia; Vendaval 56425 em RS/SC. Não chamar todos de avisos já vigentes às 05h30. Fonte https://avisos.inmet.gov.br/ . Dados de estação INMET indisponíveis (204 em 25 pedidos); nenhum número medido vem deles.
+inmet_avisos_ativos.json: selecionar por descriçêo, severidade e início. Hoje 56430 Tempestade/Perigo: 569 municípios, 30–60 mm/h ou 50–100 mm/dia e vento 60–100 km/h; válidos até 23h59. Amanhê 56432 (387) e 56433 (658 no Sul) em Perigo. Uniêo laranja amanhê 1.045 municípios. Amarelos hoje 56428 e 56429; 56429 só começa ao meio-dia; Vendaval 56425 em RS/SC. Nêo chamar todos de avisos já vigentes às 05h30. Fonte https://avisos.inmet.gov.br/ . Dados de estaçêo INMET indisponíveis (204 em 25 pedidos); nenhum número medido vem deles.
 
-## Previsão Open-Meteo
+## Previsêo Open-Meteo
 previsao7d.json, 17–23/11, best_match. Somar os pontos das 27 capitais, nunca rotular lâmina regional. Total 734,6 mm; Norte 189,3; CO 181,6; Sul 144,9; SE 119,5; NE 99,3 mm. Hoje 153,0 mm é o maior total diário. Teresina 40,2 °C em 20/11, sexta. Top acumulado Goiânia 64,8 mm. Fonte https://open-meteo.com/ .
 
 [

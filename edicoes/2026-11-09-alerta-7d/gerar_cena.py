@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Alerta da semana" de 09/11/2026 (segunda) a partir de tempos.json (palavras da narração),
-da previsão do Open-Meteo (om/prev15_*.json, só os 7 dias de 10/11 a 16/11) e dos avisos do INMET (pesquisa/bruto).
+"""Monta cena.js do "Alerta da semana" de 09/11/2026 (segunda) a partir de tempos.json (palavras da narraçêo),
+da previsêo do Open-Meteo (om/prev15_*.json, só os 7 dias de 10/11 a 16/11) e dos avisos do INMET (pesquisa/bruto).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
 import difflib, json, re, sys, unicodedata
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -112,7 +112,7 @@ camera = [
 camera.sort(key=lambda k: k["t"])
 assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com tempos fora de ordem"
 
-# fundo: Blue Marble do mundo por baixo, senão a borda do geocolor aparece preta com a câmera inclinada (Lesson 13/10)
+# fundo: Blue Marble do mundo por baixo, senêo a borda do geocolor aparece preta com a câmera inclinada (Lesson 13/10)
 SAT = {"fundo": {"src": "sat/web/mundo.jpg", "bbox": [-180, -60, 180, 75], "tint": [170, 170, 175]},
        "base": "sat/web/geocolor.jpg", "bbox": [-76, -35, -33, 7], "tint": [170, 170, 175]}
 
@@ -149,8 +149,8 @@ pinos = [
     {"nome": "Goiânia", "sub": "79,9 mm previstos na semana", "lon": -49.25, "lat": -16.68, "ini": em("f4", "Goiânia"), "fim": ini("f5"), "h": 150},
     {"nome": "Sul da Bahia", "sub": "105,2 mm previstos na semana", "lon": -40.5, "lat": -15.0, "ini": em("f5", "sul"), "fim": ini("f6"), "h": 180},
     {"nome": "Teresina", "sub": "39,8 °C na sexta 13/11", "lon": -42.80, "lat": -5.09, "ini": em("f6", "Teresina"), "fim": ini("f7"), "h": 170},
-    {"nome": "Planalto de SC", "sub": "mínima de 8,2 °C amanhã", "lon": -51.0, "lat": -27.0, "ini": em("f7", "planalto"), "fim": ini("f8"), "h": 110},
-    {"nome": "Curitiba", "sub": "mínima de 10 °C amanhã", "lon": -49.27, "lat": -25.43, "ini": em("f7", "Curitiba"), "fim": ini("f8"), "h": 230},
+    {"nome": "Planalto de SC", "sub": "mínima de 8,2 °C amanhê", "lon": -51.0, "lat": -27.0, "ini": em("f7", "planalto"), "fim": ini("f8"), "h": 110},
+    {"nome": "Curitiba", "sub": "mínima de 10 °C amanhê", "lon": -49.27, "lat": -25.43, "ini": em("f7", "Curitiba"), "fim": ini("f8"), "h": 230},
     {"nome": "Florianópolis", "sub": "rajada de 69,8 km/h · seg 16/11", "lon": -48.55, "lat": -27.6, "ini": em("f7", "Florianópolis"), "fim": ini("f8"), "h": 170},
 ]
 
@@ -159,14 +159,14 @@ hero = [{"ini": 0, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 120px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:10px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">⚠️ ALERTA · PRÓXIMOS 7 DIAS</div>'
                  '<div class="t1" style="color:#ff8c1a;font-size:230px;text-shadow:0 0 40px rgba(255,140,26,.55)">654</div>'
-                 '<div class="t4" style="font:900 54px/1.1 Inter;margin-top:4px;max-width:none">CIDADES EM ALERTA DE TEMPESTADE AMANHÃ · 10/11</div>'
+                 '<div class="t4" style="font:900 54px/1.1 Inter;margin-top:4px;max-width:none">CIDADES EM ALERTA DE TEMPESTADE AMANHê · 10/11</div>'
                  '<div style="font:400 96px/1.02 \'Archivo Black\';color:#ffd23f;margin-top:26px;letter-spacing:-1px">'
                  'A SUA CIDADE ESTÁ NA LISTA?</div>'}]
 
 paineis = [
     {"ini": ini("f2"), "fim": em("f2", "sul"), "k": "TOCANTINS · ALERTA DE TEMPESTADE · TERÇA 10/11",
      "contador": {"de": 0, "ate": 139, "dec": 0, "ini": chega("f2", "139"), "dur": 1.0, "cor": "#ff8c1a", "unid": "CIDADES"},
-     "l": "de 654 cidades em alerta no Brasil amanhã", "borda": "rgba(255,140,26,.8)"},
+     "l": "de 654 cidades em alerta no Brasil amanhê", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f2", "sul"), "fim": ini("f3"), "k": f"SUL DO TOCANTINS · CHUVA PREVISTA {SEM}",
      "contador": {"de": 0, "ate": 135.6, "dec": 1, "ini": chega("f2", "135"), "dur": 1.0, "cor": "#5ec8ff", "unid": "MM"},
      "l": "a maior chuva prevista do Brasil na semana", "borda": "rgba(60,150,255,.7)"},
@@ -175,7 +175,7 @@ paineis = [
      "l": "em um dia só · Palmas: 82,1 mm na semana", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "GOIÁS · ALERTA DE TEMPESTADE · INMET",
      "contador": {"de": 0, "ate": 178, "dec": 0, "ini": chega("f4", "178"), "dur": 1.0, "cor": "#ff8c1a", "unid": "CIDADES"},
-     "l": "171 amanhã 10/11 · 178 na quarta 11/11 · Goiânia: 79,9 mm", "borda": "rgba(255,140,26,.8)"},
+     "l": "171 amanhê 10/11 · 178 na quarta 11/11 · Goiânia: 79,9 mm", "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": f"SUL DA BAHIA · CHUVA PREVISTA {SEM}",
      "contador": {"de": 0, "ate": 105.2, "dec": 1, "ini": chega("f5", "105"), "dur": 1.0, "cor": "#5ec8ff", "unid": "MM"},
      "l": "INMET: chuva acumulada em 71 cidades da BA, 10 a 13/11", "borda": "rgba(60,150,255,.7)"},
@@ -184,7 +184,7 @@ paineis = [
      "l": "só 10,7 mm de chuva na semana toda", "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f7"), "fim": em("f7", "próxima"), "k": "PLANALTO DE SC · MÍNIMA PREVISTA · TERÇA 10/11",
      "contador": {"de": 20, "ate": 8.2, "dec": 1, "ini": chega("f7", "8"), "dur": 1.0, "cor": "#9fd8ff", "unid": "°C"},
-     "l": "Curitiba: mínima de 10 °C amanhã", "borda": "rgba(159,216,255,.7)"},
+     "l": "Curitiba: mínima de 10 °C amanhê", "borda": "rgba(159,216,255,.7)"},
     {"ini": em("f7", "próxima"), "fim": ini("f8"), "k": "FLORIANÓPOLIS · RAJADA PREVISTA · SEGUNDA 16/11",
      "contador": {"de": 0, "ate": 69.8, "dec": 1, "ini": chega("f7", "70"), "dur": 1.0, "cor": "#ffd23f", "unid": "KM/H"},
      "l": "vento forte no litoral catarinense", "borda": "rgba(255,210,63,.8)"},
@@ -193,7 +193,7 @@ paineis = [
                {"t": em("f8", "água"), "txt": "💧 No calor, beba muita água"}],
      "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
-     "itens": [{"t": em("f9", "região"), "txt": "🗺️ Sua região"}, {"t": em("f9", "cidade"), "txt": "📍 Sua cidade"},
+     "itens": [{"t": em("f9", "regiêo"), "txt": "🗺️ Sua regiêo"}, {"t": em("f9", "cidade"), "txt": "📍 Sua cidade"},
                {"t": em("f9", "tempo"), "txt": "🌦️ O tempo aí"}],
      "borda": "rgba(255,210,63,.8)"},
 ]
@@ -201,13 +201,13 @@ paineis = [
 cta = {"ini": ini("f10"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
-OM = f"<b>Open-Meteo</b>, previsão lida em {DATA}"
+OM = f"<b>Open-Meteo</b>, previsêo lida em {DATA}"
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": "<b>INMET</b>, aviso de tempestade (perigo potencial) para 10/11, 654 municípios · lido em 09/11/2026"},
     {"ini": ini("f2"), "fim": ini("f4"), "html": f"<b>INMET</b> 10/11 · {OM} · chuva somada de 10/11 a 16/11, grade de 1,5° e capitais"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>INMET</b>, avisos de tempestade 10/11 e 11/11 · {OM}"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": f"{OM} · <b>INMET</b>, aviso de acumulado de chuva, 10 a 13/11, 71 municípios da BA"},
-    {"ini": ini("f6"), "fim": ini("f8"), "html": f"{OM} · previsão de 10/11 a 16/11, pontos da grade de 1,5° e capitais"},
+    {"ini": ini("f6"), "fim": ini("f8"), "html": f"{OM} · previsêo de 10/11 a 16/11, pontos da grade de 1,5° e capitais"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -235,4 +235,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "estados": estados, "colunas": colunas, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · colunas {len(CS)} · alerta {ALERTA} · frio {FRIO}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · colunas {len(CS)} · alerta {ALERTA} · frio {FRIO}")

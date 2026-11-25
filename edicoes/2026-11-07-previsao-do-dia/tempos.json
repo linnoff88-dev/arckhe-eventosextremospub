@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Mais de cem milímetros de chuva num só dia: é o risco de hoje no Paraná. É a previsão deste sábado, sete de novembro.",
+  "fala": "Mais de cem milímetros de chuva num só dia: é o risco de hoje no Paraná. É a previsêo deste sábado, sete de novembro.",
   "ini": 0.0,
   "fim": 7.267,
   "palavras": [
@@ -96,7 +96,7 @@
     "f": 4.3
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 4.3,
     "f": 4.78
    },
@@ -129,7 +129,7 @@
  },
  {
   "id": "f2",
-  "fala": "Uma baixa pressão se forma e dá origem a uma frente fria. Os temporais podem vir com raios, granizo e vendaval.",
+  "fala": "Uma baixa pressêo se forma e dá origem a uma frente fria. Os temporais podem vir com raios, granizo e vendaval.",
   "ini": 7.267,
   "fim": 14.583,
   "palavras": [
@@ -144,7 +144,7 @@
     "f": 7.767
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 7.767,
     "f": 8.207
    },
@@ -463,7 +463,7 @@
  },
  {
   "id": "f5",
-  "fala": "Se você está no oeste ou no meio-oeste de Santa Catarina, no sudoeste do Paraná ou no noroeste gaúcho, atenção redobrada hoje.",
+  "fala": "Se você está no oeste ou no meio-oeste de Santa Catarina, no sudoeste do Paraná ou no noroeste gaúcho, atençêo redobrada hoje.",
   "ini": 31.636,
   "fim": 40.913,
   "palavras": [
@@ -568,7 +568,7 @@
     "f": 38.356
    },
    {
-    "w": "atenção",
+    "w": "atençêo",
     "t": 38.966,
     "f": 39.236
    },
@@ -586,7 +586,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Vale do Itajaí, a região de Rio do Sul também fica em alerta. Os rios já dão sinais de cheia.",
+  "fala": "No Vale do Itajaí, a regiêo de Rio do Sul também fica em alerta. Os rios já dêo sinais de cheia.",
   "ini": 40.913,
   "fim": 47.377,
   "palavras": [
@@ -616,7 +616,7 @@
     "f": 42.553
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 42.553,
     "f": 42.893
    },
@@ -676,7 +676,7 @@
     "f": 45.813
    },
    {
-    "w": "dão",
+    "w": "dêo",
     "t": 45.813,
     "f": 46.033
    },
@@ -935,7 +935,7 @@
  },
  {
   "id": "f9",
-  "fala": "Segunda e terça devem ter tempo seco e frio de manhã. A partir de quarta, as pancadas voltam.",
+  "fala": "Segunda e terça devem ter tempo seco e frio de manhê. A partir de quarta, as pancadas voltam.",
   "ini": 63.411,
   "fim": 70.582,
   "palavras": [
@@ -990,7 +990,7 @@
     "f": 66.071
    },
    {
-    "w": "manhã.",
+    "w": "manhê.",
     "t": 66.071,
     "f": 66.411
    },

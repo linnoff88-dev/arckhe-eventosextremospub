@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Quinze de outubro de dois mil e vinte e seis. Enchente em Istambul, furacão Trudy rumo ao México e setenta e uma vítimas na Tailândia.",
+  "fala": "Quinze de outubro de dois mil e vinte e seis. Enchente em Istambul, furacêo Trudy rumo ao México e setenta e uma vítimas na Tailândia.",
   "ini": 0.0,
   "fim": 6.43,
   "palavras": [
@@ -46,7 +46,7 @@
     "f": 2.96
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 3.04,
     "f": 3.56
    },
@@ -468,7 +468,7 @@
  },
  {
   "id": "f5",
-  "fala": "O furacão Isaias entrou na Flórida na sexta, com rajadas de cento e oitenta e oito quilômetros por hora. Quatro vítimas e uns novecentos mil sem luz.",
+  "fala": "O furacêo Isaias entrou na Flórida na sexta, com rajadas de cento e oitenta e oito quilômetros por hora. Quatro vítimas e uns novecentos mil sem luz.",
   "ini": 29.59,
   "fim": 37.79,
   "palavras": [
@@ -478,7 +478,7 @@
     "f": 31.18
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 31.18,
     "f": 31.58
    },
@@ -699,7 +699,7 @@
  },
  {
   "id": "f7",
-  "fala": "E agora? O Trudy virou furacão nesta quinta, com cento e cinquenta quilômetros por hora. Deve ficar de grande porte na sexta e chegar ao sudoeste do México no sábado, prevê o centro de furacões.",
+  "fala": "E agora? O Trudy virou furacêo nesta quinta, com cento e cinquenta quilômetros por hora. Deve ficar de grande porte na sexta e chegar ao sudoeste do México no sábado, prevê o centro de furacões.",
   "ini": 45.39,
   "fim": 54.83,
   "palavras": [
@@ -729,7 +729,7 @@
     "f": 46.98
    },
    {
-    "w": "furacão",
+    "w": "furacêo",
     "t": 46.98,
     "f": 47.4
    },
@@ -872,7 +872,7 @@
  },
  {
   "id": "f8",
-  "fala": "No Pacífico, Guam está em vigilância de tufão: a tempestade Champi pode trazer até trezentos milímetros de chuva no fim de semana.",
+  "fala": "No Pacífico, Guam está em vigilância de tufêo: a tempestade Champi pode trazer até trezentos milímetros de chuva no fim de semana.",
   "ini": 54.83,
   "fim": 62.65,
   "palavras": [
@@ -912,7 +912,7 @@
     "f": 57.12
    },
    {
-    "w": "tufão.",
+    "w": "tufêo.",
     "t": 57.12,
     "f": 57.46
    },
@@ -990,7 +990,7 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 62.65,
   "fim": 65.71,
   "palavras": [
@@ -1005,7 +1005,7 @@
     "f": 63.24
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 63.24,
     "f": 63.68
    },

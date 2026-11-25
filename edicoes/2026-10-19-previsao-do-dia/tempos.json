@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, segunda-feira, dezenove de outubro. O Paraná pode acumular até trezentos milímetros de chuva até o fim do mês.",
+  "fala": "Previsêo do dia, segunda-feira, dezenove de outubro. O Paraná pode acumular até trezentos milímetros de chuva até o fim do mês.",
   "ini": 0.0,
   "fim": 8.968,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.48
    },
@@ -119,7 +119,7 @@
  },
  {
   "id": "f2",
-  "fala": "O motivo: o ar frio e seco perde força, e uma baixa pressão se forma no Sul a partir de quarta.",
+  "fala": "O motivo: o ar frio e seco perde força, e uma baixa pressêo se forma no Sul a partir de quarta.",
   "ini": 8.968,
   "fim": 15.621,
   "palavras": [
@@ -184,7 +184,7 @@
     "f": 12.668
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 12.668,
     "f": 13.068
    },
@@ -232,7 +232,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, o Sul segue seco, com frio de manhã e máximas perto de vinte graus. No litoral gaúcho, pode garoar.",
+  "fala": "Hoje, o Sul segue seco, com frio de manhê e máximas perto de vinte graus. No litoral gaúcho, pode garoar.",
   "ini": 15.621,
   "fim": 22.644,
   "palavras": [
@@ -277,7 +277,7 @@
     "f": 17.861
    },
    {
-    "w": "manhã",
+    "w": "manhê",
     "t": 17.861,
     "f": 18.241
    },
@@ -438,12 +438,12 @@
  },
  {
   "id": "f5",
-  "fala": "Amanhã, pode ter geada fraca no topo da Serra Catarinense: cinquenta e nove cidades em alerta de geada.",
+  "fala": "Amanhê, pode ter geada fraca no topo da Serra Catarinense: cinquenta e nove cidades em alerta de geada.",
   "ini": 32.34,
   "fim": 39.189,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 32.34,
     "f": 32.76
    },
@@ -717,7 +717,7 @@
  },
  {
   "id": "f8",
-  "fala": "De sexta a segunda, a baixa pressão fica bem ativa. No domingo, Curitiba pode receber quase cem milímetros.",
+  "fala": "De sexta a segunda, a baixa pressêo fica bem ativa. No domingo, Curitiba pode receber quase cem milímetros.",
   "ini": 56.769,
   "fim": 64.173,
   "palavras": [
@@ -752,7 +752,7 @@
     "f": 58.629
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 58.629,
     "f": 59.069
    },
@@ -815,7 +815,7 @@
  },
  {
   "id": "f9",
-  "fala": "O sudoeste do Paraná deve ser o mais atingido, em Pato Branco e Francisco Beltrão, com risco de enchente no rio Iguaçu.",
+  "fala": "O sudoeste do Paraná deve ser o mais atingido, em Pato Branco e Francisco Beltrêo, com risco de enchente no rio Iguaçu.",
   "ini": 64.173,
   "fim": 72.008,
   "palavras": [
@@ -890,7 +890,7 @@
     "f": 68.413
    },
    {
-    "w": "Beltrão,",
+    "w": "Beltrêo,",
     "t": 68.413,
     "f": 69.033
    },
@@ -933,7 +933,7 @@
  },
  {
   "id": "f10",
-  "fala": "O oeste catarinense e o noroeste gaúcho também estão na rota: até o dia trinta e um, podem somar até duzentos milímetros.",
+  "fala": "O oeste catarinense e o noroeste gaúcho também estêo na rota: até o dia trinta e um, podem somar até duzentos milímetros.",
   "ini": 72.008,
   "fim": 81.987,
   "palavras": [
@@ -978,7 +978,7 @@
     "f": 74.828
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 74.828,
     "f": 75.248
    },

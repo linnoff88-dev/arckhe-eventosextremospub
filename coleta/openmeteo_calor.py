@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Previsão do Open-Meteo (API gratuita) para seca e calor no Norte e Nordeste:
+"""Previsêo do Open-Meteo (API gratuita) para seca e calor no Norte e Nordeste:
   calor7.json — máxima, umidade mínima e chuva por dia, grade de 1° dentro dos estados de N/NE (colunas 3D)
 uso: coleta/openmeteo_calor.py <pasta-da-edicao> --dia 2026-10-09
 Precisa de motor/geo-nne.js (motor/prep_geo.py --regiao nne). Lotes de 40 pontos com pausa e espera no 429."""

@@ -396,7 +396,7 @@
  },
  {
   "id": "f6",
-  "fala": "No fogo, o satélite de referência viu mil cento e trinta e seis focos na terça, trezentos e setenta e três no Maranhão.",
+  "fala": "No fogo, o satélite de referência viu mil cento e trinta e seis focos na terça, trezentos e setenta e três no Maranhêo.",
   "ini": 25.27,
   "fim": 31.65,
   "palavras": [
@@ -471,7 +471,7 @@
     "f": 31.24
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 31.24,
     "f": 31.6
    }
@@ -479,7 +479,7 @@
  },
  {
   "id": "f7",
-  "fala": "E hoje? Alerta vermelho de tempestade em setecentas e cinco cidades do Sul: mais de cem milímetros no dia e vento acima de cem quilômetros por hora. Amanhã, alerta laranja em quinhentas e duas cidades.",
+  "fala": "E hoje? Alerta vermelho de tempestade em setecentas e cinco cidades do Sul: mais de cem milímetros no dia e vento acima de cem quilômetros por hora. Amanhê, alerta laranja em quinhentas e duas cidades.",
   "ini": 31.65,
   "fim": 42.55,
   "palavras": [
@@ -609,7 +609,7 @@
     "f": 39.32
    },
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 40.0,
     "f": 40.52
    },
@@ -918,7 +918,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 61.57,
   "fim": 64.35,
   "palavras": [
@@ -933,7 +933,7 @@
     "f": 62.12
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 62.12,
     "f": 62.5
    },

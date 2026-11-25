@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, quarta-feira, quatro de novembro. O Sul está em aviso vermelho de tempestade, e as rajadas podem passar de cem quilômetros por hora.",
+  "fala": "Previsêo do dia, quarta-feira, quatro de novembro. O Sul está em aviso vermelho de tempestade, e as rajadas podem passar de cem quilômetros por hora.",
   "ini": 0.0,
   "fim": 7.91,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.48
    },
@@ -139,7 +139,7 @@
  },
  {
   "id": "f2",
-  "fala": "Um grande complexo de tempestades já cobre o Rio Grande do Sul, e uma baixa pressão deve formar uma frente fria hoje à noite.",
+  "fala": "Um grande complexo de tempestades já cobre o Rio Grande do Sul, e uma baixa pressêo deve formar uma frente fria hoje à noite.",
   "ini": 7.91,
   "fim": 13.77,
   "palavras": [
@@ -219,7 +219,7 @@
     "f": 11.62
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 11.62,
     "f": 11.94
    },
@@ -390,7 +390,7 @@
  },
  {
   "id": "f4",
-  "fala": "O aviso vermelho pega setecentas e cinco cidades, com todas as de Santa Catarina. No país, são duas mil e vinte e seis cidades em aviso de tempestade.",
+  "fala": "O aviso vermelho pega setecentas e cinco cidades, com todas as de Santa Catarina. No país, sêo duas mil e vinte e seis cidades em aviso de tempestade.",
   "ini": 19.55,
   "fim": 27.79,
   "palavras": [
@@ -465,7 +465,7 @@
     "f": 24.44
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 24.62,
     "f": 24.96
    },
@@ -714,7 +714,7 @@
  },
  {
   "id": "f7",
-  "fala": "No centro-leste de São Paulo e de Minas, a previsão é de oitenta a cem milímetros.",
+  "fala": "No centro-leste de Sêo Paulo e de Minas, a previsêo é de oitenta a cem milímetros.",
   "ini": 38.43,
   "fim": 42.69,
   "palavras": [
@@ -739,7 +739,7 @@
     "f": 39.66
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 39.66,
     "f": 39.76
    },
@@ -769,7 +769,7 @@
     "f": 40.94
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 40.94,
     "f": 41.3
    },

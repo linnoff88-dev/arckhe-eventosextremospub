@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Previsão do Open-Meteo (API gratuita) para o Sul:
+"""Previsêo do Open-Meteo (API gratuita) para o Sul:
   prev7.json  — chuva somada e rajada máxima por dia, grade de 0,5° dentro de RS/SC/PR (colunas 3D)
   vento.json  — vento a 10 m hora a hora num dia, grade de 1° (partículas animadas)
 uso: coleta/openmeteo.py <pasta-da-edicao> --dia 2026-10-09

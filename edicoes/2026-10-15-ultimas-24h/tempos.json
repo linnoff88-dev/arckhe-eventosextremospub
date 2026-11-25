@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Quinta-feira, quinze de outubro. Uma morte no temporal de São Paulo, rajada de oitenta e oito quilômetros por hora e cento e quatro milímetros em Goiás.",
+  "fala": "Quinta-feira, quinze de outubro. Uma morte no temporal de Sêo Paulo, rajada de oitenta e oito quilômetros por hora e cento e quatro milímetros em Goiás.",
   "ini": 0.0,
   "fim": 10.382,
   "palavras": [
@@ -56,7 +56,7 @@
     "f": 3.54
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 3.54,
     "f": 3.66
    },
@@ -124,7 +124,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na Brasilândia, zona norte de São Paulo, uma mulher morreu num deslizamento. À tarde, os bombeiros atenderam dezessete chamados de enchente.",
+  "fala": "Na Brasilândia, zona norte de Sêo Paulo, uma mulher morreu num deslizamento. À tarde, os bombeiros atenderam dezessete chamados de enchente.",
   "ini": 10.382,
   "fim": 20.911,
   "palavras": [
@@ -154,7 +154,7 @@
     "f": 12.722
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 12.722,
     "f": 12.882
    },
@@ -559,7 +559,7 @@
  },
  {
   "id": "f7",
-  "fala": "E hoje? Alerta laranja de tempestade em duas mil cento e sessenta e três cidades, vento até cem quilômetros por hora e granizo. Na Grande São Paulo, até oitenta milímetros.",
+  "fala": "E hoje? Alerta laranja de tempestade em duas mil cento e sessenta e três cidades, vento até cem quilômetros por hora e granizo. Na Grande Sêo Paulo, até oitenta milímetros.",
   "ini": 52.203,
   "fim": 64.074,
   "palavras": [
@@ -664,7 +664,7 @@
     "f": 61.343
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 61.343,
     "f": 61.583
    },
@@ -820,7 +820,7 @@
  },
  {
   "id": "f9",
-  "fala": "Volumes somados: os pluviômetros de São Paulo juntaram mais de dois mil e cem milímetros em um dia. No Brasil, mais de sete mil e oitocentos. Nas capitais, a previsão soma seiscentos e catorze em sete dias.",
+  "fala": "Volumes somados: os pluviômetros de Sêo Paulo juntaram mais de dois mil e cem milímetros em um dia. No Brasil, mais de sete mil e oitocentos. Nas capitais, a previsêo soma seiscentos e catorze em sete dias.",
   "ini": 75.079,
   "fim": 90.594,
   "palavras": [
@@ -850,7 +850,7 @@
     "f": 77.699
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 77.699,
     "f": 77.839
    },
@@ -950,7 +950,7 @@
     "f": 87.139
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 87.139,
     "f": 87.699
    },
@@ -983,7 +983,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 90.594,
   "fim": 93.945,
   "palavras": [
@@ -998,7 +998,7 @@
     "f": 90.854
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 90.854,
     "f": 91.354
    },

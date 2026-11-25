@@ -7,7 +7,7 @@
   - Open-Meteo: Porto Alegre perto de 30 °C no sábado (a temperatura dispara sexta/sábado, fonte do dia);
   - ONDE = MAPA: noroeste do RS (satélite IR), Paraná, PR+SC (612), Porto Alegre → mapa PARADO, pino, estado pintado;
   - O QUÊ: micro clipes e quadros reais do dia, limpos (sem data, sirene, legenda ou rosto do outro perfil);
-  - DURAÇÃO: nenhuma cena < 2,5 s; mapa >= 3 s.
+  - DURAÇêO: nenhuma cena < 2,5 s; mapa >= 3 s.
 Fontes: fonte do dia (Meteorologia · 12/11/2026), INMET (avisos 56383, 56389), GOES-19 IR (NASA GIBS), Open-Meteo (Porto Alegre).
 Com avatar: gerar_cena.py --canto (avatar/tempos.json); depois GEO=geo-br.js LAYOUT=canto motor-sul/compor_avatar.sh <esta pasta>
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -74,13 +74,13 @@ MIN_CENA, MIN_MAPA = 2.5, 3.0
 # recortes na área sem sirene/data (canto de cima à esquerda) e sem a legenda queimada (embaixo); conferidos quadro a quadro
 # clip-01/02 enxurrada na estrada, extremo noroeste do RS (v4)    clip-03 água dentro de casa, Palmeira das Missões (v2)
 # clip-04 destroços, suspeita de tornado, Rodeio Bonito (v3)       clip-05 árvores caídas, Rodeio Bonito (v3)
-# clip-06 granizo no posto, Itapejara do Oeste (v3)                clip-07 granizo na mão, Prudentópolis (v4)
+# clip-06 granizo no posto, Itapejara do Oeste (v3)                clip-07 granizo na mêo, Prudentópolis (v4)
 # clip-08 ventania nas árvores, Prudentópolis (v4)                 clip-09 lavoura tombada, Prudentópolis (v4)
 # clip-10 nuvem de tempestade com chuva, RS (v2)                   clip-11 radar com núcleos fortes, noroeste do RS (v2)
 # clip-12 estrada sob chuva forte, RS (v2)                         clip-13 granizo caindo no campo, Itapejara do Oeste (v3)
-# clip-14 raio (v1) · clip-15 rio de enxurrada (v1) · clip-16 rua alagada, portão (v2) · clip-17 rua alagada com casas (v3)
-# clip-18 granizo grande na mão (v4) · clip-19 granizo na mão (v1) · clip-20 caminhão no temporal (v3)   [refeito 13/11/2026]
-# real-01 granizo na mão · real-02 água dentro de casa · real-03 lavoura tombada · real-04 radar · real-05 nuvem com chuva
+# clip-14 raio (v1) · clip-15 rio de enxurrada (v1) · clip-16 rua alagada, portêo (v2) · clip-17 rua alagada com casas (v3)
+# clip-18 granizo grande na mêo (v4) · clip-19 granizo na mêo (v1) · clip-20 caminhêo no temporal (v3)   [refeito 13/11/2026]
+# real-01 granizo na mêo · real-02 água dentro de casa · real-03 lavoura tombada · real-04 radar · real-05 nuvem com chuva
 def nq(nome):
     return len(os.listdir(AQUI / "cenas" / nome))
 
@@ -102,7 +102,7 @@ def encher(a, b, itens):
     L = b_ef - a
     k = max(1, min(len(itens), int(L // MIN_CENA)))
     if sum(cap(it) for it in itens[:k]) < L and not any(isinstance(it, tuple) for it in itens[:k]):
-        fx = [it for it in itens[k:] if isinstance(it, tuple)]   # os clipes não cobrem o trecho: a foto entra no lugar do último
+        fx = [it for it in itens[k:] if isinstance(it, tuple)]   # os clipes nêo cobrem o trecho: a foto entra no lugar do último
         if fx:
             itens = itens[:k - 1] + fx[:1]
     durs = [min(cap(it), L / k) for it in itens[:k]]
@@ -112,7 +112,7 @@ def encher(a, b, itens):
         if sobra > .01 and i not in fotos:
             mais = min(sobra, cap(itens[i]) - durs[i]); durs[i] += mais; sobra -= mais
     if sobra > .01:
-        assert fotos, ("não cabe", itens, round(L, 2))
+        assert fotos, ("nêo cabe", itens, round(L, 2))
         for i in fotos:
             durs[i] += sobra / len(fotos)
     out, x0 = [], a
@@ -179,12 +179,12 @@ telas += encher(CAPA, IR0, ["clip-15", CASA])                                   
 # satélite IR (extremo noroeste) 3 s
 telas += encher(IR1, P0, ["clip-03", "clip-17", "clip-04", "clip-16", CASA])        # "água invadiu casas... árvores... tornado"
 # mapa P (Paraná) 3 s
-telas += encher(P1, ini("f6"), ["clip-18", "clip-19", "clip-06", "clip-13", MAO])    # "granizo assustou motoristas... encher a mão"
+telas += encher(P1, ini("f6"), ["clip-18", "clip-19", "clip-06", "clip-13", MAO])    # "granizo assustou motoristas... encher a mêo"
 telas += encher(ini("f6"), C0, ["clip-14", "clip-10", "clip-08", NUVEM])         # "calor e umidade, nuvens de tempestade"
 # mapa C (PR + SC, 612) 3 s
 telas += encher(C1, K0, ["clip-20", "clip-05", "clip-16", "clip-07", "clip-09", "clip-12", "clip-17", LAVOURA])   # pancadas, Porto Alegre, pergunta
 telas += encher(K0, DUR, ["clip-15", CASA])                                     # CTA (o vídeo acaba com o avatar)
-assert telas[0]["ini"] == 0   # vis() não faz fade-in quando ini <= 0 (quadro 0 cheio)
+assert telas[0]["ini"] == 0   # vis() nêo faz fade-in quando ini <= 0 (quadro 0 cheio)
 
 # ---------------------------------------------------------------- portões das 3 regras (3c)
 mapas = [("IR noroeste do RS", IR0, IR1, em("f2", "noroeste")), ("P Paraná", P0, P1, em("f4", "Paraná")),
@@ -194,7 +194,7 @@ for m in telas:
 for nome, a, b, palavra in mapas:
     assert b - a >= MIN_MAPA - .01, ("mapa curto", nome, round(b - a, 2))
     assert a <= palavra + .25, ("mapa entra depois da palavra do lugar", nome, round(a - palavra, 2))
-# lugares ditos (f1 "noroeste gaúcho"/"Sul" ficam na capa: é o gancho escrito; f10 "cidade do Sul" não é lugar do fato)
+# lugares ditos (f1 "noroeste gaúcho"/"Sul" ficam na capa: é o gancho escrito; f10 "cidade do Sul" nêo é lugar do fato)
 fim_mapa = lambda t: max(b for _, a, b, _ in mapas if a - .01 <= t + .25 and t < b)
 LUGARES = [("f2", "noroeste"), ("f4", "Paraná")]   # Nei 13/11: mapa só na 1ª vez de cada estado; o resto vai no painel por cima da cena real
 for fid, w in LUGARES:
@@ -206,7 +206,7 @@ for a, b in zip(cortes, cortes[1:] + [FIM_VIDEO]):
     assert b - a >= MIN_CENA - .01, ("trecho curto (pisca)", round(a, 2), round(b, 2))
 ocup = sorted([(m["ini"], m["fim"]) for m in telas] + [(a, b) for _, a, b, _ in mapas])
 for (a, b), (c, d) in zip(ocup, ocup[1:]):
-    assert abs(b - c) < .02, ("buraco/sobreposição na linha do tempo", round(b, 2), round(c, 2))
+    assert abs(b - c) < .02, ("buraco/sobreposiçêo na linha do tempo", round(b, 2), round(c, 2))
 assert abs(ocup[-1][1] - DUR) < .02
 
 # ---------------------------------------------------------------- números dos brutos
@@ -258,7 +258,7 @@ def conta(ate, fid, palavra, cor, unid, dec=0, lead=LEAD, de=0, k=1):
     return {"de": de, "ate": ate, "dec": dec, "ini": em(fid, palavra, k) - lead, "dur": lead, "cor": cor, "unid": unid}
 
 
-hero = []   # a manchete e a data estão escritas na capa (quadro 0)
+hero = []   # a manchete e a data estêo escritas na capa (quadro 0)
 paineis = [
     {"ini": CAPA, "fim": ini("f2"), "k": "HOJE · QUINTA 12/11 · NOROESTE DO RS",
      "itens": [{"t": CAPA, "txt": "🌧️ +100 mm em pouco mais de 1 hora"}, {"t": CAPA + .6, "txt": "⚠️ graves alagamentos"}],
@@ -274,7 +274,7 @@ paineis = [
      "itens": [{"t": em("f4", "chuva"), "txt": "🌧️ chuva pesada"}, {"t": em("f4", "ventania"), "txt": "💨 ventania"},
                {"t": em("f4", "granizo"), "txt": "🧊 granizo"}], "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f5"), "fim": ini("f6"), "k": "🧊 GRANIZO NO PARANÁ",
-     "itens": [{"t": em("f5", "motoristas"), "txt": "🚗 susto na rodovia"}, {"t": em("f5", "grandes"), "txt": "✋ pedras de encher a mão"}],
+     "itens": [{"t": em("f5", "motoristas"), "txt": "🚗 susto na rodovia"}, {"t": em("f5", "grandes"), "txt": "✋ pedras de encher a mêo"}],
      "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f6"), "fim": ini("f7"), "k": "POR QUÊ",
      "itens": [{"t": em("f6", "calor"), "txt": "🌡️ calor"}, {"t": em("f6", "umidade"), "txt": "💧 muita umidade"},
@@ -282,11 +282,11 @@ paineis = [
     {"ini": ini("f7"), "fim": ini("f8"), "k": "INMET · TEMPESTADE · ATÉ 23H59 DE HOJE",
      "contador": conta(len(THOJE), "f7", "612", "#FACC15", "CIDADES DO PR E SC"),
      "l": f"PR {THOJE_UF['PR']} · SC {THOJE_UF['SC']} · perigo potencial", "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "⚠️ ESTA NOITE E SEXTA (PREVISÃO)",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "⚠️ ESTA NOITE E SEXTA (PREVISêO)",
      "itens": [{"t": em("f8", "50"), "txt": "🌧️ até 50 mm por dia"}, {"t": em("f8", "vento"), "txt": "💨 vento de até 60 km/h"},
                {"t": em("f8", "granizo"), "txt": f"🧊 granizo · sexta: {len(TSEX)} cidades do PR"}],
      "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "PORTO ALEGRE · SÁBADO (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "PORTO ALEGRE · SÁBADO (PREVISêO)",
      "contador": conta(TPOA, "f9", "30", "#ff8c1a", "°C DE MÁXIMA", dec=1, de=20),
      "l": "Open-Meteo · sábado 14/11", "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
@@ -308,7 +308,7 @@ fontes = [
     {"ini": IR0, "fim": ini("f3"), "html": f"satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>{MET}</b>"},
     {"ini": ini("f3"), "fim": ini("f7"), "html": f"<b>{MET}</b>"},
     {"ini": ini("f7"), "fim": ini("f9"), "html": "<b>INMET</b>, avisos de tempestade (12 e 13/11)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>Open-Meteo</b>, previsão para Porto Alegre · <b>{MET}</b>"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>Open-Meteo</b>, previsêo para Porto Alegre · <b>{MET}</b>"},
 ]
 
 # ---------------------------------------------------------------- legenda (blocos de até 3 palavras)
@@ -343,7 +343,7 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
 real = sum(m["fim"] - m["ini"] for m in telas)
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} ({IR_DE} a {IR_ATE}) · "
       f"cena real {real / DUR:.0%} · mapa {sum(b - a for _, a, b, _ in mapas) / DUR:.0%} · "
       f"cortes {len(cortes)} · menor trecho {min(b - a for a, b in zip(cortes, cortes[1:] + [FIM_VIDEO])):.2f} s")
 for nome, a, b, _ in mapas:

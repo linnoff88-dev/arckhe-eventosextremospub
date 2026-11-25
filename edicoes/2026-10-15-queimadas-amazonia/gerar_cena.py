@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Monta cena.js de "Queimadas na Amazônia, ano a ano" (16:9 largo com avatar, 15/10/2026) a partir de tempos.json e de base.md.
 Gráficos (valores do INPE contados em pesquisa/contar.py): série anual 2003–2026, 01/01–14/10 por estado 2019–2026,
-outubro (01–14) 2019–2026, Pará em outubro. Entre os gráficos, fotos do Codex (selo "ilustração") em C.telas.
+outubro (01–14) 2019–2026, Pará em outubro. Entre os gráficos, fotos do Codex (selo "ilustraçêo") em C.telas.
 Mapa: Blue Marble + VIIRS NOAA-20 de 14/10/2026 (fumaça real); pontos = focos VIIRS/AQUA de 01 a 14/10 em grade de 0,08°.
 Só mapa: GEO=geo-br.js motor/montar.sh <pasta> · com avatar: gerar_cena.py --avatar e GEO=geo-br.js LAYOUT=largo motor/compor_avatar.sh"""
 import difflib, json, os, re, sys, unicodedata
@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -97,13 +97,13 @@ estados = [
 
 pinos = [
     {"nome": "Altamira · PA", "sub": "1.878 focos em 2026", "lon": -52.21, "lat": -3.20, "ini": em("f10", "Altamira"), "fim": ini("f11"), "h": 150},
-    {"nome": "São Félix do Xingu · PA", "sub": "1.547 focos", "lon": -51.99, "lat": -6.64, "ini": em("f10", "Félix"), "fim": ini("f11"), "h": 110},
+    {"nome": "Sêo Félix do Xingu · PA", "sub": "1.547 focos", "lon": -51.99, "lat": -6.64, "ini": em("f10", "Félix"), "fim": ini("f11"), "h": 110},
     {"nome": "Itaituba · PA", "sub": "1.213 focos", "lon": -55.98, "lat": -4.28, "ini": em("f10", "Itaituba"), "fim": ini("f11"), "h": 130},
     {"nome": "Apuí · AM", "sub": "983 focos", "lon": -59.89, "lat": -7.20, "ini": em("f10", "Apuí"), "fim": ini("f11"), "h": 120},
     {"nome": "Amapá", "sub": "747 focos (2025: 192)", "lon": -51.5, "lat": 1.2, "ini": em("f8", "Amapá"), "fim": ini("f9"), "h": 120},
 ]
 
-TELA = lambda src, a, b, selo="ilustração": {"src": f"capa/{src}", "ini": a, "fim": b, "fade": .5 if a > 0 else .3, "zoom": .06, "selo": selo}
+TELA = lambda src, a, b, selo="ilustraçêo": {"src": f"capa/{src}", "ini": a, "fim": b, "fade": .5 if a > 0 else .3, "zoom": .06, "selo": selo}
 telas = [
     {"src": "capa/abertura-v.png", "ini": -1.0, "fim": em("f1", "pior") - .1, "fade": .4, "zoom": .05},
     TELA("cinzas.png", ini("f4") - .2, ini("f4") + FOTO),
@@ -154,12 +154,12 @@ g_para = {"rotulos": [str(a) for a in ANOS8],
 y26 = ey["2026"]
 rk_estados = {"itens": [{"nome": nm, "v": y26[u]} for u, nm in
                         [("PARÁ", "Pará"), ("AMAZONAS", "Amazonas"), ("MATO GROSSO", "Mato Grosso"), ("RORAIMA", "Roraima"),
-                         ("ACRE", "Acre"), ("MARANHÃO", "Maranhão"), ("RONDÔNIA", "Rondônia"), ("AMAPÁ", "Amapá")]],
+                         ("ACRE", "Acre"), ("MARANHêO", "Maranhêo"), ("RONDÔNIA", "Rondônia"), ("AMAPÁ", "Amapá")]],
               "cor": "#ff8c1a", "cor_top": "#ff2a1f", "unid": "", "ini": chega("f7", "17") , "dur": 1.0}
 rk_dias = {"itens": [{"nome": "14/10/2026", "v": 1500}, {"nome": "12/10/2026", "v": 1335}, {"nome": "09/10/2026", "v": 1282},
                      {"nome": "21/09/2026", "v": 1208}],
            "cor": "#ff8c1a", "cor_top": "#ff2a1f", "unid": "", "ini": chega("f6", "1.282"), "dur": 2.0}
-SIGLA = {"PARÁ": "PA", "AMAZONAS": "AM", "MATO GROSSO": "MT", "ACRE": "AC", "RONDÔNIA": "RO", "RORAIMA": "RR", "MARANHÃO": "MA", "AMAPÁ": "AP"}
+SIGLA = {"PARÁ": "PA", "AMAZONAS": "AM", "MATO GROSSO": "MT", "ACRE": "AC", "RONDÔNIA": "RO", "RORAIMA": "RR", "MARANHêO": "MA", "AMAPÁ": "AP"}
 rk_mun = {"itens": [{"nome": f"{m.replace(' Do ', ' do ')} · {SIGLA.get(u, u)}", "v": v} for m, u, v in S["mun26"][:6]],
           "cor": "#ff8c1a", "cor_top": "#ff2a1f", "unid": "", "ini": chega("f10", "1.878"), "dur": 1.0}
 
@@ -183,7 +183,7 @@ paineis = [
      "grafico": g_para, "l": "o maior desde pelo menos 2015", "borda": B_RED},
     {"ini": ini("f8"), "fim": em("f8", "governo") - .25, "k": "AMAZONAS · 01/01 A 14/10",
      "itens": [it("f8", "Amazonas", "🔥 2025: 3.667 focos"), it("f8", "dobro", "🔥 2026: 7.896 focos")], "borda": B_RED},
-    # quem combate (não narrado, Nei 15/10: "números de bombeiros, locais, estaduais, federais, mesmo que não narre")
+    # quem combate (nêo narrado, Nei 15/10: "números de bombeiros, locais, estaduais, federais, mesmo que nêo narre")
     {"ini": em("f8", "governo"), "fim": em("f8", "Amapá") - .25, "k": "QUEM COMBATE O FOGO NO AMAZONAS",
      "itens": [{"t": em("f8", "governo"), "txt": "🇧🇷 federal: 290 brigadistas"}, {"t": em("f8", "governo") + .6, "txt": "✈️ 4 aviões + 2 helicópteros · 2 KC-390"},
                {"t": em("f8", "emergência"), "txt": "🚒 Bombeiros do AM: 1.500+ militares"}, {"t": em("f8", "municípios"), "txt": "🏘️ 36 municípios em emergência"},
@@ -197,23 +197,23 @@ paineis = [
     {"ini": ini("f10"), "fim": ini("f11") - .05, "k": "MUNICÍPIOS COM MAIS FOCOS · 2026",
      "ranking": rk_mun, "l": "as três primeiras no Pará", "borda": B_RED},
     {"ini": ini("f11"), "fim": em("f11", "fumaça") - .25, "k": "POR QUE AGORA",
-     "itens": [it("f11", "Niño", "🌊 El Niño: 83% de chance de ser histórico"), it("f11", "sozinha", "🔥 floresta úmida não pega fogo sozinha"),
-               it("f11", "humana", "👤 fogo de ação humana")], "borda": B_ORG},
+     "itens": [it("f11", "Niño", "🌊 El Niño: 83% de chance de ser histórico"), it("f11", "sozinha", "🔥 floresta úmida nêo pega fogo sozinha"),
+               it("f11", "humana", "👤 fogo de açêo humana")], "borda": B_ORG},
     {"ini": em("f11", "fumaça"), "fim": ini("f12") - .25, "k": "MANAUS · FUMAÇA FINA (PM2,5)",
      "contador": {"de": 0, "ate": 196, "dec": 0, "ini": chega("f11", "200"), "dur": 1.0, "cor": "#ff2a1f", "unid": "µg/m³"},
      "l": "sábado, 10/10, 6h · acima de 160 = péssimo", "borda": B_RED},
     {"ini": ini("f12") + FOTO, "fim": ini("f13") - .05, "k": "O QUE VOCÊ FAZ",
      "itens": [it("f12", "janela", "🪟 janela fechada + PFF2"), it("f12", "criança", "👵 criança, idoso, asma"),
-               it("f12", "queime", "🚫🔥 não queime lixo nem mato"), it("f12", "193", "📞 viu fogo? 193")], "borda": B_RED},
+               it("f12", "queime", "🚫🔥 nêo queime lixo nem mato"), it("f12", "193", "📞 viu fogo? 193")], "borda": B_RED},
     {"ini": ini("f13"), "fim": em("f13", "Manda") - .05, "k": "COMENTA AQUI 👇",
-     "itens": [it("f13", "região", "🗺️ de que região você é?"), it("f13", "cidade", "🏙️ de que cidade?")], "borda": B_YEL},
+     "itens": [it("f13", "regiêo", "🗺️ de que regiêo você é?"), it("f13", "cidade", "🏙️ de que cidade?")], "borda": B_YEL},
 ]
 
 cta = {"ini": em("f13", "Manda"), "fim": DUR, "a": "MANDA PRA QUEM ACHA QUE A AMAZÔNIA ESTÁ LONGE",
        "b": "Fogo, fumaça e seca: 38.721 focos em 2026 até 14/10."}
 club = {"ini": em("f13", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
-INPE = "<b>INPE</b> Programa Queimadas, satélite de referência (AQUA), bioma Amazônia, contagem própria dos arquivos anuais e mensais · foco de calor não é igual a incêndio"
+INPE = "<b>INPE</b> Programa Queimadas, satélite de referência (AQUA), bioma Amazônia, contagem própria dos arquivos anuais e mensais · foco de calor nêo é igual a incêndio"
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": INPE + " · mapa: <b>NASA</b> VIIRS NOAA-20, 14/10/2026 · pontos: focos de 01 a 14/10"},
     {"ini": ini("f2"), "fim": ini("f7"), "html": INPE + " · 2003 a 2026 (2026 até 14/10)"},
@@ -249,4 +249,4 @@ C = {"layout": "largo", "padding_dir": 640, "coluna": not AVATAR and not os.envi
      "camera": camera, "sat": SAT, "imagens": imagens, "pontos": pontos, "estados": estados, "pinos": pinos, "telas": telas,
      "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(fogo)} pontos de fogo")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(fogo)} pontos de fogo")

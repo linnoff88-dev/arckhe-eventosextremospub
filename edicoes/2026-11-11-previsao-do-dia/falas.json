@@ -1,18 +1,18 @@
 [
  {
   "id": "f1",
-  "fala": "Até trezentos milímetros de chuva no Sul até o dia vinte e cinco. É a previsão desta quarta, onze de novembro.",
-  "legenda": "Até 300 milímetros de chuva no Sul até o dia 25. É a previsão desta quarta, 11 de novembro."
+  "fala": "Até trezentos milímetros de chuva no Sul até o dia vinte e cinco. É a previsêo desta quarta, onze de novembro.",
+  "legenda": "Até 300 milímetros de chuva no Sul até o dia 25. É a previsêo desta quarta, 11 de novembro."
  },
  {
   "id": "f2",
-  "fala": "Hoje, uma baixa pressão arma temporais do Rio Grande do Sul ao Paraná, mas irregulares: numa cidade chove forte, na vizinha nada.",
-  "legenda": "Hoje, uma baixa pressão arma temporais do Rio Grande do Sul ao Paraná, mas irregulares: numa cidade chove forte, na vizinha nada."
+  "fala": "Hoje, uma baixa pressêo arma temporais do Rio Grande do Sul ao Paraná, mas irregulares: numa cidade chove forte, na vizinha nada.",
+  "legenda": "Hoje, uma baixa pressêo arma temporais do Rio Grande do Sul ao Paraná, mas irregulares: numa cidade chove forte, na vizinha nada."
  },
  {
   "id": "f3",
-  "fala": "Até amanhã, quatrocentas e setenta e duas cidades estão em alerta de tempestade, a maioria em Santa Catarina.",
-  "legenda": "Até amanhã, 472 cidades estão em alerta de tempestade, a maioria em Santa Catarina."
+  "fala": "Até amanhê, quatrocentas e setenta e duas cidades estêo em alerta de tempestade, a maioria em Santa Catarina.",
+  "legenda": "Até amanhê, 472 cidades estêo em alerta de tempestade, a maioria em Santa Catarina."
  },
  {
   "id": "f4",
@@ -26,8 +26,8 @@
  },
  {
   "id": "f6",
-  "fala": "Amanhã, os temporais aumentam: duas mil e oitenta e quatro cidades em alerta, seiscentas e quarenta e quatro em São Paulo, com risco de granizo.",
-  "legenda": "Amanhã, os temporais aumentam: 2.084 cidades em alerta, 644 em São Paulo, com risco de granizo."
+  "fala": "Amanhê, os temporais aumentam: duas mil e oitenta e quatro cidades em alerta, seiscentas e quarenta e quatro em Sêo Paulo, com risco de granizo.",
+  "legenda": "Amanhê, os temporais aumentam: 2.084 cidades em alerta, 644 em Sêo Paulo, com risco de granizo."
  },
  {
   "id": "f7",
@@ -41,8 +41,8 @@
  },
  {
   "id": "f9",
-  "fala": "Atenção, Sul: na semana que vem, a chuva volta mais forte. Até o dia vinte e cinco, alguns pontos podem chegar a trezentos milímetros.",
-  "legenda": "Atenção, Sul: na semana que vem, a chuva volta mais forte. Até o dia 25, alguns pontos podem chegar a 300 milímetros."
+  "fala": "Atençêo, Sul: na semana que vem, a chuva volta mais forte. Até o dia vinte e cinco, alguns pontos podem chegar a trezentos milímetros.",
+  "legenda": "Atençêo, Sul: na semana que vem, a chuva volta mais forte. Até o dia 25, alguns pontos podem chegar a 300 milímetros."
  },
  {
   "id": "f10",

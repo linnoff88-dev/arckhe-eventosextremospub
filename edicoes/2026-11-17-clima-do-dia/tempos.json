@@ -94,7 +94,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na região, foram de cento e sessenta a duzentos milímetros: mais chuva do que estava previsto para trinta dias.",
+  "fala": "Na regiêo, foram de cento e sessenta a duzentos milímetros: mais chuva do que estava previsto para trinta dias.",
   "ini": 7.638,
   "fim": 14.692,
   "palavras": [
@@ -104,7 +104,7 @@
     "f": 7.818
    },
    {
-    "w": "região,",
+    "w": "regiêo,",
     "t": 7.818,
     "f": 8.278
    },
@@ -187,7 +187,7 @@
  },
  {
   "id": "f3",
-  "fala": "No Brasil, a chuva está irregular. A previsão aponta um canal de umidade ganhando corpo em dezembro, espalhando chuva por várias regiões.",
+  "fala": "No Brasil, a chuva está irregular. A previsêo aponta um canal de umidade ganhando corpo em dezembro, espalhando chuva por várias regiões.",
   "ini": 14.692,
   "fim": 23.692,
   "palavras": [
@@ -227,7 +227,7 @@
     "f": 16.892
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 16.892,
     "f": 17.352
    },
@@ -516,7 +516,7 @@
  },
  {
   "id": "f6",
-  "fala": "No Nordeste, a Bahia tem indicação de chuva. Maranhão e Piauí continuam com distribuição irregular nas próximas semanas.",
+  "fala": "No Nordeste, a Bahia tem indicaçêo de chuva. Maranhêo e Piauí continuam com distribuiçêo irregular nas próximas semanas.",
   "ini": 40.237,
   "fim": 48.135,
   "palavras": [
@@ -546,7 +546,7 @@
     "f": 42.057
    },
    {
-    "w": "indicação",
+    "w": "indicaçêo",
     "t": 42.057,
     "f": 42.577
    },
@@ -561,7 +561,7 @@
     "f": 43.237
    },
    {
-    "w": "Maranhão",
+    "w": "Maranhêo",
     "t": 43.477,
     "f": 44.237
    },
@@ -586,7 +586,7 @@
     "f": 45.457
    },
    {
-    "w": "distribuição",
+    "w": "distribuiçêo",
     "t": 45.457,
     "f": 46.137
    },
@@ -614,7 +614,7 @@
  },
  {
   "id": "f7",
-  "fala": "No Norte, preocupa a irregularidade no Pará, Amazonas, Rondônia, Acre e norte do Tocantins. Chover não significa repor tudo.",
+  "fala": "No Norte, preocupa a irregularidade no Pará, Amazonas, Rondônia, Acre e norte do Tocantins. Chover nêo significa repor tudo.",
   "ini": 48.135,
   "fim": 58.019,
   "palavras": [
@@ -694,7 +694,7 @@
     "f": 55.675
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 55.675,
     "f": 56.235
    },

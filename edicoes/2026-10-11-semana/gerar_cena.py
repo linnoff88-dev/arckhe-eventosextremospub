@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima da semana + 15 dias" de 11/10/2026 a partir de tempos.json (palavras da narração),
-da previsão de 16 dias do Open-Meteo (om/prev15_*.json) e dos avisos do INMET (pesquisa/bruto).
+"""Monta cena.js do "Clima da semana + 15 dias" de 11/10/2026 a partir de tempos.json (palavras da narraçêo),
+da previsêo de 16 dias do Open-Meteo (om/prev15_*.json) e dos avisos do INMET (pesquisa/bruto).
 Semana = 12 a 18/10 (previsto); dias 8 a 15 = 19 a 26/10 (tendência).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
@@ -48,7 +48,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -168,7 +168,7 @@ pinos = [
 # ---------------------------------------------------------------- textos
 hero = [{"ini": 0, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 120px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:10px">{DATA}</div>'
-                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISÃO DA SEMANA + 15 DIAS</div>'
+                 '<div class="dt" style="background:#ff2a1f;color:#fff">PREVISêO DA SEMANA + 15 DIAS</div>'
                  '<div class="t1" style="color:#5ec8ff;font-size:160px">165 MM</div>'
                  '<div class="t4" style="font-size:40px;margin-top:4px;max-width:none">🌧️ em 7 dias no sul de SC · ☀️ 41 °C no Piauí</div>'
                  '<div style="font:400 92px/1.02 \'Archivo Black\';color:#ffd23f;margin-top:26px;letter-spacing:-1px">'
@@ -199,7 +199,7 @@ paineis = [
      "borda": "rgba(255,210,63,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": f"TENDÊNCIA {TEND} · PODE MUDAR",
      "contador": {"de": 30, "ate": 41.8, "dec": 1, "ini": em("f9", "41,8"), "dur": 1.4, "cor": "#ff2a1f", "unid": "°C"},
-     "l": "Piauí · tendência, não é certeza", "borda": "rgba(255,210,63,.8)"},
+     "l": "Piauí · tendência, nêo é certeza", "borda": "rgba(255,210,63,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
      "itens": [{"t": em("f10", "chuva"), "txt": "🌧️ Chuva?"}, {"t": em("f10", "calor"), "txt": "🌡️ Calor?"},
                {"t": em("f10", "cidade"), "txt": "📍 Sua cidade"}],
@@ -209,7 +209,7 @@ paineis = [
 cta = {"ini": ini("f11"), "fim": DUR, "a": "CURSO GRATUITO PRA VOCÊ", "b": "Tecnologia e IA no ARCKHÉ AI."}
 club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos gratuitos de tecnologia e IA"}
 
-OM = f"<b>Open-Meteo</b>, previsão lida em {DATA}"
+OM = f"<b>Open-Meteo</b>, previsêo lida em {DATA}"
 fontes = [
     {"ini": .5, "fim": ini("f2"), "html": f"{OM} · chuva somada de 12 a 18/10 (grade de 1,5°) · azul: chuva ≥ 100 mm · vermelho: máxima ≥ 40 °C"},
     {"ini": ini("f2"), "fim": ini("f4"), "html": f"{OM} · chuva prevista de 12 a 18/10, pontos da grade de 1,5° e capitais"},
@@ -239,9 +239,9 @@ for a, b in zip(legenda, legenda[1:]):
     a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
 C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_baixo": 640 if CANTO else 820, "duracao": DUR,
-     "marca": "ARCKHÉ · CLIMA DA SEMANA", "selo": f"PREVISÃO · {SEM}",
+     "marca": "ARCKHÉ · CLIMA DA SEMANA", "selo": f"PREVISêO · {SEM}",
      "camera": camera, "sat": SAT, "estados": estados, "colunas": colunas, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · colunas semana {len(CS)} / tendência {len(CT)} · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · colunas semana {len(CS)} / tendência {len(CT)} · "
       f"chuva {CHUVA_S} · calor {CALOR_S} · terça {TERCA} · tendência chuva {CHUVA_T} calor {CALOR_T}")

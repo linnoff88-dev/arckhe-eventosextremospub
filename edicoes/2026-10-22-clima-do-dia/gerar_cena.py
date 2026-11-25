@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 22/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 22/10/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS),
 dos avisos do INMET e da chuva prevista de quinta a domingo nas cidades do Sul (Open-Meteo, pesquisa/bruto/openmeteo_sul_4d.json,
 gravado por coleta_sul.py).
@@ -7,9 +7,9 @@ Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
 Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, até 200 mm no Sul e granizo), infravermelho do GOES-19 com câmera
 inclinada sobre o Sul e o Sudeste, avisos de tempestade do INMET (645 em SP → 2.762 no país; laranja em 835 no sábado),
-chuva forte no AM e AC e Nordeste seco, 40 °C em Teresina, pinos da chuva forte de sexta e foto do granizo (ilustração),
-colunas 3D da chuva prevista até domingo (Guarapuava, Chapecó, Joinville...), domingo de eleição com chuva em SP,
-frio de terça (11 °C em SP) e foto da geada (ilustração).
+chuva forte no AM e AC e Nordeste seco, 40 °C em Teresina, pinos da chuva forte de sexta e foto do granizo (ilustraçêo),
+colunas 3D da chuva prevista até domingo (Guarapuava, Chapecó, Joinville...), domingo de eleiçêo com chuva em SP,
+frio de terça (11 °C em SP) e foto da geada (ilustraçêo).
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
 import os
 import difflib, json, re, sys, unicodedata
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -103,7 +103,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) na chuva do Sul e Sudeste (f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -125,7 +125,7 @@ assert len(BONS) >= 20, f"poucos quadros bons de infravermelho: {len(BONS)}"
 # ---------------------------------------------------------------- colunas 3D: chuva PREVISTA de quinta a domingo (22 a 25/10), Open-Meteo
 S4 = json.loads((B / "openmeteo_sul_4d.json").read_text())
 assert S4["dias"][0] == "2026-10-22" and S4["dias"][-1] == "2026-10-25", S4["dias"]
-CID = {k: v for k, v in S4["cidades"].items() if k != "São Paulo"}
+CID = {k: v for k, v in S4["cidades"].items() if k != "Sêo Paulo"}
 MM = {k: v["soma"] for k, v in CID.items()}
 assert 148 <= MM["Guarapuava"] <= 160 and MM["Chapecó"] > 100 and MM["Joinville"] > 100, MM   # a fala diz "cento e cinquenta" e "mais de cem"
 col = [{"id": i, "p": [v["lon"], v["lat"]], "v": MM[c], "cor": [60, 150, 255] if MM[c] >= 100 else [120, 190, 255]} for i, (c, v) in enumerate(CID.items())]
@@ -138,8 +138,8 @@ P = lambda c: (CID[c]["lon"], CID[c]["lat"])
 GRANIZO = em("f6", "granizo")
 GEAR = em("f10", "gear")
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/granizo.png", "ini": GRANIZO - .1, "fim": ini("f7") + .3, "fade": .25, "selo": "ilustração"},
-         {"src": "capa-dia/geada.png", "ini": GEAR - .1, "fim": ini("f11") + .3, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": GRANIZO - .1, "fim": ini("f7") + .3, "fade": .25, "selo": "ilustraçêo"},
+         {"src": "capa-dia/geada.png", "ini": GEAR - .1, "fim": ini("f11") + .3, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 UF = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA", "22": "PI", "23": "CE",
@@ -155,7 +155,7 @@ assert len(TEMP_HOJE) == 2762 and sum(c[:2] == "35" for c in TEMP_HOJE) == 645, 
 HOJE = ufs_geo(TEMP_HOJE)
 SEX = ufs_geo(geo(56144))    # tempestade laranja sexta 23/10: 590 (PR 277, RS 184, SC 109, MS 19, SP 1)
 assert len(geo(56144)) == 590 and aviso[56144]["severidade"] == "Perigo" and aviso[56144]["inicio"].startswith("2026-10-23")
-SABADO = ufs_geo(geo(56154), 50)  # só UF com 50+ cidades (MG 7 e RJ 8 não pintam o estado inteiro); tempestade laranja sábado 24/10: 835 (PR 323, SP 196, SC 192, RS 109, RJ 8, MG 7)
+SABADO = ufs_geo(geo(56154), 50)  # só UF com 50+ cidades (MG 7 e RJ 8 nêo pintam o estado inteiro); tempestade laranja sábado 24/10: 835 (PR 323, SP 196, SC 192, RS 109, RJ 8, MG 7)
 assert len(geo(56154)) == 835 and aviso[56154]["severidade"] == "Perigo" and aviso[56154]["inicio"].startswith("2026-10-24")
 assert len(geo(56156)) == 684 and aviso[56156]["descricao"] == "Baixa Umidade"   # baixa umidade 22 e 23/10: 684 cidades
 NORDESTE = ["MA", "PI", "CE", "RN", "PB", "PE", "AL", "SE", "BA"]
@@ -179,15 +179,15 @@ pinos = [
     {"nome": "Joinville (SC)", "sub": "chuva forte na sexta", "lon": -48.85, "lat": -26.30, "ini": em("f6", "Joinville"), "fim": GRANIZO, "h": 90},
     {"nome": "Chapecó (SC)", "sub": "chuva forte na sexta", "lon": -52.62, "lat": -27.10, "ini": em("f6", "Chapecó"), "fim": GRANIZO, "h": 160},
     {"nome": "Passo Fundo (RS)", "sub": "chuva forte na sexta", "lon": -52.41, "lat": -28.26, "ini": em("f6", "Passo"), "fim": GRANIZO, "h": 60},
-    {"nome": "Guarapuava (PR)", "sub": "mais de 150 mm até domingo (previsão)", "lon": P("Guarapuava")[0], "lat": P("Guarapuava")[1],
+    {"nome": "Guarapuava (PR)", "sub": "mais de 150 mm até domingo (previsêo)", "lon": P("Guarapuava")[0], "lat": P("Guarapuava")[1],
      "ini": em("f8", "Guarapuava"), "fim": ini("f9"), "h": 220},
-    {"nome": "Chapecó (SC)", "sub": f"{fmm(MM['Chapecó'])} mm até domingo (previsão)", "lon": P("Chapecó")[0], "lat": P("Chapecó")[1],
+    {"nome": "Chapecó (SC)", "sub": f"{fmm(MM['Chapecó'])} mm até domingo (previsêo)", "lon": P("Chapecó")[0], "lat": P("Chapecó")[1],
      "ini": em("f8", "Chapecó"), "fim": ini("f9"), "h": 160},
-    {"nome": "Joinville (SC)", "sub": f"{fmm(MM['Joinville'])} mm até domingo (previsão)", "lon": P("Joinville")[0], "lat": P("Joinville")[1],
+    {"nome": "Joinville (SC)", "sub": f"{fmm(MM['Joinville'])} mm até domingo (previsêo)", "lon": P("Joinville")[0], "lat": P("Joinville")[1],
      "ini": em("f8", "Joinville"), "fim": ini("f9"), "h": 120},
-    {"nome": "Grande São Paulo", "sub": "chuva forte possível no domingo", "lon": -46.63, "lat": -23.55, "ini": em("f9", "Grande"), "fim": ini("f10"), "h": 180},
+    {"nome": "Grande Sêo Paulo", "sub": "chuva forte possível no domingo", "lon": -46.63, "lat": -23.55, "ini": em("f9", "Grande"), "fim": ini("f10"), "h": 180},
     {"nome": "Litoral paulista", "sub": "chuva forte possível no domingo", "lon": -46.33, "lat": -23.96, "ini": em("f9", "litoral"), "fim": ini("f10"), "h": 60},
-    {"nome": "São Paulo", "sub": "11 °C na terça de manhã", "lon": -46.63, "lat": -23.55, "ini": em("f10", "Paulo"), "fim": GEAR, "h": 160},
+    {"nome": "Sêo Paulo", "sub": "11 °C na terça de manhê", "lon": -46.63, "lat": -23.55, "ini": em("f10", "Paulo"), "fim": GEAR, "h": 160},
 ]
 
 # ---------------------------------------------------------------- textos
@@ -204,7 +204,7 @@ hero = [{"ini": CAPA - .2, "fim": H,
                  '<div class="t1" style="font-size:104px">GRANIZO</div>'
                  '<div class="t4" style="font-size:44px;line-height:1.35">no Paraná e em Santa Catarina</div>'}]
 paineis = [
-    {"ini": H + .1, "fim": ini("f2"), "k": "ATÉ DOMINGO (PREVISÃO)",
+    {"ini": H + .1, "fim": ini("f2"), "k": "ATÉ DOMINGO (PREVISêO)",
      "contador": conta(200, "f1", "200", "#5ec8ff", "MM NO SUL"),
      "l": "PR, SC e norte do RS · granizo já caiu hoje", "borda": "rgba(60,150,255,.8)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "DE ONDE VEM A CHUVA",
@@ -212,7 +212,7 @@ paineis = [
                {"t": em("f2", "cobre"), "txt": "➡️ Sul, SP, sul de MG e Rio"}],
      "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f3"), "fim": TOTAL, "k": "AVISO DE TEMPESTADE · HOJE",
-     "contador": conta(645, "f3", "645", "#ff8c1a", "CIDADES DE SÃO PAULO"),
+     "contador": conta(645, "f3", "645", "#ff8c1a", "CIDADES DE SêO PAULO"),
      "l": "todas as cidades do estado · INMET", "borda": "rgba(255,140,26,.8)"},
     {"ini": TOTAL, "fim": ini("f4"), "k": "AVISO DE TEMPESTADE · HOJE",
      "contador": conta(2762, "f3", "2.762", "#ff8c1a", "CIDADES NO PAÍS"),
@@ -233,15 +233,15 @@ paineis = [
     {"ini": ini("f7"), "fim": ini("f8"), "k": "SÁBADO, 24/10 · AVISO LARANJA",
      "contador": conta(835, "f7", "835", "#ff5a14", "CIDADES"),
      "l": "pontos com mais de 100 mm · INMET", "borda": "rgba(255,90,20,.85)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "CHUVA ATÉ DOMINGO (PREVISÃO)",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "CHUVA ATÉ DOMINGO (PREVISêO)",
      "contador": conta(150, "f8", "150", "#5ec8ff", "MM EM GUARAPUAVA"),
      "l": f"Chapecó {fmm(MM['Chapecó'])} mm · Joinville {fmm(MM['Joinville'])} mm", "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "DOMINGO, 25/10 · ELEIÇÃO",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "DOMINGO, 25/10 · ELEIÇêO",
      "itens": [{"t": em("f9", "Grande"), "txt": "⛈️ chuva forte na Grande SP"},
                {"t": em("f9", "litoral"), "txt": "🌊 e no litoral paulista"}],
      "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f10"), "fim": ini("f11"), "k": "TERÇA, 27/10 (PREVISÃO)",
-     "itens": [{"t": em("f10", "11"), "txt": "🌡️ São Paulo com 11 °C de manhã"},
+    {"ini": ini("f10"), "fim": ini("f11"), "k": "TERÇA, 27/10 (PREVISêO)",
+     "itens": [{"t": em("f10", "11"), "txt": "🌡️ Sêo Paulo com 11 °C de manhê"},
                {"t": GEAR, "txt": "❄️ geada na Serra Catarinense"}],
      "borda": "rgba(150,210,255,.8)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
@@ -259,16 +259,16 @@ cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": f"<b>{MET}</b> · previsão"},
+    {"ini": CAPA, "fim": ini("f2"), "html": f"<b>{MET}</b> · previsêo"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": f"Satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE} · <b>{MET}</b>"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>INMET</b>, aviso de tempestade para 22/10 (2.762 municípios)"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": f"<b>{MET}</b> · <b>INMET</b>: baixa umidade em 684 cidades"},
-    {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>{MET}</b> · previsão"},
-    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · previsão · foto do granizo: ilustração"},
+    {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>{MET}</b> · previsêo"},
+    {"ini": ini("f6"), "fim": ini("f7"), "html": f"<b>{MET}</b> · previsêo · foto do granizo: ilustraçêo"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": f"<b>INMET</b>, aviso laranja de tempestade para 24/10 (835 municípios) · <b>{MET}</b>"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>Open-Meteo</b>, chuva prevista de 22 a 25/10"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsão"},
-    {"ini": ini("f10"), "fim": ini("f11"), "html": f"<b>{MET}</b> · previsão · foto da geada: ilustração"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · previsêo"},
+    {"ini": ini("f10"), "fim": ini("f11"), "html": f"<b>{MET}</b> · previsêo · foto da geada: ilustraçêo"},
     {"ini": ini("f11"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
 
@@ -300,4 +300,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero, "paineis": paineis,
      "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · colunas {MM}")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · colunas {MM}")

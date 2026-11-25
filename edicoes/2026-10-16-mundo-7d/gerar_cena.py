@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -87,16 +87,16 @@ pontos = []
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
     P("Istambul", "4 vítimas", 28.97, 41.01, em("f1", "Istambul"), ini("f2"), 110),
-    P("Trudy", "furacão", -102.5, 14.8, em("f1", "Trudy"), ini("f2"), 110),
-    P("Guam", "alerta de tufão", 144.8, 13.45, em("f1", "Guam"), ini("f2"), 110),
+    P("Trudy", "furacêo", -102.5, 14.8, em("f1", "Trudy"), ini("f2"), 110),
+    P("Guam", "alerta de tufêo", 144.8, 13.45, em("f1", "Guam"), ini("f2"), 110),
     P("Bangkok · Tailândia", "71 vítimas desde setembro", 100.5, 13.75, em("f2", "Tailândia"), ini("f3"), 170),
     P("Ensenada · Baixa Califórnia", "7 vítimas · 3 desaparecidos", -116.6, 31.75, em("f3", "Ensenada"), ini("f4"), 170),
     P("Istambul · Turquia · qua a sex", "4 vítimas · +2.700 retirados", 28.97, 41.01, em("f4", "Istambul"), ini("f5"), 170),
     P("Gorkha · Nepal · sábado 10/10", "casas e 2 pontes levadas", 84.8, 28.3, em("f5", "Nepal"), ini("f6"), 170),
-    P("Furacão Trudy · sexta", "140 km/h às 15h", -102.5, 14.8, em("f6", "Trudy"), ini("f8"), 150),
-    P("Manzanillo · Colima", "alerta de furacão", -104.3, 19.05, em("f7", "Colima"), ini("f8"), 120),
-    P("Cabo Corrientes · Jalisco", "alerta de furacão", -105.68, 20.4, em("f7", "Jalisco"), ini("f8"), 120),
-    P("Guam e Rota", "alerta de tufão", 144.8, 13.45, em("f8", "Guam"), ini("f10"), 150),
+    P("Furacêo Trudy · sexta", "140 km/h às 15h", -102.5, 14.8, em("f6", "Trudy"), ini("f8"), 150),
+    P("Manzanillo · Colima", "alerta de furacêo", -104.3, 19.05, em("f7", "Colima"), ini("f8"), 120),
+    P("Cabo Corrientes · Jalisco", "alerta de furacêo", -105.68, 20.4, em("f7", "Jalisco"), ini("f8"), 120),
+    P("Guam e Rota", "alerta de tufêo", 144.8, 13.45, em("f8", "Guam"), ini("f10"), 150),
     P("Tempestade Champi · sexta", "113 km/h, rumo a Guam", 150.8, 11.6, em("f8", "Champi"), ini("f10"), 110),
 ]
 
@@ -104,7 +104,7 @@ hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
                  '<div class="t1">4 VÍTIMAS</div><div class="t2" style="font-size:118px">EM ISTAMBUL</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">pior enchente em 80 anos · 🌀 furacão Trudy no México · 🌀 alerta de tufão em Guam</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">pior enchente em 80 anos · 🌀 furacêo Trudy no México · 🌀 alerta de tufêo em Guam</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 cont = lambda fid, pal, ate, dec, cor, unid: {"de": 0, "ate": ate, "dec": dec, "ini": em(fid, pal) - 1.0, "dur": 1.0, "cor": cor, "unid": unid}
@@ -121,34 +121,34 @@ paineis = [
     {"ini": ini("f5"), "fim": ini("f6"), "k": "ENXURRADA · GORKHA · NEPAL · SÁBADO 10/10",
      "itens": [it("f5", "casas", "🏠 casas e 2 pontes levadas"), it("f5", "desaparecidos", "⚠️ 5 desaparecidos"),
                it("f5", "82", "🚁 82 resgatados")], "borda": "rgba(94,200,255,.7)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "E AGORA? · FURACÃO TRUDY · NOAA/NHC",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "E AGORA? · FURACêO TRUDY · NOAA/NHC",
      "itens": [it("f6", "categoria", "🌀 sexta de madrugada: categoria 3, 195 km/h"),
                it("f6", "140", "💨 sexta às 15h (México): 140 km/h, categoria 1")], "borda": "rgba(255,42,31,.7)"},
-    {"ini": ini("f7"), "fim": ini("f8"), "k": "FURACÃO TRUDY · PREVISÃO DO NHC",
-     "itens": [it("f7", "alerta", "⚠️ alerta de furacão: Manzanillo a Cabo Corrientes"),
+    {"ini": ini("f7"), "fim": ini("f8"), "k": "FURACêO TRUDY · PREVISêO DO NHC",
+     "itens": [it("f7", "alerta", "⚠️ alerta de furacêo: Manzanillo a Cabo Corrientes"),
                it("f7", "sábado", "📍 perto da costa no sábado à noite e no domingo"),
                it("f7", "380", "🌧️ 100 a 200 mm, até 380 mm em pontos de Michoacán, Colima e Jalisco")], "borda": "rgba(255,42,31,.7)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "TEMPESTADE CHAMPI · GUAM · PREVISÃO",
-     "itens": [it("f8", "alerta", "⚠️ alerta de tufão: Guam e Rota"),
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "TEMPESTADE CHAMPI · GUAM · PREVISêO",
+     "itens": [it("f8", "alerta", "⚠️ alerta de tufêo: Guam e Rota"),
                it("f8", "Champi", "🌀 Champi: 113 km/h, a ~675 km de Guam"),
                it("f8", "500", "🌧️ 300 a 500 mm em Guam, domingo e segunda")], "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f9", "10") - 1.0, "fim": ini("f10"), "k": "ONDAS · GUAM · PREVISÃO DO NWS",
+    {"ini": em("f9", "10") - 1.0, "fim": ini("f10"), "k": "ONDAS · GUAM · PREVISêO DO NWS",
      "contador": cont("f9", "10", 10, 0, "#5ec8ff", "METROS"),
-     "l": "ondas de até 35 pés (~10,7 m) em Guam no domingo · inundação costeira possível", "borda": "rgba(255,140,26,.8)"},
+     "l": "ondas de até 35 pés (~10,7 m) em Guam no domingo · inundaçêo costeira possível", "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f10", "região", "🗺️ Sua região?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f10", "regiêo", "🗺️ Sua regiêo?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Istambul: AP, 16/10 · Trudy: <b>NOAA</b>/NHC, 16/10 · Guam: <b>NOAA</b>/NWS, 16/10 · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Istambul: AP, 16/10 · Trudy: <b>NOAA</b>/NHC, 16/10 · Guam: <b>NOAA</b>/NWS, 16/10 · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Ministério do Interior da Tailândia via Reuters, 12/10/2026 (71 vítimas desde 16/09) · DDPM via Khaosod, 14/10 (2,45 milhões atingidos) · imagem: VIIRS NOAA-20"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Governo de Ensenada, 14/10/2026 (via Infobae, Milenio e Excelsior) · AFP e Euronews, 13/10"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Istambul: AP, 16/10/2026 (ministro do Interior da Turquia) · AP e dpa, 15/10"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Nepal: autoridade de desastres (NDRRMA), via AFP e Reuters na Al Jazeera, 11/10/2026"},
-    {"ini": ini("f6"), "fim": ini("f8"), "html": "Centro Nacional de Furacões (<b>NOAA</b>/NHC), avisos 12 a 14 do Trudy, 16/10/2026 · previsão, pode mudar"},
-    {"ini": ini("f8"), "fim": DUR, "html": "<b>NOAA</b>/NWS Guam: alerta de tufão, enchente e ressaca, 16 e 17/10 (hora de Guam) · GDACS, alerta vermelho · previsão, pode mudar"},
+    {"ini": ini("f6"), "fim": ini("f8"), "html": "Centro Nacional de Furacões (<b>NOAA</b>/NHC), avisos 12 a 14 do Trudy, 16/10/2026 · previsêo, pode mudar"},
+    {"ini": ini("f8"), "fim": DUR, "html": "<b>NOAA</b>/NWS Guam: alerta de tufêo, enchente e ressaca, 16 e 17/10 (hora de Guam) · GDACS, alerta vermelho · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -176,4 +176,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

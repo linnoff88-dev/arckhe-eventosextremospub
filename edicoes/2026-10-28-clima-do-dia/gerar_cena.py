@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Monta cena.js do "Clima do dia" de 28/10/2026 a partir de tempos.json (palavras da narração),
+"""Monta cena.js do "Clima do dia" de 28/10/2026 a partir de tempos.json (palavras da narraçêo),
 do boletim de meteorologia do dia (pesquisa/boletim.md), do timelapse do GOES-19 (NASA GIBS), dos avisos do INMET
 e da chuva prevista de 29/10 a 12/11 na grade do Brasil (Open-Meteo, om/prev15_grade.json, gravado por
 coleta/previsao15d.py --dia 2026-10-28).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>
-Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, Pará 40 °C × São Paulo 21 °C), pinos de SP e do Pará, infravermelho do
+Visual: capa do Codex no quadro 0 (capa-dia/abertura.png, Pará 40 °C × Sêo Paulo 21 °C), pinos de SP e do Pará, infravermelho do
 GOES-19 na frente fria (sul da BA e ES), pancadas de hoje no centro-norte (aviso de tempestade do INMET), chuva forte na quinta
-(Triângulo, sul de Minas, SP, Rio) com o aviso de chuvas intensas do INMET (2.338 municípios) e a foto do granizo (ilustração),
+(Triângulo, sul de Minas, SP, Rio) com o aviso de chuvas intensas do INMET (2.338 municípios) e a foto do granizo (ilustraçêo),
 sexta entre Minas e o Rio, 4 °C no topo da serra no sábado, calor de 35 a 38 °C no Nordeste, colunas 3D da chuva prevista em 15 dias
 (Open-Meteo) em Minas, chuva abaixo do normal na Amazônia, no Pará e no Amapá.
 Teste do --canto sem avatar: TEMPOS=tempos.json python3 gerar_cena.py --canto"""
@@ -57,7 +57,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -67,7 +67,7 @@ LAR, AMA, VERM, AZUL, FRIO = [255, 140, 26], [250, 204, 21], [255, 42, 31], [60,
 
 # ---------------------------------------------------------------- câmera
 BR = {"lon": -53.0, "lat": -14.0, "zoom": 3.75}
-F1 = {"lon": -51.0, "lat": -13.0, "zoom": 3.85}        # f1: São Paulo (21 °C) e Pará (40 °C) no mesmo quadro
+F1 = {"lon": -51.0, "lat": -13.0, "zoom": 3.85}        # f1: Sêo Paulo (21 °C) e Pará (40 °C) no mesmo quadro
 FRENTE = {"lon": -44.0, "lat": -19.5, "zoom": 4.4}     # f2: frente fria no sul da BA e ES, nuvens no centro-sul (IR)
 HOJE = {"lon": -48.5, "lat": -11.0, "zoom": 4.0}       # f3: pancadas em MT, GO, TO, MA, BA
 QUI = {"lon": -46.0, "lat": -21.0, "zoom": 5.3}        # f4: Triângulo, sul de Minas, SP, Rio
@@ -99,7 +99,7 @@ assert all(x["t"] < y["t"] for x, y in zip(camera, camera[1:])), "câmera com te
 # ---------------------------------------------------------------- satélite: 24 h do GOES-19 (infravermelho) na frente fria (f2)
 from PIL import Image, ImageStat
 TS = json.loads((AQUI / "sat/web/ir_tempos.json").read_text())
-# tira quadro vazio (a última hora ainda não existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
+# tira quadro vazio (a última hora ainda nêo existe no GIBS: sai preto) e quadro com pico de brilho (falha de varredura)
 luz = lambda i: ImageStat.Stat(Image.open(AQUI / f"sat/web/ir{i:02d}.jpg").convert("L")).mean[0]
 BONS = [i for i in range(len(TS)) if 90 < luz(i) < 128]
 DIAS = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
@@ -136,7 +136,7 @@ assert TOPO_MG[1] == 251, TOPO_MG
 
 # ---------------------------------------------------------------- fotos de tela cheia (Codex, pela assinatura): capa e granizo
 telas = [{"src": "capa-dia/abertura.png", "ini": 0, "fim": CAPA, "fade": .5, "zoom": .05},
-         {"src": "capa-dia/granizo.png", "ini": GRAN - .1, "fim": ini("f6") + .3, "fade": .25, "selo": "ilustração"}]
+         {"src": "capa-dia/granizo.png", "ini": GRAN - .1, "fim": ini("f6") + .3, "fade": .25, "selo": "ilustraçêo"}]
 
 # ---------------------------------------------------------------- avisos do INMET
 AV = json.loads((B / "inmet_avisos_ativos.json").read_text())
@@ -166,7 +166,7 @@ estados = [
     {"id": "h_mt", "ini": em("f3", "Mato"), "fim": ini("f4") + .3, "ufs": ["MT"], "cor": AZUL, "alfa": .35},
     {"id": "h_go", "ini": em("f3", "Goiás"), "fim": ini("f4") + .3, "ufs": ["GO", "DF"], "cor": AZUL, "alfa": .35},
     {"id": "h_to", "ini": em("f3", "Tocantins"), "fim": ini("f4") + .3, "ufs": ["TO"], "cor": AZUL, "alfa": .35},
-    {"id": "h_ma", "ini": em("f3", "Maranhão"), "fim": ini("f4") + .3, "ufs": ["MA"], "cor": AZUL, "alfa": .35},
+    {"id": "h_ma", "ini": em("f3", "Maranhêo"), "fim": ini("f4") + .3, "ufs": ["MA"], "cor": AZUL, "alfa": .35},
     {"id": "h_ba", "ini": em("f3", "Bahia"), "fim": ini("f4") + .3, "ufs": ["BA"], "cor": AZUL, "alfa": .35},
     {"id": "h_sul", "ini": em("f3", "Sul"), "fim": ini("f4") + .3, "ufs": ["RS", "SC", "PR"], "cor": FRIO, "alfa": .2},
     {"id": "q_mg", "ini": em("f4", "Triângulo"), "fim": ini("f5") + .3, "ufs": ["MG"], "cor": LAR, "alfa": .35},
@@ -182,16 +182,16 @@ estados = [
 ]
 
 pinos = [
-    {"nome": "São Paulo", "sub": "máxima de 21 °C amanhã (previsão)", "lon": -46.63, "lat": -23.55, "ini": em("f1", "Paulo"), "fim": ini("f2"), "h": 180},
-    {"nome": "Pará", "sub": "até 40 °C amanhã (previsão)", "lon": -52.0, "lat": -3.5, "ini": em("f1", "Pará"), "fim": ini("f2"), "h": 180},
+    {"nome": "Sêo Paulo", "sub": "máxima de 21 °C amanhê (previsêo)", "lon": -46.63, "lat": -23.55, "ini": em("f1", "Paulo"), "fim": ini("f2"), "h": 180},
+    {"nome": "Pará", "sub": "até 40 °C amanhê (previsêo)", "lon": -52.0, "lat": -3.5, "ini": em("f1", "Pará"), "fim": ini("f2"), "h": 180},
     {"nome": "Frente fria", "sub": "sul da Bahia e Espírito Santo", "lon": -39.6, "lat": -18.6, "ini": em("f2", "frente"), "fim": ini("f3"), "h": 220},
     {"nome": "Triângulo Mineiro", "sub": "chuva forte na quinta", "lon": -48.28, "lat": -18.92, "ini": em("f4", "Triângulo"), "fim": ini("f5"), "h": 340},
     {"nome": "Sul de Minas", "sub": "chuva forte na quinta", "lon": -45.43, "lat": -21.55, "ini": em("f4", "sul"), "fim": ini("f5"), "h": 170},
-    {"nome": "São Paulo", "sub": "chuva forte na quinta", "lon": -46.63, "lat": -23.55, "ini": em("f4", "Paulo"), "fim": ini("f5"), "h": 90},
+    {"nome": "Sêo Paulo", "sub": "chuva forte na quinta", "lon": -46.63, "lat": -23.55, "ini": em("f4", "Paulo"), "fim": ini("f5"), "h": 90},
     {"nome": "Rio de Janeiro", "sub": "chuva forte na quinta", "lon": -43.2, "lat": -22.9, "ini": em("f4", "Rio"), "fim": ini("f5"), "h": 180},
     {"nome": "Goiânia", "sub": "boa chuva na sexta", "lon": -49.25, "lat": -16.68, "ini": em("f6", "Goiânia"), "fim": ini("f7"), "h": 200},
     {"nome": "Brasília", "sub": "boa chuva na sexta", "lon": -47.88, "lat": -15.79, "ini": em("f6", "Brasília"), "fim": ini("f7"), "h": 90},
-    {"nome": "Topo da serra", "sub": "4 °C no sábado cedo (previsão)", "lon": -49.93, "lat": -28.29, "ini": em("f7", "serra"), "fim": ini("f8"), "h": 220},
+    {"nome": "Topo da serra", "sub": "4 °C no sábado cedo (previsêo)", "lon": -49.93, "lat": -28.29, "ini": em("f7", "serra"), "fim": ini("f8"), "h": 220},
     {"nome": f"{TOPO_MG[1]} mm em 15 dias", "sub": "maior soma prevista em MG · Open-Meteo", "lon": TOPO_MG[0]["p"][0], "lat": TOPO_MG[0]["p"][1],
      "ini": em("f9", "180"), "fim": ini("f10"), "h": 260},
     {"nome": "Amapá", "sub": "o que mais sofre com pouca chuva", "lon": -51.8, "lat": 1.4, "ini": em("f10", "Amapá"), "fim": ini("f11"), "h": 160},
@@ -209,14 +209,14 @@ hero = [{"ini": CAPA - .2, "fim": H,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">CLIMA DO DIA</div>'
                  '<div class="t1" style="font-size:104px">21 °C × 40 °C</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">São Paulo × Pará, amanhã</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">Sêo Paulo × Pará, amanhê</div>'}]
 paineis = [
-    {"ini": H, "fim": PA1, "k": "SÃO PAULO · QUINTA 29/10",
+    {"ini": H, "fim": PA1, "k": "SêO PAULO · QUINTA 29/10",
      "contador": conta(21, "f1", "21", "#5ec8ff", "°C DE MÁXIMA", de=30),
-     "l": "chuva e nuvem deixam o centro-sul abaixo da média (previsão)", "borda": "rgba(94,200,255,.8)"},
+     "l": "chuva e nuvem deixam o centro-sul abaixo da média (previsêo)", "borda": "rgba(94,200,255,.8)"},
     {"ini": PA1, "fim": ini("f2"), "k": "PARÁ · QUINTA 29/10",
      "contador": conta(40, "f1", "40", "#ff2a1f", "°C DE MÁXIMA", de=30),
-     "l": "também no norte do Amazonas (previsão)", "borda": "rgba(255,42,31,.8)"},
+     "l": "também no norte do Amazonas (previsêo)", "borda": "rgba(255,42,31,.8)"},
     {"ini": ini("f2"), "fim": ini("f3"), "k": "O QUE MANDA NO TEMPO",
      "itens": [{"t": em("f2", "frente"), "txt": "❄️ frente fria no sul da BA e no ES"},
                {"t": em("f2", "nuvem"), "txt": "☁️ muita nuvem no centro-sul"}],
@@ -226,25 +226,25 @@ paineis = [
                {"t": em("f3", "Tocantins"), "txt": "🌧️ TO, MA e Bahia"},
                {"t": em("f3", "Sul"), "txt": "🌦️ Sul: chuva isolada"}],
      "l": f"INMET: aviso de tempestade hoje em {len(HOJE_T):,} municípios".replace(",", "."), "borda": "rgba(60,150,255,.7)"},
-    {"ini": ini("f4"), "fim": ini("f5"), "k": "QUINTA · CHUVA FORTE (PREVISÃO)",
+    {"ini": ini("f4"), "fim": ini("f5"), "k": "QUINTA · CHUVA FORTE (PREVISêO)",
      "itens": [{"t": em("f4", "Triângulo"), "txt": "⛈️ Triângulo Mineiro"},
                {"t": em("f4", "sul"), "txt": "⛈️ sul de Minas"},
-               {"t": em("f4", "Paulo"), "txt": "⛈️ São Paulo e o Rio"}],
+               {"t": em("f4", "Paulo"), "txt": "⛈️ Sêo Paulo e o Rio"}],
      "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f5"), "fim": GRAN - .1, "k": "INMET · CHUVAS INTENSAS 29/10",
      "contador": conta(2338, "f5", "2.338", "#ff8c1a", "MUNICÍPIOS EM ALERTA"),
      "l": f"{QUI_P} deles em nível de perigo (laranja)", "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f6"), "fim": ini("f7"), "k": "SEXTA · 30/10 (PREVISÃO)",
+    {"ini": ini("f6"), "fim": ini("f7"), "k": "SEXTA · 30/10 (PREVISêO)",
      "itens": [{"t": em("f6", "Minas"), "txt": "⛈️ chuva forte de Minas ao Rio"},
                {"t": em("f6", "Goiânia"), "txt": "🌧️ Goiânia e Brasília"}],
      "l": f"INMET: chuvas intensas na sexta em {NSEX:,} municípios".replace(",", "."), "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f7"), "fim": ini("f8"), "k": "SÁBADO CEDO · TOPO DA SERRA",
-     "contador": conta(4, "f7", "4", "#96d2ff", "°C (PREVISÃO)", de=15),
+     "contador": conta(4, "f7", "4", "#96d2ff", "°C (PREVISêO)", de=15),
      "l": "frio também em MS, SP e no sul de Minas", "borda": "rgba(150,210,255,.8)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "NORDESTE · MÁXIMAS (PREVISÃO)",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "NORDESTE · MÁXIMAS (PREVISêO)",
      "contador": conta(38, "f8", "38", "#ff2a1f", "°C", de=35, lead=.8),
      "l": "de 35 a 38 °C no Piauí, Ceará, Paraíba e Pernambuco", "borda": "rgba(255,42,31,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "MINAS · 15 DIAS (PREVISÃO)",
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "MINAS · 15 DIAS (PREVISêO)",
      "contador": conta(180, "f9", "180", "#5ec8ff", "MM DE CHUVA"),
      "l": f"acima do normal · Open-Meteo: {MG100} de {len(MG)} pontos de MG com 100 mm ou mais", "borda": "rgba(60,150,255,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "CHUVA ABAIXO DO NORMAL",
@@ -266,11 +266,11 @@ cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": f"<b>{MET}</b> · previsão"},
+    {"ini": CAPA, "fim": ini("f2"), "html": f"<b>{MET}</b> · previsêo"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": f"<b>{MET}</b> · satélite <b>GOES-19</b> (NOAA) via <b>NASA</b> GIBS, infravermelho de {IR_DE} a {IR_ATE}"},
     {"ini": ini("f3"), "fim": ini("f5"), "html": f"<b>{MET}</b> · <b>INMET</b>, aviso de tempestade de 28/10"},
-    {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>INMET</b>, avisos de chuvas intensas para 29/10 · <b>{MET}</b> · foto do granizo: ilustração"},
-    {"ini": ini("f6"), "fim": ini("f9"), "html": f"<b>{MET}</b> · <b>INMET</b>, avisos para 30/10 · previsão"},
+    {"ini": ini("f5"), "fim": ini("f6"), "html": f"<b>INMET</b>, avisos de chuvas intensas para 29/10 · <b>{MET}</b> · foto do granizo: ilustraçêo"},
+    {"ini": ini("f6"), "fim": ini("f9"), "html": f"<b>{MET}</b> · <b>INMET</b>, avisos para 30/10 · previsêo"},
     {"ini": ini("f9"), "fim": ini("f10"), "html": f"<b>{MET}</b> · <b>Open-Meteo</b>, chuva prevista somada de 29/10 a 12/11"},
     {"ini": ini("f10"), "fim": DUR, "html": f"<b>{MET}</b>"},
 ]
@@ -303,5 +303,5 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "imagens": imagens, "colunas": colunas, "telas": telas, "estados": estados, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos · IR {len(BONS)}/{len(TS)} quadros ({IR_DE} a {IR_ATE}) · "
       f"INMET hoje {len(HOJE_T)}, quinta {len(QUI_CI)} ({QUI_P} perigo), sexta {NSEX} · colunas {len(col)} (MG {MG100}/{len(MG)} ≥ 100 mm, topo {TOPO_MG[1]})")

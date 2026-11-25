@@ -1,4 +1,4 @@
-# Dados — Open-Meteo (best_match), previsão lida em 11/11/2026, dias 12/11 (qui) a 18/11 (qua)
+# Dados — Open-Meteo (best_match), previsêo lida em 11/11/2026, dias 12/11 (qui) a 18/11 (qua)
 Arquivos: om/prev15_resumo.json (grade.semana / capitais.semana), om/prev15_grade.json, om/prev15_capitais.json.
 Dias: [0]=qui 12, [1]=sex 13, [2]=sáb 14, [3]=dom 15, [4]=seg 16, [5]=ter 17, [6]=qua 18.
 
@@ -17,7 +17,7 @@ Dias: [0]=qui 12, [1]=sex 13, [2]=sáb 14, [3]=dom 15, [4]=seg 16, [5]=ter 17, [
 
 ## O que vai ao ar (arredondado para baixo)
 - 2.047 cidades em alerta na sexta 13/11 (INMET 56382); MG 835, SP 369, GO 246.
-- Quinta 12/11: 2.535 cidades (união), SP 644.
+- Quinta 12/11: 2.535 cidades (uniêo), SP 644.
 - SC 257 cidades em alerta até quinta 12h (INMET 56378).
 - Leste do MS: 144 mm em 7 dias, 100 mm na terça 17/11.
 - Cuiabá: 96 mm; Goiânia: 70 mm.

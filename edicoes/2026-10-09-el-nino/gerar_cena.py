@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js do vídeo explicativo do El Niño a partir de tempos.json (palavras da narração),
+"""Monta cena.js do vídeo explicativo do El Niño a partir de tempos.json (palavras da narraçêo),
 da anomalia da temperatura do mar (NASA GIBS, GHRSST MUR) e da base pesquisada (base.md).
 Render: GEO=geo-br.js motor/montar.sh <esta pasta>
 Com avatar: gerar_cena.py --canto usa avatar/tempos.json; depois GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <esta pasta>"""
@@ -47,7 +47,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -100,7 +100,7 @@ estados = [
 pinos = [
     {"nome": "Costa do Peru", "sub": "mar +5,3 °C acima do normal", "lon": -81.0, "lat": -3.0, "ini": em("f2", "Peru"), "fim": ini("f3"), "h": 160},
     {"nome": "Manaus", "sub": "Rio Negro baixo", "lon": -60.02, "lat": -3.1, "ini": em("f4", "rio"), "fim": ini("f5"), "h": 140},
-    {"nome": "Sertão", "sub": "seca grave em 16% do Nordeste", "lon": -40.5, "lat": -8.5, "ini": em("f4", "terra"), "fim": ini("f5"), "h": 200},
+    {"nome": "Sertêo", "sub": "seca grave em 16% do Nordeste", "lon": -40.5, "lat": -8.5, "ini": em("f4", "terra"), "fim": ini("f5"), "h": 200},
     {"nome": "Vale do Taquari (RS)", "sub": "enchente em setembro", "lon": -51.96, "lat": -29.47, "ini": em("f5", "Taquari"), "fim": ini("f6"), "h": 150},
 ]
 
@@ -108,12 +108,12 @@ pinos = [
 hero = [
     {"ini": 0, "fim": ini("f2") - .05,
      "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
-             '<div class="dt" style="background:#ff2a1f;color:#fff">NÃO É PIADA</div>'
+             '<div class="dt" style="background:#ff2a1f;color:#fff">NêO É PIADA</div>'
              '<div class="t1">EL NIÑO</div><div class="t2" style="color:#ff2a1f">CHEGOU</div>'
              '<div class="t3" style="color:#ffd23f;text-shadow:0 0 30px rgba(255,42,31,.6)">83%</div>'
              '<div class="t4">de chance de ser o mais forte desde 1950 · NOAA, 08/10</div>'},
     {"ini": ini("f7") + .1, "fim": ini("f8") - .05,
-     "html": '<div class="dt" style="background:#ff2a1f;color:#fff">NÃO PASSA AMANHÃ</div>'
+     "html": '<div class="dt" style="background:#ff2a1f;color:#fff">NêO PASSA AMANHê</div>'
              '<div class="t1">PICO ATÉ</div><div class="t2">DEZEMBRO</div>'
              '<div class="t4">e segue forte até março de 2027</div>'},
 ]
@@ -136,12 +136,12 @@ paineis = [
      "itens": [{"t": em("f6", "soja"), "txt": "🌱 soja e café em risco"}, {"t": em("f6", "gado"), "txt": "🐄 falta água pro gado"},
                {"t": em("f6", "trigo"), "txt": "🌾 trigo sofre com chuva"}], "borda": "rgba(255,210,63,.7)"},
     {"ini": ini("f8"), "fim": ini("f9"), "k": "O QUE FAZER",
-     "itens": [{"t": em("f8", "água"), "txt": "💧 guarda água"}, {"t": em("f8", "queima"), "txt": "🚫🔥 não queima nada"},
+     "itens": [{"t": em("f8", "água"), "txt": "💧 guarda água"}, {"t": em("f8", "queima"), "txt": "🚫🔥 nêo queima nada"},
                {"t": em("f8", "CEP"), "txt": "📱 CEP por mensagem → 40199"}], "borda": "rgba(255,42,31,.7)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "COMENTA AQUI 👇",
      "itens": [{"t": em("f9", "sentindo"), "txt": "📍 Tá sentindo aí?"}, {"t": em("f9", "calor"), "txt": "🌡️ Mais calor?"},
                {"t": em("f9", "seca"), "txt": "🌵 Mais seca?"}, {"t": em("f9", "chuva"), "txt": "🌧️ Chuva demais?"},
-               {"t": em("f9", "região"), "txt": "🗺️ Tua cidade e região"}], "borda": "rgba(255,210,63,.8)"},
+               {"t": em("f9", "regiêo"), "txt": "🗺️ Tua cidade e regiêo"}], "borda": "rgba(255,210,63,.8)"},
 ]
 
 cta = {"ini": ini("f10"), "fim": DUR, "a": "MANDA PRA QUEM ACHA QUE É BRINCADEIRA",
@@ -149,7 +149,7 @@ cta = {"ini": ini("f10"), "fim": DUR, "a": "MANDA PRA QUEM ACHA QUE É BRINCADEI
 club = {"ini": em("f10", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "cursos gratuitos de tecnologia e IA"}
 
 fontes = [
-    {"ini": .5, "fim": ini("f2"), "html": "<b>NOAA</b>/CPC, discussão de 08/10/2026: 83% de chance de El Niño histórico (o mais forte desde 1950) em out–dez"},
+    {"ini": .5, "fim": ini("f2"), "html": "<b>NOAA</b>/CPC, discussêo de 08/10/2026: 83% de chance de El Niño histórico (o mais forte desde 1950) em out–dez"},
     {"ini": ini("f2"), "fim": ini("f4"), "html": "<b>NOAA</b>/CPC, índice semanal Niño 1+2 (costa do Peru) +5,3 °C na semana de 30/09 · mapa: anomalia da temperatura do mar em 07/10, GHRSST MUR via <b>NASA</b> GIBS"},
     {"ini": ini("f4"), "fim": ini("f7"), "html": "<b>Painel El Niño nº 4</b> (INMET, INPE, ANA, Cemaden, SGB, Defesa Civil, Censipam), set/2026: seca no centro-norte, chuva acima da média no Sul, cheias no Taquari e no Caí, impactos na safra"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>NOAA</b>/CPC: El Niño forte a muito forte até jan–mar/2027 · Painel El Niño: aquecimento até pelo menos o 1º trimestre de 2027"},
@@ -183,4 +183,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "estados": estados, "pinos": pinos, "hero": hero, "paineis": paineis, "cta": cta,
      "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda")

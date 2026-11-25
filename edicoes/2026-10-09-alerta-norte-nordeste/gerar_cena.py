@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta cena.js (linha do tempo do mapa) a partir de tempos.json (palavras da narração),
+"""Monta cena.js (linha do tempo do mapa) a partir de tempos.json (palavras da narraçêo),
 dos alertas do INMET (fonte/alertas_nne.json), dos focos do INPE (fonte/focos/), da grade do
 Open-Meteo (om/calor7.json) e da base pesquisada (base.md).
 Render: GEO=geo-nne.js motor/montar.sh <esta pasta>
@@ -43,7 +43,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -62,7 +62,7 @@ def ids(aviso):
 
 VERM, LAR, AMA = [255, 42, 31], [255, 140, 26], [255, 214, 10]
 
-# ---------------------------------------------------------------- câmera (9:16: N/NE inteiro é largo, então são 4 regiões)
+# ---------------------------------------------------------------- câmera (9:16: N/NE inteiro é largo, entêo sêo 4 regiões)
 TUDO = {"lon": -52.5, "lat": -7.5, "zoom": 4.35}
 SERTAO = {"lon": -42.8, "lat": -9.6, "zoom": 5.55}
 AMAZ = {"lon": -59.0, "lat": -3.6, "zoom": 5.15}
@@ -163,7 +163,7 @@ hero = [
     {"ini": ini("f7") + .1, "fim": ini("f8") - .05,
      "html": '<div class="dt" style="background:#ff2a1f;color:#fff">EL NIÑO MUITO FORTE</div>'
              '<div class="t1">PICO ATÉ</div><div class="t2">DEZEMBRO</div>'
-             '<div class="t4">calor acima da média, chuva abaixo e o início da estação chuvosa pode atrasar</div>'},
+             '<div class="t4">calor acima da média, chuva abaixo e o início da estaçêo chuvosa pode atrasar</div>'},
 ]
 
 paineis = [
@@ -172,7 +172,7 @@ paineis = [
      "l": "umidade entre 20% e 12% · risco de incêndio e à saúde",
      "itens": [{"t": em("f2", "Bahia"), "txt": "BA · 152"}, {"t": em("f2", "Piauí"), "txt": "PI · 139"},
                {"t": em("f2", "Ceará"), "txt": "CE · 49 · PB · 44"}], "borda": "rgba(255,140,26,.6)"},
-    {"ini": ini("f3"), "fim": ini("f4"), "k": "PREVISÃO · máxima nos próximos 7 dias",
+    {"ini": ini("f3"), "fim": ini("f4"), "k": "PREVISêO · máxima nos próximos 7 dias",
      "contador": {"de": 30, "ate": quente["t"], "dec": 1, "ini": ini("f3") + .3, "dur": 2.0, "cor": "#ffffff", "unid": "°C"},
      "l": "centro do PI e oeste da BA · 7 dias seguidos sem chuva prevista", "borda": "rgba(255,255,255,.4)"},
     {"ini": ini("f4"), "fim": ini("f5"), "k": "JÁ ACONTECEU · focos de calor · quinta 08/10",
@@ -187,25 +187,25 @@ paineis = [
     {"ini": ini("f8"), "fim": ini("f9"), "k": "COMENTA AQUI 👇",
      "itens": [{"t": em("f8", "acontecendo"), "txt": "📍 Tá acontecendo aí?"}, {"t": em("f8", "Calor"), "txt": "🌡️ Calor?"},
                {"t": em("f8", "seco"), "txt": "💨 Ar seco?"}, {"t": em("f8", "fumaça"), "txt": "🔥 Fumaça?"},
-               {"t": em("f8", "região"), "txt": "🗺️ Tua cidade e região"}],
+               {"t": em("f8", "regiêo"), "txt": "🗺️ Tua cidade e regiêo"}],
      "borda": "rgba(255,210,63,.8)"},
     {"ini": ini("f9"), "fim": em("f9", "prepara") - .1, "k": "SE PROTEGE HOJE",
      "itens": [{"t": em("f9", "água"), "txt": "💧 bebe água"}, {"t": em("f9", "sol"), "txt": "☀️ sem sol ao meio-dia"},
-               {"t": em("f9", "queima"), "txt": "🚫🔥 não queima nada"}],
+               {"t": em("f9", "queima"), "txt": "🚫🔥 nêo queima nada"}],
      "borda": "rgba(255,42,31,.7)"},
 ]
 
 cta = {"ini": em("f9", "prepara"), "fim": DUR, "a": "PREPARA TAMBÉM O TEU TRABALHO",
-       "b": "Cursos gratuitos de tecnologia e IA para aprender uma profissão nova."}
+       "b": "Cursos gratuitos de tecnologia e IA para aprender uma profissêo nova."}
 club = {"ini": em("f9", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "grátis · manda pra quem mora no Norte e no Nordeste"}
 
 fontes = [
     {"ini": .5, "fim": ini("f3"), "html": "<b>INMET</b>, avisos 56030 (amarelo, 1.210 cidades) e 56017 (laranja, 474) · baixa umidade · sexta 09/10 · fundo: satélite GOES-19 (NOAA) via <b>NASA</b> GIBS, 08/10 14h30"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "<b>Open-Meteo</b> (modelos, lido 09/10) · máxima prevista de 09 a 15/10 em grade de 1° · altura e cor = °C"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INPE</b> Programa Queimadas, 08/10 · contagem pelo satélite de referência (AQUA) · pontos = VIIRS · foco não é igual a incêndio · fumaça em Manaus: <b>Vocativo</b>, 08/10"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": "<b>INPE</b> Programa Queimadas, 08/10 · contagem pelo satélite de referência (AQUA) · pontos = VIIRS · foco nêo é igual a incêndio · fumaça em Manaus: <b>Vocativo</b>, 08/10"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "<b>Portal do Amazonas</b> (cota do Porto de Manaus), 10/2026 · cenários do <b>SGB</b> (Serviço Geológico do Brasil)"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "<b>INMET</b>, avisos 56021, 56027, 56011, 56014 · tempestade, perigo potencial · 09 a 13/10"},
-    {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>NOAA</b>/CPC e <b>CPTEC/INPE</b>: El Niño muito forte, pico de outubro a dezembro · <b>Cemaden</b>/INMET: estação chuvosa do Norte pode atrasar · salas do NE: OND quente e seco"},
+    {"ini": ini("f7"), "fim": ini("f8"), "html": "<b>NOAA</b>/CPC e <b>CPTEC/INPE</b>: El Niño muito forte, pico de outubro a dezembro · <b>Cemaden</b>/INMET: estaçêo chuvosa do Norte pode atrasar · salas do NE: OND quente e seco"},
     {"ini": ini("f9"), "fim": DUR, "html": "<b>Defesa Civil</b> · em emergência ligue 199 · incêndio: Bombeiros 193 · alertas por SMS: envie o CEP para 40199"},
 ]
 
@@ -245,4 +245,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "alertas": alertas, "colunas": colunas, "rios": rios, "pontos": pontos, "sat": SAT,
      "pinos": pinos, "hero": hero, "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(calor)} colunas de calor (máx {quente['t']} °C em {quente['p']}) · {len(fogo)} pontos de fogo · ref INPE {ref}")
+print(f"cena.js ok, duraçêo {DUR} · {len(calor)} colunas de calor (máx {quente['t']} °C em {quente['p']}) · {len(fogo)} pontos de fogo · ref INPE {ref}")

@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "Domingo, quatro mil duzentas e noventa e nove cidades em alerta de tempestade no país. É a previsão desta sexta, treze de novembro.",
-  "legenda": "Domingo, 4.299 cidades em alerta de tempestade no país. É a previsão desta sexta, 13 de novembro."
+  "fala": "Domingo, quatro mil duzentas e noventa e nove cidades em alerta de tempestade no país. É a previsêo desta sexta, treze de novembro.",
+  "legenda": "Domingo, 4.299 cidades em alerta de tempestade no país. É a previsêo desta sexta, 13 de novembro."
  },
  {
   "id": "f2",
@@ -11,8 +11,8 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, duas mil seiscentas e cinquenta e três cidades estão em alerta de tempestade, oitocentas e cinquenta e três em Minas, com risco de granizo.",
-  "legenda": "Hoje, 2.653 cidades estão em alerta de tempestade, 853 em Minas, com risco de granizo."
+  "fala": "Hoje, duas mil seiscentas e cinquenta e três cidades estêo em alerta de tempestade, oitocentas e cinquenta e três em Minas, com risco de granizo.",
+  "legenda": "Hoje, 2.653 cidades estêo em alerta de tempestade, 853 em Minas, com risco de granizo."
  },
  {
   "id": "f4",
@@ -36,8 +36,8 @@
  },
  {
   "id": "f8",
-  "fala": "Atenção para domingo: no Rio Grande do Sul, as pancadas começam já de manhã. À tarde, temporais no oeste do Sul.",
-  "legenda": "Atenção para domingo: no Rio Grande do Sul, as pancadas começam já de manhã. À tarde, temporais no oeste do Sul."
+  "fala": "Atençêo para domingo: no Rio Grande do Sul, as pancadas começam já de manhê. À tarde, temporais no oeste do Sul.",
+  "legenda": "Atençêo para domingo: no Rio Grande do Sul, as pancadas começam já de manhê. À tarde, temporais no oeste do Sul."
  },
  {
   "id": "f9",
@@ -46,8 +46,8 @@
  },
  {
   "id": "f10",
-  "fala": "O ciclone bomba na costa, que circula nas redes, não está na previsão. Os ciclones do dia vinte e do dia vinte e cinco devem ficar no oceano.",
-  "legenda": "O ciclone bomba na costa, que circula nas redes, não está na previsão. Os ciclones do dia 20 e do dia 25 devem ficar no oceano."
+  "fala": "O ciclone bomba na costa, que circula nas redes, nêo está na previsêo. Os ciclones do dia vinte e do dia vinte e cinco devem ficar no oceano.",
+  "legenda": "O ciclone bomba na costa, que circula nas redes, nêo está na previsêo. Os ciclones do dia 20 e do dia 25 devem ficar no oceano."
  },
  {
   "id": "f11",

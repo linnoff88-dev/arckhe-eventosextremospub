@@ -368,7 +368,7 @@
  },
  {
   "id": "f5",
-  "fala": "A Bahia tem trezentas e oitenta e duas cidades em alerta de chuvas intensas. No Brasil, são mil cento e quarenta e quatro cidades.",
+  "fala": "A Bahia tem trezentas e oitenta e duas cidades em alerta de chuvas intensas. No Brasil, sêo mil cento e quarenta e quatro cidades.",
   "ini": 20.25,
   "fim": 26.57,
   "palavras": [
@@ -433,7 +433,7 @@
     "f": 24.52
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 24.58,
     "f": 24.9
    },
@@ -569,12 +569,12 @@
  },
  {
   "id": "f7",
-  "fala": "Amanhã ainda pode gear no alto de Santa Catarina e nos Campos de Palmas.",
+  "fala": "Amanhê ainda pode gear no alto de Santa Catarina e nos Campos de Palmas.",
   "ini": 32.55,
   "fim": 36.13,
   "palavras": [
    {
-    "w": "Amanhã,",
+    "w": "Amanhê,",
     "t": 32.5,
     "f": 33.28
    },
@@ -780,7 +780,7 @@
  },
  {
   "id": "f9",
-  "fala": "Até domingo, a previsão é de cento e cinquenta milímetros em Curitiba e quase cem milímetros em Florianópolis.",
+  "fala": "Até domingo, a previsêo é de cento e cinquenta milímetros em Curitiba e quase cem milímetros em Florianópolis.",
   "ini": 45.41,
   "fim": 51.25,
   "palavras": [
@@ -800,7 +800,7 @@
     "f": 46.74
    },
    {
-    "w": "previsão",
+    "w": "previsêo",
     "t": 46.74,
     "f": 47.16
    },
@@ -976,7 +976,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+  "fala": "De que regiêo você está assistindo? E como está o tempo aí agora? Comenta aqui.",
   "ini": 58.03,
   "fim": 62.09,
   "palavras": [
@@ -991,7 +991,7 @@
     "f": 58.42
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 58.42,
     "f": 58.78
    },

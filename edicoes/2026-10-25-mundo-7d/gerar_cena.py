@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -102,7 +102,7 @@ pontos = []
 
 EPI = (93.78, 32.38)  # USGS us6000u43g
 TW = (121.0, 23.7)    # Taiwan
-CH = (125.5, 30.7)    # centro do Champi na imagem VIIRS de 25/10 (CWA: rumo nordeste, para o Japão)
+CH = (125.5, 30.7)    # centro do Champi na imagem VIIRS de 25/10 (CWA: rumo nordeste, para o Japêo)
 VA = (-104.2, 14.9)   # NOAA/NHC, aviso 18 do Vance, 25/10 15h CST
 CD = (-3.93, 54.94)   # Castle Douglas (Police Scotland)
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
@@ -120,7 +120,7 @@ pinos = [
     P("Bloomfield", "centenas de resgates na água", -107.98, 36.71, em("f6", "resgates"), ini("f7"), 110),
     P("Bangkok · Tailândia", "16 províncias e Bangkok atingidas", 100.5, 13.75, em("f7", "Tailândia"), ini("f8"), 240),
     P("Champi", "mais fraco · domingo (VIIRS)", *CH, em("f8", "Champi"), ini("f9"), 150),
-    P("Japão", "rumo do Champi (CWA)", 131.0, 32.6, em("f8", "Japão"), ini("f9"), 110),
+    P("Japêo", "rumo do Champi (CWA)", 131.0, 32.6, em("f8", "Japêo"), ini("f9"), 110),
     P("Tempestade tropical Vance", "110 km/h · aviso 18 da NOAA", *VA, em("f9", "Vance"), ini("f10"), 170),
     P("Colima e Jalisco · México", "até 178 mm de chuva até quinta", -103.9, 19.6, em("f9", "Colima"), ini("f10"), 120),
 ]
@@ -150,32 +150,32 @@ paineis = [
      "contador": cont("f6", "60", 60, 0, "#3c96ff", "CM ACIMA DO RECORDE DE 1909"),
      "l": "Rio San Juan em Farmington · centenas de resgates · famílias nos telhados (governo do Novo México)", "borda": "rgba(60,150,255,.8)"},
     {"ini": em("f7", "1,1") - 1.0, "fim": ini("f8"), "k": "TAILÂNDIA · ENCHENTE DESDE SETEMBRO",
-     "contador": cont("f7", "1,1", 1.1, 1, "#5ec8ff", "MILHÃO DE PESSOAS ATINGIDAS"),
+     "contador": cont("f7", "1,1", 1.1, 1, "#5ec8ff", "MILHêO DE PESSOAS ATINGIDAS"),
      "l": "1.131.401 pessoas em 16 províncias e Bangkok (DDPM, 23/10)", "borda": "rgba(94,200,255,.7)"},
-    {"ini": ini("f8"), "fim": ini("f9"), "k": "E AGORA? · PREVISÃO",
+    {"ini": ini("f8"), "fim": ini("f9"), "k": "E AGORA? · PREVISêO",
      "itens": [it("f8", "fraco", "🌀 Champi mais fraco: tempestade tropical (CWA)"),
-               it("f8", "Japão", "🗾 segue para o nordeste, rumo ao Japão"),
-               it("f8", "Escócia", "💨 Escócia: tempo ruim pode voltar · previsão")], "borda": "rgba(255,140,26,.8)"},
+               it("f8", "Japêo", "🗾 segue para o nordeste, rumo ao Japêo"),
+               it("f8", "Escócia", "💨 Escócia: tempo ruim pode voltar · previsêo")], "borda": "rgba(255,140,26,.8)"},
     {"ini": ini("f9"), "fim": ini("f10"), "k": "E AGORA? · TEMPESTADE TROPICAL VANCE · NOAA",
      "itens": [it("f9", "tropical", "🌀 110 km/h · enfraquecendo"),
                it("f9", "180", "🌧️ até 178 mm em Colima, Jalisco e Michoacán"),
-               it("f9", "quinta", "⚠️ risco de enchentes e deslizamentos · previsão")], "borda": "rgba(94,200,255,.7)"},
+               it("f9", "quinta", "⚠️ risco de enchentes e deslizamentos · previsêo")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f10", "região", "🗺️ Sua região?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f10", "regiêo", "🗺️ Sua regiêo?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Reino Unido: Police Scotland e ENA via BBC, 25/10 · EUA: governo do Novo México via The Guardian · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Reino Unido: Police Scotland e ENA via BBC, 25/10 · EUA: governo do Novo México via The Guardian · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Police Scotland, Met Office e ENA via BBC e The Guardian, 25/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS SNPP, 25/10"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Energy Networks Association (ENA) via BBC, 25/10/2026"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "CEOC via Taipei Times · CNA (Focus Taiwan), 24/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 24/10"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "Reuters, 23/10/2026 · AP via The Guardian · <b>USGS</b> (magnitude 7,0)"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "Governo do Novo México e NWS via The Guardian, 25/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS SNPP, 24/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "DDPM via Nation Thailand, 23/10/2026 · imagem: VIIRS NOAA-20"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": "CWA via Focus Taiwan · governo escocês via BBC, 25/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 25/10 · previsão, pode mudar"},
-    {"ini": ini("f9"), "fim": DUR, "html": "<b>NOAA</b>/NHC, aviso 18 do Vance, 25/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 24/10 · previsão, pode mudar"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": "CWA via Focus Taiwan · governo escocês via BBC, 25/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 25/10 · previsêo, pode mudar"},
+    {"ini": ini("f9"), "fim": DUR, "html": "<b>NOAA</b>/NHC, aviso 18 do Vance, 25/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 24/10 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -203,4 +203,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

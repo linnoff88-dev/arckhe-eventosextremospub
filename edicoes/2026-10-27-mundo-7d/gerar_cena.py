@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -120,9 +120,9 @@ pinos = [
     P("Nagqu", "16 vítimas · 339 casas desabaram", 92.05, 31.48, em("f7", "16"), ini("f8"), 110),
     P("Bangkok · Tailândia", "20 províncias e Bangkok atingidas", 100.5, 13.75, em("f8", "Tailândia"), ini("f9"), 240),
     P("Arnab", "chegada à costa: quarta até 11h30", *OLHO, em("f9", "Arnab"), ini("f10"), 150),
-    P("Visakhapatnam", "rajadas de até 140 km/h · previsão", *VIZAG, em("f9", "140"), ini("f10"), 200),
+    P("Visakhapatnam", "rajadas de até 140 km/h · previsêo", *VIZAG, em("f9", "140"), ini("f10"), 200),
     P("Nepal", "neve e avalanches · quinta a sábado", 84.1, 28.4, em("f10", "Nepal"), em("f10", "Grécia"), 150),
-    P("Grécia", "nova enchente possível · previsão", 22.4, 39.4, em("f10", "Grécia"), ini("f11"), 150),
+    P("Grécia", "nova enchente possível · previsêo", 22.4, 39.4, em("f10", "Grécia"), ini("f11"), 150),
 ]
 
 hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
@@ -146,9 +146,9 @@ paineis = [
     {"ini": em("f5", "4") - 1.0, "fim": ini("f6"), "k": "TORNADO · ANTÁLIA, TURQUIA · SEGUNDA À NOITE",
      "contador": cont("f5", "4", 4, 0, "#ff2a1f", "VÍTIMAS NUMA OBRA"),
      "l": "Kepez · 1 ferido · contêineres lançados ao ar e um guindaste derrubado", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f6", "616") - 1.0, "fim": ini("f7"), "k": "TUFÃO CHAMPI · TAIWAN · QUINTA A SÁBADO",
+    {"ini": em("f6", "616") - 1.0, "fim": ini("f7"), "k": "TUFêO CHAMPI · TAIWAN · QUINTA A SÁBADO",
      "contador": cont("f6", "616", 616, 0, "#ff8c1a", "FERIDOS"),
-     "l": "1 vítima · o tufão mais forte do ano · Yilan: 650 mm · mais de 340 mil casas sem luz (CEOC)", "borda": "rgba(255,140,26,.8)"},
+     "l": "1 vítima · o tufêo mais forte do ano · Yilan: 650 mm · mais de 340 mil casas sem luz (CEOC)", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f7", "76") - 1.0, "fim": ini("f8"), "k": "TERREMOTO · TIBETE · QUINTA (22/10)",
      "contador": cont("f7", "76", 76, 0, "#ff2a1f", "FERIDOS"),
      "l": "16 vítimas · 339 casas desabaram perto de Nagqu · magnitude 7,0 (USGS)", "borda": "rgba(255,42,31,.8)"},
@@ -158,19 +158,19 @@ paineis = [
     {"ini": ini("f9"), "fim": ini("f10"), "k": "E AGORA? · CICLONE ARNAB · IMD",
      "itens": [it("f9", "Arnab", "🌀 ciclone muito severo"),
                it("f9", "quarta", "🕚 na costa até 11h30 de quarta"),
-               it("f9", "140", "💨 rajadas de até 140 km/h · previsão")], "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f10"), "fim": ini("f11"), "k": "E AGORA? · PREVISÃO",
+               it("f9", "140", "💨 rajadas de até 140 km/h · previsêo")], "borda": "rgba(255,140,26,.8)"},
+    {"ini": ini("f10"), "fim": ini("f11"), "k": "E AGORA? · PREVISêO",
      "itens": [it("f10", "Nepal", "🏔️ Nepal: neve e avalanches, quinta a sábado"),
                it("f10", "Grécia", "🌧️ Grécia: até 80 mm em 12 horas"),
-               it("f10", "enchentes", "⚠️ risco de nova enchente · previsão")], "borda": "rgba(94,200,255,.7)"},
+               it("f10", "enchentes", "⚠️ risco de nova enchente · previsêo")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f11"), "fim": ini("f12"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f11", "região", "🗺️ Sua região?"), it("f11", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f11", "regiêo", "🗺️ Sua regiêo?"), it("f11", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f12"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f12", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Índia: autoridade de Andhra Pradesh via Reuters e Al Jazeera, 27/10 · Reino Unido: BBC, 27/10 · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Índia: autoridade de Andhra Pradesh via Reuters e Al Jazeera, 27/10 · Reino Unido: BBC, 27/10 · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "Autoridade de desastres de Andhra Pradesh via Reuters e Al Jazeera, 27/10/2026 · <b>GDACS</b> · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 27/10"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "BBC, 27/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS SNPP, 25/10"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Energy Networks Association (ENA) via BBC, 27/10/2026"},
@@ -178,8 +178,8 @@ fontes = [
     {"ini": ini("f6"), "fim": ini("f7"), "html": "CEOC via Taipei Times, 24/10 · MetDesk via The Guardian, 26/10 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 24/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Reuters, 23/10/2026 · AP via The Guardian · <b>USGS</b> (magnitude 7,0)"},
     {"ini": ini("f8"), "fim": ini("f9"), "html": "DDPM via Nation Thailand, 27/10/2026 · imagem: VIIRS NOAA-20"},
-    {"ini": ini("f9"), "fim": ini("f10"), "html": "IMD via Al Jazeera, 27/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 27/10 · previsão, pode mudar"},
-    {"ini": ini("f10"), "fim": DUR, "html": "Nepal: autoridades via Al Jazeera, 27/10 · Grécia: serviço meteorológico via MetDesk/The Guardian, 26/10 · previsão, pode mudar"},
+    {"ini": ini("f9"), "fim": ini("f10"), "html": "IMD via Al Jazeera, 27/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 27/10 · previsêo, pode mudar"},
+    {"ini": ini("f10"), "fim": DUR, "html": "Nepal: autoridades via Al Jazeera, 27/10 · Grécia: serviço meteorológico via MetDesk/The Guardian, 26/10 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -207,4 +207,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

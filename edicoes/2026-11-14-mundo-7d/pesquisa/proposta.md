@@ -1,7 +1,7 @@
 # Proposta — O clima no mundo · 7 dias (8 a 14/11/2026)
 
 Abertura (f1): o que mais MUDOU — o IPMA confirmou o recorde de chuva em 24 h de Portugal na Madeira (502,7 mm; ontem o vídeo falou 355 mm em 12 h), mais Canadá (3 vítimas) e a onda de calor da Austrália (39 dias seguidos, novo). Ontem abriu com o Canadá; hoje abre com o recorde da Madeira.
-Capa (quadro 0, Codex, ilustração): ilha montanhosa sob chuva torrencial — "RECORDE / DE CHUVA / 502 MM EM 24 HORAS".
+Capa (quadro 0, Codex, ilustraçêo): ilha montanhosa sob chuva torrencial — "RECORDE / DE CHUVA / 502 MM EM 24 HORAS".
 
 Ordem (mais grave → menos grave):
 1. Malásia — rio Pertak (segunda): 8 arrastados, 7 vítimas, 1 desaparecido.
@@ -12,4 +12,4 @@ Ordem (mais grave → menos grave):
 6. Austrália — Weipa: 39 dias seguidos acima de 36 °C; 39,9 °C, o dia de novembro mais quente já registrado.
 E agora: ciclone pode se formar no golfo de Bengala até segunda (16/11), Odisha em alerta (IMD); Canadá: mais de 100 mm previstos neste sábado na ilha de Vancouver.
 
-Fora: Vietnã (sem número novo confirmado), Nice (sem atualização), Afeganistão (não confirmado), reprises do RSS, Flórida (3/11, fora da janela).
+Fora: Vietnê (sem número novo confirmado), Nice (sem atualizaçêo), Afeganistêo (nêo confirmado), reprises do RSS, Flórida (3/11, fora da janela).

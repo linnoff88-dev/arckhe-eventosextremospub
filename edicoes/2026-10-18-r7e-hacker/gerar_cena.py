@@ -43,7 +43,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -55,7 +55,7 @@ BR = {"lon": -52.0, "lat": -14.0, "zoom": 3.4}
 camera = [{"t": 0, **BR, "pitch": 30, "bearing": 0}, {"t": DUR, **BR, "pitch": 40, "bearing": 20}]
 
 
-def TELA(src, a, b, selo="ilustração", zoom=.07):
+def TELA(src, a, b, selo="ilustraçêo", zoom=.07):
     return {"src": src, "ini": a, "fim": b, "fade": .3, "zoom": zoom, **({"selo": selo} if selo else {})}
 
 
@@ -77,7 +77,7 @@ paineis = [
      "contador": {"de": 0, "ate": 1700, "dec": 0, "ini": chega("f1", "1.700"), "dur": 1.2, "cor": "#ff2a1f", "unid": "US$ NUMA NOITE"},
      "l": "relatos de usuários afetados"},
     {"ini": ini("f2"), "fim": ini("f3") - .05, "k": "A CHAVE É A SUA SENHA", "borda": RED,
-     "itens": [it("f2", "senha", "🔑 a senha que a IA usa"), it("f2", "cobrar", "💳 cobra no seu cartão"),
+     "itens": [it("f2", "senha", "🔑 a senha que a IA usa"), it("f2", "cobrar", "💳 cobra no seu cartêo"),
                it("f2", "próxima", "⚠️ a sua pode ser a próxima")]},
     {"ini": ini("f3"), "fim": ini("f4") - .05, "k": "PREJUÍZO COM TETO", "borda": AM,
      "itens": [it("f3", "dormir", "😴 você dorme"), it("f3", "roubarem", "🥷 roubaram a chave?"),
@@ -94,7 +94,7 @@ paineis = [
 cta = {"ini": em("f7", "pede"), "fim": DUR, "a": "QUER O PASSO A PASSO? 👇", "b": "me pede o link aqui nos comentários"}
 club = {"ini": em("f7", "ARCKHÉ AI"), "fim": DUR, "a": "ARCKHÉ AI", "b": "as 3 proteções, passo a passo"}
 
-fontes = [{"ini": .3, "fim": DUR, "html": "<b>ataque ao OpenCode</b> · relatos de usuários afetados, out/2026 · imagens: ilustração"}]
+fontes = [{"ini": .3, "fim": DUR, "html": "<b>ataque ao OpenCode</b> · relatos de usuários afetados, out/2026 · imagens: ilustraçêo"}]
 
 CORES = {"hackers": "#ff2a1f", "roubaram": "#ff2a1f", "chaves": "#FACC15", "chave": "#FACC15", "opencode": "#FACC15",
          "noite": "#ff2a1f", "proxima": "#ff2a1f", "senha": "#FACC15", "teto": "#FACC15", "especialista": "#FACC15",
@@ -119,4 +119,4 @@ C = {"layout": "canto", "padding_baixo": 640, "duracao": DUR, "padding_topo": 0,
      "camera": camera, "telas": telas, "hero": [],
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(telas)} telas · {len(paineis)} painéis · {len(legenda)} blocos")
+print(f"cena.js ok, duraçêo {DUR} · {len(telas)} telas · {len(paineis)} painéis · {len(legenda)} blocos")

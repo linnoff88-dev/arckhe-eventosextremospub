@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -111,7 +111,7 @@ AGRIHAN = (145.67, 18.77)  # Agrihan, Marianas do Norte (Typhoon Warning)
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
     P("Enxurradas · Síria", "5 vítimas · 4 crianças", *RAQQA, em("f1", "Síria"), ini("f2"), 200),
-    P("Supertufão In-fa · Pacífico", "categoria 4 · 241 km/h · NOAA", *CENTRO_IF, em("f1", "supertufão"), ini("f2"), 80),
+    P("Supertufêo In-fa · Pacífico", "categoria 4 · 241 km/h · NOAA", *CENTRO_IF, em("f1", "supertufêo"), ini("f2"), 80),
     P("Raqqa", "vítimas e desaparecidos", *RAQQA, em("f2", "leste"), ini("f3"), 230),
     P("Deir ez-Zor", "pontes e estradas fora de uso", *DEIR, em("f2", "norte"), ini("f3"), 110),
     P("Aleppo", "chuva forte · quarta e quinta", *ALEPPO, em("f2", "país"), ini("f3"), 330),
@@ -123,8 +123,8 @@ pinos = [
     P("Taiwan", "1 vítima · 616 feridos", *TW, em("f6", "Champi"), ini("f7"), 190),
     P("Bangkok · Tailândia", "20 províncias e Bangkok atingidas", 100.5, 13.75, em("f7", "Tailândia"), ini("f8"), 200),
     P("Phuket", "alerta vermelho · quinta", *PHUKET, em("f7", "Phuket"), ini("f8"), 120),
-    P("Olho do In-fa", "supertufão · VIIRS 29/10", *OLHO_IF, em("f8", "In-fa"), ini("f9"), 150),
-    P("Agrihan · Marianas do Norte", "aviso de tufão · sexta", *AGRIHAN, em("f8", "Agrihan"), ini("f9"), 240),
+    P("Olho do In-fa", "supertufêo · VIIRS 29/10", *OLHO_IF, em("f8", "In-fa"), ini("f9"), 150),
+    P("Agrihan · Marianas do Norte", "aviso de tufêo · sexta", *AGRIHAN, em("f8", "Agrihan"), ini("f9"), 240),
     P("Nepal", "neve e avalanches · até sábado", 84.1, 28.4, em("f9", "Nepal"), ini("f10"), 150),
 ]
 
@@ -132,7 +132,7 @@ hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
                  '<div class="t1">SÍRIA</div><div class="t2" style="font-size:100px">5 VÍTIMAS</div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">🌊 Enxurradas: 4 crianças entre as vítimas · 🌀 Pacífico: supertufão In-fa, categoria 4</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">🌊 Enxurradas: 4 crianças entre as vítimas · 🌀 Pacífico: supertufêo In-fa, categoria 4</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 cont = lambda fid, pal, ate, dec, cor, unid, k=1: {"de": 0, "ate": ate, "dec": dec, "ini": em(fid, pal, k) - 1.0, "dur": 1.0, "cor": cor, "unid": unid}
@@ -152,35 +152,35 @@ paineis = [
     {"ini": em("f5", "2") - 1.0, "fim": ini("f6"), "k": "TEMPESTADE BOELO · REINO UNIDO · DOMINGO (25/10)",
      "contador": cont("f5", "2", 2, 0, "#ff2a1f", "VÍTIMAS · QUEDA DE ÁRVORES"),
      "l": "Com a Austen, mais de 800 mil tiveram corte de luz (ENA via BBC)", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f6", "616") - 1.0, "fim": ini("f7"), "k": "TUFÃO CHAMPI · TAIWAN · 22 A 24/10",
+    {"ini": em("f6", "616") - 1.0, "fim": ini("f7"), "k": "TUFêO CHAMPI · TAIWAN · 22 A 24/10",
      "contador": cont("f6", "616", 616, 0, "#ff8c1a", "FERIDOS"),
-     "l": "1 vítima · o tufão mais forte do ano · mais de 340 mil casas sem luz (CEOC)", "borda": "rgba(255,140,26,.8)"},
+     "l": "1 vítima · o tufêo mais forte do ano · mais de 340 mil casas sem luz (CEOC)", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f7", "978") - 1.0, "fim": ini("f8"), "k": "TAILÂNDIA · ENCHENTE DESDE SETEMBRO",
      "contador": cont("f7", "978", 978, 0, "#5ec8ff", "MIL PESSOAS ATINGIDAS"),
      "l": "978.112 pessoas · 20 províncias e Bangkok (DDPM, 27/10) · Phuket em alerta vermelho (29/10)", "borda": "rgba(94,200,255,.7)"},
-    {"ini": em("f8", "240") - 1.0, "fim": ini("f9"), "k": "E AGORA? · SUPERTUFÃO IN-FA · CATEGORIA 4",
+    {"ini": em("f8", "240") - 1.0, "fim": ini("f9"), "k": "E AGORA? · SUPERTUFêO IN-FA · CATEGORIA 4",
      "contador": cont("f8", "240", 241, 0, "#ff8c1a", "KM/H DE VENTO SUSTENTADO"),
-     "l": "Aviso de tufão em Alamagan, Pagan e Agrihan · perto de Agrihan na sexta (hora local) · previsão", "borda": "rgba(255,140,26,.8)"},
-    {"ini": ini("f9"), "fim": ini("f10"), "k": "E AGORA? · NEPAL · PREVISÃO",
+     "l": "Aviso de tufêo em Alamagan, Pagan e Agrihan · perto de Agrihan na sexta (hora local) · previsêo", "borda": "rgba(255,140,26,.8)"},
+    {"ini": ini("f9"), "fim": ini("f10"), "k": "E AGORA? · NEPAL · PREVISêO",
      "itens": [it("f9", "Nepal", "🏔️ neve e avalanches até sábado"),
                it("f9", "avalanches", "⚠️ evitar áreas altas"),
                it("f9", "licenças", "🚫 licenças de trilha suspensas por 3 dias")], "borda": "rgba(94,200,255,.7)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f10", "região", "🗺️ Sua região?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f10", "regiêo", "🗺️ Sua regiêo?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "Síria: Ministério de Emergência via Gulf News e AP, 29/10 · In-fa: <b>NOAA</b>/NWS Guam · capa: ilustração · mapa: <b>NASA</b> Blue Marble"},
-    {"ini": ini("f2"), "fim": ini("f3"), "html": "Ministério de Emergência e Gestão de Desastres da Síria (via SANA e Gulf News), 29/10/2026 · AP, 29/10"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "Síria: Ministério de Emergência via Gulf News e AP, 29/10 · In-fa: <b>NOAA</b>/NWS Guam · capa: ilustraçêo · mapa: <b>NASA</b> Blue Marble"},
+    {"ini": ini("f2"), "fim": ini("f3"), "html": "Ministério de Emergência e Gestêo de Desastres da Síria (via SANA e Gulf News), 29/10/2026 · AP, 29/10"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Al Jazeera (com Reuters e AFP), 28 e 29/10/2026 · AP · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 28/10"},
     {"ini": ini("f4"), "fim": ini("f5"), "html": "Autoridades turcas via Al Jazeera, 27/10/2026 · governo de Antália via Euronews"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "BBC, 27/10/2026 · ENA · imagem: <b>NASA</b> GIBS, VIIRS SNPP, 25/10"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "CEOC via Taipei Times, 24/10 · MetDesk via The Guardian, 26/10 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 24/10"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "DDPM via Nation Thailand, 27 e 29/10/2026 · imagem: VIIRS NOAA-20"},
-    {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>NOAA</b>/NWS Tiyan, Guam, aviso 25A, 29/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 29/10 · previsão, pode mudar"},
-    {"ini": ini("f9"), "fim": DUR, "html": "Nepal: autoridades via Al Jazeera e Reuters, 28/10 · previsão, pode mudar"},
+    {"ini": ini("f8"), "fim": ini("f9"), "html": "<b>NOAA</b>/NWS Tiyan, Guam, aviso 25A, 29/10/2026 · imagem: <b>NASA</b> GIBS, VIIRS NOAA-20, 29/10 · previsêo, pode mudar"},
+    {"ini": ini("f9"), "fim": DUR, "html": "Nepal: autoridades via Al Jazeera e Reuters, 28/10 · previsêo, pode mudar"},
 ]
 
 AM = "#FACC15"
@@ -208,4 +208,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

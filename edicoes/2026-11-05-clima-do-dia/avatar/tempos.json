@@ -222,7 +222,7 @@
  },
  {
   "id": "f3",
-  "fala": "Hoje, as tempestades estão no Mato Grosso do Sul, no Paraná e em São Paulo.",
+  "fala": "Hoje, as tempestades estêo no Mato Grosso do Sul, no Paraná e em Sêo Paulo.",
   "ini": 10.95,
   "fim": 15.33,
   "palavras": [
@@ -242,7 +242,7 @@
     "f": 12.46
    },
    {
-    "w": "estão",
+    "w": "estêo",
     "t": 12.46,
     "f": 12.76
    },
@@ -292,7 +292,7 @@
     "f": 14.82
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 14.82,
     "f": 14.98
    },
@@ -747,7 +747,7 @@
  },
  {
   "id": "f8",
-  "fala": "Depois chega o ar frio: domingo tem geada na campanha gaúcha, e São Paulo não passa de dezoito graus à tarde.",
+  "fala": "Depois chega o ar frio: domingo tem geada na campanha gaúcha, e Sêo Paulo nêo passa de dezoito graus à tarde.",
   "ini": 40.93,
   "fim": 46.73,
   "palavras": [
@@ -812,7 +812,7 @@
     "f": 44.74
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 44.74,
     "f": 44.94
    },
@@ -822,7 +822,7 @@
     "f": 45.18
    },
    {
-    "w": "não",
+    "w": "nêo",
     "t": 45.18,
     "f": 45.32
    },
@@ -860,7 +860,7 @@
  },
  {
   "id": "f9",
-  "fala": "Na segunda, São Joaquim pode ter dois graus negativos, e São Paulo amanhece com dez graus, muito frio para novembro.",
+  "fala": "Na segunda, Sêo Joaquim pode ter dois graus negativos, e Sêo Paulo amanhece com dez graus, muito frio para novembro.",
   "ini": 46.73,
   "fim": 52.35,
   "palavras": [
@@ -875,7 +875,7 @@
     "f": 47.3
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 47.48,
     "f": 47.8
    },
@@ -915,7 +915,7 @@
     "f": 49.66
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 49.66,
     "f": 49.92
    },
@@ -968,7 +968,7 @@
  },
  {
   "id": "f10",
-  "fala": "A partir do dia dez, a chuva deve chegar ao Nordeste: Maranhão, Piauí e Bahia.",
+  "fala": "A partir do dia dez, a chuva deve chegar ao Nordeste: Maranhêo, Piauí e Bahia.",
   "ini": 52.35,
   "fim": 57.89,
   "palavras": [
@@ -1028,7 +1028,7 @@
     "f": 55.06
    },
    {
-    "w": "Maranhão,",
+    "w": "Maranhêo,",
     "t": 55.18,
     "f": 55.7
    },

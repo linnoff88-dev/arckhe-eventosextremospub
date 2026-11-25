@@ -1,23 +1,23 @@
 [
  {
   "id": "f1",
-  "fala": "Atenção: na sexta-feira treze, duas mil e quarenta e sete cidades estão em alerta de tempestade. É o alerta da semana, quarta, onze de novembro.",
-  "legenda": "Atenção: na sexta-feira 13, 2.047 cidades estão em alerta de tempestade. É o alerta da semana, quarta, 11 de novembro."
+  "fala": "Atençêo: na sexta-feira treze, duas mil e quarenta e sete cidades estêo em alerta de tempestade. É o alerta da semana, quarta, onze de novembro.",
+  "legenda": "Atençêo: na sexta-feira 13, 2.047 cidades estêo em alerta de tempestade. É o alerta da semana, quarta, 11 de novembro."
  },
  {
   "id": "f2",
-  "fala": "Minas Gerais é a mais atingida: oitocentas e trinta e cinco cidades, quase o estado inteiro. São Paulo tem trezentas e sessenta e nove. Goiás, duzentas e quarenta e seis cidades.",
-  "legenda": "Minas Gerais é a mais atingida: 835 cidades, quase o estado inteiro. São Paulo tem 369. Goiás, 246 cidades."
+  "fala": "Minas Gerais é a mais atingida: oitocentas e trinta e cinco cidades, quase o estado inteiro. Sêo Paulo tem trezentas e sessenta e nove. Goiás, duzentas e quarenta e seis cidades.",
+  "legenda": "Minas Gerais é a mais atingida: 835 cidades, quase o estado inteiro. Sêo Paulo tem 369. Goiás, 246 cidades."
  },
  {
   "id": "f3",
-  "fala": "No aviso estão Belo Horizonte, São Paulo, Rio e Brasília. Pode cair até cinquenta milímetros num dia, com vento forte e granizo.",
-  "legenda": "No aviso estão Belo Horizonte, São Paulo, Rio e Brasília. Pode cair até 50 milímetros num dia, com vento forte e granizo."
+  "fala": "No aviso estêo Belo Horizonte, Sêo Paulo, Rio e Brasília. Pode cair até cinquenta milímetros num dia, com vento forte e granizo.",
+  "legenda": "No aviso estêo Belo Horizonte, Sêo Paulo, Rio e Brasília. Pode cair até 50 milímetros num dia, com vento forte e granizo."
  },
  {
   "id": "f4",
-  "fala": "A tempestade começa amanhã: na quinta, são duas mil quinhentas e trinta e cinco cidades em alerta, seiscentas e quarenta e quatro só em São Paulo.",
-  "legenda": "A tempestade começa amanhã: na quinta, são 2.535 cidades em alerta, 644 só em São Paulo."
+  "fala": "A tempestade começa amanhê: na quinta, sêo duas mil quinhentas e trinta e cinco cidades em alerta, seiscentas e quarenta e quatro só em Sêo Paulo.",
+  "legenda": "A tempestade começa amanhê: na quinta, sêo 2.535 cidades em alerta, 644 só em Sêo Paulo."
  },
  {
   "id": "f5",
@@ -36,13 +36,13 @@
  },
  {
   "id": "f8",
-  "fala": "Se prepare: não fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
-  "legenda": "Se prepare: não fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue 199, da Defesa Civil."
+  "fala": "Se prepare: nêo fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue cento e noventa e nove, da Defesa Civil.",
+  "legenda": "Se prepare: nêo fique debaixo de árvore, tire o carro de perto de placas e, na emergência, ligue 199, da Defesa Civil."
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui como está o tempo aí."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí."
  },
  {
   "id": "f10",

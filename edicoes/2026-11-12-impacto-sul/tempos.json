@@ -453,7 +453,7 @@
  },
  {
   "id": "f5",
-  "fala": "Uma queda intensa de granizo assustou motoristas na rodovia. E as pedras vieram grandes, de encher a mão.",
+  "fala": "Uma queda intensa de granizo assustou motoristas na rodovia. E as pedras vieram grandes, de encher a mêo.",
   "ini": 34.817,
   "fim": 41.312,
   "palavras": [
@@ -543,7 +543,7 @@
     "f": 40.617
    },
    {
-    "w": "mão.",
+    "w": "mêo.",
     "t": 40.617,
     "f": 40.757
    }
@@ -669,12 +669,12 @@
  },
  {
   "id": "f7",
-  "fala": "Atenção esta noite: o INMET tem aviso de tempestade em seiscentas e doze cidades do Paraná e de Santa Catarina.",
+  "fala": "Atençêo esta noite: o INMET tem aviso de tempestade em seiscentas e doze cidades do Paraná e de Santa Catarina.",
   "ini": 48.705,
   "fim": 55.863,
   "palavras": [
    {
-    "w": "Atenção",
+    "w": "Atençêo",
     "t": 48.705,
     "f": 49.285
    },

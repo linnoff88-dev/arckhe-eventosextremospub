@@ -1,12 +1,12 @@
 [
  {
   "id": "f1",
-  "fala": "Previsão do dia, domingo, primeiro de novembro. Hoje o calor pode chegar a quarenta graus, e na quarta o Sul pode ter vendaval e granizo.",
+  "fala": "Previsêo do dia, domingo, primeiro de novembro. Hoje o calor pode chegar a quarenta graus, e na quarta o Sul pode ter vendaval e granizo.",
   "ini": 0.0,
   "fim": 10.06,
   "palavras": [
    {
-    "w": "Previsão",
+    "w": "Previsêo",
     "t": 0.0,
     "f": 0.54
    },
@@ -134,7 +134,7 @@
  },
  {
   "id": "f2",
-  "fala": "O calor somado à umidade alta forma temporais, e uma baixa pressão deve dar origem a uma frente fria que pega uma área grande.",
+  "fala": "O calor somado à umidade alta forma temporais, e uma baixa pressêo deve dar origem a uma frente fria que pega uma área grande.",
   "ini": 10.06,
   "fim": 20.249,
   "palavras": [
@@ -194,7 +194,7 @@
     "f": 15.36
    },
    {
-    "w": "pressão",
+    "w": "pressêo",
     "t": 15.36,
     "f": 15.92
    },

@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "Atenção: amanhã, seiscentas e cinquenta e quatro cidades estão em alerta de tempestade. É o alerta da semana, segunda, nove de novembro.",
-  "legenda": "Atenção: amanhã, 654 cidades estão em alerta de tempestade. É o alerta da semana, segunda, 9 de novembro."
+  "fala": "Atençêo: amanhê, seiscentas e cinquenta e quatro cidades estêo em alerta de tempestade. É o alerta da semana, segunda, nove de novembro.",
+  "legenda": "Atençêo: amanhê, 654 cidades estêo em alerta de tempestade. É o alerta da semana, segunda, 9 de novembro."
  },
  {
   "id": "f2",
@@ -16,13 +16,13 @@
  },
  {
   "id": "f4",
-  "fala": "Goiás tem cento e setenta e uma cidades em alerta amanhã e cento e setenta e oito na quarta. Goiânia pode somar quase oitenta milímetros.",
-  "legenda": "Goiás tem 171 cidades em alerta amanhã e 178 na quarta. Goiânia pode somar quase 80 milímetros."
+  "fala": "Goiás tem cento e setenta e uma cidades em alerta amanhê e cento e setenta e oito na quarta. Goiânia pode somar quase oitenta milímetros.",
+  "legenda": "Goiás tem 171 cidades em alerta amanhê e 178 na quarta. Goiânia pode somar quase 80 milímetros."
  },
  {
   "id": "f5",
-  "fala": "No sul da Bahia, até cento e cinco milímetros. O INMET avisa: chuva acumulada em setenta e uma cidades baianas, de amanhã até sexta.",
-  "legenda": "No sul da Bahia, até 105 milímetros. O INMET avisa: chuva acumulada em 71 cidades baianas, de amanhã até sexta."
+  "fala": "No sul da Bahia, até cento e cinco milímetros. O INMET avisa: chuva acumulada em setenta e uma cidades baianas, de amanhê até sexta.",
+  "legenda": "No sul da Bahia, até 105 milímetros. O INMET avisa: chuva acumulada em 71 cidades baianas, de amanhê até sexta."
  },
  {
   "id": "f6",
@@ -31,8 +31,8 @@
  },
  {
   "id": "f7",
-  "fala": "No Sul, amanhã ainda faz frio: oito graus de mínima no planalto catarinense, dez em Curitiba. E na próxima segunda, rajadas de quase setenta quilômetros por hora em Florianópolis.",
-  "legenda": "No Sul, amanhã ainda faz frio: 8 graus de mínima no planalto catarinense, 10 em Curitiba. E na próxima segunda, rajadas de quase 70 quilômetros por hora em Florianópolis."
+  "fala": "No Sul, amanhê ainda faz frio: oito graus de mínima no planalto catarinense, dez em Curitiba. E na próxima segunda, rajadas de quase setenta quilômetros por hora em Florianópolis.",
+  "legenda": "No Sul, amanhê ainda faz frio: 8 graus de mínima no planalto catarinense, 10 em Curitiba. E na próxima segunda, rajadas de quase 70 quilômetros por hora em Florianópolis."
  },
  {
   "id": "f8",
@@ -41,8 +41,8 @@
  },
  {
   "id": "f9",
-  "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
-  "legenda": "De que região e de que cidade você é? Comenta aqui como está o tempo aí."
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí.",
+  "legenda": "De que regiêo e de que cidade você é? Comenta aqui como está o tempo aí."
  },
  {
   "id": "f10",

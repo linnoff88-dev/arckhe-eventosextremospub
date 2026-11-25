@@ -531,7 +531,7 @@
  },
  {
   "id": "f6",
-  "fala": "Em Taiwan, de quinta a sábado, o Champi, o tufão mais forte do ano, deixou uma vítima e seiscentos e dezesseis feridos.",
+  "fala": "Em Taiwan, de quinta a sábado, o Champi, o tufêo mais forte do ano, deixou uma vítima e seiscentos e dezesseis feridos.",
   "ini": 40.494,
   "fim": 48.866,
   "palavras": [
@@ -581,7 +581,7 @@
     "f": 43.834
    },
    {
-    "w": "tufão",
+    "w": "tufêo",
     "t": 43.834,
     "f": 44.194
    },
@@ -820,7 +820,7 @@
  },
  {
   "id": "f9",
-  "fala": "E agora? O Arnab deve chegar à costa da Índia nesta quarta de manhã, com rajadas de até cento e quarenta quilômetros por hora.",
+  "fala": "E agora? O Arnab deve chegar à costa da Índia nesta quarta de manhê, com rajadas de até cento e quarenta quilômetros por hora.",
   "ini": 65.736,
   "fim": 75.119,
   "palavras": [
@@ -890,7 +890,7 @@
     "f": 69.876
    },
    {
-    "w": "manhã,",
+    "w": "manhê,",
     "t": 69.876,
     "f": 70.236
    },
@@ -1036,7 +1036,7 @@
  },
  {
   "id": "f11",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 82.608,
   "fim": 86.311,
   "palavras": [
@@ -1051,7 +1051,7 @@
     "f": 82.848
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 82.848,
     "f": 83.348
    },

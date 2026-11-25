@@ -45,7 +45,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 ini = lambda fid: FALA[fid]["ini"]
@@ -71,8 +71,8 @@ GIALAI_C = {"lon": 109.05, "lat": 13.85, "zoom": 7.8}
 K = lambda t, r, pitch=0, bearing=0: {"t": t, **r, "pitch": pitch, "bearing": bearing}
 camera = [
     K(0, FRANCA_W), K(em("f1", "Gaza") - .9, {**FRANCA_W, "zoom": 1.9}),
-    K(em("f1", "Gaza") + .5, GAZA_W), K(em("f1", "Vietnã") - .6, {**GAZA_W, "zoom": 1.9}),
-    K(em("f1", "Vietnã") + .6, VIETNA_W), K(fim("f1") - .3, {**VIETNA_W, "zoom": 2.0}),
+    K(em("f1", "Gaza") + .5, GAZA_W), K(em("f1", "Vietnê") - .6, {**GAZA_W, "zoom": 1.9}),
+    K(em("f1", "Vietnê") + .6, VIETNA_W), K(fim("f1") - .3, {**VIETNA_W, "zoom": 2.0}),
     K(ini("f2") + 1.0, GAZA_C, 30, -6), K(fim("f2") - .3, {**GAZA_C, "lat": 31.40, "zoom": 9.3}, 38, 6),
     K(ini("f3") + 1.0, PERTAK_C, 30, -6), K(fim("f3") - .3, {**PERTAK_C, "zoom": 9.0}, 38, 6),
     K(ini("f4") + 1.0, IRA_C, 25, -4), K(fim("f4") - .3, {**IRA_C, "zoom": 5.6}, 32, 4),
@@ -94,8 +94,8 @@ pontos = []
 KHAN = (34.30, 31.35)         # Khan Yunis: bebê de 9 meses, hipotermia
 BERKA = (34.33, 31.42)        # Ard al-Ribat, Deir al-Balah: duna caiu
 PERTAK = (101.72, 3.62)       # rio Pertak, Kuala Kubu Bharu
-AHVAZ = (48.67, 31.32)        # Khuzistão
-KHORRAM = (48.35, 33.49)      # Lorestão: 190 vilarejos isolados
+AHVAZ = (48.67, 31.32)        # Khuzistêo
+KHORRAM = (48.35, 33.49)      # Lorestêo: 190 vilarejos isolados
 NICE = (7.27, 43.70)
 CANNES = (7.01, 43.55)
 MASSA = (10.14, 44.03)
@@ -105,13 +105,13 @@ QUYNHON = (109.22, 13.78)     # Quy Nhon Bac, Gia Lai: 1.605 famílias alagadas
 P = lambda nome, sub, lon, lat, a, b, h=150: {"nome": nome, "sub": sub, "lon": lon, "lat": lat, "ini": a, "fim": b, "h": h}
 pinos = [
     P("Nice · França", "tempestade Charles", *NICE, em("f1", "Charles"), em("f1", "Gaza"), 60),
-    P("Khan Yunis · Gaza", "bebê vítima do frio", *KHAN, em("f1", "Gaza"), em("f1", "Vietnã"), 60),
-    P("Gia Lai · Vietnã", "mais de 1.800 casas alagadas", *QUYNHON, em("f1", "Vietnã"), ini("f2"), 60),
+    P("Khan Yunis · Gaza", "bebê vítima do frio", *KHAN, em("f1", "Gaza"), em("f1", "Vietnê"), 60),
+    P("Gia Lai · Vietnê", "mais de 1.800 casas alagadas", *QUYNHON, em("f1", "Vietnê"), ini("f2"), 60),
     P("Khan Yunis", "bebê de 9 meses · hipotermia", *KHAN, em("f2", "Khan"), ini("f3"), 300),
     P("Deir al-Balah", "duna desabou sobre barracas", *BERKA, em("f2", "duna"), ini("f3"), 120),
     P("Rio Pertak · Malásia", "8 arrastados · 5 vítimas", *PERTAK, em("f3", "Pertak"), ini("f4"), 120),
-    P("Khuzistão", "2 vítimas por raio", *AHVAZ, em("f4", "4"), ini("f5"), 60),
-    P("Lorestão", "190 vilarejos isolados", *KHORRAM, em("f4", "190"), ini("f5"), 60),
+    P("Khuzistêo", "2 vítimas por raio", *AHVAZ, em("f4", "4"), ini("f5"), 60),
+    P("Lorestêo", "190 vilarejos isolados", *KHORRAM, em("f4", "190"), ini("f5"), 60),
     P("Cannes", "134 mm até as 14 h", *CANNES, em("f5", "Cannes"), ini("f6"), 120),
     P("Nice · rio Paillon", "homem arrastado · buscas", *NICE, em("f5", "Nice"), ini("f6"), 260),
     P("Massa · Toscana", "cerca de 100 retirados", *MASSA, em("f5", "Itália"), ini("f6"), 160),
@@ -124,7 +124,7 @@ hero = [{"ini": CAPA - .2, "fim": ini("f2") - .05,
          "html": f'<div style="font:400 132px/1 \'Archivo Black\';letter-spacing:-2px;margin-bottom:6px">{DATA}</div>'
                  '<div class="dt" style="background:#ff2a1f;color:#fff">O CLIMA NO MUNDO · 7 DIAS</div>'
                  '<div class="t1">FRANÇA</div><div class="t2" style="font-size:92px;line-height:1.05">TEMPESTADE<br>CHARLES<br><span style="color:#ff2a1f">HOMEM ARRASTADO</span></div>'
-                 '<div class="t4" style="font-size:44px;line-height:1.35">🥶 Gaza: bebê vítima do frio · 🌊 Vietnã: mais de 1.800 casas alagadas</div>'}]
+                 '<div class="t4" style="font-size:44px;line-height:1.35">🥶 Gaza: bebê vítima do frio · 🌊 Vietnê: mais de 1.800 casas alagadas</div>'}]
 
 it = lambda fid, pal, txt, k=1: {"t": em(fid, pal, k), "txt": txt}
 cont = lambda fid, pal, ate, dec, cor, unid, k=1: {"de": 0, "ate": ate, "dec": dec, "ini": em(fid, pal, k) - 1.0, "dur": 1.0, "cor": cor, "unid": unid}
@@ -144,10 +144,10 @@ paineis = [
     {"ini": em("f3", "3") - 1.0, "fim": ini("f4"), "k": "MALÁSIA · BUSCAS",
      "contador": cont("f3", "3", 3, 0, "#ff8c1a", "DESAPARECIDOS"),
      "l": "Represa parou de soltar água para a busca", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f4", "4") - 1.0, "fim": em("f4", "190") - 1.0, "k": "IRÃ · TEMPORAIS DESDE SEXTA (6/11)",
+    {"ini": em("f4", "4") - 1.0, "fim": em("f4", "190") - 1.0, "k": "IRê · TEMPORAIS DESDE SEXTA (6/11)",
      "contador": cont("f4", "4", 4, 0, "#ff2a1f", "VÍTIMAS"),
-     "l": "2 por raio no Khuzistão · 11 feridos", "borda": "rgba(255,42,31,.8)"},
-    {"ini": em("f4", "190") - 1.0, "fim": ini("f5"), "k": "IRÃ · LORESTÃO",
+     "l": "2 por raio no Khuzistêo · 11 feridos", "borda": "rgba(255,42,31,.8)"},
+    {"ini": em("f4", "190") - 1.0, "fim": ini("f5"), "k": "IRê · LORESTêO",
      "contador": cont("f4", "190", 190, 0, "#ff8c1a", "VILAREJOS ISOLADOS"),
      "l": "140 mm em 24 h em Sepiddasht", "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f5", "134") - 1.0, "fim": em("f5", "homem") - .3, "k": "FRANÇA · TEMPESTADE CHARLES · QUINTA (12/11)",
@@ -171,33 +171,33 @@ paineis = [
     {"ini": em("f7", "32") - 1.0, "fim": ini("f8"), "k": "INDONÉSIA · AGÊNCIA DE DESASTRES (BNPB)",
      "contador": cont("f7", "32", 32000, 0, "#ff8c1a", "PESSOAS ATINGIDAS · MAIS DE"),
      "l": "Água ainda cobria vilarejos na terça (10/11)", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f8", "1.800") - 1.0, "fim": em("f8", "17") - 1.0, "k": "VIETNÃ · GIA LAI · QUINTA (12/11)",
+    {"ini": em("f8", "1.800") - 1.0, "fim": em("f8", "17") - 1.0, "k": "VIETNê · GIA LAI · QUINTA (12/11)",
      "contador": cont("f8", "1.800", 1800, 0, "#3c96ff", "CASAS ALAGADAS OU ISOLADAS · MAIS DE"),
      "l": "1.605 famílias só em Quy Nhon Bac", "borda": "rgba(60,150,255,.8)"},
-    {"ini": em("f8", "17") - 1.0, "fim": ini("f9"), "k": "VIETNÃ · GIA LAI · ESCOLAS",
+    {"ini": em("f8", "17") - 1.0, "fim": ini("f9"), "k": "VIETNê · GIA LAI · ESCOLAS",
      "contador": cont("f8", "17", 17000, 0, "#ff8c1a", "ALUNOS EM CASA · QUASE"),
      "l": "Defesa civil de Gia Lai · 5 casas destelhadas", "borda": "rgba(255,140,26,.8)"},
-    {"ini": em("f9", "agora") - .2, "fim": em("f9", "150") - 1.0, "k": "E AGORA? · VIETNÃ · PREVISÃO",
-     "itens": [it("f9", "sexta", "📅 até a manhã de sexta (13/11)"),
+    {"ini": em("f9", "agora") - .2, "fim": em("f9", "150") - 1.0, "k": "E AGORA? · VIETNê · PREVISêO",
+     "itens": [it("f9", "sexta", "📅 até a manhê de sexta (13/11)"),
                it("f9", "100", "🌧️ 50 a 100 mm no leste de Gia Lai")], "borda": "rgba(255,140,26,.8)"},
     {"ini": em("f9", "150") - 1.0, "fim": ini("f10"), "k": "E AGORA? · GIA LAI · ATÉ SEXTA (13/11)",
      "contador": cont("f9", "150", 150, 0, "#5ec8ff", "MM EM ALGUNS PONTOS · MAIS DE"),
-     "l": "Chuva deve diminuir ao meio-dia de sexta · previsão", "borda": "rgba(94,200,255,.8)"},
+     "l": "Chuva deve diminuir ao meio-dia de sexta · previsêo", "borda": "rgba(94,200,255,.8)"},
     {"ini": ini("f10"), "fim": ini("f11"), "k": "COMENTA AQUI 👇",
-     "itens": [it("f10", "região", "🗺️ Sua região?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
+     "itens": [it("f10", "regiêo", "🗺️ Sua regiêo?"), it("f10", "cidade", "📍 Sua cidade?")], "borda": "rgba(250,204,21,.8)"},
 ]
 cta = {"ini": ini("f11"), "fim": DUR, "a": "APRENDA IA", "b": "ARCKHÉ AI"}
 club = {"ini": em("f11", "ARCKHÉ"), "fim": DUR, "a": "ARCKHÉ AI", "b": "aprenda sobre inteligência artificial"}
 
 fontes = [
-    {"ini": CAPA, "fim": ini("f2"), "html": "The Connexion · AFP/France 24 · Tuoi Tre · capa: ilustração · mapa: <b>NASA</b>"},
+    {"ini": CAPA, "fim": ini("f2"), "html": "The Connexion · AFP/France 24 · Tuoi Tre · capa: ilustraçêo · mapa: <b>NASA</b>"},
     {"ini": ini("f2"), "fim": ini("f3"), "html": "AFP via France 24, 12/11 · Al Jazeera, 11/11 · ONU/OCHA"},
     {"ini": ini("f3"), "fim": ini("f4"), "html": "Bombeiros de Selangor via The Star, 11/11 · Malay Mail, 10/11/2026"},
-    {"ini": ini("f4"), "fim": ini("f5"), "html": "Emergência nacional do Irã (ISNA) via Iran International, 8/11/2026"},
+    {"ini": ini("f4"), "fim": ini("f5"), "html": "Emergência nacional do Irê (ISNA) via Iran International, 8/11/2026"},
     {"ini": ini("f5"), "fim": ini("f6"), "html": "The Connexion · La Repubblica via Anadolu, 12/11 · imagem: <b>NASA</b> GIBS, MODIS, 12/11/2026"},
     {"ini": ini("f6"), "fim": ini("f7"), "html": "Al Jazeera/AP e IPMA, 11/11/2026"},
     {"ini": ini("f7"), "fim": ini("f8"), "html": "Agência de desastres da Indonésia (BNPB) via Bernama/The Star, 11/11/2026"},
-    {"ini": ini("f8"), "fim": DUR, "html": "Defesa civil de Gia Lai via Tuoi Tre, 12/11/2026 · previsão"},
+    {"ini": ini("f8"), "fim": DUR, "html": "Defesa civil de Gia Lai via Tuoi Tre, 12/11/2026 · previsêo"},
 ]
 
 AM = "#FACC15"
@@ -226,4 +226,4 @@ C = {"layout": "canto" if CANTO else "avatar" if AVATAR else "cheio", "padding_b
      "camera": camera, "sat": SAT, "telas": telas, "imagens": imagens, "pontos": pontos, "pinos": pinos, "hero": hero,
      "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (AQUI / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")
+print(f"cena.js ok, duraçêo {DUR} · {len(legenda)} blocos de legenda · {len(pinos)} pinos · 0 pontos")

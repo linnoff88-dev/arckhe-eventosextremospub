@@ -1,7 +1,7 @@
 [
  {
   "id": "f1",
-  "fala": "Domingo, oito de novembro. Dois tornados no Sul, vento de cento e vinte e seis quilômetros por hora em São Paulo e quatrocentos e setenta e oito mil imóveis sem luz no Paraná.",
+  "fala": "Domingo, oito de novembro. Dois tornados no Sul, vento de cento e vinte e seis quilômetros por hora em Sêo Paulo e quatrocentos e setenta e oito mil imóveis sem luz no Paraná.",
   "ini": 0.0,
   "fim": 12.284,
   "palavras": [
@@ -81,7 +81,7 @@
     "f": 7.04
    },
    {
-    "w": "São",
+    "w": "Sêo",
     "t": 7.04,
     "f": 7.24
    },
@@ -134,7 +134,7 @@
  },
  {
   "id": "f2",
-  "fala": "Na madrugada de sábado, os tornados atingiram Santo Augusto e Palmeira das Missões, no Rio Grande do Sul. Já são sete tornados na semana.",
+  "fala": "Na madrugada de sábado, os tornados atingiram Santo Augusto e Palmeira das Missões, no Rio Grande do Sul. Já sêo sete tornados na semana.",
   "ini": 12.284,
   "fim": 22.048,
   "palavras": [
@@ -234,7 +234,7 @@
     "f": 19.944
    },
    {
-    "w": "são",
+    "w": "sêo",
     "t": 19.944,
     "f": 20.204
    },
@@ -423,7 +423,7 @@
   "fim": 43.783,
   "palavras": [
    {
-    "w": "Abidão",
+    "w": "Abidêo",
     "t": 35.965,
     "f": 36.365
    },
@@ -923,7 +923,7 @@
  },
  {
   "id": "f10",
-  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "fala": "De que regiêo e de que cidade você é? Comenta aqui.",
   "ini": 80.026,
   "fim": 83.958,
   "palavras": [
@@ -938,7 +938,7 @@
     "f": 80.266
    },
    {
-    "w": "região",
+    "w": "regiêo",
     "t": 80.266,
     "f": 80.746
    },
