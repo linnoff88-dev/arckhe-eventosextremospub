@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # E se Itaipu rompesse? (15/10/2026): espera o avatar do Nei (ESTÚDIO HeyGen, unidade itaipu-avatar), monta o 16:9,
-# mede o volume, publica no lives10 (pedido do Nei, 15/10) e manda: links ao inemaytbot, arquivo 720p ao bot v3.
+# mede o volume, publica no lives10 (pedido do Nei, 15/10) e manda: links ao ARCKHÉytbot, arquivo 720p ao bot v3.
 # Se o lives10 falhar, o arquivo vai ao v3 mesmo assim e o aviso diz "NêO publicado".
 # uso: systemd-run --user --unit=itaipu-publica bash <este arquivo>   · estado em AVATAR-STATUS.txt
 set -uo pipefail
@@ -13,7 +13,7 @@ ytbot(){ python3 - "$1" <<'EOF'
 import json, sys, urllib.request, urllib.parse
 from pathlib import Path
 tok = next(l.split("=", 1)[1].strip().strip('"') for l in (Path.home() / "projetos/yt-pub-livesx-master/config/.env").read_text().splitlines() if l.startswith("TELEGRAM_NOTIFY_BOT_TOKEN="))
-chat = (Path.home() / ".config/aventurasinemavideo/telegram_chat").read_text().strip()
+chat = (Path.home() / ".config/aventurasARCKHÉvideo/telegram_chat").read_text().strip()
 d = urllib.parse.urlencode({"chat_id": chat, "text": sys.argv[1], "disable_web_page_preview": "true"}).encode()
 r = json.load(urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", d, timeout=60))
 assert r.get("ok"), r
@@ -36,12 +36,12 @@ log "video-avatar.mp4 pronto (${D}s, ${I} LUFS)"
 # lives10
 TIT="$(head -1 "$E/yt.txt" | cut -c1-100)"
 timeout 2400 "$YT" publicar "$E/video-avatar.mp4" --canal lives10 --title "$TIT" --sem-thumb \
-  --contexto "Vídeo do INEMA com Nei Maldaner sobre o estudo hipotético de ruptura de Itaipu (UFPR, ABRHidro 2024), as cidades no cenário e a chuva de 2026 na bacia do Paraná e do Iguaçu comparada a 2024, com a previsêo (15/10/2026). Deixe claro que é cenário hipotético e risco muito baixo. Use a descriçêo do arquivo como base, sem inventar números. Termine com: No inema.club você pode aprender sobre inteligência artificial: https://inema.club" \
+  --contexto "Vídeo do ARCKHÉ com Nei Maldaner sobre o estudo hipotético de ruptura de Itaipu (UFPR, ABRHidro 2024), as cidades no cenário e a chuva de 2026 na bacia do Paraná e do Iguaçu comparada a 2024, com a previsêo (15/10/2026). Deixe claro que é cenário hipotético e risco muito baixo. Use a descriçêo do arquivo como base, sem inventar números. Termine com: No ARCKHÉ AI você pode aprender sobre inteligência artificial: https://ARCKHÉ AI" \
   --contexto-arquivo "$E/yt.txt" > "$E/publicar.log" 2>&1
 ID=$(grep -o 'watch?v=[A-Za-z0-9_-]*' "$E/publicar.log" | tail -1 | cut -d= -f2)
 if [ -n "$ID" ]; then echo "$ID" > "$E/youtube-lives10.txt"; U="https://www.youtube.com/watch?v=$ID"; log "publicado no lives10 $U"
   ytbot "Publicado no lives10 (E se Itaipu rompesse?, 15/10/2026):
-$U" && log "link enviado ao inemaytbot" || log "FALHOU aviso ao inemaytbot"
+$U" && log "link enviado ao ARCKHÉytbot" || log "FALHOU aviso ao ARCKHÉytbot"
 else MOT=$(grep -h -i 'erro\|error\|quota\|limit' "$E/publicar.log" | tail -1 | cut -c1-160); log "FALHOU publicar no lives10 ($MOT)"
   ytbot "⚠ NêO publicado no lives10 (E se Itaipu rompesse?, 15/10/2026): $MOT" || true; fi
 

@@ -5,7 +5,7 @@
 set -euo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 ED="$(cd "$1" && pwd)"; ID="$2"
-A="$ED/avatar"; PERFIL="$HOME/.cache/inemaccbot/perfil-heygen"; ENG="$HOME/projetos/explicavideos/engine"
+A="$ED/avatar"; PERFIL="$HOME/.cache/ARCKHÉccbot/perfil-heygen"; ENG="$HOME/projetos/explicavideos/engine"
 BOT="$HOME/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs"
 export DISPLAY="${DISPLAY:-:99}"
 echo "$ID" > "$A/video_id.txt"

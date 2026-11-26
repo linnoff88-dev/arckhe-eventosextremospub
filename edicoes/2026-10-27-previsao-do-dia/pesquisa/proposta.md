@@ -11,4 +11,4 @@
 8. f8 Sul: 30 a 50 mm previstos, solo encharcado, alagamento pontual (contador 30→50 mm e Sul pintado, câmera inclinada; sem colunas: volume moderado e sem números por cidade).
 9. f9 fim de semana: sol volta ao Sul; domingo PI, CE, MA, PA até 44 °C (estados em vermelho, contador).
 10. f10 novembro: frentes frias por volta dos dias 3, 6 e 8; projeções (gráfico 7 dias Open-Meteo).
-11. f11 engajamento. 12. f12 CTA inema.club.
+11. f11 engajamento. 12. f12 CTA ARCKHÉ AI.

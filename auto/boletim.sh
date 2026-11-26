@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Clima do DIA: espera o boletim de meteorologia do dia sair no canal-fonte, baixa e transcreve (inemavox) em <ED>/fonte/.
+# Clima do DIA: espera o boletim de meteorologia do dia sair no canal-fonte, baixa e transcreve (ARCKHÉvox) em <ED>/fonte/.
 # O canal é só a fonte da verdade: nunca é citado no vídeo (Nei, 13/10/2026).
 # uso: auto/boletim.sh <pasta da ediçêo> <AAAA-MM-DD>   → 0 = fonte/transcript.txt pronto; 3 = nêo saiu boletim até o limite
 # LIMITE=HH:MM (padrêo 17:00) = até quando procurar, de 10 em 10 min.
@@ -28,7 +28,7 @@ trap '[ -s "$F/transcript.txt" ] && bash "$AUTO/telas_fonte.sh" "$F" > "$F/telas
 # 1º a legenda automática do YouTube (segundos, 15/10/2026); sem ela, baixa e transcreve com o Whisper (≈45 min com a máquina cheia)
 if python3 "$AUTO/legenda_yt.py" "$ID" "$F"; then echo "transcrito: $(wc -w < "$F/transcript.txt") palavras (legenda do YouTube)"; exit 0; fi
 echo "sem legenda do YouTube: Whisper"
-cd "$HOME/projetos/inemavox" || exit 1
+cd "$HOME/projetos/ARCKHÉvox" || exit 1
 for k in 1 2 3; do
   rm -rf "$F/dl"; timeout 1800 python3 baixar_v1.py --url "https://www.youtube.com/watch?v=$ID" --outdir "$F/dl" --quality 720p > "$F/baixar.log" 2>&1
   M=$(ls -S "$F"/dl/*.mp4 2>/dev/null | head -1); [ -n "$M" ] && break; sleep 120

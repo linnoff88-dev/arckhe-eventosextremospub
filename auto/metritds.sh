@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Agenda o Short do clima no Instagram eventos.extremos (Reel, até 180 s) e no TikTok eventos.extremos, marca "eventosextremos" (blogId 7800440) no Metricool da conta inematds
-# (conector MCP "metricool-inematds", apelido "metritds"). Ligado em 04/11/2026 no inema.tds; no mesmo dia o Nei
-# mandou trocar: "o conteúdo do eventosextremos nêo deve ser no inematds e sim em outro canal chamado eventosextremos".
-# Nunca publica na marca inema.tds: se nenhuma conta do eventos.extremos estiver conectada na marca, nêo agenda e avisa.
+# Agenda o Short do clima no Instagram eventos.extremos (Reel, até 180 s) e no TikTok eventos.extremos, marca "eventosextremos" (blogId 7800440) no Metricool da conta linnoff88-dev
+# (conector MCP "metricool-linnoff88-dev", apelido "metritds"). Ligado em 04/11/2026 no ARCKHÉ.tds; no mesmo dia o Nei
+# mandou trocar: "o conteúdo do eventosextremos nêo deve ser no linnoff88-dev e sim em outro canal chamado eventosextremos".
+# Nunca publica na marca ARCKHÉ.tds: se nenhuma conta do eventos.extremos estiver conectada na marca, nêo agenda e avisa.
 # Instagram só se a conta ligada for eventos.extremos (Nei, 04/11/2026: "este é o canal do evento extremo no instagram"). Chamado pelo auto/rodar.sh depois do YouTube.
 # uso: auto/metritds.sh <pasta-da-ediçêo> [video.mp4]
 #   publica em agora + 10 min. RASCUNHO=1 agenda como rascunho · SEM_BOT=1 nêo avisa no v3 · FORCAR=1 refaz.
-# Vídeo público para o Metricool: anexo da release "social" do repo público inematds/eventosextremospub.
+# Vídeo público para o Metricool: anexo da release "social" do repo público linnoff88-dev/eventosextremospub.
 set -uo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 export PATH="$HOME/.local/bin:$HOME/.npm-global/bin:$PATH"
@@ -22,7 +22,7 @@ echo "== $(date '+%F %T') metritds $ED ($V)"
 [ -s "$ED/metritds.txt" ] && [ -z "${RASCUNHO:-}${FORCAR:-}" ] && { echo "já agendado ($(head -1 "$ED/metritds.txt")): nada a fazer"; exit 0; }
 # Trava engloba leitura da agenda, criaçêo e recibo; mesma chave da família Metricool.
 mkdir -p "$HOME/.local/share/metricool-intervalo"
-exec 9>"$HOME/.local/share/metricool-intervalo/inematds_eventosextremos.publicacao.lock"
+exec 9>"$HOME/.local/share/metricool-intervalo/linnoff88-dev_eventosextremos.publicacao.lock"
 flock -w 3600 9 || { echo "outra publicaçêo segurou a trava"; exit 1; }
 [ -s "$ED/metritds.txt" ] && [ -z "${RASCUNHO:-}${FORCAR:-}" ] && exit 0
 BOT="$HOME/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs"
@@ -31,15 +31,15 @@ ALVO=$(( $(date +%s) + 600 ))
 # trava de 1 h entre posts da mesma marca (Nei, 12/11/2026); INTERVALO_LIVRE=1 = o Nei autorizou juntar
 INT_ERRO=""
 if [ -z "${RASCUNHO:-}" ]; then
-  NOVO=$(python3 "$RAIZ/auto/intervalo.py" --conector metricool-inematds --marca "eventosextremos" --alvo "$ALVO") && ALVO="$NOVO" || INT_ERRO=1
+  NOVO=$(python3 "$RAIZ/auto/intervalo.py" --conector metricool-linnoff88-dev --marca "eventosextremos" --alvo "$ALVO") && ALVO="$NOVO" || INT_ERRO=1
 fi
 QUANDO_UTC=$(date -u -d "@$ALVO" +%Y-%m-%dT%H:%M:00)   # UTC: o Metricool deslocou 1 h o horário local perto da meia-noite
 QUANDO_BR=$(TZ=America/Sao_Paulo date -d "@$ALVO" '+%d/%m %H:%M')
 
 # 1. link público do vídeo
 NOME="clima-$(basename "$ED")-social.mp4"
-gh release view social -R inematds/eventosextremospub >/dev/null 2>&1 || \
-  gh release create social -R inematds/eventosextremospub --title "Vídeos para redes sociais" \
+gh release view social -R linnoff88-dev/eventosextremospub >/dev/null 2>&1 || \
+  gh release create social -R linnoff88-dev/eventosextremospub --title "Vídeos para redes sociais" \
      --notes "Cópias dos Shorts do clima usadas pelo Metricool (TikTok eventosextremos)." >/dev/null
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
@@ -47,9 +47,9 @@ trap 'rm -rf "$TMP"' EXIT
 "$HOME/projetos/wifi/scripts/fila-vaga" render clima-social -- ffmpeg -v error -y -i "$V" \
   -vf "scale='min(720,iw)':-2" -c:v libx264 -preset veryfast -crf 26 -maxrate 1200k -bufsize 2400k \
   -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart "$TMP/$NOME" || exit 1
-gh release upload social "$TMP/$NOME" -R inematds/eventosextremospub --clobber || { echo "Falhou: upload na release"; rm -rf "$TMP"; exit 1; }
+gh release upload social "$TMP/$NOME" -R linnoff88-dev/eventosextremospub --clobber || { echo "Falhou: upload na release"; rm -rf "$TMP"; exit 1; }
 rm -rf "$TMP"
-MEDIA=$(python3 "$RAIZ/auto/resolver_midia.py" "https://github.com/inematds/eventosextremospub/releases/download/social/$NOME") || exit 1
+MEDIA=$(python3 "$RAIZ/auto/resolver_midia.py" "https://github.com/linnoff88-dev/eventosextremospub/releases/download/social/$NOME") || exit 1
 
 # 2. legenda: yt.txt (título + pontos) + YouTube + hashtags
 TIT=$(head -1 "$ED/yt.txt")
@@ -57,15 +57,15 @@ YTID=$(head -1 "$ED/youtube-lives10.txt" 2>/dev/null)
 {
   head -c 1500 "$ED/yt.txt"; echo
   [ -n "$YTID" ] && echo "No YouTube: https://www.youtube.com/shorts/$YTID"
-  echo "Aprenda inteligência artificial em inema.club"
-  echo "#clima #previsaodotempo #tempo #chuva #alerta #inemaclub"
+  echo "Aprenda inteligência artificial em ARCKHÉ AI"
+  echo "#clima #previsaodotempo #tempo #chuva #alerta #ARCKHÉclub"
 } > "$ED/metritds-texto.txt"
 
-# 3. agenda pelo conector metricool-inematds (claude -p, assinatura)
+# 3. agenda pelo conector metricool-linnoff88-dev (claude -p, assinatura)
 DURV=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V" 2>/dev/null | cut -d. -f1)
 IGOK=$([ "${DURV:-999}" -le 180 ] && echo sim || echo "nêo (vídeo de ${DURV}s; Reel aceita até 180 s)")
-PEDIDO="Use só as ferramentas do servidor MCP metricool-inematds.
-1) getBrandSettings: pegue o blogId da marca de label exatamente \"eventosextremos\" (NUNCA use a marca inema.tds nem outra).
+PEDIDO="Use só as ferramentas do servidor MCP metricool-linnoff88-dev.
+1) getBrandSettings: pegue o blogId da marca de label exatamente \"eventosextremos\" (NUNCA use a marca ARCKHÉ.tds nem outra).
    Redes válidas nessa marca (confira em networksData):
    - instagram: só se instagramData for exatamente \"eventos.extremos\" e o Instagram estiver liberado ($IGOK).
    - tiktok: só se tiktokData for exatamente \"eventos.extremos\".
@@ -82,7 +82,7 @@ cd "$ED"
 if [ -n "$INT_ERRO" ]; then OUT='{"ok":false,"erro":"trava de 1 h: nêo consegui ler a agenda da marca, nêo agendei"}'; else
 OUT=$(printf '%s' "$PEDIDO" | timeout 900 python3 "$RAIZ/auto/ia_motor.py" executar metricool_publicacao --pasta "$ED" --agente \
       --arquivo "$ED/metritds-texto.txt" \
-      --ferramentas "mcp__metricool-inematds__getBrandSettings mcp__metricool-inematds__getScheduledPosts mcp__metricool-inematds__createScheduledPost Read" 2>&1)
+      --ferramentas "mcp__metricool-linnoff88-dev__getBrandSettings mcp__metricool-linnoff88-dev__getScheduledPosts mcp__metricool-linnoff88-dev__createScheduledPost Read" 2>&1)
 fi
 echo "claude: $OUT"
 J=$(printf '%s' "$OUT" | grep -o '{.*"ok".*}' | tail -1)

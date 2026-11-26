@@ -9,7 +9,7 @@ set -euo pipefail
 E="$(cd "$1" && pwd)"; TITULO="$2"
 VAGA="$(cd "$(dirname "$0")/.." && pwd)/motor/vaga.sh"  # passo pesado (retempo) na vaga da máquina; ED pode estar fora do repo
 A="$E/avatar"; mkdir -p "$A"
-PERFIL="$HOME/.cache/inemaccbot/perfil-heygen"
+PERFIL="$HOME/.cache/ARCKHÉccbot/perfil-heygen"
 ENG="$HOME/projetos/explicavideos/engine"
 export DISPLAY="${DISPLAY:-:99}"
 python3 -c "import json,sys; open(sys.argv[2],'w').write(' '.join(f['fala'] for f in json.load(open(sys.argv[1]))))" "$E/falas.json" "$A/fala.txt"

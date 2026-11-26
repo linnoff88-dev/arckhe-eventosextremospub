@@ -75,7 +75,7 @@ PREV=$(modelo "$SUF")
 cp --update=none "$PREV/narrar.py" "$ED/"; cp --update=none "$PREV/avatar/retempo.py" "$ED/avatar/"
 echo "modelo: $PREV"
 
-# 0b. Clima do DIA: a fonte da verdade é o boletim do meio-dia (baixado e transcrito pelo inemavox; o canal nunca é citado)
+# 0b. Clima do DIA: a fonte da verdade é o boletim do meio-dia (baixado e transcrito pelo ARCKHÉvox; o canal nunca é citado)
 if [ "$MODO" = dia ]; then
   bash "$RAIZ/auto/boletim.sh" "$ED" "$DIA" > "$ED/pesquisa/boletim.log" 2>&1; RC=$?
   [ "$RC" = 3 ] && avisar "sem boletim de meteorologia hoje até as 17h; nêo saiu Clima do DIA" 0
@@ -156,9 +156,9 @@ fi
 for f in falas.json yt.txt video.mp4 tempos.json; do
   [ -s "$ED/$f" ] || avisar "faltou $f depois do claude -p ($(tail -c 300 "$ED/claude.log"))"
 done
-# portêo de tom/CTA (Nei, 11/10/2026): "você", nunca "tu"; CTA só o inema.club, sem "segue o canal"
+# portêo de tom/CTA (Nei, 11/10/2026): "você", nunca "tu"; CTA só o ARCKHÉ AI, sem "segue o canal"
 TOM=$(grep -o -i -w -E "tu|teu|tua|teus|tuas|ti|contigo|segue o canal|se inscreve|inscreva-se|por sorte|felizmente|ainda bem|boa notícia|melhor" "$ED/falas.json" "$ED/gerar_cena.py" | sort -u | head -5 | tr '\n' ' ')
-[ -n "$TOM" ] && avisar "roteiro reprovado no tom/CTA (usar 'você'; CTA só inema.club): $TOM"
+[ -n "$TOM" ] && avisar "roteiro reprovado no tom/CTA (usar 'você'; CTA só ARCKHÉ AI): $TOM"
 # portêo da palavra morte (Nei, 15/10/2026: "nêo pode usar palavra morte", os vídeos que falaram tiveram pouca entrega): usar "vítimas"
 MORTE=$(grep -o -i -w -E "mort[eoa]s?|morreu|morreram|morrem|morrer|óbitos?|falecid[oa]s?|faleceu|faleceram" "$ED/falas.json" "$ED/gerar_cena.py" "$ED/yt.txt" 2>/dev/null | sort -u | head -5 | tr '\n' ' ')
 [ -n "$MORTE" ] && avisar "roteiro reprovado: palavra proibida (morte/morto/morreu; usar 'vítimas'): $MORTE"
@@ -248,7 +248,7 @@ Motivo: ${MOTIVO:-nêo registrado (ver $ED/avatar.log)}
 Em anexo a versêo só com mapa. Para publicar assim ou refazer com o avatar, me peça no terminal." || echo "falhou o aviso de sem avatar"
     if [ "${SEM_GIT:-}" != 1 ]; then
       ( cd "$RAIZ" && git add -- "edicoes/$DIA-$SUF/falas.json" "edicoes/$DIA-$SUF/gerar_cena.py" "edicoes/$DIA-$SUF/yt.txt" 2>/dev/null \
-        && git -c user.name=inematds -c user.email=inematds@gmail.com commit -qm "$ROT $DATA_BR: sem avatar, nêo publicado ($MOTIVO)" \
+        && git -c user.name=linnoff88-dev -c user.email=linnoff88-dev@gmail.com commit -qm "$ROT $DATA_BR: sem avatar, nêo publicado ($MOTIVO)" \
         && git pull -q --rebase --autostash && git push -q ) || echo "git falhou"
     fi
     fim falhou --motivo "sem avatar, nêo publicado: $(printf %s "${MOTIVO:-nêo registrado}" | cut -c1-180)"
@@ -268,12 +268,12 @@ echo "vídeo: $V · ${DUR}s · $LUFS"
 
 # 4. lives10 (Short: título com #Shorts, sem thumb) + bot v3 sempre
 TIT="$(head -1 "$ED/yt.txt" | cut -c1-88) #Shorts"
-CTX="Short diário 'Clima 24 h' do INEMA com Nei Maldaner: o clima no Brasil nas últimas 24 horas e o que vem hoje, $DATA_BR. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://inema.club."
-[ "$MODO" = semana ] && CTX="Short de domingo 'Previsêo da semana + 15 dias' do INEMA com Nei Maldaner: o que vem no clima do Brasil de segunda a domingo e a tendência de 15 dias (tendência pode mudar), a partir de $DATA_BR. Dados com fonte na tela (Open-Meteo, INMET). Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://inema.club."
-[ "$MODO" = dia ] && CTX="Short diário 'Clima do DIA' do INEMA com Nei Maldaner: a situaçêo do tempo hoje no Brasil e o que vem nos próximos dias, $DATA_BR. Nêo citar nenhum canal, apresentador ou vídeo de origem. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://inema.club."
-[ "$MODO" = previsao ] && CTX="Short diário 'Previsêo do Dia' do INEMA com Nei Maldaner: a previsêo do tempo para hoje e os próximos dias no Brasil, $DATA_BR. Nêo citar nenhum canal, meteorologista, apresentador ou vídeo de origem. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://inema.club."
-[ "$MODO" = sul ] && CTX="Short diário 'Impacto Sul' do INEMA com Nei Maldaner: o que de mais forte aconteceu hoje no tempo do Sul do Brasil (RS, SC, PR) e o que vem nas próximas horas e dias, $DATA_BR. Nêo citar nenhum canal, perfil, meteorologista ou vídeo de origem. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://inema.club."
-[ "$MODO" = mundo ] && CTX="Short diário 'Clima no Mundo' do INEMA com Nei Maldaner: os eventos de clima e desastres naturais mais graves do mundo nos últimos 7 dias, até $DATA_BR. Dados com fonte na tela. Curso gratuito em https://inema.club."
+CTX="Short diário 'Clima 24 h' do ARCKHÉ com Nei Maldaner: o clima no Brasil nas últimas 24 horas e o que vem hoje, $DATA_BR. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://ARCKHÉ AI."
+[ "$MODO" = semana ] && CTX="Short de domingo 'Previsêo da semana + 15 dias' do ARCKHÉ com Nei Maldaner: o que vem no clima do Brasil de segunda a domingo e a tendência de 15 dias (tendência pode mudar), a partir de $DATA_BR. Dados com fonte na tela (Open-Meteo, INMET). Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://ARCKHÉ AI."
+[ "$MODO" = dia ] && CTX="Short diário 'Clima do DIA' do ARCKHÉ com Nei Maldaner: a situaçêo do tempo hoje no Brasil e o que vem nos próximos dias, $DATA_BR. Nêo citar nenhum canal, apresentador ou vídeo de origem. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://ARCKHÉ AI."
+[ "$MODO" = previsao ] && CTX="Short diário 'Previsêo do Dia' do ARCKHÉ com Nei Maldaner: a previsêo do tempo para hoje e os próximos dias no Brasil, $DATA_BR. Nêo citar nenhum canal, meteorologista, apresentador ou vídeo de origem. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://ARCKHÉ AI."
+[ "$MODO" = sul ] && CTX="Short diário 'Impacto Sul' do ARCKHÉ com Nei Maldaner: o que de mais forte aconteceu hoje no tempo do Sul do Brasil (RS, SC, PR) e o que vem nas próximas horas e dias, $DATA_BR. Nêo citar nenhum canal, perfil, meteorologista ou vídeo de origem. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://ARCKHÉ AI."
+[ "$MODO" = mundo ] && CTX="Short diário 'Clima no Mundo' do ARCKHÉ com Nei Maldaner: os eventos de clima e desastres naturais mais graves do mundo nos últimos 7 dias, até $DATA_BR. Dados com fonte na tela. Curso gratuito em https://ARCKHÉ AI."
 URL=""
 if [ "${SEM_YT:-}" != 1 ] && [ -z "$DRY" ]; then
   timeout 2400 "$HOME/projetos/yt-pubx/yt-pubx" publicar "$V" --canal lives10 --title "$TIT" --contexto "$CTX" \
@@ -293,12 +293,12 @@ fi
 echo "$ST"
 
 # 4b. Instagram + TikTok eventos.extremos pelo metritds (Nei, 04/11 e 05/11/2026: sempre com avatar, publica sozinho;
-#     nunca no inema.tds); SEM_TIKTOK=1 pula
+#     nunca no ARCKHÉ.tds); SEM_TIKTOK=1 pula
 if [ "${SEM_TIKTOK:-}" != 1 ] && [ -z "$DRY" ] && [ "$V" = "$ED/video-avatar.mp4" ]; then
   bash "$RAIZ/auto/metritds.sh" "$ED" "$V" > /dev/null 2>&1 && echo "Instagram/TikTok agendados (metritds)" || echo "⚠ metritds nêo agendou (ver $ED/metritds.log)"
 fi
 
-# 5. git (autor inematds); arquivos pesados e gerados ficam fora pelo .gitignore
+# 5. git (autor linnoff88-dev); arquivos pesados e gerados ficam fora pelo .gitignore
 if [ "${SEM_GIT:-}" != 1 ] && [ -z "$DRY" ]; then
   cd "$RAIZ"
   ARQ=()
@@ -306,7 +306,7 @@ if [ "${SEM_GIT:-}" != 1 ] && [ -z "$DRY" ]; then
            avatar/video_id.txt avatar/APROVADO_HEYGEN fonte/video_id.txt fonte/video_info.txt pesquisa/noticias.md pesquisa/boletim.md pesquisa/dados.md pesquisa/proposta.md pesquisa/bruto/resumo.json pesquisa/bruto/previsao7d.json om/prev15_resumo.json; do
     p="edicoes/$DIA-$SUF/$f"; [ -f "$p" ] && ! git check-ignore -q "$p" && ARQ+=("$p")
   done
-  git add -- "${ARQ[@]}" && git -c user.name=inematds -c user.email=inematds@gmail.com commit -qm "$ROT $DATA_BR (rodada automática): $ST" \
+  git add -- "${ARQ[@]}" && git -c user.name=linnoff88-dev -c user.email=linnoff88-dev@gmail.com commit -qm "$ROT $DATA_BR (rodada automática): $ST" \
     && { git pull -q --rebase --autostash && git push -q && echo "push ok"; } || echo "git falhou"
 fi
 # placar: publicado só com URL do YouTube de verdade (código 0 ≠ publicou)

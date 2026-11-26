@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Previsêo do Dia (Nei, 15/10/2026): pega o último vídeo do canal de previsêo (YouTube UCGEnQh_FXX9Qny0BqmUbZ2g), baixa e transcreve (inemavox) em <ED>/fonte/.
+# Previsêo do Dia (Nei, 15/10/2026): pega o último vídeo do canal de previsêo (YouTube UCGEnQh_FXX9Qny0BqmUbZ2g), baixa e transcreve (ARCKHÉvox) em <ED>/fonte/.
 # O canal é só a fonte da verdade: nunca é citado no vídeo (mesma regra do Clima do DIA).
 # Prefere o vídeo de HOJE (o canal posta entre 08:30 e 09:45, às vezes ao meio-dia): procura de 10 em 10 min até ESPERA (padrêo 12:00);
 # sem vídeo de hoje, usa o último ainda nêo usado de ONTEM; nada disso → sai 3. Vídeo já usado fica em auto/previsao-usados.txt.
@@ -48,7 +48,7 @@ timeout 90 yt-dlp --skip-download --print "%(upload_date)s|%(title)s" -- "$URL" 
 # 1º a legenda automática do YouTube (segundos, 15/10/2026); sem ela, baixa e transcreve com o Whisper (≈45 min com a máquina cheia)
 if [ "${ID#fb:}" = "$ID" ] && python3 "$AUTO/legenda_yt.py" "$ID" "$F"; then echo "$ID $DIA" >> "$USADOS"; echo "transcrito: $(wc -w < "$F/transcript.txt") palavras (legenda do YouTube)"; exit 0; fi
 echo "sem legenda do YouTube: Whisper"
-cd "$HOME/projetos/inemavox" || exit 1
+cd "$HOME/projetos/ARCKHÉvox" || exit 1
 for k in 1 2 3; do
   rm -rf "$F/dl"; timeout 1800 python3 baixar_v1.py --url "$URL" --outdir "$F/dl" --quality 720p > "$F/baixar.log" 2>&1
   M=$(ls -S "$F"/dl/*.mp4 2>/dev/null | head -1); [ -n "$M" ] && break; sleep 120

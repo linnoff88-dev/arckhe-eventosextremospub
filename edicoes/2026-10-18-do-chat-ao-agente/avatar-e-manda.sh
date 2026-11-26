@@ -22,6 +22,6 @@ log "video-avatar.mp4 pronto (${D}s, ${I} LUFS)"
 V="$E/video-avatar.mp4"; [ "$(stat -c%s "$V")" -lt 48000000 ] || { V="$E/video-avatar-bot.mp4"; ffmpeg -v error -y -i "$E/video-avatar.mp4" -c:v libx264 -crf 27 -maxrate 3M -bufsize 6M -c:a copy -movflags +faststart "$V"; }
 [ "${SEM_BOT:-}" = 1 ] && { log "SEM_BOT: nêo enviado"; exit 0; }
 rm -f "$V.envio-v3.json"
-node "$BOT" "$V" "Do chat ao agente · reel 9:16 no motor do eventosextremospub · eventos.inema.pro/do-chat-ao-agente · ${D}s · com avatar · NêO publicado" >> "$E/avatar.log" 2>&1 \
+node "$BOT" "$V" "Do chat ao agente · reel 9:16 no motor do eventosextremospub · eventos.ARCKHÉ.pro/do-chat-ao-agente · ${D}s · com avatar · NêO publicado" >> "$E/avatar.log" 2>&1 \
   && log "bot v3 msg $(python3 -c "import json;print(json.load(open('$V.envio-v3.json'))['message_id'])")" || log "FALHOU bot v3"
 log "fim"

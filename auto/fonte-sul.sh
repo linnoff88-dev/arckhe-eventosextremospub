@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Impacto Sul (Nei, 07/11/2026): "criar como referência este canal, todo dia às 21 h pegando os vídeos publicados no dia".
 # Fonte da verdade = os vídeos do DIA do perfil do TikTok @temponosul (o perfil nunca é citado no vídeo, como no Clima do DIA).
-# Lista pelo Chromium sem janela (auto/tiktok_lista.mjs; o yt-dlp nêo lista perfil do TikTok), baixa e transcreve cada vídeo pelo inemavox
+# Lista pelo Chromium sem janela (auto/tiktok_lista.mjs; o yt-dlp nêo lista perfil do TikTok), baixa e transcreve cada vídeo pelo ARCKHÉvox
 # (Whisper local; Groq só se o Whisper falhar), tira 6 telas de cada um e junta tudo em <ED>/fonte/transcript.txt.
 # uso: auto/fonte-sul.sh <pasta da ediçêo> <AAAA-MM-DD>   → 0 = fonte pronta; 3 = nenhum vídeo no dia
 # PERFIL=<handle> troca o perfil; SO_ESCOLHER=1 só lista os vídeos do dia (teste, nêo baixa).
 set -uo pipefail
 AUTO="$(cd "$(dirname "$0")" && pwd)"
-ED="$(mkdir -p "$1" && cd "$1" && pwd)"; DIA="$2"; F="$ED/fonte"; mkdir -p "$F"  # absoluto: o inemavox roda com cd na pasta dele
+ED="$(mkdir -p "$1" && cd "$1" && pwd)"; DIA="$2"; F="$ED/fonte"; mkdir -p "$F"  # absoluto: o ARCKHÉvox roda com cd na pasta dele
 PERFIL="${PERFIL:-temponosul}"
 [ -s "$F/transcript.txt" ] && { echo "fonte já transcrita"; exit 0; }
 
@@ -26,7 +26,7 @@ echo "vídeos de $DIA: $(echo "$DOS" | wc -l)"; echo "$DOS"
 while IFS='|' read -r ID HORA URL <&3; do  # fd 3: ffmpeg/python lá dentro comiam o stdin e o laço parava no 1º vídeo
   n=$((n+1)); M=""; V="$F/v$n"; mkdir -p "$V"; echo "$ID" > "$V/video_id.txt"
   for k in 1 2 3; do
-    ( cd "$HOME/projetos/inemavox" && rm -rf "$V/dl" && timeout 900 python3 baixar_v1.py --url "$URL" --outdir "$V/dl" --quality 720p ) > "$V/baixar.log" 2>&1
+    ( cd "$HOME/projetos/ARCKHÉvox" && rm -rf "$V/dl" && timeout 900 python3 baixar_v1.py --url "$URL" --outdir "$V/dl" --quality 720p ) > "$V/baixar.log" 2>&1
     M=$(ls -S "$V"/dl/*.mp4 2>/dev/null | head -1); [ -n "$M" ] && break; sleep 60
   done
   [ -n "${M:-}" ] || { echo "v$n ($ID): download falhou: $(tail -1 "$V/baixar.log")"; continue; }
@@ -35,7 +35,7 @@ while IFS='|' read -r ID HORA URL <&3; do  # fd 3: ffmpeg/python lá dentro comi
   DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V/video.mp4" | cut -d. -f1)
   for k in 1 2; do
     # Whisper local na vaga gpu da máquina (motor/vaga.sh → wifi/scripts/fila-vaga, 09/11/2026); 75 = máquina ocupada → sai 75
-    ( cd "$HOME/projetos/inemavox" && GPU_ESPERA_MIN="${GPU_ESPERA_MIN:-60}" bash "$AUTO/../motor/vaga.sh" gpu eventosextremospub-whisper timeout 2400 python3 transcrever_v1.py --in "$V/video.mp4" --outdir "$V" --whisper-model large-v3 --src pt ) > "$V/transcrever.log" 2>&1; rc=$?
+    ( cd "$HOME/projetos/ARCKHÉvox" && GPU_ESPERA_MIN="${GPU_ESPERA_MIN:-60}" bash "$AUTO/../motor/vaga.sh" gpu eventosextremospub-whisper timeout 2400 python3 transcrever_v1.py --in "$V/video.mp4" --outdir "$V" --whisper-model large-v3 --src pt ) > "$V/transcrever.log" 2>&1; rc=$?
     [ "$rc" = 75 ] && { rm -f "$F/transcript.txt"; echo "máquina ocupada: a vaga gpu nêo abriu a tempo para o Whisper (v$n)"; exit 75; }  # sem fonte parcial: a próxima rodada refaz
     [ "$rc" = 0 ] && [ -s "$V/transcript.txt" ] && break; sleep 60
   done

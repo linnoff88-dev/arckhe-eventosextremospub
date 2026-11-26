@@ -16,6 +16,6 @@ Capa (Codex): rio cheio no interior do PR sob tempestade, "ALERTA LARANJA / EM 6
 | f7 7 dias | domingo 25 o mais chuvoso (191,4); Sudeste acumula mais (258,4); Curitiba 122,7; Cuiabá 40,1 °C | | Open-Meteo | previsêo |
 | f8 volumes | PR 1.793,1; Brasil 6.123,9 sem 6 sensores; capitais 792,0 em 7 dias | | CEMADEN, Open-Meteo | medido + previsêo |
 | f9 | "De que regiêo e de que cidade você é?" | — | — | — |
-| f10 | inema.club | — | — | — |
+| f10 | ARCKHÉ AI | — | — | — |
 
 Ressalvas: 6 sensores isolados descartados das somas (lista em dados.md); NOAA METAR fora (504), sem temperatura medida hoje; fogo sem comparaçêo com 20/10; sem relato de vítimas, desalojados ou estragos nas fontes da lista.

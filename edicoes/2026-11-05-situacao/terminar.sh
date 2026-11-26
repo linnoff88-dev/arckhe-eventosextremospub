@@ -40,7 +40,7 @@ LUFS=$(ffmpeg -nostats -i "$V" -af ebur128 -f null - 2>&1 | grep -A1 Integrated 
 ffmpeg -v error -y -i "$V" -vf "fps=1/9,scale=270:-1,tile=6x2" -frames:v 1 "$ED/folha-final.jpg" || true
 
 TIT="$(head -1 "$ED/yt.txt" | cut -c1-88) #Shorts"
-CTX="Short 'Situaçêo dos Eventos Extremos' do INEMA com Nei Maldaner: os impactos dos eventos extremos do dia anterior no Brasil (vídeos reais, números com fonte) e como o fenômeno acontece, $DATA_BR. Nêo citar canais, emissoras nem autores dos vídeos. Escreva 'vítimas', nunca 'mortes'. Curso gratuito em https://inema.club."
+CTX="Short 'Situaçêo dos Eventos Extremos' do ARCKHÉ com Nei Maldaner: os impactos dos eventos extremos do dia anterior no Brasil (vídeos reais, números com fonte) e como o fenômeno acontece, $DATA_BR. Nêo citar canais, emissoras nem autores dos vídeos. Escreva 'vítimas', nunca 'mortes'. Curso gratuito em https://ARCKHÉ AI."
 timeout 2400 "$HOME/projetos/yt-pubx/yt-pubx" publicar "$V" --canal lives10 --title "$TIT" --contexto "$CTX" --contexto-arquivo "$ED/yt.txt" > "$ED/publicar.log" 2>&1
 ID=$(grep -o 'watch?v=[A-Za-z0-9_-]*' "$ED/publicar.log" | tail -1 | cut -d= -f2)
 if [ -n "$ID" ]; then echo "$ID" > "$ED/youtube-lives10.txt"; ST="publicado no lives10: https://www.youtube.com/shorts/$ID"
@@ -50,5 +50,5 @@ node "$BOT" "$V" "$ROT · $DATA_BR · ${DUR}s · $LUFS · com avatar
 $ST
 $(tail -n +2 "$ED/yt.txt" | head -c 500)" || echo "falhou o envio ao bot"
 cd "$RAIZ" && git add -- edicoes/2026-11-05-situacao/{falas.json,gerar_cena.py,narrar.py,tempos.json,yt.txt,clipes.json,cortar_clipes.py,montar_clipes.py,terminar.sh,pesquisa/FATOS.md,avatar/tempos.json,avatar/video_id.txt,avatar/retempo.py,youtube-lives10.txt} 2>/dev/null
-git -c user.name=inematds -c user.email=inematds@gmail.com commit -qm "Situaçêo dos Eventos Extremos 05/11 (piloto): $ST" && git pull -q --rebase --autostash && git push -q && echo "push ok"
+git -c user.name=linnoff88-dev -c user.email=linnoff88-dev@gmail.com commit -qm "Situaçêo dos Eventos Extremos 05/11 (piloto): $ST" && git pull -q --rebase --autostash && git push -q && echo "push ok"
 echo "$ST"; echo "=== fim $(date '+%F %T')"

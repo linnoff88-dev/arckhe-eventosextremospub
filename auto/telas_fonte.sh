@@ -10,7 +10,7 @@ case "$ID" in fb:*) URL="https://www.facebook.com/reel/${ID#fb:}";; *) URL="http
 V="$F/video.mp4"
 if [ ! -s "$V" ]; then
   for Q in 720p 480p best; do  # o YouTube às vezes dá 403 numa qualidade e nêo em outra
-    ( cd "$HOME/projetos/inemavox" && rm -rf "$F/dl-telas" && timeout 1200 python3 baixar_v1.py --url "$URL" --outdir "$F/dl-telas" --quality "$Q" ) > "$F/telas-baixar.log" 2>&1
+    ( cd "$HOME/projetos/ARCKHÉvox" && rm -rf "$F/dl-telas" && timeout 1200 python3 baixar_v1.py --url "$URL" --outdir "$F/dl-telas" --quality "$Q" ) > "$F/telas-baixar.log" 2>&1
     V=$(ls -S "$F"/dl-telas/*.mp4 2>/dev/null | head -1); [ -n "$V" ] && break
   done
   [ -n "$V" ] || { echo "download das telas falhou: $(tail -1 "$F/telas-baixar.log")"; exit 1; }
