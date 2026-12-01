@@ -1,6 +1,6 @@
 # eventosextremospub
 
-[![Eventos Extremos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-eventosextremospub/guia/)
+[![Eventos Extremos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-eventosextremospub/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
