@@ -9,7 +9,7 @@ Refazer queimadas e Itaipu no formato 1 (explicavideo viral 16:9): 1ª imagem im
 - Motor (NêO commitado ainda): explicavideos viral.js/viral.css peça `colunas`, build_block VIRAL_TYPES+colunas, som_viral boom em colunas, mapa_geo base `brasil-uf` (biblioteca-mapas/brasil-uf/uf.geojson). Repo tem mudanças de outras sessões em build_block.py e v2.js — commitar só os hunks meus.
 - Roteiros visuais: <out>/visual/gerar_visual.py (59 e 58 shots).
 - numeros_extenso.py corrige algarismos do Whisper (testado: 53 trocas).
-- Lições gravadas: wifi/LESSONS.md (largo inventado) e eventosextremospub/CLAUDE.md.
+- Lições gravadas: wifi/LESSONS.md (largo inventado) e arckhe-eventosextremospub/CLAUDE.md.
 
 ## Próxima açêo
 Quando v1 (assembled-pt.json) e imagens existirem: olhar as capas, cor_neutra.py nas imagens, `SO_BUILD=1 pipe_viral.sh queimadas-viral sombrio-pulso` até 0 avisos, depois sem SO_BUILD; folha de quadros; bot v3; repetir Itaipu (noticia-urgente). YouTube só com ok do Nei. Longrun: longrun/2026-10-15-refaz-viral-queimadas-itaipu.

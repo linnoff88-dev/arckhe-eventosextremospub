@@ -1,6 +1,6 @@
 # eventosextremospub
 
-[![Eventos Extremos](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Eventos Extremos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-eventosextremospub/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ eventosextremospub es un conjunto de scripts que convierte una alerta de tiempo 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-eventosextremospub/
 
 ## Detalles
 

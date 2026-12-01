@@ -49,7 +49,7 @@ trap 'rm -rf "$TMP"' EXIT
   -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart "$TMP/$NOME" || exit 1
 gh release upload social "$TMP/$NOME" -R linnoff88-dev/eventosextremospub --clobber || { echo "Falhou: upload na release"; rm -rf "$TMP"; exit 1; }
 rm -rf "$TMP"
-MEDIA=$(python3 "$RAIZ/auto/resolver_midia.py" "https://github.com/linnoff88-dev/eventosextremospub/releases/download/social/$NOME") || exit 1
+MEDIA=$(python3 "$RAIZ/auto/resolver_midia.py" "https://github.com/linnoff88-dev/arckhe-eventosextremospub/releases/download/social/$NOME") || exit 1
 
 # 2. legenda: yt.txt (título + pontos) + YouTube + hashtags
 TIT=$(head -1 "$ED/yt.txt")

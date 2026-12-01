@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Roteiro visual VIRAL 16:9 da Previsêo do Dia 17/10/2026 (refaz do Short ZqAXBCjfGtY com o mesmo avatar).
-Deixas = trechos literais da fala gravada (eventosextremospub/edicoes/2026-10-17-previsao-do-dia/falas.json).
+Deixas = trechos literais da fala gravada (arckhe-eventosextremospub/edicoes/2026-10-17-previsao-do-dia/falas.json).
 A fonte (canal de meteorologia) nunca é citada; números de INMET e Open-Meteo como no yt.txt da ediçêo."""
 import json
 from pathlib import Path

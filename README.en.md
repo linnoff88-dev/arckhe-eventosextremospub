@@ -1,6 +1,6 @@
 # eventosextremospub
 
-[![Eventos Extremos](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Eventos Extremos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-eventosextremospub/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ eventosextremospub is a set of scripts that turns a severe-weather alert into a 
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-eventosextremospub/
 
 ## Details
 
