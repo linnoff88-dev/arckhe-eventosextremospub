@@ -223,7 +223,7 @@ AM = "#FACC15"
 CORES = {"tornado": "#ff2a1f", "tornados": "#ff2a1f", "rajadas": "#ff2a1f", "emergencia": "#ff2a1f", "granizo": "#96d2ff",
          "tempestade": "#ff8c1a", "telhados": "#ff8c1a", "afetadas": "#ff8c1a", "danificadas": "#ff8c1a", "giro": AM, "girar": AM,
          "supercelula": AM, "quente": "#ff8c1a", "frente": "#96d2ff", "fria": "#96d2ff", "inteligencia": AM, "artificial": AM}
-LUGAR = {"santa", "catarina", "chapeco", "guatambu", "xanxere", "parana", "maringa", "curitiba", "sul", "ARCKHÉclub", "onde", "aeroporto"}
+LUGAR = {"santa", "catarina", "chapeco", "guatambu", "xanxere", "parana", "maringa", "curitiba", "sul", "ARCKHÉ AI", "onde", "aeroporto"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

@@ -234,7 +234,7 @@ CORES = {"rompesse": "#ff2a1f", "ruptura": "#ff2a1f", "pior": "#ff2a1f", "falhan
          "alerta": "#ff2a1f", "nino": "#ff2a1f", "elnino": "#ff2a1f", "tregua": "#5ec8ff", "tendencia": "#FACC15",
          "regiao": "#FACC15", "cidade": "#FACC15", "comentarios": "#FACC15"}
 LUGAR = {"itaipu", "ufpr", "ciudad", "del", "este", "paraguai", "foz", "iguacu", "puerto", "iguazu", "argentina", "presidente",
-         "franco", "encarnacion", "posadas", "yacyreta", "cascavel", "cataratas", "parana", "sul", "ARCKHÉclub", "noaa"}
+         "franco", "encarnacion", "posadas", "yacyreta", "cascavel", "cataratas", "parana", "sul", "ARCKHÉ AI", "noaa"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

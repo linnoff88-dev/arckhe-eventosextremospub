@@ -169,7 +169,7 @@ CORES = {"chuva": "#5ec8ff", "agua": "#5ec8ff", "furacao": "#ff8c1a", "tufao": "
          "fumaca": "#ff8c1a", "quente": "#ff2a1f", "recorde": "#ff2a1f", "nino": "#ff2a1f", "calor": "#ff2a1f", "oceanos": "#5ec8ff",
          "enchente": "#3c96ff", "seca": "#ff8c1a", "mortos": "#ff2a1f", "comenta": "#ffd23f", "combustivel": "#ff8c1a"}
 LUGAR = {"tailandia", "japao", "oshima", "bangkok", "mexico", "jalisco", "florida", "alabama", "georgia", "california", "europa",
-         "panama", "herrera", "destin", "rufisque", "vallarta", "dacar", "senegal", "amazonia", "manaus", "pacifico", "golfo", "ARCKHÉclub", "planeta", "mundo",
+         "panama", "herrera", "destin", "rufisque", "vallarta", "dacar", "senegal", "amazonia", "manaus", "pacifico", "golfo", "ARCKHÉ AI", "planeta", "mundo",
          "polo", "simon", "isaias", "dujuan", "copernicus"}
 NUM = re.compile(r"\d")
 legenda = []

@@ -309,7 +309,7 @@ CORES = {"chuvoso": "#5ec8ff", "pluviometros": "#5ec8ff", "chuva": "#5ec8ff", "m
          "comenta": AM, "vitimas": "#ff2a1f", "estragos": "#ff8c1a", "atingidas": "#ff8c1a", "afetados": "#ff8c1a", "luz": "#ff8c1a", "frio": "#96d2ff", "temperatura": "#96d2ff", "tornado": "#ff2a1f", "lona": "#ff8c1a", "familias": "#ff8c1a", "granizo": "#ff8c1a", "tempestade": "#ff8c1a", "trovoada": "#ff8c1a", "temporal": "#ff8c1a", "seco": "#ff8c1a", "umidade": "#ff8c1a", "visibilidade": "#ff8c1a", "metros": "#ff8c1a", "inteligencia": AM, "artificial": AM}
 LUGAR = {"santa", "catarina", "rio", "grande", "sul", "gauchas", "belo", "horizonte", "confins", "minas", "brumadinho", "dourados", "mato", "grosso",
          "maranhao", "nordeste", "norte", "quarta", "quinta", "sextafeira", "capitais", "hoje", "domingo",
-         "ARCKHÉclub", "cidade", "regiao", "cidades"}
+         "ARCKHÉ AI", "cidade", "regiao", "cidades"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

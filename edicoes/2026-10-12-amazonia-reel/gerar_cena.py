@@ -121,7 +121,7 @@ fontes = [
 
 CORES = {"fogo": "#ff5a14", "focos": "#ff5a14", "fumaca": "#ff8c1a", "seca": "#ff8c1a", "enchente": "#3c96ff", "oceanos": "#5ec8ff",
          "quente": "#ff2a1f", "recorde": "#ff2a1f", "nino": "#ff2a1f", "comenta": "#ffd23f", "asma": "#ffd23f", "escola": "#ff8c1a"}
-LUGAR = {"amazonia", "manaus", "para", "negro", "ARCKHÉclub", "pais"}
+LUGAR = {"amazonia", "manaus", "para", "negro", "ARCKHÉ AI", "pais"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

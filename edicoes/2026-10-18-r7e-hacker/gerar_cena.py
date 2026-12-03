@@ -99,7 +99,7 @@ fontes = [{"ini": .3, "fim": DUR, "html": "<b>ataque ao OpenCode</b> · relatos 
 CORES = {"hackers": "#ff2a1f", "roubaram": "#ff2a1f", "chaves": "#FACC15", "chave": "#FACC15", "opencode": "#FACC15",
          "noite": "#ff2a1f", "proxima": "#ff2a1f", "senha": "#FACC15", "teto": "#FACC15", "especialista": "#FACC15",
          "limite": "#FACC15", "alarme": "#FACC15", "cancela": "#FACC15", "susto": "#ff2a1f", "aviso": "#FACC15",
-         "us1700": "#ff2a1f", "1700": "#ff2a1f", "ARCKHÉclub": "#FACC15", "comentarios": "#FACC15", "link": "#FACC15"}
+         "us1700": "#ff2a1f", "1700": "#ff2a1f", "ARCKHÉ AI": "#FACC15", "comentarios": "#FACC15", "link": "#FACC15"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

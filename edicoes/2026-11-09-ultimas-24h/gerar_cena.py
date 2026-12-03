@@ -294,7 +294,7 @@ CORES = {"chuvoso": "#5ec8ff", "pluviometros": "#5ec8ff", "chuva": "#5ec8ff", "m
          "desaparecidas": "#ff2a1f", "temporal": "#ff8c1a", "luz": AM, "imoveis": AM, "tempestade": "#ff8c1a", "alerta": "#ff2a1f", "inteligencia": AM, "artificial": AM}
 LUGAR = {"rio", "minas", "curitiba", "nova", "iguacu", "macico", "mendanha", "serra", "petropolis", "governador", "valadares", "tumiritinga",
          "petrolina", "paulo", "afonso", "maranhao", "bahia", "teresina", "norte", "inmet", "domingo", "madrugada", "quarta", "sexta", "hoje",
-         "capitais", "ARCKHÉclub", "cidade", "regiao", "cidades", "jovens"}
+         "capitais", "ARCKHÉ AI", "cidade", "regiao", "cidades", "jovens"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

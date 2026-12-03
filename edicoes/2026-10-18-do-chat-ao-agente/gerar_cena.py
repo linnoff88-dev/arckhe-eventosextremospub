@@ -112,7 +112,7 @@ fontes = [{"ini": .3, "fim": DUR, "html": "<b>eventos.ARCKHÉ AI</b>/do-chat-ao-
 CORES = {"chat": "#FACC15", "agentes": "#FACC15", "terminal": "#FACC15", "oswork": "#FACC15", "jarvis": "#FACC15",
          "telegram": "#FACC15", "filas": "#FACC15", "ARCKHÉccbot": "#FACC15", "redes": "#FACC15", "automatico": "#FACC15",
          "para": "#ff2a1f", "milagre": "#ff2a1f", "empaca": "#ff2a1f", "dormir": "#FACC15", "comentarios": "#FACC15",
-         "sequencia": "#FACC15", "gratuito": "#FACC15", "ARCKHÉclub": "#FACC15"}
+         "sequencia": "#FACC15", "gratuito": "#FACC15", "ARCKHÉ AI": "#FACC15"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

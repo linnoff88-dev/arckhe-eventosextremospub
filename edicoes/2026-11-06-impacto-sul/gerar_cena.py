@@ -307,7 +307,7 @@ CORES = {"chuva": "#5ec8ff", "chover": "#5ec8ff", "milimetros": "#5ec8ff", "volu
          "destroi": "#ff2a1f", "destruidas": "#ff2a1f", "tempestade": "#ff8c1a", "tempestades": "#ff8c1a", "aviso": "#ff8c1a",
          "atencao": "#ff8c1a", "rajadas": "#96d2ff", "quilometros": "#96d2ff", "abafado": "#ff8c1a",
          "comenta": AM, "inteligencia": AM, "artificial": AM}
-LUGAR = {"sul", "alpestre", "gaucho", "catarinense", "parana", "santa", "catarina", "curitiba", "amazonia", "ARCKHÉclub", "cidade"}
+LUGAR = {"sul", "alpestre", "gaucho", "catarinense", "parana", "santa", "catarina", "curitiba", "amazonia", "ARCKHÉ AI", "cidade"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

@@ -266,7 +266,7 @@ CORES = {"chuva": "#5ec8ff", "chove": "#5ec8ff", "chuvas": "#5ec8ff", "tempestad
          "seco": "#ff8c1a", "frio": "#96d2ff", "geada": "#96d2ff", "zero": "#96d2ff", "gear": "#96d2ff", "milimetros": "#5ec8ff",
          "graus": "#ff2a1f", "calor": "#ff2a1f", "quente": "#ff2a1f", "fria": "#96d2ff", "severo": "#ff8c1a", "irregular": "#ff8c1a", "excesso": "#5ec8ff", "agua": "#5ec8ff", "granizo": "#96d2ff", "gelo": "#96d2ff", "trovoada": "#ff8c1a", "tempestade": "#ff8c1a", "laranja": "#ff8c1a", "vento": "#ff8c1a", "instaveis": "#ff8c1a", "comenta": AM, "inteligencia": AM, "artificial": AM}
 LUGAR = {"sul", "parana", "paraguai", "argentina", "oeste", "gaucho", "catarinense", "horizontina", "miraguai", "palmitinho", "mato", "grosso",
-         "teresina", "piaui", "amazonas", "acre", "rondonia", "nordeste", "curitiba", "sao", "paulo", "serra", "ARCKHÉclub", "onde"}
+         "teresina", "piaui", "amazonas", "acre", "rondonia", "nordeste", "curitiba", "sao", "paulo", "serra", "ARCKHÉ AI", "onde"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

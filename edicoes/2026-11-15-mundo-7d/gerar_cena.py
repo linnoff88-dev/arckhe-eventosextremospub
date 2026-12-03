@@ -112,7 +112,7 @@ fontes=[
 ]
 AM="#FACC15"
 CORES={"vitimas":"#ff8c1a","recorde":"#5ec8ff","atingidas":"#5ec8ff","atingidos":"#5ec8ff","calor":"#ff8c1a","chuvas":"#5ec8ff","estimativa":"#ff8c1a","possivelmente":"#ff8c1a"}
-LUGAR={"gaza","tailandia","somalia","jowhar","madeira","portugal","weipa","australia","bengala","ARCKHÉ","ARCKHÉclub","regiao","cidade"}
+LUGAR={"gaza","tailandia","somalia","jowhar","madeira","portugal","weipa","australia","bengala","ARCKHÉ","ARCKHÉ AI","regiao","cidade"}
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
