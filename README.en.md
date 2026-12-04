@@ -1,6 +1,6 @@
 # eventosextremospub
 
-[![Eventos Extremos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-eventosextremospub/
+[![Eventos Extremos](https://linnoff88-dev.github.io/arckhe-eventosextremospub/guia/)](https://linnoff88-dev.github.io/arckhe-eventosextremospub/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -50,7 +50,7 @@ node motor/render.mjs $E --quadros 0,10,30                        # frame previe
 motor/montar.sh $E $E/video.mp4                                   # final video
 ```
 
-The voice uses the [cardshorts](https://github.com/linnoff88-dev/cardshorts) engine (local Chatterbox + Whisper).
+The voice uses the [cardshorts](https://github.com/linnoff88-dev/arckhe-cardshorts) engine (local Chatterbox + Whisper).
 
 ## Editions
 

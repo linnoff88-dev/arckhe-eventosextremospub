@@ -75,7 +75,7 @@ motor/montar.sh $E $E/video.mp4                                   # vídeo final
 
 Outra região: `python3 motor/prep_geo.py --regiao nne` gera `motor/geo-nne.js` (Norte + Nordeste) e `--regiao br` gera `motor/geo-br.js` (Pacífico + Brasil, só estados, pintados por `estados` na cena); qualquer camada do GIBS sai com `coleta/gibs_camada.py`; a coleta usa `inmet_avisos.py --ufs ... --nome alertas_nne.json`, `satelite_gibs.py --bbox ...` (sem `--de/--ate` baixa só a base) e `openmeteo_calor.py` (máxima, umidade e chuva); o render recebe `GEO=geo-nne.js`.
 
-A voz usa o motor do [cardshorts](https://github.com/linnoff88-dev/cardshorts) (Chatterbox + Whisper locais).
+A voz usa o motor do [cardshorts](https://github.com/linnoff88-dev/arckhe-cardshorts) (Chatterbox + Whisper locais).
 
 ## Edições
 
